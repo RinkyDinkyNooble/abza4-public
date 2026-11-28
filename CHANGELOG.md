@@ -1,5 +1,27 @@
 # Changelog
 
+## [4.2.0] CLIENT and SERVER
+
+**A new world is recommended:** the new buildings only appear where the world hasn't been generated yet, and a building at the edge of an old world's explored land may come out half built. A server needs the 4.2.0 server pack.
+
+### New since 4.1.1
+- A boss fight under the museum: drop into its sealed lab, survive the Ancient Zombie and its escort, and take its keycard to get out. A horde meets you at the entrance and another chases you out.
+- Museums stand in towns too, not only in city centres.
+- The Field Guide: a book of Tier 1's buildings and bosses, with each building's map from above, who's inside and what's worth finding. Every starter kit has one; the survivors' traders sell it for $100.
+- 5 new buildings: a gym, a hotel, a school, a warehouse and a radio mast.
+- No building stands next to its own kind, and an area shows every big building before it repeats one.
+- Horde nights have eight steps in each region. From the fifth, the night brings mini-bosses, bosses and runners. Your difficulty sets how fast it climbs.
+- Records count horde nights from 10 to 100.
+- Keycards and lock code notes stay with you when you die. A dropped keycard, code note or boss trophy shows its name, never despawns, and the trash slot won't delete it.
+- Backpack stack upgrades are back, one for each tier from 1 to 5.
+- A sign on a container no longer locks it to whoever placed it.
+- The land around the yacht generates in the background, so the first trips out don't stutter.
+- Far less memory used while new land generates.
+- Quests no longer tick themselves from what your starter kit gives.
+- A Test Server button on the title screen.
+- ABZA Shader 3.0.1 and Shaders Companion 3.0.2.
+- Distant Horizons is no longer included.
+
 ## [4.1.1] CLIENT and SERVER
 
 Carries on in a 4.1.0 world. A server needs the 4.1.1 server pack.
