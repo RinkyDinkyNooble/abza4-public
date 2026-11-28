@@ -1,5 +1,6 @@
 // t1_park_hydro: 1 storeys
 {
+  "rotations": [0, 90],
   "refpalette": "abza:t1_park_hydro",
   "filler": "ч",
   "allowDoors": false,

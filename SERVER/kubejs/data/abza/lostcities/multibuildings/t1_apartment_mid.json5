@@ -1,5 +1,7 @@
 // t1_apartment_mid: 2 by 2 chunks, 4 to 5 storeys
 {
+  "rotations": [0, 90],
+  "skins": [{"name": "base", "factor": 0.5}, {"name": "dark", "factor": 0.5}],
   "dimx": 2,
   "dimz": 2,
   "buildings": [

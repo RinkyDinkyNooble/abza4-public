@@ -4,5 +4,9 @@
   "message.abza.horde.t2.start": "Something starving is coming out of the snow.",
   "message.abza.horde.t2.end": "The hunger moves on, for now.",
   "message.abza.horde.t3.start": "The swarm is rising.",
-  "message.abza.horde.t3.end": "The buzzing fades."
+  "message.abza.horde.t3.end": "The buzzing fades.",
+  "message.abza.horde.arrive.start": "The dead heard you. They're coming.",
+  "message.abza.horde.arrive.end": "The streets go quiet.",
+  "message.abza.horde.escape.start": "Everything down there is awake. Get out.",
+  "message.abza.horde.escape.end": "The streets go quiet."
 }

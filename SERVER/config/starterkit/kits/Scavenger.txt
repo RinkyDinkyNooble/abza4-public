@@ -14,7 +14,7 @@
 8 : '{Count:1b,id:"minecraft:stone_shovel",tag:{Damage:0}}',
 9 : '{Count:17b,id:"tacz:ammo",tag:{AmmoId:"tacz:9mm"}}',
 10 : '{Count:6b,id:"minecraft:cooked_beef"}',
-11 : '',
+11 : '{Count:1b,id:"patchouli:guide_book",tag:{"patchouli:book":"patchouli:abza_field_guide"}}',
 12 : '',
 13 : '',
 14 : '',

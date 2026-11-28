@@ -1,0 +1,29 @@
+{
+  "name": "Mid-rise flats",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:springfield1873\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "category": "patchouli:buildings",
+  "sortnum": 19,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_apartment_mid.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x2 chunk building. Common in Tier 1 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)3 to 12 zombies.$(br2)Sometimes a safe locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:springfield1873\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of money, ammo and food. Sometimes a gun."
+    }
+  ]
+}

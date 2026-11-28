@@ -1,0 +1,29 @@
+{
+  "name": "Marina",
+  "icon": "mekanism:scuba_tank",
+  "category": "patchouli:buildings",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_marina.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x1 chunk building. Uncommon in Tier 1 shallow seas."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)2 to 5 zombies."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "mekanism:scuba_tank",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Sometimes scuba gear or a tiny speedboat."
+    }
+  ]
+}

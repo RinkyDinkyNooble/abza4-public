@@ -1,0 +1,27 @@
+{
+  "name": "Hotel",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_hotel.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x2 chunk building. Rare in Tier 1 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)5 to 10 zombies.$(li)Sometimes a mini-boss.$(br2)Sometimes a safe locked by a code."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Notable loot",
+      "text": "Lots of money and food."
+    }
+  ]
+}

@@ -119,15 +119,15 @@ const ABZA_NPC_NAMES = {
 }
 
 // Named characters: name, title, skin, faction, size (5 is a grown adult; above 5.5 it no longer fits a door) and pose
-// (a name of ABZA_NPC_POSES); each stands up again 300 seconds after dying
+// (a name of ABZA_NPC_POSES); each stands up again 5 seconds after dying
 const ABZA_NPC_CAST = {
-    ines: { name: 'Ines', title: 'Navigator', skin: 'abza_npcs:textures/entity/named/navigator.png', faction: 0, size: 4.9, respawn: 300 },
-    ruth: { name: 'Ruth', title: 'Medic', skin: 'abza_npcs:textures/entity/named/medic_slim.png', faction: 0, size: 4.8, respawn: 300 },
-    teddy: { name: 'Teddy', title: 'Trader', skin: 'abza_npcs:textures/entity/named/trader.png', faction: 0, size: 5.2, pose: 'sit', respawn: 300 },
-    bram: { name: 'Bram', title: 'Gunsmith', skin: 'abza_npcs:textures/entity/named/gunsmith.png', faction: 0, size: 5.8, respawn: 300 },
-    lena: { name: 'Lena', title: 'Scientist', skin: 'abza_npcs:textures/entity/named/scientist_slim.png', faction: 1, size: 4.85, pose: 'crouch', respawn: 300 },
-    bello: { name: 'Bello', title: 'Major', skin: 'abza_npcs:textures/entity/named/officer.png', faction: 2, size: 5.4, respawn: 300 },
-    paz: { name: 'Paz', title: 'Station Crew', skin: 'abza_npcs:textures/entity/named/worker.png', faction: 3, size: 4.9, respawn: 300 },
+    ines: { name: 'Ines', title: 'Navigator', skin: 'abza_npcs:textures/entity/named/navigator.png', faction: 0, size: 4.9, respawn: 5 },
+    ruth: { name: 'Ruth', title: 'Medic', skin: 'abza_npcs:textures/entity/named/medic_slim.png', faction: 0, size: 4.8, respawn: 5 },
+    teddy: { name: 'Teddy', title: 'Trader', skin: 'abza_npcs:textures/entity/named/trader.png', faction: 0, size: 5.2, pose: 'sit', respawn: 5 },
+    bram: { name: 'Bram', title: 'Gunsmith', skin: 'abza_npcs:textures/entity/named/gunsmith.png', faction: 0, size: 5.8, respawn: 5 },
+    lena: { name: 'Lena', title: 'Scientist', skin: 'abza_npcs:textures/entity/named/scientist_slim.png', faction: 1, size: 4.85, pose: 'crouch', respawn: 5 },
+    bello: { name: 'Bello', title: 'Major', skin: 'abza_npcs:textures/entity/named/officer.png', faction: 2, size: 5.4, respawn: 5 },
+    paz: { name: 'Paz', title: 'Station Crew', skin: 'abza_npcs:textures/entity/named/worker.png', faction: 3, size: 4.9, respawn: 5 },
     julian: { name: 'Julian', title: 'Everwell', skin: 'abza_npcs:textures/entity/named/owner.png', faction: 6, size: 5.1, pose: 'sit' }
 }
 

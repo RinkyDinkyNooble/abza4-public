@@ -1,0 +1,460 @@
+// t1_radio_mast: its blocks by role
+{
+  "palette": [
+    {
+      "char": "а",
+      "block": "mdm:bedroom_set_1greywardrobe[facing=south,part=main]",
+      "tag": {
+        "LootTable": "abza:chests/construction/locker"
+      }
+    },
+    {
+      "char": "б",
+      "block": "mdm:bedroom_set_1greywardrobe[facing=south,part=top]"
+    },
+    {
+      "char": "в",
+      "block": "mdm:black_bench[facing=east,part=left]"
+    },
+    {
+      "char": "г",
+      "block": "mdm:black_bench[facing=east,part=main]"
+    },
+    {
+      "char": "д",
+      "block": "mdm:black_bench[facing=east,part=right]"
+    },
+    {
+      "char": "е",
+      "block": "mdm:black_bench[facing=west,part=left]"
+    },
+    {
+      "char": "ж",
+      "block": "mdm:black_bench[facing=west,part=main]"
+    },
+    {
+      "char": "з",
+      "block": "mdm:black_bench[facing=west,part=right]"
+    },
+    {
+      "char": "и",
+      "block": "mdm:black_desk_lamp[facing=east]"
+    },
+    {
+      "char": "й",
+      "block": "mdm:black_desk_lamp[facing=south]"
+    },
+    {
+      "char": "к",
+      "block": "mdm:black_office_desk[facing=east,part=left]",
+      "tag": {
+        "LootTable": "abza:chests/carpark/office"
+      }
+    },
+    {
+      "char": "л",
+      "block": "mdm:black_office_desk[facing=east,part=main]"
+    },
+    {
+      "char": "м",
+      "block": "mdm:black_office_desk[facing=east,part=right]"
+    },
+    {
+      "char": "н",
+      "block": "mdm:black_wall_clock[facing=south]"
+    },
+    {
+      "char": "о",
+      "block": "mdm:chlothesbin[facing=north]"
+    },
+    {
+      "char": "п",
+      "block": "mdm:document_folders[facing=north]"
+    },
+    {
+      "char": "р",
+      "block": "mdm:office_cabinet_2[facing=south]",
+      "tag": {
+        "LootTable": "abza:chests/carpark/plant"
+      }
+    },
+    {
+      "char": "с",
+      "block": "mdm:office_set_1_chair[facing=west,part=main]"
+    },
+    {
+      "char": "т",
+      "block": "mdm:office_set_1_chair[facing=west,part=top]"
+    },
+    {
+      "char": "у",
+      "block": "mdm:set_1_cabinet_with_drawers[facing=south]",
+      "tag": {
+        "LootTable": "abza:chests/carpark/plant"
+      }
+    },
+    {
+      "char": "ф",
+      "block": "mdm:set_2_hanging_shelf[facing=south]"
+    },
+    {
+      "char": "х",
+      "block": "mdm:small_ceiling_lamp[facing=north]"
+    },
+    {
+      "char": "ц",
+      "block": "mdm:steel_shelf[facing=north,part=main]",
+      "tag": {
+        "LootTable": "abza:chests/emergency/kit"
+      }
+    },
+    {
+      "char": "ч",
+      "block": "mdm:steel_shelf[facing=north,part=top]"
+    },
+    {
+      "char": "ш",
+      "block": "mdm:steel_shelf[facing=south,part=main]",
+      "tag": {
+        "LootTable": "abza:chests/shop/tech_stock"
+      }
+    },
+    {
+      "char": "щ",
+      "block": "mdm:steel_shelf[facing=south,part=top]"
+    },
+    {
+      "char": "ъ",
+      "block": "mdm:wall_lamp[facing=east]"
+    },
+    {
+      "char": "ы",
+      "block": "mdm:wall_lamp[facing=north]"
+    },
+    {
+      "char": "ь",
+      "block": "mdm:wall_lamp[facing=south]"
+    },
+    {
+      "char": "э",
+      "block": "mdm:wall_lamp[facing=west]"
+    },
+    {
+      "char": "ю",
+      "block": "mdm:white_bathroom_shelf[facing=north]",
+      "tag": {
+        "LootTable": "abza:chests/home/bathroom"
+      }
+    },
+    {
+      "char": "я",
+      "block": "minecraft:command_block[conditional=false,facing=up]",
+      "tag": {
+        "Command": "/setblock ~ ~ ~ lathe:betterblockz__cray_blockz_0_stairs[facing=east,half=top,shape=outer_left]",
+        "auto": 1,
+        "conditionMet": 1
+      }
+    },
+    {
+      "char": "ѐ",
+      "block": "minecraft:command_block[conditional=false,facing=up]",
+      "tag": {
+        "Command": "/setblock ~ ~ ~ lathe:betterblockz__cray_blockz_0_stairs[facing=east,half=top,shape=outer_right]",
+        "auto": 1,
+        "conditionMet": 1
+      }
+    },
+    {
+      "char": "ё",
+      "block": "minecraft:command_block[conditional=false,facing=up]",
+      "tag": {
+        "Command": "/setblock ~ ~ ~ lathe:betterblockz__cray_blockz_0_stairs[facing=west,half=top,shape=outer_left]",
+        "auto": 1,
+        "conditionMet": 1
+      }
+    },
+    {
+      "char": "ђ",
+      "block": "minecraft:command_block[conditional=false,facing=up]",
+      "tag": {
+        "Command": "/setblock ~ ~ ~ lathe:betterblockz__cray_blockz_0_stairs[facing=west,half=top,shape=outer_right]",
+        "auto": 1,
+        "conditionMet": 1
+      }
+    },
+    {
+      "char": "ѓ",
+      "block": "minecraft:command_block[conditional=false,facing=up]",
+      "tag": {
+        "Command": "/setblock ~ ~ ~ lathe:minecraft__red_concrete_stairs[facing=east,half=top,shape=outer_left]",
+        "auto": 1,
+        "conditionMet": 1
+      }
+    },
+    {
+      "char": "є",
+      "block": "minecraft:command_block[conditional=false,facing=up]",
+      "tag": {
+        "Command": "/setblock ~ ~ ~ lathe:minecraft__red_concrete_stairs[facing=east,half=top,shape=outer_right]",
+        "auto": 1,
+        "conditionMet": 1
+      }
+    },
+    {
+      "char": "ѕ",
+      "block": "minecraft:command_block[conditional=false,facing=up]",
+      "tag": {
+        "Command": "/setblock ~ ~ ~ lathe:minecraft__red_concrete_stairs[facing=west,half=top,shape=outer_left]",
+        "auto": 1,
+        "conditionMet": 1
+      }
+    },
+    {
+      "char": "і",
+      "block": "minecraft:command_block[conditional=false,facing=up]",
+      "tag": {
+        "Command": "/setblock ~ ~ ~ lathe:minecraft__red_concrete_stairs[facing=west,half=top,shape=outer_right]",
+        "auto": 1,
+        "conditionMet": 1
+      }
+    },
+    {
+      "char": "ї",
+      "block": "minecraft:command_block[conditional=false,facing=up]",
+      "tag": {
+        "Command": "/spawnEntity common 1 {Chance:0.4d}",
+        "auto": 1,
+        "conditionMet": 1
+      }
+    },
+    {
+      "char": "ј",
+      "block": "minecraft:command_block[conditional=false,facing=up]",
+      "tag": {
+        "Command": "/spawnEntity common 1 {Chance:0.7d}",
+        "auto": 1,
+        "conditionMet": 1
+      }
+    },
+    {
+      "char": "љ",
+      "block": "minecraft:ladder[facing=east,waterlogged=false]"
+    },
+    {
+      "char": "њ",
+      "block": "minecraft:ladder[facing=north,waterlogged=false]"
+    },
+    {
+      "char": "ћ",
+      "block": "minecraft:ladder[facing=west,waterlogged=false]"
+    },
+    {
+      "char": "ќ",
+      "block": "minecraft:lightning_rod[facing=up]"
+    },
+    {
+      "char": "ѝ",
+      "block": "minecraft:scaffolding[bottom=false,distance=0,waterlogged=false]"
+    },
+    {
+      "char": "ў",
+      "block": "minecraft:red_concrete"
+    },
+    {
+      "char": "џ",
+      "block": "lathe:minecraft__red_concrete_stairs[facing=east,half=bottom,shape=straight]"
+    },
+    {
+      "char": "А",
+      "block": "lathe:minecraft__red_concrete_stairs[facing=east,half=top,shape=straight]"
+    },
+    {
+      "char": "Б",
+      "block": "lathe:minecraft__red_concrete_stairs[facing=north,half=bottom,shape=straight]"
+    },
+    {
+      "char": "В",
+      "block": "lathe:minecraft__red_concrete_stairs[facing=north,half=top,shape=straight]"
+    },
+    {
+      "char": "Г",
+      "block": "lathe:minecraft__red_concrete_stairs[facing=south,half=bottom,shape=straight]"
+    },
+    {
+      "char": "Д",
+      "block": "lathe:minecraft__red_concrete_stairs[facing=south,half=top,shape=straight]"
+    },
+    {
+      "char": "Е",
+      "block": "lathe:minecraft__red_concrete_stairs[facing=west,half=bottom,shape=straight]"
+    },
+    {
+      "char": "Ж",
+      "block": "lathe:minecraft__red_concrete_stairs[facing=west,half=top,shape=straight]"
+    },
+    {
+      "char": "З",
+      "block": "betterblockz:ztyl_blockz_0"
+    },
+    {
+      "char": "К",
+      "block": "betterblockz:cyberlight_blockz_5"
+    },
+    {
+      "char": "Л",
+      "block": "betterblockz:lablink_blockz_0"
+    },
+    {
+      "char": "М",
+      "block": "betterblockz:cray_blockz_0"
+    },
+    {
+      "char": "Н",
+      "block": "lathe:betterblockz__vect_blockz_4_slab[type=bottom]"
+    },
+    {
+      "char": "О",
+      "block": "minecraft:dark_oak_door[facing=south,half=lower,hinge=left,open=false]"
+    },
+    {
+      "char": "Р",
+      "block": "minecraft:dark_oak_door[facing=south,half=lower,hinge=right,open=false]"
+    },
+    {
+      "char": "С",
+      "block": "minecraft:dark_oak_door[facing=south,half=upper,hinge=left,open=false]"
+    },
+    {
+      "char": "Т",
+      "block": "minecraft:dark_oak_door[facing=south,half=upper,hinge=right,open=false]"
+    },
+    {
+      "char": "У",
+      "block": "betterblockz:iszm_blockz_2"
+    },
+    {
+      "char": "Х",
+      "block": "lathe:betterblockz__tintedglass_blockz_1_vslab[facing=north,type=single]"
+    },
+    {
+      "char": "Ч",
+      "block": "betterblockz:cyberlight_blockz_0"
+    },
+    {
+      "char": "Ъ",
+      "block": "minecraft:structure_void"
+    },
+    {
+      "char": "Ы",
+      "block": "betterblockz:mint_blockz_8"
+    },
+    {
+      "char": "Ь",
+      "block": "betterblockz:cray_blockz_0"
+    },
+    {
+      "char": "Э",
+      "block": "lathe:betterblockz__cray_blockz_0_stairs[facing=east,half=top,shape=straight]"
+    },
+    {
+      "char": "Ю",
+      "block": "lathe:betterblockz__cray_blockz_0_stairs[facing=north,half=top,shape=straight]"
+    },
+    {
+      "char": "Я",
+      "block": "lathe:betterblockz__cray_blockz_0_stairs[facing=south,half=top,shape=straight]"
+    },
+    {
+      "char": "Ѐ",
+      "block": "lathe:betterblockz__cray_blockz_0_stairs[facing=west,half=top,shape=straight]"
+    },
+    {
+      "char": "Ё",
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "char": "Ђ",
+      "block": "betterblockz:synthalloy_blockz_4"
+    },
+    {
+      "char": "Ѓ",
+      "block": "lathe:betterblockz__synthalloy_blockz_4_slab[type=bottom]"
+    },
+    {
+      "char": "Є",
+      "block": "lathe:betterblockz__zeno_light_gray_blockz_2_stairs[facing=east,half=top,shape=straight]"
+    },
+    {
+      "char": "Ѕ",
+      "block": "lathe:betterblockz__zeno_light_gray_blockz_2_stairs[facing=south,half=top,shape=straight]"
+    },
+    {
+      "char": "І",
+      "block": "lathe:betterblockz__zeno_light_gray_blockz_2_stairs[facing=west,half=top,shape=straight]"
+    },
+    {
+      "char": "Ї",
+      "block": "lathe:betterblockz__zeno_light_gray_blockz_2_vslab[facing=north,type=single]"
+    },
+    {
+      "char": "Ј",
+      "block": "betterblockz:vect_blockz_4"
+    },
+    {
+      "char": "Љ",
+      "block": "lathe:betterblockz__vect_blockz_4_slab[type=top]"
+    },
+    {
+      "char": "Њ",
+      "block": "lathe:betterblockz__vect_blockz_4_vslab[facing=east,type=single]"
+    },
+    {
+      "char": "Ћ",
+      "block": "lathe:betterblockz__vect_blockz_4_vslab[facing=north,type=single]"
+    },
+    {
+      "char": "Ќ",
+      "block": "lathe:betterblockz__vect_blockz_4_vslab[facing=south,type=single]"
+    },
+    {
+      "char": "Ѝ",
+      "block": "lathe:betterblockz__vect_blockz_4_vslab[facing=west,type=single]"
+    },
+    {
+      "char": "Ў",
+      "block": "minecraft:white_concrete"
+    },
+    {
+      "char": "Џ",
+      "block": "lathe:minecraft__white_concrete_stairs[facing=east,half=bottom,shape=straight]"
+    },
+    {
+      "char": "Ѡ",
+      "block": "lathe:minecraft__white_concrete_stairs[facing=east,half=top,shape=straight]"
+    },
+    {
+      "char": "ѡ",
+      "block": "lathe:minecraft__white_concrete_stairs[facing=north,half=bottom,shape=straight]"
+    },
+    {
+      "char": "Ѣ",
+      "block": "lathe:minecraft__white_concrete_stairs[facing=north,half=top,shape=straight]"
+    },
+    {
+      "char": "ѣ",
+      "block": "lathe:minecraft__white_concrete_stairs[facing=south,half=bottom,shape=straight]"
+    },
+    {
+      "char": "Ѥ",
+      "block": "lathe:minecraft__white_concrete_stairs[facing=south,half=top,shape=straight]"
+    },
+    {
+      "char": "ѥ",
+      "block": "lathe:minecraft__white_concrete_stairs[facing=west,half=bottom,shape=straight]"
+    },
+    {
+      "char": "Ѧ",
+      "block": "lathe:minecraft__white_concrete_stairs[facing=west,half=top,shape=straight]"
+    }
+  ]
+}

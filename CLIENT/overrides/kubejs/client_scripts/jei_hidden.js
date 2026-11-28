@@ -15,6 +15,13 @@ JEIEvents.hideItems(event => {
   event.hide(Item.of('tacz:attachment', '{AttachmentId:"applied_armorer:muzzle_chip_wither_sword"}').weakNBT())
 })
 
+// ParCool's guide and Superb Warfare's manual hidden from JEI
+JEIEvents.hideItems(event => {
+  ['parcool:parcool_guide', 'superbwarfare:superb_warfare_manual'].forEach(book => {
+    event.hide(Item.of('patchouli:guide_book', '{"patchouli:book":"' + book + '"}').weakNBT())
+  })
+})
+
 // Dev Utility tab items hidden from JEI
 JEIEvents.hideItems(event => {
   global.devUtilityItems.filter(id => Item.exists(id)).forEach(id => event.hide(id))

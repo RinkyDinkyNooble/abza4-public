@@ -25,8 +25,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 20.42d
-			x: 8.75d
+			width: 16.33d
+			x: 7.0d
 			y: 2.62d
 		}
 	]
@@ -145,57 +145,6 @@
 		}
 		{
 			icon: "minecraft:zombie_head"
-			id: "1E610F151136F1FE"
-			shape: "circle"
-			tasks: [
-				{
-					icon: "minecraft:zombie_head"
-					id: "3D4AE55F95175EF1"
-					stage: "abza_q_hordes_1"
-					title: "Survive 1 horde night"
-					type: "gamestage"
-				}
-			]
-			title: "1 Horde Night"
-			x: 0.0d
-			y: 2.62d
-		}
-		{
-			icon: "minecraft:zombie_head"
-			id: "10341F83B1EC0A3D"
-			shape: "circle"
-			tasks: [
-				{
-					icon: "minecraft:zombie_head"
-					id: "6795CE34108FB89C"
-					stage: "abza_q_hordes_3"
-					title: "Survive 3 horde nights"
-					type: "gamestage"
-				}
-			]
-			title: "3 Horde Nights"
-			x: 3.5d
-			y: 2.62d
-		}
-		{
-			icon: "minecraft:zombie_head"
-			id: "2CB299F79CF0FA33"
-			shape: "circle"
-			tasks: [
-				{
-					icon: "minecraft:zombie_head"
-					id: "6F70DE4C21D4AF78"
-					stage: "abza_q_hordes_5"
-					title: "Survive 5 horde nights"
-					type: "gamestage"
-				}
-			]
-			title: "5 Horde Nights"
-			x: 7.0d
-			y: 2.62d
-		}
-		{
-			icon: "minecraft:zombie_head"
 			id: "5F4546E7E99D44AB"
 			shape: "circle"
 			tasks: [
@@ -208,7 +157,7 @@
 				}
 			]
 			title: "10 Horde Nights"
-			x: 10.5d
+			x: 0.0d
 			y: 2.62d
 		}
 		{
@@ -225,14 +174,13 @@
 				}
 			]
 			title: "25 Horde Nights"
-			x: 14.0d
+			x: 3.5d
 			y: 2.62d
 		}
 		{
 			icon: "minecraft:zombie_head"
 			id: "743BCA92D5E8CCE6"
-			shape: "hexagon"
-			size: 1.75d
+			shape: "circle"
 			tasks: [
 				{
 					icon: "minecraft:zombie_head"
@@ -243,7 +191,42 @@
 				}
 			]
 			title: "50 Horde Nights"
-			x: 17.5d
+			x: 7.0d
+			y: 2.62d
+		}
+		{
+			icon: "minecraft:zombie_head"
+			id: "036FD074B270DAEE"
+			shape: "circle"
+			tasks: [
+				{
+					icon: "minecraft:zombie_head"
+					id: "6C61B1DE4C90DB23"
+					stage: "abza_q_hordes_75"
+					title: "Survive 75 horde nights"
+					type: "gamestage"
+				}
+			]
+			title: "75 Horde Nights"
+			x: 10.5d
+			y: 2.62d
+		}
+		{
+			icon: "minecraft:zombie_head"
+			id: "7E9E76715BD0AE4B"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					icon: "minecraft:zombie_head"
+					id: "6C27D973EA68C349"
+					stage: "abza_q_hordes_100"
+					title: "Survive 100 horde nights"
+					type: "gamestage"
+				}
+			]
+			title: "100 Horde Nights"
+			x: 14.0d
 			y: 2.62d
 		}
 	]

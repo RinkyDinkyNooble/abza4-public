@@ -1,5 +1,6 @@
 // t1_park_playground: 1 storeys
 {
+  "rotations": [0, 90, 180, 270],
   "refpalette": "abza:t1_park_playground",
   "filler": "т",
   "allowDoors": false,

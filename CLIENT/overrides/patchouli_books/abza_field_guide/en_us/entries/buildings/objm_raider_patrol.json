@@ -1,0 +1,27 @@
+{
+  "name": "Raider patrol",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 27,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_objm_raider_patrol.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk lot. Uncommon in Tier 1 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)3 Raiders. They attack on sight."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Notable loot",
+      "text": "Barricades."
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 // t1_greenhouse_diner
 {
+  "skins": [{"name": "dark", "palette": "abza:t1_greenhouse_diner_dark"}],
   "xsize": 16,
   "zsize": 16,
   "refpalette": "abza:t1_greenhouse_diner",

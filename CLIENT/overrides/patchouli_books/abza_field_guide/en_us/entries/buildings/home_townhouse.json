@@ -1,0 +1,22 @@
+{
+  "name": "Townhouses",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 32,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_home_townhouse.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Common in Tier 1 towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)Up to 3 zombies.$(br2)Sometimes a safe locked by a code."
+    }
+  ]
+}

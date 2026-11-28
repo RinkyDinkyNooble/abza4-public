@@ -1,0 +1,21 @@
+{
+  "name": "Giant Zombie",
+  "icon": "infectious:giant_zombie_spawn_egg",
+  "category": "patchouli:mobs",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:giant_zombie",
+      "scale": 0.112,
+      "offset": 6.2,
+      "name": "Giant Zombie",
+      "text": "A Tier 1 boss. You find it in a $(l:buildings/museum)museum$(), rarely in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)377 health, 5 armour.$(li)Heals if you stop attacking it."
+    }
+  ]
+}

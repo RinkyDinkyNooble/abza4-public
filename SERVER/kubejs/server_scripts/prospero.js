@@ -29,8 +29,8 @@ const ABZA_HUB = {
         teddy: { cast: 'teddy', dialogs: 'teddy', lines: 'teddy', market: 'teddy_goods' },
         bram: { cast: 'bram', dialogs: 'bram', lines: 'bram', market: 'bram_guns' },
         guard: { skin: 'prospero', name: 'random', faction: 0, kit: 'prospero_guard', hire: 1, dialogs: 'hire_prospero',
-            lines: 'prospero', respawn: 300 },
-        crew: { skin: 'prospero', name: 'random', faction: 0, lines: 'prospero', wander: 4, respawn: 300 }
+            lines: 'prospero', respawn: 5 },
+        crew: { skin: 'prospero', name: 'random', faction: 0, lines: 'prospero', wander: 4, respawn: 5 }
     },
     directions: (x, z) => `We're anchored at ${x}, ${z}.`
 }

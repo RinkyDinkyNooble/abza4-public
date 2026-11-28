@@ -1,0 +1,29 @@
+{
+  "name": "Construction site",
+  "icon": "lrtactical:throwable{ThrowableId:\"lrtactical:c4\"}",
+  "category": "patchouli:buildings",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_construction.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x1 chunk building. Uncommon in Tier 1 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)3 to 8 zombies.$(li)Sometimes a mini-boss."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "lrtactical:throwable{ThrowableId:\"lrtactical:c4\"}",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Barricades, and lots of ingots. Sometimes C4 charges."
+    }
+  ]
+}

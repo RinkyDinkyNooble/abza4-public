@@ -45,7 +45,7 @@ global.ABZA_MOBS = {"entomophobia:celestial_carrion":[3,"mini",268.8,4.0,4.467],
 "infectious:football_player_zombie":[1,"common",26.0,12,0.412],
 "infectious:frozen_zombie":[1,"common",15.2,5.0,0.412],
 "infectious:fungal_zombie":[1,"common",22.8,5.0,0.412],
-"infectious:giant_zombie":[1,"boss",357.1,5.0,1.225],
+"infectious:giant_zombie":[1,"boss",377.4,5.0,1.225],
 "infectious:golden_zombie":[1,"common",26.0,12,0.412],
 "infectious:hazmat_zombie":[1,"common",22.8,8.0,0.412],
 "infectious:headless_zombie":[1,"common",13.7,2.0,0.412],
@@ -107,7 +107,6 @@ global.ABZA_MOBS = {"entomophobia:celestial_carrion":[3,"mini",268.8,4.0,4.467],
 "infectious:zombified_bird":[1,"common",9.2,2.0,0.412],
 "infectious:zombified_bird_flying":[1,"common",19.0,2.0,0.412],
 "infectious:zombified_boar":[1,"common",30.4,5.0,0.412],
-"infectious:zombified_rex":[1,"boss",390.0,12,0.49],
 "infectious:zombified_spider":[1,"common",15.2,2.0,0.412],
 "infectious:zombified_wolf":[1,"common",15.2,2.0,0.412],
 "minecraft:zombie":[1,"common",21.8,2.0,0.824],
@@ -367,8 +366,7 @@ global.ABZA_MOBS = {"entomophobia:celestial_carrion":[3,"mini",268.8,4.0,4.467],
 "the_flesh_that_hates:plaqueincubatorstart":[6,"mini",1536.0,5.0,8.514],
 "the_flesh_that_hates:plaquethreelegcreature":[6,"boss",5040.0,4.0,8.385],
 "undead_revamp2:bomber":[1,"common",20.0,0.0,0.549],
-"undead_revamp2:clogger":[1,"boss",500.0,0.0,0.735],
-"undead_revamp2:smokesmitter":[1,"mini",80.0,0.0,1.717],
+"undead_revamp2:clogger":[1,"boss",528.3,0.0,0.735],
 "undead_revamp2:thebeartamer":[1,"common",28.6,0.0,0.412],
 "undead_revamp2:theheavy":[1,"mini",81.6,8.0,1.287],
 "undead_revamp2:thelurker":[1,"common",28.6,0.0,0.412],
@@ -476,7 +474,7 @@ global.ABZA_STAGE_HEALTH = {
 }
 
 // Bosses and final bosses without a boss bar of their own
-global.ABZA_BOSS_BARS = ["entomophobia:hive_heart", "entomophobia:myiatic_cow", "infectious:giant_zombie", "infectious:zombified_rex", "phayriosisreborn:dreadmind", "phayriosisreborn:gory_titan", "phayriosisreborn:immaculate_kingdom", "phayriosisreborn:immaculate_resistor", "prionmod:breacher", "prionmod:hive", "prionmod:tank", "prionmod:vomiter", "spore:gazenbreacher", "spore:hindenburg", "spore:hohlfresser", "spore:howitzer", "spore:kraken", "spore:leviathan", "spore:proto", "spore:sieger", "spore:stahl", "spore:verfall", "the_eyes_are_back:crawling_ender_eyemination", "the_eyes_are_back:extreme_eye_humanoid", "the_flesh_that_hates:flesh_community", "the_flesh_that_hates:flesh_hunter_three", "the_flesh_that_hates:plaquethreelegcreature", "undead_revamp2:clogger"]
+global.ABZA_BOSS_BARS = ["entomophobia:hive_heart", "entomophobia:myiatic_cow", "infectious:giant_zombie", "phayriosisreborn:dreadmind", "phayriosisreborn:gory_titan", "phayriosisreborn:immaculate_kingdom", "phayriosisreborn:immaculate_resistor", "prionmod:breacher", "prionmod:hive", "prionmod:tank", "prionmod:vomiter", "spore:gazenbreacher", "spore:hindenburg", "spore:hohlfresser", "spore:howitzer", "spore:kraken", "spore:leviathan", "spore:proto", "spore:sieger", "spore:stahl", "spore:verfall", "the_eyes_are_back:crawling_ender_eyemination", "the_eyes_are_back:extreme_eye_humanoid", "the_flesh_that_hates:flesh_community", "the_flesh_that_hates:flesh_hunter_three", "the_flesh_that_hates:plaquethreelegcreature", "undead_revamp2:clogger"]
 
 // Bestiary stages of creatures with several forms: killing any form gives its creature's stage
 global.ABZA_FORM_STAGES = {

@@ -1,0 +1,53 @@
+// t1_radio_mast: 6 storeys, outside cities
+{
+  "refpalette": "abza:t1_radio_mast",
+  "filler": "З",
+  "allowDoors": false,
+  "allowFillers": false,
+  "overrideFloors": true,
+  "minfloors": 7,
+  "maxfloors": 7,
+  "mincellars": 0,
+  "maxcellars": 0,
+  "parts": [
+    {
+      "part": "abza:t1_radio_mast_ground",
+      "floor": 0,
+      "top": false
+    },
+    {
+      "part": "abza:t1_radio_mast_l1",
+      "floor": 1,
+      "top": false
+    },
+    {
+      "part": "abza:t1_radio_mast_l2",
+      "floor": 2,
+      "top": false
+    },
+    {
+      "part": "abza:t1_radio_mast_l3",
+      "floor": 3,
+      "top": false
+    },
+    {
+      "part": "abza:t1_radio_mast_l4",
+      "floor": 4,
+      "top": false
+    },
+    {
+      "part": "abza:t1_radio_mast_l5",
+      "floor": 5,
+      "top": false
+    },
+    {
+      "part": "abza:t1_radio_mast_top",
+      "floor": 6,
+      "top": false
+    },
+    {
+      "part": "abza:t1_radio_mast_cap",
+      "top": true
+    }
+  ]
+}

@@ -3,7 +3,7 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Fuel for the Corps",
-    "Text": "Major Bello needs four buckets of ethene for the Corps' planes. Bring them to the airfield.",
+    "Text": "Major Bello needs four buckets of ethylene for the Corps' planes. Bring them to the airfield.",
     "CompleteText": "That's four more flights. Four more flares answered.",
     "CompleterNpc": "Bello",
     "NextQuestId": 3602,

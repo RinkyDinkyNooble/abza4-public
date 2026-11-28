@@ -1,7 +1,7 @@
 // t1_construction: one chunk of 2 by 1 chunks, 7 storeys and 1 cellar
 {
   "refpalette": "abza:t1_construction",
-  "filler": "У",
+  "filler": "Х",
   "allowDoors": false,
   "allowFillers": false,
   "overrideFloors": true,

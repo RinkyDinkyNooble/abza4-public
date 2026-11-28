@@ -1,5 +1,6 @@
 // t1_raider_block
 {
+  "skins": [{"name": "dark", "palette": "abza:t1_raider_block_dark"}],
   "xsize": 16,
   "zsize": 16,
   "refpalette": "abza:t1_raider_block",

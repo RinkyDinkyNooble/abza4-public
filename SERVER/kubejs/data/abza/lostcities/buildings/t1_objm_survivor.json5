@@ -1,5 +1,7 @@
 // t1_objm_survivor: 1 storeys
 {
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.06}, {"name": "dark", "factor": 0.06}],
   "refpalette": "abza:t1_objm_survivor",
   "filler": "і",
   "allowDoors": false,

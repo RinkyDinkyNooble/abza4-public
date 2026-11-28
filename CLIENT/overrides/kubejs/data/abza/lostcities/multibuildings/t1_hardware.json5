@@ -1,5 +1,7 @@
 // t1_hardware: 3 by 2 chunks, 2 storeys
 {
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.2}, {"name": "dark", "factor": 0.2}],
   "dimx": 3,
   "dimz": 2,
   "buildings": [

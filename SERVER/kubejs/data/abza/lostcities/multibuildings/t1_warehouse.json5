@@ -1,0 +1,21 @@
+// t1_warehouse: 3 by 2 chunks, 2 storeys
+{
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.06}, {"name": "dark", "factor": 0.06}],
+  "dimx": 3,
+  "dimz": 2,
+  "buildings": [
+    [
+      "abza:t1_warehouse_00",
+      "abza:t1_warehouse_01"
+    ],
+    [
+      "abza:t1_warehouse_10",
+      "abza:t1_warehouse_11"
+    ],
+    [
+      "abza:t1_warehouse_20",
+      "abza:t1_warehouse_21"
+    ]
+  ]
+}

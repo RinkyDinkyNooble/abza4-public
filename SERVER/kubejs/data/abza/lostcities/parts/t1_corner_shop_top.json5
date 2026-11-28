@@ -1,5 +1,6 @@
 // t1_corner_shop
 {
+  "skins": [{"name": "dark", "palette": "abza:t1_corner_shop_dark"}],
   "xsize": 16,
   "zsize": 16,
   "refpalette": "abza:t1_corner_shop",

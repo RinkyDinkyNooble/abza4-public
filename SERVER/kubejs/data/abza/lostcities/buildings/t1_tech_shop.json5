@@ -1,5 +1,7 @@
 // t1_tech_shop: 3 or 4 storeys
 {
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.2}, {"name": "dark", "factor": 0.2}],
   "refpalette": "abza:t1_tech_shop",
   "filler": "Ҭ",
   "allowDoors": false,

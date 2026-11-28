@@ -1,0 +1,33 @@
+{
+  "name": "Museum",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:hk_mp5a5\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "category": "patchouli:buildings",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_museum.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x3 chunk building. Very rare in Tier 1 cities and towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)23 to 28 zombies.$(li)8 mini-bosses every time.$(li)2 bosses every time.$(li)Tier 1's final boss, $(l:mobs/ancient_zombie_boss)the Ancient Zombie$().$(br2)One room needs a keycard. Another room needs the keycard $(l:mobs/ancient_zombie_boss)the Ancient Zombie$() drops."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:hk_mp5a5\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61},sophisticatedbackpacks:backpack,tacz:ammo_box{Level:0},dyairdrop:flaregun1,grapplemod:grapplinghook,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:common_blueprint_data_chip,trol_armor:eods_chestplate",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Attachments and explosives, and lots of money, ammo and ingots. A gun every time. One prize every time: a backpack, an ammo box, a flare gun or a grappling hook."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Sometimes blood packs, EOD armour or data chips."
+    }
+  ]
+}

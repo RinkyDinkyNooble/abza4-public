@@ -1,5 +1,6 @@
 // t1_construction
 {
+  "skins": [{"name": "dark", "palette": "abza:t1_construction_dark"}],
   "xsize": 16,
   "zsize": 16,
   "refpalette": "abza:t1_construction",

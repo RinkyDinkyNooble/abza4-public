@@ -260,274 +260,278 @@
     },
     {
       "char": "Б",
-      "block": "neoncraft:a_yellow[facing=north]"
-    },
-    {
-      "char": "В",
-      "block": "neoncraft:a_yellow[facing=south]"
-    },
-    {
-      "char": "Г",
-      "block": "neoncraft:a_yellow[facing=west]"
-    },
-    {
-      "char": "Д",
-      "block": "neoncraft:e_yellow[facing=north]"
-    },
-    {
-      "char": "Е",
-      "block": "neoncraft:e_yellow[facing=south]"
-    },
-    {
-      "char": "Ж",
-      "block": "neoncraft:e_yellow[facing=west]"
-    },
-    {
-      "char": "З",
-      "block": "neoncraft:p_yellow[facing=north]"
-    },
-    {
-      "char": "К",
-      "block": "neoncraft:p_yellow[facing=south]"
-    },
-    {
-      "char": "Л",
-      "block": "neoncraft:p_yellow[facing=west]"
-    },
-    {
-      "char": "М",
-      "block": "neoncraft:x_yellow[facing=north]"
-    },
-    {
-      "char": "Н",
-      "block": "neoncraft:x_yellow[facing=south]"
-    },
-    {
-      "char": "О",
-      "block": "neoncraft:x_yellow[facing=west]"
-    },
-    {
-      "char": "Р",
       "block": "minecraft:yellow_concrete"
     },
     {
+      "char": "В",
+      "block": "neoncraft:a_yellow[facing=north]"
+    },
+    {
+      "char": "Г",
+      "block": "neoncraft:a_yellow[facing=south]"
+    },
+    {
+      "char": "Д",
+      "block": "neoncraft:a_yellow[facing=west]"
+    },
+    {
+      "char": "Е",
+      "block": "neoncraft:e_yellow[facing=north]"
+    },
+    {
+      "char": "Ж",
+      "block": "neoncraft:e_yellow[facing=south]"
+    },
+    {
+      "char": "З",
+      "block": "neoncraft:e_yellow[facing=west]"
+    },
+    {
+      "char": "К",
+      "block": "neoncraft:p_yellow[facing=north]"
+    },
+    {
+      "char": "Л",
+      "block": "neoncraft:p_yellow[facing=south]"
+    },
+    {
+      "char": "М",
+      "block": "neoncraft:p_yellow[facing=west]"
+    },
+    {
+      "char": "Н",
+      "block": "neoncraft:x_yellow[facing=north]"
+    },
+    {
+      "char": "О",
+      "block": "neoncraft:x_yellow[facing=south]"
+    },
+    {
+      "char": "Р",
+      "block": "neoncraft:x_yellow[facing=west]"
+    },
+    {
       "char": "С",
-      "block": "lathe:minecraft__yellow_concrete_slab[type=top]"
+      "block": "minecraft:yellow_concrete"
     },
     {
       "char": "Т",
-      "block": "betterblockz:eclipse_blockz_0"
+      "block": "lathe:minecraft__yellow_concrete_slab[type=top]"
     },
     {
       "char": "У",
-      "block": "betterblockz:ztyl_blockz_0"
+      "block": "betterblockz:eclipse_blockz_0"
     },
     {
       "char": "Х",
-      "block": "betterblockz:lablink_blockz_0"
+      "block": "betterblockz:ztyl_blockz_0"
     },
     {
       "char": "Ч",
-      "block": "betterblockz:ironslate_blockz_1"
+      "block": "betterblockz:lablink_blockz_0"
     },
     {
       "char": "Ъ",
-      "block": "minecraft:oak_door[facing=east,half=lower,hinge=left,open=false]"
+      "block": "betterblockz:ironslate_blockz_1"
     },
     {
       "char": "Ы",
-      "block": "minecraft:oak_door[facing=east,half=lower,hinge=right,open=false]"
+      "block": "minecraft:oak_door[facing=east,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ь",
-      "block": "minecraft:oak_door[facing=east,half=upper,hinge=left,open=false]"
+      "block": "minecraft:oak_door[facing=east,half=lower,hinge=right,open=false]"
     },
     {
       "char": "Э",
-      "block": "minecraft:oak_door[facing=east,half=upper,hinge=right,open=false]"
+      "block": "minecraft:oak_door[facing=east,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ю",
-      "block": "minecraft:oak_door[facing=south,half=lower,hinge=right,open=false]"
+      "block": "minecraft:oak_door[facing=east,half=upper,hinge=right,open=false]"
     },
     {
       "char": "Я",
-      "block": "minecraft:oak_door[facing=south,half=upper,hinge=right,open=false]"
+      "block": "minecraft:oak_door[facing=south,half=lower,hinge=right,open=false]"
     },
     {
       "char": "Ѐ",
-      "block": "minecraft:oak_door[facing=west,half=lower,hinge=left,open=false]"
+      "block": "minecraft:oak_door[facing=south,half=upper,hinge=right,open=false]"
     },
     {
       "char": "Ё",
-      "block": "minecraft:oak_door[facing=west,half=lower,hinge=right,open=false]"
+      "block": "minecraft:oak_door[facing=west,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ђ",
-      "block": "minecraft:oak_door[facing=west,half=upper,hinge=left,open=false]"
+      "block": "minecraft:oak_door[facing=west,half=lower,hinge=right,open=false]"
     },
     {
       "char": "Ѓ",
-      "block": "minecraft:oak_door[facing=west,half=upper,hinge=right,open=false]"
+      "block": "minecraft:oak_door[facing=west,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Є",
-      "block": "betterblockz:tintedglass_blockz_4"
+      "block": "minecraft:oak_door[facing=west,half=upper,hinge=right,open=false]"
     },
     {
       "char": "Ѕ",
-      "block": "lathe:betterblockz__tintedglass_blockz_4_vslab[facing=east,type=single]"
+      "block": "betterblockz:tintedglass_blockz_4"
     },
     {
       "char": "І",
-      "block": "lathe:betterblockz__tintedglass_blockz_4_vslab[facing=north,type=single]"
+      "block": "lathe:betterblockz__tintedglass_blockz_4_vslab[facing=east,type=single]"
     },
     {
       "char": "Ї",
-      "block": "lathe:betterblockz__tintedglass_blockz_4_vslab[facing=south,type=single]"
+      "block": "lathe:betterblockz__tintedglass_blockz_4_vslab[facing=north,type=single]"
     },
     {
       "char": "Ј",
-      "block": "lathe:betterblockz__tintedglass_blockz_4_vslab[facing=west,type=single]"
+      "block": "lathe:betterblockz__tintedglass_blockz_4_vslab[facing=south,type=single]"
     },
     {
       "char": "Љ",
-      "block": "minecraft:birch_door[facing=east,half=lower,hinge=left,open=false]"
+      "block": "lathe:betterblockz__tintedglass_blockz_4_vslab[facing=west,type=single]"
     },
     {
       "char": "Њ",
-      "block": "minecraft:birch_door[facing=east,half=upper,hinge=left,open=false]"
+      "block": "minecraft:birch_door[facing=east,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ћ",
-      "block": "minecraft:birch_door[facing=west,half=lower,hinge=left,open=false]"
+      "block": "minecraft:birch_door[facing=east,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ќ",
-      "block": "minecraft:birch_door[facing=west,half=upper,hinge=left,open=false]"
+      "block": "minecraft:birch_door[facing=west,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ѝ",
-      "block": "betterblockz:ironslate_blockz_1"
+      "block": "minecraft:birch_door[facing=west,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ў",
-      "block": "lathe:betterblockz__ironslate_blockz_1_slab[type=bottom]"
-    },
-    {
-      "char": "Џ",
-      "block": "betterblockz:mint_blockz_8"
-    },
-    {
-      "char": "Ѡ",
       "block": "betterblockz:ironslate_blockz_1"
     },
     {
+      "char": "Џ",
+      "block": "lathe:betterblockz__ironslate_blockz_1_slab[type=bottom]"
+    },
+    {
+      "char": "Ѡ",
+      "block": "betterblockz:mint_blockz_8"
+    },
+    {
       "char": "ѡ",
-      "block": "lathe:betterblockz__ironslate_blockz_1_stairs[facing=east,half=bottom,shape=straight]"
+      "block": "betterblockz:ironslate_blockz_1"
     },
     {
       "char": "Ѣ",
-      "block": "lathe:betterblockz__ironslate_blockz_1_stairs[facing=east,half=top,shape=straight]"
+      "block": "lathe:betterblockz__ironslate_blockz_1_stairs[facing=east,half=bottom,shape=straight]"
     },
     {
       "char": "ѣ",
-      "block": "lathe:betterblockz__ironslate_blockz_1_stairs[facing=north,half=bottom,shape=straight]"
+      "block": "lathe:betterblockz__ironslate_blockz_1_stairs[facing=east,half=top,shape=straight]"
     },
     {
       "char": "Ѥ",
-      "block": "lathe:betterblockz__ironslate_blockz_1_stairs[facing=north,half=top,shape=straight]"
+      "block": "lathe:betterblockz__ironslate_blockz_1_stairs[facing=north,half=bottom,shape=straight]"
     },
     {
       "char": "ѥ",
-      "block": "lathe:betterblockz__ironslate_blockz_1_stairs[facing=south,half=bottom,shape=straight]"
+      "block": "lathe:betterblockz__ironslate_blockz_1_stairs[facing=north,half=top,shape=straight]"
     },
     {
       "char": "Ѧ",
-      "block": "lathe:betterblockz__ironslate_blockz_1_stairs[facing=south,half=top,shape=straight]"
+      "block": "lathe:betterblockz__ironslate_blockz_1_stairs[facing=south,half=bottom,shape=straight]"
     },
     {
       "char": "ѧ",
-      "block": "lathe:betterblockz__ironslate_blockz_1_stairs[facing=west,half=bottom,shape=straight]"
+      "block": "lathe:betterblockz__ironslate_blockz_1_stairs[facing=south,half=top,shape=straight]"
     },
     {
       "char": "Ѩ",
-      "block": "lathe:betterblockz__ironslate_blockz_1_stairs[facing=west,half=top,shape=straight]"
+      "block": "lathe:betterblockz__ironslate_blockz_1_stairs[facing=west,half=bottom,shape=straight]"
     },
     {
       "char": "ѩ",
-      "block": "minecraft:iron_bars"
+      "block": "lathe:betterblockz__ironslate_blockz_1_stairs[facing=west,half=top,shape=straight]"
     },
     {
       "char": "Ѫ",
-      "block": "betterblockz:iszm_blockz_2"
+      "block": "minecraft:iron_bars"
     },
     {
       "char": "ѫ",
-      "block": "lathe:betterblockz__iszm_blockz_2_slab[type=bottom]"
+      "block": "betterblockz:iszm_blockz_2"
     },
     {
       "char": "Ѭ",
-      "block": "betterblockz:zeno_light_gray_blockz_2"
+      "block": "lathe:betterblockz__iszm_blockz_2_slab[type=bottom]"
     },
     {
       "char": "ѭ",
-      "block": "betterblockz:zeno_white_blockz_10"
+      "block": "betterblockz:zeno_light_gray_blockz_2"
     },
     {
       "char": "Ѯ",
-      "block": "betterblockz:lablink_blockz_1"
+      "block": "betterblockz:zeno_white_blockz_10"
     },
     {
       "char": "ѯ",
-      "block": "betterblockz:zeno_orange_blockz_4"
+      "block": "betterblockz:lablink_blockz_1"
     },
     {
       "char": "Ѱ",
-      "block": "lathe:betterblockz__zeno_orange_blockz_4_slab[type=bottom]"
+      "block": "betterblockz:zeno_orange_blockz_4"
     },
     {
       "char": "ѱ",
-      "block": "lathe:betterblockz__zeno_orange_blockz_4_slab[type=top]"
+      "block": "lathe:betterblockz__zeno_orange_blockz_4_slab[type=bottom]"
     },
     {
       "char": "Ѳ",
-      "block": "lathe:betterblockz__zeno_orange_blockz_4_vslab[facing=east,type=single]"
+      "block": "lathe:betterblockz__zeno_orange_blockz_4_slab[type=top]"
     },
     {
       "char": "ѳ",
-      "block": "lathe:betterblockz__zeno_orange_blockz_4_vslab[facing=north,type=single]"
+      "block": "lathe:betterblockz__zeno_orange_blockz_4_vslab[facing=east,type=single]"
     },
     {
       "char": "Ѵ",
-      "block": "lathe:betterblockz__zeno_orange_blockz_4_vslab[facing=south,type=single]"
+      "block": "lathe:betterblockz__zeno_orange_blockz_4_vslab[facing=north,type=single]"
     },
     {
       "char": "ѵ",
-      "block": "lathe:betterblockz__zeno_orange_blockz_4_vslab[facing=west,type=single]"
+      "block": "lathe:betterblockz__zeno_orange_blockz_4_vslab[facing=south,type=single]"
     },
     {
       "char": "Ѷ",
-      "block": "betterblockz:vect_blockz_4"
+      "block": "lathe:betterblockz__zeno_orange_blockz_4_vslab[facing=west,type=single]"
     },
     {
       "char": "ѷ",
-      "block": "lathe:betterblockz__lablink_blockz_0_slab[type=bottom]"
+      "block": "betterblockz:vect_blockz_4"
     },
     {
       "char": "Ѹ",
-      "block": "lathe:betterblockz__lablink_blockz_0_slab[type=top]"
+      "block": "lathe:betterblockz__lablink_blockz_0_slab[type=bottom]"
     },
     {
       "char": "ѹ",
-      "block": "lathe:betterblockz__lablink_blockz_0_stairs[facing=north,half=bottom,shape=straight]"
+      "block": "lathe:betterblockz__lablink_blockz_0_slab[type=top]"
     },
     {
       "char": "Ѻ",
-      "block": "lathe:betterblockz__lablink_blockz_0_stairs[facing=south,half=top,shape=straight]"
+      "block": "lathe:betterblockz__lablink_blockz_0_stairs[facing=north,half=bottom,shape=straight]"
     },
     {
       "char": "ѻ",
+      "block": "lathe:betterblockz__lablink_blockz_0_stairs[facing=south,half=top,shape=straight]"
+    },
+    {
+      "char": "Ѽ",
       "block": "betterblockz:mint_blockz_8"
     }
   ]

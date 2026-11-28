@@ -1,5 +1,7 @@
 // t1_clinic: 2 by 2 chunks, 3 storeys and 1 cellar
 {
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.2}, {"name": "dark", "factor": 0.2}],
   "dimx": 2,
   "dimz": 2,
   "buildings": [

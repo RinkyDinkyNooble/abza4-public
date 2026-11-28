@@ -3,7 +3,7 @@ enableHints = false
 #Not recommended, but this will allow you to use the keybinds for deleting items even if the trash slot itself is hidden.
 allowDeletionWhileTrashSlotIsInvisible = false
 #List of items that cannot be deleted, in comma-separated format of "modid:name".
-deletionDenyList = []
+deletionDenyList = ["securitycraft:keycard_lv1", "securitycraft:keycard_lv2", "securitycraft:keycard_lv3", "securitycraft:keycard_lv4", "securitycraft:keycard_lv5", "securitycraft:limited_use_keycard", "prionmod:element_120", "entomophobia:milk_bucket", "the_flesh_that_hates:brain", "phayriosisreborn:mindshell_fragment", "spore:amalgamated_heart"]
 #This causes the deletion slot to delete items instantly, similar to Creative Mode.
 instantDeletion = false
 #Set to true if you want the delete keybindings to work in creative as well. Note: Items will be deleted permanently in creative, regardless of instantDeletion setting!

@@ -7,13 +7,17 @@
 //                                               share, only in that share of the building's copies, the same ones
 //                                               whose loot holds the lock's note (abzaLockHere)
 //   /placeKeycardReader <block[state]> <lock>   a keycard reader taking the lock's keycards
+//   /placeKeypad or /placeKeycardReader <block[state]> <lock> disabled
+//                                               the lock refusing every code, keycard and codebreaker until its
+//                                               room's boss dies (boss_rooms.js)
 //   /spawnEntity <entity|class> [count] [nbt]   mobs in the middle of the block, as /summon spawns them (spawn type
 //                                               command), persistent unless the NBT says otherwise; a class (common,
 //                                               mini, boss, final) picks one of the region's mobs at random for each;
 //                                               a Chance in the NBT ({Chance:0.5d}) is the share of command blocks
 //                                               that spawn anything; a Drop ({Drop:"boss"}) is a lock whose keycard
 //                                               or note each mob carries, for the lock in the command block's chunk,
-//                                               and drops where it dies; a vehicle starts with 1 to 10% of its battery
+//                                               and drops where it dies; Sealed ({Sealed:1b}) leaves out the mobs
+//                                               of ABZA_SEALED_NEVER; a vehicle starts with 1 to 10% of its battery
 //   /spawnNPC <tab> <name> [options]            a CustomNPCs clone standing in the block, set up by its options
 //                                               (npcs.js), its death permanent unless they give it a respawn
 //   /growPlants [times]                         bone meal on the block under it, as a player's, times over (1 to
@@ -28,12 +32,25 @@ const $AbzaSpawnMob = Java.loadClass('net.minecraft.world.entity.Mob')
 const $AbzaSpawnType = Java.loadClass('net.minecraft.world.entity.MobSpawnType')
 const $AbzaSpawnEvents = Java.loadClass('net.minecraftforge.event.ForgeEventFactory')
 const $AbzaBonemealable = Java.loadClass('net.minecraft.world.level.block.BonemealableBlock')
+const $AbzaHeightmap = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
 const $AbzaVehicle = Java.loadClass('com.atsuishio.superbwarfare.entity.vehicle.base.VehicleEntity')
 
 const ABZA_VEHICLE_CHARGE = [0.01, 0.1]
 const $AbzaDropStack = Java.loadClass('net.minecraft.world.item.ItemStack')
+const $AbzaDropEntity = Java.loadClass('net.minecraft.world.entity.item.ItemEntity')
+
+// A lock's keycard or note dropped as an item with its name shown over it, which never despawns
+function abzaDropKept(level, x, y, z, stack) {
+    var item = new $AbzaDropEntity(level, x, y, z, stack)
+    item.setCustomName(stack.getHoverName())
+    item.setCustomNameVisible(true)
+    item.setUnlimitedLifetime()
+    level.addFreshEntity(item)
+}
 
 const ABZA_MOB_CLASSES = ['common', 'mini', 'boss', 'final']
+// Never in a sealed boss building: a mob that carves through reinforced blocks
+const ABZA_SEALED_NEVER = ['infectious:giant_zombie']
 
 // Where a command ran, for the log
 function abzaCommandWhere(source) {
@@ -96,7 +113,7 @@ function abzaLockHere(level, name, pos, share) {
 }
 
 // /placeKeypad and /placeKeycardReader: the block, then the lock's data in it; nothing in a copy without the lock
-function abzaPlaceLock(source, input, name, keycard, share) {
+function abzaPlaceLock(source, input, name, keycard, share, disabled) {
     var lock = ABZA_LOCKS[name]
     if (!lock) return abzaCommandFail(source, `no lock named ${name}`)
     if (!!lock.keycard != keycard) return abzaCommandFail(source, `${name} is a ${lock.keycard ? 'keycard' : 'keypad'} lock`)
@@ -117,8 +134,11 @@ function abzaPlaceLock(source, input, name, keycard, share) {
         var blockEntity = level.getBlockEntity(positions[i])
         var fits = keycard ? blockEntity instanceof $AbzaKeycardReader : blockEntity instanceof $AbzaPasscodeProtected
         if (!fits) return abzaCommandFail(source, `${block} isn't a ${keycard ? 'keycard reader' : 'keypad block'}`)
-        abzaMergeBlockData(blockEntity, abzaLockData(lock, code))
+        var data = abzaLockData(lock, code)
+        if (disabled) data.putBoolean('disabled', true)
+        abzaMergeBlockData(blockEntity, data)
     }
+    if (disabled) abzaBossRecord(level, pos, 'exit')
     return 1
 }
 
@@ -130,6 +150,14 @@ function abzaBlockRegion(level, pos) {
         if (region) return region
     }
     return 0
+}
+
+// The region of a cell, or of its column's surface when the cell's own biome (a cave's) has none
+function abzaCellRegion(level, pos) {
+    var region = abzaBlockRegion(level, pos)
+    if (region) return region
+    var top = level.getHeight($AbzaHeightmap.WORLD_SURFACE, pos.getX(), pos.getZ())
+    return abzaBlockRegion(level, new BlockPos(pos.getX(), top, pos.getZ()))
 }
 
 // A vehicle's battery charged to a random share of its capacity (ABZA_VEHICLE_CHARGE)
@@ -167,7 +195,7 @@ function abzaSpawnOne(level, pos, id, nbt) {
 function abzaSpawnEntities(source, id, count, nbt) {
     var level = source.level
     var pos = BlockPos.containing(source.position)
-    var region = abzaBlockRegion(level, pos)
+    var region = abzaCellRegion(level, pos)
     var mobClass = id.startsWith('minecraft:') && ABZA_MOB_CLASSES.indexOf(id.substring(10)) >= 0 ? id.substring(10) : null
     var ids = [id]
     if (mobClass) {
@@ -178,6 +206,13 @@ function abzaSpawnEntities(source, id, count, nbt) {
     } else if (global.ABZA_MOBS[id] && global.ABZA_MOBS[id][0] != region) {
         console.warn(`building_commands.js: ${id} is a region ${global.ABZA_MOBS[id][0]} mob, placed in region ${region} ` +
             `(at ${abzaCommandWhere(source)})`)
+    }
+    if (nbt && nbt.contains('Sealed')) {
+        if (mobClass) ids = ids.filter(mobId => ABZA_SEALED_NEVER.indexOf(mobId) < 0)
+        nbt = nbt.copy()
+        nbt.remove('Sealed')
+        if (nbt.isEmpty()) nbt = null
+        if (ids.length == 0) return abzaCommandFail(source, `no ${mobClass} mobs in region ${region} for a sealed building`)
     }
     if (count < 1) return abzaCommandFail(source, `count ${count} is under 1`)
     level.removeBlock(pos, false)
@@ -201,7 +236,7 @@ function abzaSpawnEntities(source, id, count, nbt) {
         if (!drop) continue
         var item = abzaLockItem(level, drop, pos)
         if (mob) mob.getPersistentData().put('abza_drop', item.save(new $AbzaNbtCompound()))
-        else level.getBlock(pos).popItem(item)
+        else abzaDropKept(level, pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5, item)
     }
     return count
 }
@@ -210,7 +245,8 @@ function abzaSpawnEntities(source, id, count, nbt) {
 EntityEvents.death(event => {
     var data = event.entity.getPersistentData()
     if (!data.contains('abza_drop')) return
-    event.entity.block.popItem($AbzaDropStack.of(data.getCompound('abza_drop')))
+    var mob = event.entity
+    abzaDropKept(event.level, mob.getX(), mob.getY() + 0.5, mob.getZ(), $AbzaDropStack.of(data.getCompound('abza_drop')))
     data.remove('abza_drop')
 })
 
@@ -260,10 +296,13 @@ ServerEvents.commandRegistry(event => {
         event.register(Commands.literal(entry[0]).requires(operator)
             .then(Commands.argument('block', Arguments.BLOCK_STATE.create(event))
                 .then(Commands.argument('lock', Arguments.WORD.create(event))
-                    .executes(ctx => abzaPlaceLock(ctx.source, block(ctx), lock(ctx), entry[1], null))
+                    .executes(ctx => abzaPlaceLock(ctx.source, block(ctx), lock(ctx), entry[1], null, false))
                     .then(Commands.argument('share', Arguments.WORD.create(event))
-                        .executes(ctx => abzaPlaceLock(ctx.source, block(ctx), lock(ctx), entry[1],
-                            parseFloat(String(Arguments.WORD.getResult(ctx, 'share')))))))))
+                        .executes(ctx => {
+                            var word = String(Arguments.WORD.getResult(ctx, 'share'))
+                            if (word == 'disabled') return abzaPlaceLock(ctx.source, block(ctx), lock(ctx), entry[1], null, true)
+                            return abzaPlaceLock(ctx.source, block(ctx), lock(ctx), entry[1], parseFloat(word), false)
+                        })))))
     })
 
     var entity = ctx => String(Arguments.RESOURCE_LOCATION.getResult(ctx, 'entity'))

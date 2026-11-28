@@ -1,5 +1,7 @@
 // t1_greenhouse_diner: 2 storeys
 {
+  "rotations": [0, 90],
+  "skins": [{"name": "base", "factor": 0.06}, {"name": "dark", "factor": 0.06}],
   "refpalette": "abza:t1_greenhouse_diner",
   "filler": "А",
   "allowDoors": false,

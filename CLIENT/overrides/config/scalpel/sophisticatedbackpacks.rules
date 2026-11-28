@@ -5,3 +5,4 @@ remove advancement sophisticatedbackpacks:*
 
 # Recipes
 remove recipe sophisticatedbackpacks:iron_backpack
+remove recipe sophisticatedbackpacks:stack_upgrade_tier_1_from_starter

@@ -13,7 +13,7 @@
 7 : '{Count:1b,id:"minecraft:stone_shovel",tag:{Damage:0}}',
 8 : '',
 9 : '{Count:16b,id:"tacz:ammo",tag:{AmmoId:"tacz:12g"}}',
-10 : '',
+10 : '{Count:1b,id:"patchouli:guide_book",tag:{"patchouli:book":"patchouli:abza_field_guide"}}',
 11 : '',
 12 : '',
 13 : '',

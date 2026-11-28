@@ -1,0 +1,22 @@
+{
+  "name": "Detached house",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_home_detached.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Common in Tier 1 towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)Sometimes a zombie.$(br2)Sometimes a safe locked by a code."
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 // t1_office_everwell: 2 by 2 chunks, 8 storeys and 1 cellar
 {
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.06}, {"name": "dark", "factor": 0.06}],
   "dimx": 2,
   "dimz": 2,
   "buildings": [

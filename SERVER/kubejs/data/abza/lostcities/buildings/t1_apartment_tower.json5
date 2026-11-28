@@ -1,5 +1,7 @@
 // t1_apartment_tower: 6 to 8 storeys
 {
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.2}, {"name": "dark", "factor": 0.2}],
   "refpalette": "abza:t1_apartment_tower",
   "filler": "ҍ",
   "allowDoors": false,

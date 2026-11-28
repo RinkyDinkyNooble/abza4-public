@@ -506,7 +506,7 @@
 		}
 		{
 			description: [
-				"&eLiquid ethene&r, 3 buckets a launch."
+				"&eLiquid ethylene&r, 3 buckets a launch."
 			]
 			icon: "mekanism:ethene_bucket"
 			id: "4FA5ACEB8ECF436A"

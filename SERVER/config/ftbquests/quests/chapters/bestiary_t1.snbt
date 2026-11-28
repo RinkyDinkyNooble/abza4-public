@@ -2457,27 +2457,6 @@
 			description: [
 				"No reward of its own: it counts toward its group's milestone (the diamond to the right), which gives +2 max health (1 heart)."
 			]
-			id: "43262B88173C8538"
-			shape: "hexagon"
-			size: 1.15d
-			subtitle: "Mini-boss: counts toward its group's milestone"
-			tasks: [
-				{
-					entity: "undead_revamp2:smokesmitter"
-					id: "3F7B046879846BB1"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "Smoke Emitter"
-			x: 1.3d
-			y: 12.7d
-			icon: "undead_revamp2:smokesmitter_spawn_egg"
-		}
-		{
-			description: [
-				"No reward of its own: it counts toward its group's milestone (the diamond to the right), which gives +2 max health (1 heart)."
-			]
 			id: "0495F96B7C27C28C"
 			shape: "hexagon"
 			size: 1.15d
@@ -2491,7 +2470,7 @@
 				}
 			]
 			title: "The Heavy"
-			x: 2.6d
+			x: 1.3d
 			y: 12.7d
 			icon: "undead_revamp2:theheavy_spawn_egg"
 		}
@@ -2512,7 +2491,7 @@
 				}
 			]
 			title: "The Pregnant"
-			x: 3.9d
+			x: 2.6d
 			y: 12.7d
 			icon: "undead_revamp2:thepregnant_spawn_egg"
 		}
@@ -2533,7 +2512,7 @@
 				}
 			]
 			title: "The Wolf"
-			x: 5.2d
+			x: 3.9d
 			y: 12.7d
 			icon: "undead_revamp2:thewolf_spawn_egg"
 		}
@@ -2554,7 +2533,7 @@
 				}
 			]
 			title: "Zombie Breeder"
-			x: 6.5d
+			x: 5.2d
 			y: 12.7d
 			icon: "infectious:zombie_breeder_spawn_egg"
 		}
@@ -2575,7 +2554,7 @@
 				}
 			]
 			title: "Zombie Soldier"
-			x: 7.8d
+			x: 6.5d
 			y: 12.7d
 			icon: "infectious:zombie_soldier_spawn_egg"
 		}
@@ -2596,7 +2575,7 @@
 				}
 			]
 			title: "Zombified Bear"
-			x: 9.1d
+			x: 7.8d
 			y: 12.7d
 			icon: "infectious:zombified_bear_spawn_egg"
 		}
@@ -2617,7 +2596,7 @@
 				}
 			]
 			title: "Giant Zombie"
-			x: 10.4d
+			x: 9.1d
 			y: 12.7d
 			icon: "infectious:giant_zombie_spawn_egg"
 		}
@@ -2638,30 +2617,9 @@
 				}
 			]
 			title: "The Clogger"
-			x: 11.7d
+			x: 10.4d
 			y: 12.7d
 			icon: "undead_revamp2:clogger_spawn_egg"
-		}
-		{
-			description: [
-				"No reward of its own: it counts toward its group's milestone (the diamond to the right), which gives +2 max health (1 heart)."
-			]
-			id: "7B23C9FD49139A29"
-			shape: "pentagon"
-			size: 1.3d
-			subtitle: "Boss: counts toward its group's milestone"
-			tasks: [
-				{
-					entity: "infectious:zombified_rex"
-					id: "338A65C9F0903AD6"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "Zombified Rex"
-			x: 0.0d
-			y: 14.0d
-			icon: "infectious:zombified_rex_spawn_egg"
 		}
 		{
 			description: [
@@ -3057,15 +3015,6 @@
 				}
 				{
 					disable_toast: true
-					entity: "undead_revamp2:smokesmitter"
-					id: "10C4E7B014C77601"
-					title: "Smoke Emitter"
-					type: "kill"
-					value: 1L
-					icon: "undead_revamp2:smokesmitter_spawn_egg"
-				}
-				{
-					disable_toast: true
 					entity: "undead_revamp2:theheavy"
 					id: "5F98C35B3D9538F2"
 					title: "The Heavy"
@@ -3136,19 +3085,10 @@
 					value: 1L
 					icon: "undead_revamp2:clogger_spawn_egg"
 				}
-				{
-					disable_toast: true
-					entity: "infectious:zombified_rex"
-					id: "4869D961AD21050E"
-					title: "Zombified Rex"
-					type: "kill"
-					value: 1L
-					icon: "infectious:zombified_rex_spawn_egg"
-				}
 			]
-			title: "Bestiary 51 to 101"
+			title: "Bestiary 51 to 99"
 			x: 13.5d
-			y: 10.75d
+			y: 10.1d
 		}
 	]
 	title: "Tier 1: The Plains"

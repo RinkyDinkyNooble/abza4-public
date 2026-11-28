@@ -1,0 +1,25 @@
+// t1_gym: 1 storeys
+{
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.06}, {"name": "dark", "factor": 0.06}],
+  "refpalette": "abza:t1_gym",
+  "filler": "С",
+  "allowDoors": false,
+  "allowFillers": false,
+  "overrideFloors": true,
+  "minfloors": 1,
+  "maxfloors": 1,
+  "mincellars": 0,
+  "maxcellars": 0,
+  "parts": [
+    {
+      "part": "abza:t1_gym_ground",
+      "top": false,
+      "ground": true
+    },
+    {
+      "part": "abza:t1_gym_top",
+      "top": true
+    }
+  ]
+}

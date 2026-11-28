@@ -1,5 +1,6 @@
 // t1_office
 {
+  "skins": [{"name": "dark", "palette": "abza:t1_office_dark"}],
   "xsize": 16,
   "zsize": 16,
   "refpalette": "abza:t1_office",

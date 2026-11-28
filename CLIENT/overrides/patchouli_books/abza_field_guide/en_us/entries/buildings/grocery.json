@@ -1,0 +1,27 @@
+{
+  "name": "Grocery",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_grocery.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x3 chunk building. Common in Tier 1 cities and towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)2 to 7 zombies.$(br2)Sometimes a safe locked by a code."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Notable loot",
+      "text": "Seeds, and lots of food, parts and ingots."
+    }
+  ]
+}

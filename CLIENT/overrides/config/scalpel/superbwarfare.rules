@@ -19,6 +19,9 @@ remove item superbwarfare:coal_iron_powder
 # Advancements
 remove advancement superbwarfare:*
 
+# Manual recipe
+remove recipe superbwarfare:compat/patchouli/superb_warfare_manual_crafting
+
 # Spawn eggs
 hide item superbwarfare:*_spawn_egg
 

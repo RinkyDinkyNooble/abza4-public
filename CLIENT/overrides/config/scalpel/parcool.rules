@@ -5,3 +5,7 @@ remove recipe parcool:zipline_rope
 
 # Guide book
 hide any parcool:parcool_guide
+remove recipe parcool:parcool_guide
+
+# Advancements
+remove advancement parcool:*

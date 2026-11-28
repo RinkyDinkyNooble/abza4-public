@@ -1,5 +1,7 @@
 // t1_pharmacy: 3 or 4 storeys
 {
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.375}, {"name": "dark", "factor": 0.375}],
   "refpalette": "abza:t1_pharmacy",
   "filler": "Ҳ",
   "allowDoors": false,

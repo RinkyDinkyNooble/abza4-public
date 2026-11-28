@@ -1,0 +1,7 @@
+// Radio mast, outside cities, turned 90 degrees clockwise
+{
+  "buildings": ["abza:t1_radio_mast_r1"],
+  "terrainheight": "highest",
+  "terrainfix": "repeatslice",
+  "heightoffset": -3
+}

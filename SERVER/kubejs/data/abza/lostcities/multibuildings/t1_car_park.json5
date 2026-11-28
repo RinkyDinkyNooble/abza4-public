@@ -1,5 +1,7 @@
 // t1_car_park: 4 by 4 chunks, 5 storeys and 1 cellar
 {
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.4}, {"name": "dark", "factor": 0.4}],
   "dimx": 4,
   "dimz": 4,
   "buildings": [

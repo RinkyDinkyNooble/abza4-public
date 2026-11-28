@@ -1,5 +1,7 @@
 // t1_grocery: 3 by 3 chunks, 2 storeys
 {
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.5}, {"name": "dark", "factor": 0.5}],
   "dimx": 3,
   "dimz": 3,
   "buildings": [

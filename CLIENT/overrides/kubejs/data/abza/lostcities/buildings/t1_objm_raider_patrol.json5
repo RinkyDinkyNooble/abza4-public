@@ -1,5 +1,6 @@
 // t1_objm_raider_patrol: 1 storeys
 {
+  "rotations": [0, 90, 180, 270],
   "refpalette": "abza:t1_objm_raider_patrol",
   "filler": "ш",
   "allowDoors": false,

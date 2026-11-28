@@ -1,0 +1,22 @@
+{
+  "name": "Corner shop",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_corner_shop.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Uncommon in Tier 1 towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)Up to 2 zombies.$(br2)Sometimes a safe locked by a code."
+    }
+  ]
+}

@@ -1,5 +1,7 @@
-// t1_museum: 3 by 3 chunks, 3 storeys and 2 cellars
+// t1_museum: 3 by 3 chunks, 3 storeys and 8 cellars
 {
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.015}, {"name": "dark", "factor": 0.015}],
   "dimx": 3,
   "dimz": 3,
   "buildings": [

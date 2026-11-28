@@ -1,5 +1,7 @@
 // t1_office: 4 to 6 storeys
 {
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.2}, {"name": "dark", "factor": 0.2}],
   "refpalette": "abza:t1_office",
   "filler": "Ѭ",
   "allowDoors": false,

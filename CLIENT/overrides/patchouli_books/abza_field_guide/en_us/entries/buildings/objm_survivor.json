@@ -1,0 +1,22 @@
+{
+  "name": "Lone survivor",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_objm_survivor.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk lot. Rare in Tier 1 towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)A trader, one of the Survivors."
+    }
+  ]
+}

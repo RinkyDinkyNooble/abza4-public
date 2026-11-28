@@ -1,0 +1,22 @@
+{
+  "name": "School",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 28,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_school.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x2 chunk building. Rare in Tier 1 towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)6 to 11 zombies.$(li)Sometimes a mini-boss."
+    }
+  ]
+}

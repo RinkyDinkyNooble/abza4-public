@@ -1,0 +1,25 @@
+{
+  "name": "Ancient Zombie",
+  "icon": "infectious:ancient_zombie_spawn_egg",
+  "category": "patchouli:mobs",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:ancient_zombie",
+      "scale": 1.053,
+      "offset": -0.66,
+      "name": "Ancient Zombie",
+      "text": "Tier 1's final boss. You find it in every $(l:buildings/museum)museum$(). It rides a Zombified Rex."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)720 health, 10 armour.$(li)Takes only 10% damage from normal bullets. Bring grenades and charges.$(li)A $(l:buildings/museum)museum$() usually has some."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)If you stand 3 blocks above it or 12 away, it roars, then blasts you. Any block between you stops the blast.$(li)Heals if you stop attacking it.$(li)Your first kill gives you 5 more max health."
+    }
+  ]
+}

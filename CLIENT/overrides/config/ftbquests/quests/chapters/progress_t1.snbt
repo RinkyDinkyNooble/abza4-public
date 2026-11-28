@@ -14,8 +14,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 49.0d
-			x: 21.0d
+			width: 44.92d
+			x: 19.25d
 			y: -5.25d
 		}
 		{
@@ -25,8 +25,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 49.0d
-			x: 21.0d
+			width: 44.92d
+			x: 19.25d
 			y: 0.0d
 		}
 		{
@@ -36,8 +36,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 49.0d
-			x: 21.0d
+			width: 44.92d
+			x: 19.25d
 			y: 5.25d
 		}
 		{
@@ -59,7 +59,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 42.0d
+			x: 38.5d
 			y: 0.0d
 		}
 		{
@@ -67,7 +67,7 @@
 			image: "abza:textures/quests/ores_t1.png"
 			rotation: 0.0d
 			width: 10.0d
-			x: 21.0d
+			x: 19.25d
 			y: 10.74d
 		}
 	]
@@ -82,6 +82,8 @@
 				"&cEvery 4th night&r of your play time, at midnight, a horde comes for you. &cThe first is tonight.&r Light won't stop it. &aWalls will.&r"
 				""
 				"Final bosses and the &eBestiary&r raise your max health for good. Each death costs &c5%&r of what you've earned, never below half; &eBlood Packs&r give it back."
+				""
+				"&7No starter kit? Run &e/sk choose&7."
 				"{@pagebreak}"
 				"An &eAmmo Box&r holds one round type. &aRight-click rounds&r with it to fill it, an &aempty slot&r to take rounds out."
 				""
@@ -105,24 +107,6 @@
 			title: "Welcome to ABZA"
 			x: 0.0d
 			y: 0.0d
-		}
-		{
-			description: [
-				"&7No kit? Run &e/sk choose&7."
-			]
-			icon: "minecraft:stone_pickaxe"
-			id: "5ECE4E5868E23FB1"
-			shape: "circle"
-			tasks: [
-				{
-					id: "73AAA590B3C59488"
-					item: "minecraft:stone_pickaxe"
-					type: "item"
-				}
-			]
-			title: "Your Kit"
-			x: 3.5d
-			y: -5.25d
 		}
 		{
 			description: [
@@ -153,7 +137,7 @@
 				}
 			]
 			title: "Come Aboard"
-			x: 7.0d
+			x: 3.5d
 			y: -5.25d
 		}
 		{
@@ -176,7 +160,7 @@
 				}
 			]
 			title: "Scavenge"
-			x: 10.5d
+			x: 7.0d
 			y: -5.25d
 		}
 		{
@@ -210,7 +194,7 @@
 				}
 			]
 			title: "First Blood"
-			x: 14.0d
+			x: 10.5d
 			y: -5.25d
 		}
 		{
@@ -242,7 +226,7 @@
 				}
 			]
 			title: "Patch Up"
-			x: 17.5d
+			x: 14.0d
 			y: -5.25d
 		}
 		{
@@ -263,7 +247,7 @@
 				}
 			]
 			title: "Hold the Night"
-			x: 21.0d
+			x: 17.5d
 			y: -5.25d
 		}
 		{
@@ -289,7 +273,7 @@
 				}
 			]
 			title: "Dollars"
-			x: 24.5d
+			x: 21.0d
 			y: -5.25d
 		}
 		{
@@ -309,7 +293,7 @@
 				}
 			]
 			title: "First Trade"
-			x: 28.0d
+			x: 24.5d
 			y: -5.25d
 		}
 		{
@@ -333,7 +317,7 @@
 				}
 			]
 			title: "Locked Doors"
-			x: 31.5d
+			x: 28.0d
 			y: -5.25d
 		}
 		{
@@ -355,7 +339,7 @@
 				}
 			]
 			title: "Air Drops"
-			x: 35.0d
+			x: 31.5d
 			y: -5.25d
 		}
 		{
@@ -379,7 +363,7 @@
 				}
 			]
 			title: "The Museum"
-			x: 38.5d
+			x: 35.0d
 			y: -5.25d
 		}
 		{
@@ -451,7 +435,7 @@
 				}
 			]
 			title: "The Plains' Ores"
-			x: 3.82d
+			x: 3.5d
 			y: 0.0d
 		}
 		{
@@ -469,7 +453,7 @@
 				}
 			]
 			title: "Osmium"
-			x: 7.64d
+			x: 7.0d
 			y: 0.0d
 		}
 		{
@@ -487,7 +471,7 @@
 				}
 			]
 			title: "Metallurgic Infuser"
-			x: 11.45d
+			x: 10.5d
 			y: 0.0d
 		}
 		{
@@ -502,7 +486,7 @@
 				}
 			]
 			title: "Infused Alloy"
-			x: 15.27d
+			x: 14.0d
 			y: 0.0d
 		}
 		{
@@ -517,7 +501,7 @@
 				}
 			]
 			title: "Basic Control Circuit"
-			x: 19.09d
+			x: 17.5d
 			y: 0.0d
 		}
 		{
@@ -539,7 +523,7 @@
 				}
 			]
 			title: "Bio-Generator"
-			x: 22.91d
+			x: 21.0d
 			y: 0.0d
 		}
 		{
@@ -554,7 +538,7 @@
 				}
 			]
 			title: "Cables and Storage"
-			x: 26.73d
+			x: 24.5d
 			y: 0.0d
 		}
 		{
@@ -577,7 +561,7 @@
 				}
 			]
 			title: "Enrichment Chamber"
-			x: 30.55d
+			x: 28.0d
 			y: 0.0d
 		}
 		{
@@ -597,7 +581,7 @@
 				}
 			]
 			title: "Factories and Upgrades"
-			x: 34.36d
+			x: 31.5d
 			y: 0.0d
 		}
 		{
@@ -615,7 +599,7 @@
 				}
 			]
 			title: "Tier 1 Material Pack"
-			x: 38.18d
+			x: 35.0d
 			y: 0.0d
 		}
 		{
@@ -641,7 +625,7 @@
 				}
 			]
 			title: "A Backpack"
-			x: 7.0d
+			x: 7.7d
 			y: 5.25d
 		}
 		{
@@ -669,49 +653,13 @@
 				}
 			]
 			title: "Backpack Upgrades"
-			x: 14.0d
-			y: 5.25d
-		}
-		{
-			icon: {
-				id: "grapplemod:grapplinghook"
-				Count: 1b
-				tag: {
-					abza_hook: "abza:motor"
-				}
-			}
-			id: "299450520CD1548B"
-			optional: true
-			shape: "circle"
-			size: 0.75d
-			tasks: [
-				{
-					icon: {
-						id: "grapplemod:grapplinghook"
-						Count: 1b
-						tag: {
-							abza_hook: "abza:motor"
-						}
-					}
-					id: "1D54D33DE2010900"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						Count: 1b
-						tag: {
-							"ftbfiltersystem:filter": "item(grapplemod:grapplinghook)or(nbt(fuzzy:{abza_hook:\"abza:bare\"})nbt(fuzzy:{abza_hook:\"abza:motor\"}))"
-						}
-					}
-					title: "Any Tier 1 grappling hook"
-					type: "item"
-				}
-			]
-			title: "A Grappling Hook"
-			x: 21.0d
+			x: 15.4d
 			y: 5.25d
 		}
 		{
 			description: [
 				"Ride one, or carry its crate."
+				"Vehicles run on energy. To charge one, put a charged &eenergy cube&r in its storage, or hold the cube, sneak and right-click the vehicle."
 			]
 			icon: {
 				id: "ftbquests:custom_icon"
@@ -740,7 +688,7 @@
 				}
 			]
 			title: "A Tier 1 Vehicle"
-			x: 28.0d
+			x: 23.1d
 			y: 5.25d
 		}
 		{
@@ -780,7 +728,7 @@
 				}
 			]
 			title: "Cold Gear"
-			x: 35.0d
+			x: 30.8d
 			y: 5.25d
 		}
 		{
@@ -803,7 +751,7 @@
 				}
 			]
 			title: "Grave Fever Vaccine"
-			x: 42.0d
+			x: 38.5d
 			y: 0.0d
 		}
 	]

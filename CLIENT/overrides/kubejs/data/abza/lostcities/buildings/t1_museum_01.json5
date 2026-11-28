@@ -1,15 +1,45 @@
-// t1_museum: one chunk of 3 by 3 chunks, 3 storeys and 2 cellars
+// t1_museum: one chunk of 3 by 3 chunks, 3 storeys and 8 cellars
 {
   "refpalette": "abza:t1_museum",
-  "filler": "ӣ",
+  "filler": "Ԅ",
   "allowDoors": false,
   "allowFillers": false,
   "overrideFloors": true,
   "minfloors": 3,
   "maxfloors": 3,
-  "mincellars": 2,
-  "maxcellars": 2,
+  "mincellars": 8,
+  "maxcellars": 8,
   "parts": [
+    {
+      "part": "abza:t1_museum_01_c8",
+      "cellar": true,
+      "range": "-8,-8"
+    },
+    {
+      "part": "abza:t1_museum_01_c7",
+      "cellar": true,
+      "range": "-7,-7"
+    },
+    {
+      "part": "abza:t1_museum_01_c6",
+      "cellar": true,
+      "range": "-6,-6"
+    },
+    {
+      "part": "abza:t1_museum_01_c5",
+      "cellar": true,
+      "range": "-5,-5"
+    },
+    {
+      "part": "abza:t1_museum_01_c4",
+      "cellar": true,
+      "range": "-4,-4"
+    },
+    {
+      "part": "abza:t1_museum_01_c3",
+      "cellar": true,
+      "range": "-3,-3"
+    },
     {
       "part": "abza:t1_museum_01_c2",
       "cellar": true,

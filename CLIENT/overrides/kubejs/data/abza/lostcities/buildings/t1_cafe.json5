@@ -1,5 +1,7 @@
 // t1_cafe: 3 storeys
 {
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.5}, {"name": "dark", "factor": 0.5}],
   "refpalette": "abza:t1_cafe",
   "filler": "ѻ",
   "allowDoors": false,

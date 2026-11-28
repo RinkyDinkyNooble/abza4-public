@@ -1,12 +1,18 @@
-// Mob stats on spawn, boss bars, bosses healing when left alone, final boss rewards, max health from rewards and
-// bestiary milestones less what deaths took, and the /abza command. The numbers are in mob_stats_table.js,
-// boss_regen_table.js and startup_scripts/medical_table.js.
+// Mob stats on spawn, runners, boss bars, bosses healing when left alone, final boss rewards, max health from rewards
+// and bestiary milestones less what deaths took, and the /abza command. The numbers are in mob_stats_table.js,
+// horde_table.js (runners), boss_regen_table.js and startup_scripts/medical_table.js.
 const $AbzaAttributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
+const $AbzaModifier = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
+const $AbzaOperation = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier$Operation')
 const $AbzaMobType = Java.loadClass('net.minecraft.world.entity.EntityType')
 const $AbzaServerBossEvent = Java.loadClass('net.minecraft.server.level.ServerBossEvent')
 const $AbzaBossBarColor = Java.loadClass('net.minecraft.world.BossEvent$BossBarColor')
 const $AbzaBossBarOverlay = Java.loadClass('net.minecraft.world.BossEvent$BossBarOverlay')
 const $AbzaUUID = Java.loadClass('java.util.UUID')
+
+const ABZA_RUNNER_SPEED = $AbzaUUID.fromString('6f3a2c1e-8b4d-4e7a-9c25-1d0e5b7a3f41')
+const ABZA_RUNNER_HEALTH = $AbzaUUID.fromString('6f3a2c1e-8b4d-4e7a-9c25-1d0e5b7a3f42')
+const ABZA_HORDE_HEALTH = $AbzaUUID.fromString('6f3a2c1e-8b4d-4e7a-9c25-1d0e5b7a3f43')
 
 const ABZA_TOUGHNESS = 1000
 const ABZA_BAR_RANGE = 64
@@ -36,6 +42,34 @@ function abzaSetBase(entity, attribute, value) {
     if (instance) instance.setBaseValue(value)
 }
 
+// Runners: a common slow walker made faster and frailer, rolled once a mob at the share given (its region's on its
+// first join, or its horde night's)
+global.abzaRunner = (entity, share) => {
+    var data = entity.getPersistentData()
+    if (data.getBoolean('abza_runner_rolled')) return
+    data.putBoolean('abza_runner_rolled', true)
+    var runner = global.ABZA_RUNNERS
+    var row = global.ABZA_MOBS[abzaMobKey(entity)]
+    var speed = entity.getAttribute($AbzaAttributes.MOVEMENT_SPEED)
+    if (!runner || !row || row[1] != 'common' || !speed || Math.random() >= share) return
+    var base = speed.getBaseValue()
+    if (base <= 0 || base > runner.slow || speed.getModifier(ABZA_RUNNER_SPEED)) return
+    speed.addPermanentModifier(new $AbzaModifier(ABZA_RUNNER_SPEED, 'abza_runner',
+        Math.min(base * runner.factor, runner.top) - base, $AbzaOperation.ADDITION))
+    var health = entity.getAttribute($AbzaAttributes.MAX_HEALTH)
+    if (health && !health.getModifier(ABZA_RUNNER_HEALTH)) {
+        health.addPermanentModifier(new $AbzaModifier(ABZA_RUNNER_HEALTH, 'abza_runner', runner.health,
+            $AbzaOperation.MULTIPLY_TOTAL))
+    }
+}
+
+// A horde night's extra health on a mob it spawns
+global.abzaHordeHealth = (entity, extra) => {
+    var health = entity.getAttribute($AbzaAttributes.MAX_HEALTH)
+    if (!health || health.getModifier(ABZA_HORDE_HEALTH)) return
+    health.addPermanentModifier(new $AbzaModifier(ABZA_HORDE_HEALTH, 'abza_horde', extra, $AbzaOperation.MULTIPLY_TOTAL))
+}
+
 // Stats: set on every join, so a retuned table reaches mobs already in the world (their health keeps its share)
 EntityEvents.spawned(event => {
     var entity = event.entity
@@ -54,6 +88,8 @@ EntityEvents.spawned(event => {
     var attack = ABZA_BASE_ATTACK[abzaMobKey(entity)]
     if (attack) abzaSetBase(entity, $AbzaAttributes.ATTACK_DAMAGE, attack)
     if (!data.getBoolean('abza_stats')) {
+        var share = global.ABZA_RUNNERS ? global.ABZA_RUNNERS.share[String(row[0])] : 0
+        if (share) global.abzaRunner(entity, share)
         entity.setHealth(entity.getMaxHealth())
         data.putBoolean('abza_stats', true)
     } else if (old != max && old > 0) {
