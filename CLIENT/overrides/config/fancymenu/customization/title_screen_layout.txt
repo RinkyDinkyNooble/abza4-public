@@ -3,7 +3,7 @@ type = fancymenu_layout
 layout-meta {
   identifier = title_screen
   render_custom_elements_behind_vanilla = true
-  last_edited_time = 1795302407896
+  last_edited_time = 1795903947056
   is_enabled = true
   randommode = false
   randomgroup = 1
@@ -629,6 +629,53 @@ vanilla_button {
   is_hidden = false
 }
 
+element {
+  element_type = custom_button
+  instance_identifier = abza_test_server
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-left
+  x = 20
+  y = 4
+  width = 150
+  height = 20
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = abza_test_server_req
+  [loading_requirement_container_meta:abza_test_server_req] = [groups:][instances:]
+  enable_parallax = false
+  invert_parallax = false
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+  should_be_affected_by_decoration_overlays = true
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  label = Test Server
+  button_element_executable_block_identifier = abza_test_server_actions
+  [executable_block:abza_test_server_actions][type:generic] = [executables:abza_test_server_actions_0;]
+  [executable_action_instance:abza_test_server_actions_0][action_type:joinserver] = woody-major.tun.ply.gg:25565
+  widget_active_state_requirement_container_identifier = abza_test_server_active
+  [loading_requirement_container_meta:abza_test_server_active] = [groups:][instances:]
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  is_template = false
+  label_scale = 1.0
+  label_shadow = true
+}
+
 vanilla_button {
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_options_button
@@ -642,7 +689,7 @@ vanilla_button {
   sticky_anchor = false
   anchor_point = mid-left
   x = 20
-  y = 4
+  y = 26
   width = 73
   height = 20
   stay_on_screen = true
@@ -689,7 +736,7 @@ vanilla_button {
   sticky_anchor = false
   anchor_point = mid-left
   x = 97
-  y = 4
+  y = 26
   width = 73
   height = 20
   stay_on_screen = true
@@ -736,7 +783,7 @@ vanilla_button {
   sticky_anchor = false
   anchor_point = mid-left
   x = 20
-  y = 30
+  y = 52
   width = 102
   height = 20
   stay_on_screen = true
@@ -783,7 +830,7 @@ vanilla_button {
   sticky_anchor = false
   anchor_point = mid-left
   x = 126
-  y = 30
+  y = 52
   width = 20
   height = 20
   stay_on_screen = true
@@ -830,7 +877,7 @@ vanilla_button {
   sticky_anchor = false
   anchor_point = mid-left
   x = 150
-  y = 30
+  y = 52
   width = 20
   height = 20
   stay_on_screen = true
