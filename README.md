@@ -19,7 +19,7 @@ _Explore, Fight, & Survive apocalyptic threats with your friends._
 
 *   **Eight tiers:** three tiers on Earth and five tiers in space (one per planet). Each tier has its own **creatures, mini-bosses, bosses and a final boss**.
 *   **Survival:** <span style="color:#ff3347"><strong>no natural healing</strong></span>; each region's affliction and a **vaccine** made from its creatures. Temperature differs by tier. Food is found, bought or sometimes farmed, but can't be crafted or cooked.
-*   **Combat:** each tier has its own ammunition, vehicles, weapons, and armor. <span style="color:#5468ff"><strong>Hordes attack every fourth night</strong></span>.
+*   **Combat:** each tier has its own ammunition, vehicles, weapons, and armor. <span style="color:#5468ff"><strong>Hordes attack every fourth night</strong></span> and grow stronger each time.
 *   **Progression:** a modified **Mekanism** experience changed to integrate Ad Astra and other progression-related content.
 *   **Scavenging:** locked safes and doors with codes written somewhere nearby, keycard rooms, **air drops** called by flare guns, and more coming soon.
 *   **PvE Experience:** every player is on one team, with friendly fire off. A unified world map combined with QoL multiplayer mods will enhance cooperation.
@@ -31,9 +31,11 @@ _Explore, Fight, & Survive apocalyptic threats with your friends._
 
 ### Tier 1 City
 
-*   **30+ custom buildings:** homes, shops, parks, and more.
+*   **35+ custom buildings:** homes, shops, parks, and more.
+*   **A boss fight under the museum:** drop into a sealed lab, survive the boss and its escort, and take its keycard to get out.
 *   **Keypad and keycard doors:** find codes and keycards to access better loot.
 *   **Custom NPCs:** you can find survivors, bandits, and more throughout the world.
+*   **Field Guide:** a book of the tier's buildings and bosses, with a map of each building and what's worth finding.
 *   **Story & Lore:** mysteries to solve, NPC quests to complete, and lots of NPC trading, dialogue and more.
 
 ***
@@ -56,7 +58,7 @@ _Explore, Fight, & Survive apocalyptic threats with your friends._
 
 **Need a server?** Check out Wabbanode:
 
-[![Wabbanode](https://raw.githubusercontent.com/RinkyDinkyNooble/abza4-public/main/assets/apocalypse-begins-successor-small.gif)](https://wabbanode.com/affiliate/apocalypsebeginssuccessor)
+[![Wabbanode](https://raw.githubusercontent.com/RinkyDinkyNooble/abza4-public/main/assets/Apocalypse-Begins-banner-850-rolling.webp)](https://wabbanode.com/affiliate/apocalypsebeginssuccessor)
 
 ***
 
