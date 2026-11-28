@@ -1,0 +1,27 @@
+{
+  "name": "Greenhouse diner",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_greenhouse_diner.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Rare in Tier 1 towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)1 to 3 zombies."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Notable loot",
+      "text": "Seeds."
+    }
+  ]
+}

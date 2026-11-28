@@ -1,0 +1,29 @@
+{
+  "name": "Raider block",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:m1911\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "category": "patchouli:buildings",
+  "sortnum": 26,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_raider_block.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x1 chunk building. Uncommon in Tier 1 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)6 Raiders, one of them their leader. They attack on sight."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:m1911\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},trol_armor:lv_1c_chestplate",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Explosives and barricades, and lots of ammo and ingots. Sometimes a gun or Mercenary armour."
+    }
+  ]
+}

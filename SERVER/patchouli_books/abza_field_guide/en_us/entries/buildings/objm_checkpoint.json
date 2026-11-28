@@ -1,0 +1,29 @@
+{
+  "name": "Police checkpoint",
+  "icon": "trol_armor:police_chestplate",
+  "category": "patchouli:buildings",
+  "sortnum": 23,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_objm_checkpoint.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk lot. Uncommon in Tier 1 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)2 to 3 zombies."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "trol_armor:police_chestplate",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Ammo, explosives and munitions. Sometimes Police armour or a pickup truck with a machine gun."
+    }
+  ]
+}

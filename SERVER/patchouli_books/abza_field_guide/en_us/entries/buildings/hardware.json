@@ -1,0 +1,29 @@
+{
+  "name": "Hardware store",
+  "icon": "grapplemod:grapplinghook",
+  "category": "patchouli:buildings",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_hardware.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x2 chunk building. Uncommon in Tier 1 towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)1 to 5 zombies.$(br2)Sometimes a safe locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "grapplemod:grapplinghook",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Seeds and barricades, and lots of ingots. Sometimes a grappling hook."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Car park",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_car_park.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "4x4 chunk building. Common in Tier 1 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)4 to 12 zombies."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Notable loot",
+      "text": "Lots of parts and ingots. Sometimes a pickup truck."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Gym",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_gym.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Rare in Tier 1 cities and towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)1 to 4 zombies.$(li)Sometimes a mini-boss."
+    }
+  ]
+}

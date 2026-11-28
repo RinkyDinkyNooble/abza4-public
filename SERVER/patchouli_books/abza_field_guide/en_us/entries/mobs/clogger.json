@@ -1,0 +1,21 @@
+{
+  "name": "The Clogger",
+  "icon": "undead_revamp2:clogger_spawn_egg",
+  "category": "patchouli:mobs",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "undead_revamp2:clogger",
+      "scale": 0.315,
+      "offset": 0.54,
+      "name": "The Clogger",
+      "text": "A Tier 1 boss. You find it in a $(l:buildings/museum)museum$(), rarely in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)528 health, no armour.$(li)Heals if you stop attacking it."
+    }
+  ]
+}

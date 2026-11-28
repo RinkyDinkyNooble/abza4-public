@@ -1,0 +1,29 @@
+{
+  "name": "Everwell clinic",
+  "icon": "lrtactical:consumable{ConsumableId:\"abza:blood_pack\"}",
+  "category": "patchouli:buildings",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_clinic.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x2 chunk building. Uncommon in Tier 1 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)6 to 10 zombies.$(li)Sometimes a mini-boss.$(br2)One room is locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:common_blueprint_data_chip",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Medicine. Sometimes data chips or blood packs."
+    }
+  ]
+}

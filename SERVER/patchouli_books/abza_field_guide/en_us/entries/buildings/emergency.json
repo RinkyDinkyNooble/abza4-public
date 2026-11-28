@@ -1,0 +1,29 @@
+{
+  "name": "Emergency station",
+  "icon": "lrtactical:flash_shield",
+  "category": "patchouli:buildings",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_emergency.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x2 chunk building. Uncommon in Tier 1 cities and towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)6 to 9 zombies.$(li)Sometimes a mini-boss.$(br2)One room is locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "lrtactical:flash_shield,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},trol_armor:trauma_team_chestplate",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Parts, barricades and melee weapons, and lots of medicine and ingots. Sometimes Trauma Team armour, a pickup truck, blood packs or a flash shield."
+    }
+  ]
+}

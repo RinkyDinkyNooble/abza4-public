@@ -1,0 +1,27 @@
+{
+  "name": "Warehouse",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 33,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_warehouse.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x2 chunk building. Rare in Tier 1 cities and towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)2 to 7 zombies.$(li)Sometimes a mini-boss."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Notable loot",
+      "text": "Parts and barricades, and lots of ingots. Sometimes a pickup truck."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Everwell branch office",
+  "icon": "superbwarfare:common_blueprint_data_chip",
+  "category": "patchouli:buildings",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_office_everwell.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x2 chunk building. Rare in Tier 1 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)6 to 11 zombies.$(li)Sometimes a mini-boss.$(br2)Sometimes a safe locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "superbwarfare:common_blueprint_data_chip",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Sometimes data chips."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Police station",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:db_short\",GunFireMode:\"BURST\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "category": "patchouli:buildings",
+  "sortnum": 24,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_police.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x2 chunk building. Uncommon in Tier 1 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)8 to 12 zombies.$(li)A mini-boss every time.$(br2)One room needs a keycard. Another room is locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:db_short\",GunFireMode:\"BURST\",GunCurrentAmmoCount:0,HideFlags:61},lrtactical:flash_shield,trol_armor:police_chestplate,trol_armor:ltv_chestplate",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Attachments and explosives, and lots of ammo. Sometimes Police armour, a gun, a flash shield or Light Tactical armour."
+    }
+  ]
+}

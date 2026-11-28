@@ -1,0 +1,29 @@
+{
+  "name": "Bank",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:db_short\",GunFireMode:\"BURST\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "category": "patchouli:buildings",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_bank.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x1 chunk building. Uncommon in Tier 1 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)3 to 7 zombies.$(li)Sometimes a mini-boss.$(br2)One room is locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:db_short\",GunFireMode:\"BURST\",GunCurrentAmmoCount:0,HideFlags:61},sophisticatedbackpacks:backpack,tacz:ammo_box{Level:0}",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Ammo, and lots of money. Sometimes a gun, a backpack or an ammo box."
+    }
+  ]
+}

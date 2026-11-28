@@ -1,0 +1,22 @@
+{
+  "name": "Survivors' holdout",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 29,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t1_holdout.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x2 chunk building. Uncommon in Tier 1 towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)A trader, a supplier, a grocer and 2 guards, all Survivors."
+    }
+  ]
+}
