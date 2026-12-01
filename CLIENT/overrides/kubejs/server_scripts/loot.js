@@ -208,9 +208,26 @@ function abzaEntryStack(entry) {
     return stack
 }
 
-// Up to n different items from weighted sources ([[source, weight], ...]), none already taken
-function abzaPickStacks(sources, tier, n, taken) {
+// Food and rounds in buildings' storage: a share of each stack's count, rounded at random
+const ABZA_STORAGE_SHARE = { food: 0.5, ammo: 0.5 }
+var abzaStorageShares = null
+function abzaStorageShare(entry) {
+    if (!abzaStorageShares) {
+        abzaStorageShares = {}
+        Object.keys(global.ABZA_LOOT).forEach(key => {
+            var share = ABZA_STORAGE_SHARE[key.replace(/_t\d+$/, '')]
+            if (share !== undefined) global.ABZA_LOOT[key].forEach(e => { abzaStorageShares[e[0] + e[1]] = share })
+        })
+    }
+    var share = abzaStorageShares[entry[0] + entry[1]]
+    return share === undefined ? 1 : share
+}
+
+// Up to n different items from weighted sources ([[source, weight], ...]), none already taken; with keepOne, a pick
+// whose share leaves nothing still gives one item when nothing else was picked
+function abzaPickStacks(sources, tier, n, taken, keepOne) {
     var out = []
+    var spare = null
     for (var i = 0; i < n; i++) {
         var open = []
         sources.forEach(source => {
@@ -220,7 +237,22 @@ function abzaPickStacks(sources, tier, n, taken) {
         if (open.length == 0) break
         var entry = abzaWeighted(abzaWeighted(open, source => source[1])[0], entry => entry[2])
         taken[entry[0] + entry[1]] = true
-        out.push(abzaEntryStack(entry))
+        var stack = abzaEntryStack(entry)
+        var share = abzaStorageShare(entry)
+        if (share < 1) {
+            var count = stack.getCount() * share
+            count = Math.floor(count) + (Math.random() < count - Math.floor(count) ? 1 : 0)
+            if (count == 0) {
+                if (!spare) spare = stack
+                continue
+            }
+            stack.setCount(count)
+        }
+        out.push(stack)
+    }
+    if (keepOne && out.length == 0 && spare) {
+        spare.setCount(1)
+        out.push(spare)
     }
     return out
 }
@@ -252,7 +284,7 @@ function abzaBuildingLoot(event, name, sources, cash, extras) {
             var level = ctx.getLevel()
             var pos = ctx.getBlockPos()
             var taken = {}
-            var stacks = abzaPickStacks(sources, tier, abzaLootCount(level, pos), taken)
+            var stacks = abzaPickStacks(sources, tier, abzaLootCount(level, pos), taken, true)
             ;(extras || []).forEach(extra => {
                 if (extra[0] == 'note' && abzaLockHere(level, extra[1], pos, extra[2])) {
                     stacks.push(abzaLockItem(level, extra[1], pos))
