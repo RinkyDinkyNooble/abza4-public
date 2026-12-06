@@ -193,19 +193,19 @@
     },
     {
       "char": "ј",
-      "block": "minecraft:spruce_door[facing=south,half=lower,hinge=left,open=false]"
+      "block": "abza:front_door[facing=south,half=lower,hinge=left,open=false]"
     },
     {
       "char": "љ",
-      "block": "minecraft:spruce_door[facing=south,half=lower,hinge=right,open=false]"
+      "block": "abza:front_door[facing=south,half=lower,hinge=right,open=false]"
     },
     {
       "char": "њ",
-      "block": "minecraft:spruce_door[facing=south,half=upper,hinge=left,open=false]"
+      "block": "abza:front_door[facing=south,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ћ",
-      "block": "minecraft:spruce_door[facing=south,half=upper,hinge=right,open=false]"
+      "block": "abza:front_door[facing=south,half=upper,hinge=right,open=false]"
     },
     {
       "char": "ќ",

@@ -1,0 +1,26 @@
+{
+  "name": "Beekeeper Zombie's Bees",
+  "icon": "infectious:beehive_zombie_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:bees",
+      "scale": 0.403,
+      "offset": -0.15,
+      "name": "Beekeeper Zombie's Bees",
+      "text": "A Tier 1 zombie. 10 health, no armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An angry $(l:creatures/beekeeper_zombie)Beekeeper Zombie$() lets them out.$(li)Can turn up in any building.$(li)Sometimes in the streets."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: $(l:weapons/kinds)Flyer$().$(li)Takes 50% more damage from shotguns and machine guns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

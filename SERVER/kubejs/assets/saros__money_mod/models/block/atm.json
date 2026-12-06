@@ -1,0 +1,176 @@
+{
+  "parent": "saros__money_mod:custom/atm",
+  "loader": "forge:composite",
+  "textures": {
+    "particle": "minecraft:block/cauldron_inner"
+  },
+  "children": {
+    "machine": {
+      "parent": "saros__money_mod:custom/atm",
+      "textures": {
+        "all": "minecraft:block/cauldron_inner",
+        "particle": "minecraft:block/cauldron_inner",
+        "0": "minecraft:block/cauldron_inner",
+        "1": "minecraft:block/stone",
+        "2": "minecraft:block/lime_terracotta",
+        "3": "minecraft:block/red_terracotta",
+        "4": "minecraft:block/yellow_terracotta",
+        "5": "minecraft:block/coal_block",
+        "6": "minecraft:block/cyan_concrete",
+        "7": "minecraft:block/bone_block_side",
+        "8": "saros__money_mod:block/atmmain",
+        "missing": "saros__money_mod:block/atmmain"
+      },
+      "render_type": "minecraft:solid"
+    },
+    "bezel": {
+      "textures": {
+        "bar": "minecraft:block/black_concrete",
+        "particle": "minecraft:block/black_concrete"
+      },
+      "render_type": "minecraft:solid",
+      "elements": [
+        {
+          "from": [
+            7.35,
+            8.17459,
+            5.81184
+          ],
+          "to": [
+            12.9625,
+            9.29959,
+            6.81184
+          ],
+          "rotation": {
+            "angle": 22.5,
+            "axis": "x",
+            "origin": [
+              8,
+              8,
+              8
+            ]
+          },
+          "faces": {
+            "north": {
+              "uv": [
+                0,
+                0,
+                5.6125,
+                1.125
+              ],
+              "texture": "#bar"
+            },
+            "east": {
+              "uv": [
+                0,
+                0,
+                1,
+                1.125
+              ],
+              "texture": "#bar"
+            },
+            "west": {
+              "uv": [
+                0,
+                0,
+                1,
+                1.125
+              ],
+              "texture": "#bar"
+            },
+            "up": {
+              "uv": [
+                0,
+                0,
+                5.6125,
+                1
+              ],
+              "texture": "#bar"
+            },
+            "down": {
+              "uv": [
+                0,
+                0,
+                5.6125,
+                1
+              ],
+              "texture": "#bar"
+            }
+          }
+        },
+        {
+          "from": [
+            7.35,
+            3.77459,
+            5.81184
+          ],
+          "to": [
+            12.9625,
+            4.89959,
+            6.81184
+          ],
+          "rotation": {
+            "angle": 22.5,
+            "axis": "x",
+            "origin": [
+              8,
+              8,
+              8
+            ]
+          },
+          "faces": {
+            "north": {
+              "uv": [
+                0,
+                0,
+                5.6125,
+                1.125
+              ],
+              "texture": "#bar"
+            },
+            "east": {
+              "uv": [
+                0,
+                0,
+                1,
+                1.125
+              ],
+              "texture": "#bar"
+            },
+            "west": {
+              "uv": [
+                0,
+                0,
+                1,
+                1.125
+              ],
+              "texture": "#bar"
+            },
+            "up": {
+              "uv": [
+                0,
+                0,
+                5.6125,
+                1
+              ],
+              "texture": "#bar"
+            },
+            "down": {
+              "uv": [
+                0,
+                0,
+                5.6125,
+                1
+              ],
+              "texture": "#bar"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "item_render_order": [
+    "machine",
+    "bezel"
+  ]
+}

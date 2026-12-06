@@ -54,27 +54,6 @@
 			description: [
 				"No reward of its own: it counts toward its group's milestone (the diamond to the right), which gives +2 max health (1 heart)."
 			]
-			id: "0C28A78ED03CBE54"
-			shape: "circle"
-			size: 1.0d
-			subtitle: "Common: counts toward its group's milestone"
-			tasks: [
-				{
-					entity: "undead_revamp2:thelurker"
-					id: "7FC70B1F03886625"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: " The Lurker"
-			x: 0.0d
-			y: 0.0d
-			icon: "undead_revamp2:thelurker_spawn_egg"
-		}
-		{
-			description: [
-				"No reward of its own: it counts toward its group's milestone (the diamond to the right), which gives +2 max health (1 heart)."
-			]
 			id: "06F402641B041FC0"
 			shape: "circle"
 			size: 1.0d
@@ -88,7 +67,7 @@
 				}
 			]
 			title: "Acid Zombie"
-			x: 1.3d
+			x: 0.0d
 			y: 0.0d
 			icon: "infectious:acid_zombie_spawn_egg"
 		}
@@ -109,7 +88,7 @@
 				}
 			]
 			title: "Angry Zombie"
-			x: 2.6d
+			x: 1.3d
 			y: 0.0d
 			icon: "infectious:angry_zombie_spawn_egg"
 		}
@@ -130,7 +109,7 @@
 				}
 			]
 			title: "Armless Zombie"
-			x: 3.9d
+			x: 2.6d
 			y: 0.0d
 			icon: "infectious:armless_zombie_spawn_egg"
 		}
@@ -154,7 +133,7 @@
 				}
 			]
 			title: "Balloon Zombie"
-			x: 5.2d
+			x: 3.9d
 			y: 0.0d
 			icon: "infectious:balloon_zombie_spawn_egg"
 		}
@@ -175,7 +154,7 @@
 				}
 			]
 			title: "Barrel Zombie"
-			x: 6.5d
+			x: 5.2d
 			y: 0.0d
 			icon: "infectious:barrel_zombie_spawn_egg"
 		}
@@ -196,7 +175,7 @@
 				}
 			]
 			title: "Baseball Bat Zombie"
-			x: 7.8d
+			x: 6.5d
 			y: 0.0d
 			icon: "infectious:baseball_bat_zombie_spawn_egg"
 		}
@@ -217,28 +196,7 @@
 				}
 			]
 			title: "Beehive Zombie"
-			x: 9.1d
-			y: 0.0d
-			icon: "infectious:beehive_zombie_spawn_egg"
-		}
-		{
-			description: [
-				"No reward of its own: it counts toward its group's milestone (the diamond to the right), which gives +2 max health (1 heart)."
-			]
-			id: "518DB2BE32C25B63"
-			shape: "circle"
-			size: 1.0d
-			subtitle: "Common: counts toward its group's milestone"
-			tasks: [
-				{
-					entity: "infectious:bees"
-					id: "0A8757018A2A1DAC"
-					type: "kill"
-					value: 1L
-				}
-			]
-			title: "Beehive Zombie's Bees"
-			x: 10.4d
+			x: 7.8d
 			y: 0.0d
 			icon: "infectious:beehive_zombie_spawn_egg"
 		}
@@ -259,9 +217,30 @@
 				}
 			]
 			title: "Beekeeper Zombie"
-			x: 11.7d
+			x: 9.1d
 			y: 0.0d
 			icon: "infectious:beekeeper_zombie_spawn_egg"
+		}
+		{
+			description: [
+				"No reward of its own: it counts toward its group's milestone (the diamond to the right), which gives +2 max health (1 heart)."
+			]
+			id: "518DB2BE32C25B63"
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Common: counts toward its group's milestone"
+			tasks: [
+				{
+					entity: "infectious:bees"
+					id: "0A8757018A2A1DAC"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Beekeeper Zombie's Bees"
+			x: 10.4d
+			y: 0.0d
+			icon: "infectious:beehive_zombie_spawn_egg"
 		}
 		{
 			description: [
@@ -280,8 +259,8 @@
 				}
 			]
 			title: "Big Zombie"
-			x: 0.0d
-			y: 1.3d
+			x: 11.7d
+			y: 0.0d
 			icon: "infectious:big_zombie_spawn_egg"
 		}
 		{
@@ -301,7 +280,7 @@
 				}
 			]
 			title: "Blind Zombie"
-			x: 1.3d
+			x: 0.0d
 			y: 1.3d
 			icon: "infectious:blind_zombie_spawn_egg"
 		}
@@ -322,7 +301,7 @@
 				}
 			]
 			title: "Bodyless Zombie"
-			x: 2.6d
+			x: 1.3d
 			y: 1.3d
 			icon: "infectious:bodyless_zombie_spawn_egg"
 		}
@@ -343,7 +322,7 @@
 				}
 			]
 			title: "Bouncer Zombie"
-			x: 3.9d
+			x: 2.6d
 			y: 1.3d
 			icon: "infectious:bouncer_zombie_spawn_egg"
 		}
@@ -364,7 +343,7 @@
 				}
 			]
 			title: "Brain Zombie"
-			x: 5.2d
+			x: 3.9d
 			y: 1.3d
 			icon: "infectious:brain_zombie_spawn_egg"
 		}
@@ -385,7 +364,7 @@
 				}
 			]
 			title: "Bucket Zombie"
-			x: 6.5d
+			x: 5.2d
 			y: 1.3d
 			icon: "infectious:bucket_zombie_spawn_egg"
 		}
@@ -406,7 +385,7 @@
 				}
 			]
 			title: "Burned Zombie"
-			x: 7.8d
+			x: 6.5d
 			y: 1.3d
 			icon: "infectious:burned_zombie_spawn_egg"
 		}
@@ -427,7 +406,7 @@
 				}
 			]
 			title: "Burning Zombie"
-			x: 9.1d
+			x: 7.8d
 			y: 1.3d
 			icon: "infectious:burning_zombie_spawn_egg"
 		}
@@ -448,7 +427,7 @@
 				}
 			]
 			title: "Chained Zombie"
-			x: 10.4d
+			x: 9.1d
 			y: 1.3d
 			icon: "infectious:chained_zombie_spawn_egg"
 		}
@@ -469,7 +448,7 @@
 				}
 			]
 			title: "Claw Zombie"
-			x: 11.7d
+			x: 10.4d
 			y: 1.3d
 			icon: "infectious:claw_zombie_spawn_egg"
 		}
@@ -490,8 +469,8 @@
 				}
 			]
 			title: "Construction Worker Zombie"
-			x: 0.0d
-			y: 2.6d
+			x: 11.7d
+			y: 1.3d
 			icon: "infectious:construction_worker_zombie_spawn_egg"
 		}
 		{
@@ -511,7 +490,7 @@
 				}
 			]
 			title: "Crawling Zombie"
-			x: 1.3d
+			x: 0.0d
 			y: 2.6d
 			icon: "infectious:crawling_zombie_spawn_egg"
 		}
@@ -532,7 +511,7 @@
 				}
 			]
 			title: "Deep Sea Diver Zombie"
-			x: 2.6d
+			x: 1.3d
 			y: 2.6d
 			icon: "infectious:deep_sea_diver_zombie_spawn_egg"
 		}
@@ -553,7 +532,7 @@
 				}
 			]
 			title: "Disco Zombie"
-			x: 3.9d
+			x: 2.6d
 			y: 2.6d
 			icon: "infectious:disco_zombie_spawn_egg"
 		}
@@ -574,7 +553,7 @@
 				}
 			]
 			title: "Door Zombie"
-			x: 5.2d
+			x: 3.9d
 			y: 2.6d
 			icon: "infectious:door_zombie_spawn_egg"
 		}
@@ -595,7 +574,7 @@
 				}
 			]
 			title: "Fat Zombie"
-			x: 6.5d
+			x: 5.2d
 			y: 2.6d
 			icon: "infectious:fat_zombie_spawn_egg"
 		}
@@ -616,7 +595,7 @@
 				}
 			]
 			title: "Firefighter Zombie"
-			x: 7.8d
+			x: 6.5d
 			y: 2.6d
 			icon: "infectious:fire_fighter_zombie_spawn_egg"
 		}
@@ -637,7 +616,7 @@
 				}
 			]
 			title: "Firework Zombie"
-			x: 9.1d
+			x: 7.8d
 			y: 2.6d
 			icon: "infectious:firework_zombie_spawn_egg"
 		}
@@ -658,7 +637,7 @@
 				}
 			]
 			title: "Football Player Zombie"
-			x: 10.4d
+			x: 9.1d
 			y: 2.6d
 			icon: "infectious:football_player_zombie_spawn_egg"
 		}
@@ -679,7 +658,7 @@
 				}
 			]
 			title: "Frozen Zombie"
-			x: 11.7d
+			x: 10.4d
 			y: 2.6d
 			icon: "infectious:frozen_zombie_spawn_egg"
 		}
@@ -700,8 +679,8 @@
 				}
 			]
 			title: "Fungal Zombie"
-			x: 0.0d
-			y: 3.9d
+			x: 11.7d
+			y: 2.6d
 			icon: "infectious:fungal_zombie_spawn_egg"
 		}
 		{
@@ -721,7 +700,7 @@
 				}
 			]
 			title: "Golden Zombie"
-			x: 1.3d
+			x: 0.0d
 			y: 3.9d
 			icon: "infectious:golden_zombie_spawn_egg"
 		}
@@ -742,7 +721,7 @@
 				}
 			]
 			title: "Hazmat Zombie"
-			x: 2.6d
+			x: 1.3d
 			y: 3.9d
 			icon: "infectious:hazmat_zombie_spawn_egg"
 		}
@@ -763,7 +742,7 @@
 				}
 			]
 			title: "Headless Zombie"
-			x: 3.9d
+			x: 2.6d
 			y: 3.9d
 			icon: "infectious:headless_zombie_spawn_egg"
 		}
@@ -784,7 +763,7 @@
 				}
 			]
 			title: "Infectious Zombie"
-			x: 5.2d
+			x: 3.9d
 			y: 3.9d
 			icon: "infectious:infectious_zombie_spawn_egg"
 		}
@@ -805,7 +784,7 @@
 				}
 			]
 			title: "Iron Door Zombie"
-			x: 6.5d
+			x: 5.2d
 			y: 3.9d
 			icon: "infectious:iron_door_zombie_spawn_egg"
 		}
@@ -826,7 +805,7 @@
 				}
 			]
 			title: "Lumberjack Zombie"
-			x: 7.8d
+			x: 6.5d
 			y: 3.9d
 			icon: "infectious:zombie_lumberjack_spawn_egg"
 		}
@@ -847,7 +826,7 @@
 				}
 			]
 			title: "Maggot Zombie"
-			x: 9.1d
+			x: 7.8d
 			y: 3.9d
 			icon: "infectious:maggot_zombie_spawn_egg"
 		}
@@ -868,7 +847,7 @@
 				}
 			]
 			title: "Muddy Zombie"
-			x: 10.4d
+			x: 9.1d
 			y: 3.9d
 			icon: "infectious:muddy_zombie_spawn_egg"
 		}
@@ -889,7 +868,7 @@
 				}
 			]
 			title: "Mummy"
-			x: 11.7d
+			x: 10.4d
 			y: 3.9d
 			icon: "infectious:mummy_spawn_egg"
 		}
@@ -910,8 +889,8 @@
 				}
 			]
 			title: "Old Zombie"
-			x: 0.0d
-			y: 5.2d
+			x: 11.7d
+			y: 3.9d
 			icon: "infectious:old_zombie_spawn_egg"
 		}
 		{
@@ -931,7 +910,7 @@
 				}
 			]
 			title: "Pool Tube Zombie"
-			x: 1.3d
+			x: 0.0d
 			y: 5.2d
 			icon: "infectious:pool_tube_zombie_spawn_egg"
 		}
@@ -952,7 +931,7 @@
 				}
 			]
 			title: "Psycho Zombie"
-			x: 2.6d
+			x: 1.3d
 			y: 5.2d
 			icon: "infectious:psycho_zombie_spawn_egg"
 		}
@@ -973,7 +952,7 @@
 				}
 			]
 			title: "Pumpkin Zombie"
-			x: 3.9d
+			x: 2.6d
 			y: 5.2d
 			icon: "infectious:pumpkin_zombie_spawn_egg"
 		}
@@ -994,7 +973,7 @@
 				}
 			]
 			title: "Pylon Zombie"
-			x: 5.2d
+			x: 3.9d
 			y: 5.2d
 			icon: "infectious:pylon_zombie_spawn_egg"
 		}
@@ -1015,7 +994,7 @@
 				}
 			]
 			title: "Robotic Zombie"
-			x: 6.5d
+			x: 5.2d
 			y: 5.2d
 			icon: "infectious:robotic_zombie_spawn_egg"
 		}
@@ -1036,7 +1015,7 @@
 				}
 			]
 			title: "Screaming Zombie"
-			x: 7.8d
+			x: 6.5d
 			y: 5.2d
 			icon: "infectious:screamer_spawn_egg"
 		}
@@ -1057,7 +1036,7 @@
 				}
 			]
 			title: "Security Zombie"
-			x: 9.1d
+			x: 7.8d
 			y: 5.2d
 			icon: "infectious:security_zombie_spawn_egg"
 		}
@@ -1078,7 +1057,7 @@
 				}
 			]
 			title: "Spore Zombie"
-			x: 10.4d
+			x: 9.1d
 			y: 5.2d
 			icon: "infectious:spore_zombie_spawn_egg"
 		}
@@ -1099,9 +1078,30 @@
 				}
 			]
 			title: "The Bomber"
-			x: 11.7d
+			x: 10.4d
 			y: 5.2d
 			icon: "undead_revamp2:bomber_spawn_egg"
+		}
+		{
+			description: [
+				"No reward of its own: it counts toward its group's milestone (the diamond to the right), which gives +2 max health (1 heart)."
+			]
+			id: "0CFD9BAD39171CFA"
+			shape: "circle"
+			size: 1.0d
+			subtitle: "Common: counts toward its group's milestone"
+			tasks: [
+				{
+					entity: "undead_revamp2:thebeartamer"
+					id: "71788EF422605AC4"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "The Bruin"
+			x: 11.7d
+			y: 5.2d
+			icon: "undead_revamp2:thebeartamer_spawn_egg"
 		}
 		{
 			description: [
@@ -1129,15 +1129,6 @@
 			size: 1.5d
 			subtitle: "+2 max health (1 heart)"
 			tasks: [
-				{
-					disable_toast: true
-					entity: "undead_revamp2:thelurker"
-					id: "347DC4592D65E279"
-					title: " The Lurker"
-					type: "kill"
-					value: 1L
-					icon: "undead_revamp2:thelurker_spawn_egg"
-				}
 				{
 					disable_toast: true
 					entity: "infectious:acid_zombie"
@@ -1202,21 +1193,21 @@
 				}
 				{
 					disable_toast: true
-					entity: "infectious:bees"
-					id: "67A615AE3EC90234"
-					title: "Beehive Zombie's Bees"
-					type: "kill"
-					value: 1L
-					icon: "infectious:beehive_zombie_spawn_egg"
-				}
-				{
-					disable_toast: true
 					entity: "infectious:beekeeper_zombie"
 					id: "23EF87C022D26916"
 					title: "Beekeeper Zombie"
 					type: "kill"
 					value: 1L
 					icon: "infectious:beekeeper_zombie_spawn_egg"
+				}
+				{
+					disable_toast: true
+					entity: "infectious:bees"
+					id: "67A615AE3EC90234"
+					title: "Beekeeper Zombie's Bees"
+					type: "kill"
+					value: 1L
+					icon: "infectious:beehive_zombie_spawn_egg"
 				}
 				{
 					disable_toast: true
@@ -1578,6 +1569,15 @@
 					value: 1L
 					icon: "undead_revamp2:bomber_spawn_egg"
 				}
+				{
+					disable_toast: true
+					entity: "undead_revamp2:thebeartamer"
+					id: "4CE94142FBC9C657"
+					title: "The Bruin"
+					type: "kill"
+					value: 1L
+					icon: "undead_revamp2:thebeartamer_spawn_egg"
+				}
 			]
 			title: "Bestiary 1 to 50"
 			x: 13.5d
@@ -1587,22 +1587,22 @@
 			description: [
 				"No reward of its own: it counts toward its group's milestone (the diamond to the right), which gives +2 max health (1 heart)."
 			]
-			id: "0CFD9BAD39171CFA"
+			id: "0C28A78ED03CBE54"
 			shape: "circle"
 			size: 1.0d
 			subtitle: "Common: counts toward its group's milestone"
 			tasks: [
 				{
-					entity: "undead_revamp2:thebeartamer"
-					id: "71788EF422605AC4"
+					entity: "undead_revamp2:thelurker"
+					id: "7FC70B1F03886625"
 					type: "kill"
 					value: 1L
 				}
 			]
-			title: "The Bruin"
+			title: "The Lurker"
 			x: 0.0d
 			y: 7.5d
-			icon: "undead_revamp2:thebeartamer_spawn_egg"
+			icon: "undead_revamp2:thelurker_spawn_egg"
 		}
 		{
 			description: [
@@ -2649,12 +2649,12 @@
 			tasks: [
 				{
 					disable_toast: true
-					entity: "undead_revamp2:thebeartamer"
-					id: "7D403A2C14D5A3E6"
-					title: "The Bruin"
+					entity: "undead_revamp2:thelurker"
+					id: "3626A9F23FBC1D73"
+					title: "The Lurker"
 					type: "kill"
 					value: 1L
-					icon: "undead_revamp2:thebeartamer_spawn_egg"
+					icon: "undead_revamp2:thelurker_spawn_egg"
 				}
 				{
 					disable_toast: true

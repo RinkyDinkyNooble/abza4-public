@@ -13,7 +13,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Apocalypse Begins",
-  "version": "4.2.0",
+  "version": "4.3.0",
   "author": "RinkyNooble",
   "overrides": "overrides",
   "files": [
@@ -1219,13 +1219,13 @@
     },
     {
       "projectID": 1790091,
-      "fileID": 9498849,
+      "fileID": 10060687,
       "required": true,
       "isLocked": true
     },
     {
       "projectID": 1797577,
-      "fileID": 9602685,
+      "fileID": 10060633,
       "required": true,
       "isLocked": true
     },
@@ -1237,13 +1237,13 @@
     },
     {
       "projectID": 1738158,
-      "fileID": 9876252,
+      "fileID": 10094274,
       "required": true,
       "isLocked": true
     },
     {
       "projectID": 1799525,
-      "fileID": 9876261,
+      "fileID": 10094287,
       "required": true,
       "isLocked": true
     },

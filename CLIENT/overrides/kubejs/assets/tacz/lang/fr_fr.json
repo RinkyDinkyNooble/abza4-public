@@ -1,0 +1,7 @@
+{
+  "item.tacz.ammo_box.diamond": "Caisse de munitions",
+  "item.tacz.ammo_box.gold": "Grande boîte de munitions",
+  "item.tacz.ammo_box.iron": "Boîte de munitions",
+  "tooltip.tacz.ammo_box.usage.deposit": "Contient un seul type de munition.",
+  "tooltip.tacz.ammo_box.usage.remove": "Tenez-la et faites un clic droit sur des munitions ou une case vide."
+}

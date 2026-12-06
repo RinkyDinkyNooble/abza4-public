@@ -20,8 +20,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 28.58d
-			x: 12.25d
+			width: 32.67d
+			x: 14.0d
 			y: -2.62d
 		}
 		{
@@ -31,8 +31,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 28.58d
-			x: 12.25d
+			width: 32.67d
+			x: 14.0d
 			y: 2.62d
 		}
 		{
@@ -54,7 +54,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 24.5d
+			x: 28.0d
 			y: 0.0d
 		}
 	]
@@ -120,7 +120,7 @@
 				}
 			]
 			title: "Eden's Ores"
-			x: 8.17d
+			x: 9.33d
 			y: -2.62d
 		}
 		{
@@ -138,7 +138,7 @@
 				}
 			]
 			title: "Tier 6 Material Pack"
-			x: 16.33d
+			x: 18.67d
 			y: -2.62d
 		}
 		{
@@ -162,6 +162,25 @@
 			]
 			title: "Tier 6 Backpack"
 			x: 3.5d
+			y: 2.62d
+		}
+		{
+			description: [
+				"&eRestock&r fills the pack from the container you open. All ten slots are in use."
+			]
+			icon: "sophisticatedbackpacks:restock_upgrade"
+			id: "73BF64A8D688196D"
+			shape: "circle"
+			tasks: [
+				{
+					id: "43551F784A690B4D"
+					item: "sophisticatedbackpacks:restock_upgrade"
+					title: "Restock"
+					type: "item"
+				}
+			]
+			title: "Tier 6 Backpack Upgrades"
+			x: 7.0d
 			y: 2.62d
 		}
 		{
@@ -198,7 +217,7 @@
 				}
 			]
 			title: "A Tier 6 Gun"
-			x: 7.0d
+			x: 10.5d
 			y: 2.62d
 		}
 		{
@@ -232,7 +251,7 @@
 				}
 			]
 			title: "A Tier 6 Vehicle"
-			x: 10.5d
+			x: 14.0d
 			y: 2.62d
 		}
 		{
@@ -270,7 +289,7 @@
 				}
 			]
 			title: "Jet Suit"
-			x: 14.0d
+			x: 17.5d
 			y: 2.62d
 		}
 		{
@@ -289,7 +308,7 @@
 				}
 			]
 			title: "Level 4 Rocket"
-			x: 17.5d
+			x: 21.0d
 			y: 2.62d
 		}
 		{
@@ -307,7 +326,7 @@
 				}
 			]
 			title: "Sodium Fuel"
-			x: 21.0d
+			x: 24.5d
 			y: 2.62d
 		}
 		{
@@ -326,7 +345,7 @@
 				}
 			]
 			title: "Flesh Hunger Vaccine"
-			x: 24.5d
+			x: 28.0d
 			y: 0.0d
 		}
 	]

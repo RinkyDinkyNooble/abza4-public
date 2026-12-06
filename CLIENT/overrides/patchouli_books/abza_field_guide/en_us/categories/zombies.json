@@ -1,0 +1,6 @@
+{
+  "name": "Tier 1 zombies",
+  "description": "Where each one turns up.",
+  "icon": "infectious:zombie_spawn_egg",
+  "sortnum": 3
+}

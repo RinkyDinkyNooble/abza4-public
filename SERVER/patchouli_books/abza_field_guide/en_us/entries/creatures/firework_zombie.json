@@ -1,0 +1,26 @@
+{
+  "name": "Firework Zombie",
+  "icon": "infectious:firework_zombie_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 26,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:firework_zombie",
+      "scale": 0.783,
+      "offset": 0.12,
+      "name": "Firework Zombie",
+      "text": "A Tier 1 zombie. 15 health, 2 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, outdoors at night.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: $(l:weapons/kinds)Volatile$().$(li)Takes 50% more damage from pistols and rifles.$(li)Takes 40% less damage from shotguns and melee."
+    }
+  ]
+}

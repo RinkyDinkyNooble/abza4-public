@@ -20,8 +20,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 28.58d
-			x: 12.25d
+			width: 36.75d
+			x: 15.75d
 			y: -2.62d
 		}
 		{
@@ -31,8 +31,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 28.58d
-			x: 12.25d
+			width: 36.75d
+			x: 15.75d
 			y: 2.62d
 		}
 		{
@@ -54,7 +54,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 24.5d
+			x: 31.5d
 			y: 0.0d
 		}
 	]
@@ -120,7 +120,7 @@
 				}
 			]
 			title: "Cinder's Ores"
-			x: 6.12d
+			x: 7.88d
 			y: -2.62d
 		}
 		{
@@ -135,7 +135,7 @@
 				}
 			]
 			title: "Liquid Lithium"
-			x: 12.25d
+			x: 15.75d
 			y: -2.62d
 		}
 		{
@@ -153,7 +153,7 @@
 				}
 			]
 			title: "Tier 5 Material Pack"
-			x: 18.38d
+			x: 23.62d
 			y: -2.62d
 		}
 		{
@@ -177,6 +177,31 @@
 			]
 			title: "Tier 5 Backpack"
 			x: 3.5d
+			y: 2.62d
+		}
+		{
+			description: [
+				"&eDeposit&r empties the pack into the container you open."
+			]
+			icon: "sophisticatedbackpacks:deposit_upgrade"
+			id: "478E802AA7C0F470"
+			shape: "circle"
+			tasks: [
+				{
+					id: "14BC6678DA0AAEE4"
+					item: "sophisticatedbackpacks:deposit_upgrade"
+					title: "Deposit"
+					type: "item"
+				}
+				{
+					id: "7A941166C06895AA"
+					item: "sophisticatedbackpacks:stack_upgrade_tier_4"
+					title: "Stack Upgrade Tier 4"
+					type: "item"
+				}
+			]
+			title: "Tier 5 Backpack Upgrades"
+			x: 7.0d
 			y: 2.62d
 		}
 		{
@@ -213,7 +238,35 @@
 				}
 			]
 			title: "A Tier 5 Gun"
-			x: 7.0d
+			x: 10.5d
+			y: 2.62d
+		}
+		{
+			description: [
+				"A shell or missile and a world's metal in Mekanism's &eCombiner&r: harder-hitting rounds for the planets' vehicles."
+			]
+			icon: "abza:cinder_large_ap_shell"
+			id: "274E0A79A1525D39"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "abza:cinder_large_ap_shell"
+					id: "299E58958538B19A"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "or(item(abza:cinder_small_he_shell)item(abza:cinder_medium_he_shell)item(abza:cinder_large_ap_shell)item(abza:cinder_medium_aa_missile)item(abza:cinder_small_bomb)item(abza:cinder_medium_bomb))"
+						}
+					}
+					title: "Any planet shell"
+					type: "item"
+				}
+			]
+			title: "Planet Shells"
+			x: 14.0d
 			y: 2.62d
 		}
 		{
@@ -247,7 +300,7 @@
 				}
 			]
 			title: "A Tier 5 Vehicle"
-			x: 10.5d
+			x: 17.5d
 			y: 2.62d
 		}
 		{
@@ -282,7 +335,7 @@
 				}
 			]
 			title: "Super Earth Armour"
-			x: 14.0d
+			x: 21.0d
 			y: 2.62d
 		}
 		{
@@ -301,7 +354,7 @@
 				}
 			]
 			title: "Level 3 Rocket"
-			x: 17.5d
+			x: 24.5d
 			y: 2.62d
 		}
 		{
@@ -319,7 +372,7 @@
 				}
 			]
 			title: "Lithium Fuel"
-			x: 21.0d
+			x: 28.0d
 			y: 2.62d
 		}
 		{
@@ -338,7 +391,7 @@
 				}
 			]
 			title: "Ashen Gaze Vaccine"
-			x: 24.5d
+			x: 31.5d
 			y: 0.0d
 		}
 	]

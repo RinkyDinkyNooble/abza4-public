@@ -1,20 +1,11 @@
 {
   "title": {
-    "text": "Combat",
+    "translate": "abza_tips.title.combat",
     "color": "#A3B1FF",
     "bold": true
   },
   "tip": {
-    "text": "",
-    "extra": [
-      {
-        "text": "Gunsmiths",
-        "color": "yellow"
-      },
-      {
-        "text": " repair your gear for a price."
-      }
-    ]
+    "translate": "abza_tips.tip.combat_repairs"
   },
   "cycleTime": 6000
 }

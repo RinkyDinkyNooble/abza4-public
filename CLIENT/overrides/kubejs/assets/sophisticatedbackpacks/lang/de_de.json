@@ -1,0 +1,13 @@
+{
+  "item.sophisticatedbackpacks.backpack": "Rucksack der Stufe 1",
+  "item.sophisticatedbackpacks.copper_backpack": "Rucksack der Stufe 2",
+  "item.sophisticatedbackpacks.diamond_backpack": "Rucksack der Stufe 5",
+  "item.sophisticatedbackpacks.gold_backpack": "Rucksack der Stufe 4",
+  "item.sophisticatedbackpacks.iron_backpack": "Rucksack der Stufe 3",
+  "item.sophisticatedbackpacks.netherite_backpack": "Rucksack der Stufe 6",
+  "item.sophisticatedbackpacks.stack_upgrade_starter_tier": "Stack-Upgrade der Stufe 1",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_1": "Stack-Upgrade der Stufe 2",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_2": "Stack-Upgrade der Stufe 3",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_3": "Stack-Upgrade der Stufe 4",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_4": "Stack-Upgrade der Stufe 5"
+}

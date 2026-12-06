@@ -1,0 +1,7 @@
+{
+  "item.tacz.ammo_box.diamond": "Ящик для патронов",
+  "item.tacz.ammo_box.gold": "Коробка для патронов",
+  "item.tacz.ammo_box.iron": "Патронный цинк",
+  "tooltip.tacz.ammo_box.usage.deposit": "Вмещает патроны одного типа.",
+  "tooltip.tacz.ammo_box.usage.remove": "Возьмите на курсор и нажмите ПКМ по патронам или пустому слоту."
+}

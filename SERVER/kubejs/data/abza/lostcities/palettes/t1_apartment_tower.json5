@@ -681,35 +681,35 @@
     },
     {
       "char": "җ",
-      "block": "minecraft:dark_oak_door[facing=east,half=lower,hinge=left,open=false]"
+      "block": "abza:front_door[facing=east,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ҙ",
-      "block": "minecraft:dark_oak_door[facing=east,half=upper,hinge=left,open=false]"
+      "block": "abza:front_door[facing=east,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ҙ",
-      "block": "minecraft:dark_oak_door[facing=south,half=lower,hinge=left,open=false]"
+      "block": "abza:front_door[facing=south,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Қ",
-      "block": "minecraft:dark_oak_door[facing=south,half=lower,hinge=right,open=false]"
+      "block": "abza:front_door[facing=south,half=lower,hinge=right,open=false]"
     },
     {
       "char": "қ",
-      "block": "minecraft:dark_oak_door[facing=south,half=upper,hinge=left,open=false]"
+      "block": "abza:front_door[facing=south,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ҝ",
-      "block": "minecraft:dark_oak_door[facing=south,half=upper,hinge=right,open=false]"
+      "block": "abza:front_door[facing=south,half=upper,hinge=right,open=false]"
     },
     {
       "char": "ҝ",
-      "block": "minecraft:dark_oak_door[facing=west,half=lower,hinge=left,open=false]"
+      "block": "abza:front_door[facing=west,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ҟ",
-      "block": "minecraft:dark_oak_door[facing=west,half=upper,hinge=left,open=false]"
+      "block": "abza:front_door[facing=west,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ҟ",
@@ -753,51 +753,51 @@
     },
     {
       "char": "ҩ",
-      "block": "minecraft:birch_door[facing=east,half=lower,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=east,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ҫ",
-      "block": "minecraft:birch_door[facing=east,half=upper,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=east,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ҫ",
-      "block": "minecraft:birch_door[facing=north,half=lower,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=north,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ҭ",
-      "block": "minecraft:birch_door[facing=north,half=lower,hinge=right,open=false]"
+      "block": "abza:interior_door[facing=north,half=lower,hinge=right,open=false]"
     },
     {
       "char": "ҭ",
-      "block": "minecraft:birch_door[facing=north,half=upper,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=north,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ү",
-      "block": "minecraft:birch_door[facing=north,half=upper,hinge=right,open=false]"
+      "block": "abza:interior_door[facing=north,half=upper,hinge=right,open=false]"
     },
     {
       "char": "ү",
-      "block": "minecraft:birch_door[facing=south,half=lower,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=south,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ұ",
-      "block": "minecraft:birch_door[facing=south,half=lower,hinge=right,open=false]"
+      "block": "abza:interior_door[facing=south,half=lower,hinge=right,open=false]"
     },
     {
       "char": "ұ",
-      "block": "minecraft:birch_door[facing=south,half=upper,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=south,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ҳ",
-      "block": "minecraft:birch_door[facing=south,half=upper,hinge=right,open=false]"
+      "block": "abza:interior_door[facing=south,half=upper,hinge=right,open=false]"
     },
     {
       "char": "ҳ",
-      "block": "minecraft:birch_door[facing=west,half=lower,hinge=right,open=false]"
+      "block": "abza:interior_door[facing=west,half=lower,hinge=right,open=false]"
     },
     {
       "char": "Ҵ",
-      "block": "minecraft:birch_door[facing=west,half=upper,hinge=right,open=false]"
+      "block": "abza:interior_door[facing=west,half=upper,hinge=right,open=false]"
     },
     {
       "char": "ҵ",

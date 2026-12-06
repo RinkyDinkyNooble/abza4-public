@@ -1,0 +1,21 @@
+{
+  "name": "Zombie Fisherman",
+  "icon": "infectious:zombie_fisherman_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 67,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:zombie_fisherman",
+      "scale": 0.735,
+      "offset": 0.08,
+      "name": "Zombie Fisherman",
+      "text": "A Tier 1 zombie. 23 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, outdoors at night.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    }
+  ]
+}

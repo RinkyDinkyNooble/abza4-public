@@ -1,0 +1,26 @@
+{
+  "name": "Deep Sea Diver Zombie",
+  "icon": "infectious:deep_sea_diver_zombie_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:deep_sea_diver_zombie",
+      "scale": 0.784,
+      "offset": 0.12,
+      "name": "Deep Sea Diver Zombie",
+      "text": "A Tier 1 zombie. 23 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns in the deep sea, day or night.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: $(l:weapons/kinds)Armoured$().$(li)Takes 50% more damage from rifles and sniper rifles.$(li)Takes 40% less damage from pistols, submachine guns, shotguns and melee."
+    }
+  ]
+}

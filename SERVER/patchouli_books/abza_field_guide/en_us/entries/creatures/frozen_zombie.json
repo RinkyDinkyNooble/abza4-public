@@ -1,0 +1,21 @@
+{
+  "name": "Frozen Zombie",
+  "icon": "infectious:frozen_zombie_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 28,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:frozen_zombie",
+      "scale": 0.794,
+      "offset": 0.1,
+      "name": "Frozen Zombie",
+      "text": "A Tier 1 zombie. 15 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Never spawns on its own.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    }
+  ]
+}

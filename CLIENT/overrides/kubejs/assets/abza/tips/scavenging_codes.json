@@ -1,23 +1,11 @@
 {
   "title": {
-    "text": "Scavenging",
+    "translate": "abza_tips.title.scavenging",
     "color": "#A3B1FF",
     "bold": true
   },
   "tip": {
-    "text": "",
-    "extra": [
-      {
-        "text": "A keypad's code is usually written down "
-      },
-      {
-        "text": "somewhere in the same building",
-        "color": "yellow"
-      },
-      {
-        "text": "."
-      }
-    ]
+    "translate": "abza_tips.tip.scavenging_codes"
   },
   "cycleTime": 6000
 }

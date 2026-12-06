@@ -1,0 +1,21 @@
+{
+  "name": "Psycho Zombie",
+  "icon": "infectious:psycho_zombie_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 41,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:psycho_zombie",
+      "scale": 0.787,
+      "offset": 0.11,
+      "name": "Psycho Zombie",
+      "text": "A Tier 1 zombie. 15 health, 2 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, outdoors at night.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    }
+  ]
+}

@@ -1,34 +1,11 @@
 {
   "title": {
-    "text": "Trade",
+    "translate": "abza_tips.title.trade",
     "color": "#A3B1FF",
     "bold": true
   },
   "tip": {
-    "text": "",
-    "extra": [
-      {
-        "text": "Specimens",
-        "color": "yellow"
-      },
-      {
-        "text": ", "
-      },
-      {
-        "text": "trophies",
-        "color": "yellow"
-      },
-      {
-        "text": " and "
-      },
-      {
-        "text": "data chips",
-        "color": "yellow"
-      },
-      {
-        "text": " sell for a lot of money."
-      }
-    ]
+    "translate": "abza_tips.tip.trade_trade_goods"
   },
   "cycleTime": 6000
 }

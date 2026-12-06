@@ -1,0 +1,21 @@
+{
+  "name": "Muddy Zombie",
+  "icon": "infectious:muddy_zombie_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 37,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:muddy_zombie",
+      "scale": 0.68,
+      "offset": 0.28,
+      "name": "Muddy Zombie",
+      "text": "A Tier 1 zombie. 15 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Never spawns on its own.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    }
+  ]
+}

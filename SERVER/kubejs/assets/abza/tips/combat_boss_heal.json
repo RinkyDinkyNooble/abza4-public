@@ -1,23 +1,11 @@
 {
   "title": {
-    "text": "Combat",
+    "translate": "abza_tips.title.combat",
     "color": "#A3B1FF",
     "bold": true
   },
   "tip": {
-    "text": "",
-    "extra": [
-      {
-        "text": "Bosses "
-      },
-      {
-        "text": "heal",
-        "color": "yellow"
-      },
-      {
-        "text": " if you stop attacking them."
-      }
-    ]
+    "translate": "abza_tips.tip.combat_boss_heal"
   },
   "cycleTime": 6000
 }

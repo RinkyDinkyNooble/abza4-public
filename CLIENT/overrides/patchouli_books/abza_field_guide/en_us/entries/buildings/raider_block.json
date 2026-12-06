@@ -1,6 +1,6 @@
 {
   "name": "Raider block",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:m1911\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:springfield1873\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
   "category": "patchouli:buildings",
   "sortnum": 26,
   "pages": [
@@ -20,7 +20,7 @@
     },
     {
       "type": "patchouli:spotlight",
-      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:m1911\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},trol_armor:lv_1c_chestplate",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:springfield1873\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},trol_armor:lv_1c_chestplate",
       "link_recipe": false,
       "title": "Notable loot",
       "text": "Explosives and barricades, and lots of ammo and ingots. Sometimes a gun or Mercenary armour."

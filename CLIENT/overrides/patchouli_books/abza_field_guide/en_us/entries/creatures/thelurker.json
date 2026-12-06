@@ -1,0 +1,26 @@
+{
+  "name": "The Lurker",
+  "icon": "undead_revamp2:thelurker_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 50,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "undead_revamp2:thelurker",
+      "scale": 0.433,
+      "offset": 0.18,
+      "name": "The Lurker",
+      "text": "A Tier 1 zombie. 29 health, no armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Never spawns on its own.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: $(l:weapons/kinds)Brute$().$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

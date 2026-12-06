@@ -9,6 +9,6 @@
   "defaultTitle": {
     "bold": true,
     "color": "#A3B1FF",
-    "text": "Tip"
+    "translate": "tipsmod.title.default"
   }
 }

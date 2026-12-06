@@ -1,0 +1,21 @@
+{
+  "item.abza.npc_bullet": "Bullet",
+  "tooltip.abza.gun.damage": "Damage",
+  "tooltip.abza.gun.pellets": "%s in %s pellets",
+  "tooltip.abza.gun.explosion": "Explosion",
+  "tooltip.abza.gun.headshot": "Headshot",
+  "tooltip.abza.gun.armour_piercing": "Armour piercing",
+  "tooltip.abza.gun.fire_rate": "Fire rate",
+  "tooltip.abza.gun.per_minute": "%s a minute",
+  "tooltip.abza.gun.full_damage": "Full damage",
+  "tooltip.abza.gun.any_range": "at any range",
+  "tooltip.abza.gun.to_blocks": "to %s blocks",
+  "tooltip.abza.gun.pierces": "Pierces",
+  "tooltip.abza.gun.up_to_mobs": "up to %s mobs",
+  "tooltip.abza.gun.speed": "Speed",
+  "tooltip.abza.gun.aiming": "aiming",
+  "tooltip.abza.gun.reloading": "reloading",
+  "tooltip.abza.gun.condition": "Condition",
+  "tooltip.abza.gun.jams_below": "jams below",
+  "tooltip.abza.armour.fall_damage": "+%s Safe Fall Distance"
+}

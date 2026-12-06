@@ -745,59 +745,59 @@
     },
     {
       "char": "Ү",
-      "block": "minecraft:oak_door[facing=east,half=lower,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=east,half=lower,hinge=left,open=false]"
     },
     {
       "char": "ү",
-      "block": "minecraft:oak_door[facing=east,half=lower,hinge=right,open=false]"
+      "block": "abza:glass_door[facing=east,half=lower,hinge=right,open=false]"
     },
     {
       "char": "Ұ",
-      "block": "minecraft:oak_door[facing=east,half=upper,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=east,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ұ",
-      "block": "minecraft:oak_door[facing=east,half=upper,hinge=right,open=false]"
+      "block": "abza:glass_door[facing=east,half=upper,hinge=right,open=false]"
     },
     {
       "char": "Ҳ",
-      "block": "minecraft:oak_door[facing=north,half=lower,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=north,half=lower,hinge=left,open=false]"
     },
     {
       "char": "ҳ",
-      "block": "minecraft:oak_door[facing=north,half=upper,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=north,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ҵ",
-      "block": "minecraft:oak_door[facing=south,half=lower,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=south,half=lower,hinge=left,open=false]"
     },
     {
       "char": "ҵ",
-      "block": "minecraft:oak_door[facing=south,half=lower,hinge=right,open=false]"
+      "block": "abza:glass_door[facing=south,half=lower,hinge=right,open=false]"
     },
     {
       "char": "Ҷ",
-      "block": "minecraft:oak_door[facing=south,half=upper,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=south,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ҷ",
-      "block": "minecraft:oak_door[facing=south,half=upper,hinge=right,open=false]"
+      "block": "abza:glass_door[facing=south,half=upper,hinge=right,open=false]"
     },
     {
       "char": "Ҹ",
-      "block": "minecraft:oak_door[facing=west,half=lower,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=west,half=lower,hinge=left,open=false]"
     },
     {
       "char": "ҹ",
-      "block": "minecraft:oak_door[facing=west,half=lower,hinge=right,open=false]"
+      "block": "abza:glass_door[facing=west,half=lower,hinge=right,open=false]"
     },
     {
       "char": "Һ",
-      "block": "minecraft:oak_door[facing=west,half=upper,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=west,half=upper,hinge=left,open=false]"
     },
     {
       "char": "һ",
-      "block": "minecraft:oak_door[facing=west,half=upper,hinge=right,open=false]"
+      "block": "abza:glass_door[facing=west,half=upper,hinge=right,open=false]"
     },
     {
       "char": "Ҽ",
@@ -841,35 +841,35 @@
     },
     {
       "char": "ӆ",
-      "block": "minecraft:birch_door[facing=east,half=lower,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=east,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ӈ",
-      "block": "minecraft:birch_door[facing=east,half=upper,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=east,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ӈ",
-      "block": "minecraft:birch_door[facing=north,half=lower,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=north,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ӊ",
-      "block": "minecraft:birch_door[facing=north,half=upper,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=north,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ӊ",
-      "block": "minecraft:birch_door[facing=south,half=lower,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=south,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ӌ",
-      "block": "minecraft:birch_door[facing=south,half=upper,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=south,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ӌ",
-      "block": "minecraft:birch_door[facing=west,half=lower,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=west,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ӎ",
-      "block": "minecraft:birch_door[facing=west,half=upper,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=west,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ӎ",

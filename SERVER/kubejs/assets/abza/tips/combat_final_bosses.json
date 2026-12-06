@@ -1,23 +1,11 @@
 {
   "title": {
-    "text": "Combat",
+    "translate": "abza_tips.title.combat",
     "color": "#A3B1FF",
     "bold": true
   },
   "tip": {
-    "text": "",
-    "extra": [
-      {
-        "text": "Final bosses take only "
-      },
-      {
-        "text": "10%",
-        "color": "yellow"
-      },
-      {
-        "text": " damage from normal bullets."
-      }
-    ]
+    "translate": "abza_tips.tip.combat_final_bosses"
   },
   "cycleTime": 6000
 }

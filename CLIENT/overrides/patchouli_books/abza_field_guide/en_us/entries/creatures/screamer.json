@@ -1,0 +1,21 @@
+{
+  "name": "Screamer",
+  "icon": "infectious:screamer_spawn_egg",
+  "category": "patchouli:minibosses",
+  "sortnum": 90,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:screamer",
+      "scale": 0.787,
+      "offset": 0.11,
+      "name": "Screamer",
+      "text": "A Tier 1 mini-boss. 48 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Never spawns on its own.$(li)Can turn up in any building with a mini-boss. Each building's page says if it has one.$(li)Rarely in the streets, and on later horde nights."
+    }
+  ]
+}

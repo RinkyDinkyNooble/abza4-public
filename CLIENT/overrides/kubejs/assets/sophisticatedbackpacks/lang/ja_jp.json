@@ -1,0 +1,13 @@
+{
+  "item.sophisticatedbackpacks.backpack": "ティア1リュック",
+  "item.sophisticatedbackpacks.copper_backpack": "ティア2リュック",
+  "item.sophisticatedbackpacks.diamond_backpack": "ティア5リュック",
+  "item.sophisticatedbackpacks.gold_backpack": "ティア4リュック",
+  "item.sophisticatedbackpacks.iron_backpack": "ティア3リュック",
+  "item.sophisticatedbackpacks.netherite_backpack": "ティア6リュック",
+  "item.sophisticatedbackpacks.stack_upgrade_starter_tier": "ティア1スタック数増加機能",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_1": "ティア2スタック数増加機能",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_2": "ティア3スタック数増加機能",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_3": "ティア4スタック数増加機能",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_4": "ティア5スタック数増加機能"
+}

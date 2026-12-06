@@ -1,0 +1,1109 @@
+// t2_bank: its blocks by role
+{
+  "palette": [
+    {
+      "char": "а",
+      "block": "betterblockz:cyberlight_thin_0[facing=down]"
+    },
+    {
+      "char": "б",
+      "block": "betterblockz:zeno_black_blockz_0"
+    },
+    {
+      "char": "в",
+      "block": "lootr:lootr_chest[facing=west,type=single,waterlogged=false]",
+      "tag": {
+        "LootTable": "abza:chests/note/vault"
+      }
+    },
+    {
+      "char": "г",
+      "block": "mdm:bathroom_mirror[facing=south,part=bottom]"
+    },
+    {
+      "char": "д",
+      "block": "mdm:bathroom_mirror[facing=south,part=main]"
+    },
+    {
+      "char": "е",
+      "block": "mdm:bathroom_radiator[facing=east,part=main]"
+    },
+    {
+      "char": "ж",
+      "block": "mdm:bathroom_radiator[facing=east,part=top]"
+    },
+    {
+      "char": "з",
+      "block": "mdm:bathroom_sink[facing=south]"
+    },
+    {
+      "char": "и",
+      "block": "mdm:bathroom_sink_with_shelf[facing=south]",
+      "tag": {
+        "LootTable": "abza:chests/home/bathroom"
+      }
+    },
+    {
+      "char": "й",
+      "block": "mdm:bedroom_set_1greywardrobe[facing=west,part=main]",
+      "tag": {
+        "LootTable": "abza:chests/bank/guard"
+      }
+    },
+    {
+      "char": "к",
+      "block": "mdm:bedroom_set_1greywardrobe[facing=west,part=top]"
+    },
+    {
+      "char": "л",
+      "block": "mdm:black_bench[facing=north,part=left]"
+    },
+    {
+      "char": "м",
+      "block": "mdm:black_bench[facing=north,part=main]"
+    },
+    {
+      "char": "н",
+      "block": "mdm:black_bench[facing=north,part=right]"
+    },
+    {
+      "char": "о",
+      "block": "mdm:black_bench[facing=south,part=left]"
+    },
+    {
+      "char": "п",
+      "block": "mdm:black_bench[facing=south,part=main]"
+    },
+    {
+      "char": "р",
+      "block": "mdm:black_bench[facing=south,part=right]"
+    },
+    {
+      "char": "с",
+      "block": "mdm:black_bench[facing=west,part=left]"
+    },
+    {
+      "char": "т",
+      "block": "mdm:black_bench[facing=west,part=main]"
+    },
+    {
+      "char": "у",
+      "block": "mdm:black_bench[facing=west,part=right]"
+    },
+    {
+      "char": "ф",
+      "block": "mdm:black_desk_lamp[facing=east]"
+    },
+    {
+      "char": "х",
+      "block": "mdm:black_desk_lamp[facing=north]"
+    },
+    {
+      "char": "ц",
+      "block": "mdm:black_desk_lamp[facing=south]"
+    },
+    {
+      "char": "ч",
+      "block": "mdm:black_desk_lamp[facing=west]"
+    },
+    {
+      "char": "ш",
+      "block": "mdm:black_office_desk[facing=east,part=left]",
+      "tag": {
+        "LootTable": "abza:chests/bank/office"
+      }
+    },
+    {
+      "char": "щ",
+      "block": "mdm:black_office_desk[facing=east,part=left]",
+      "tag": {
+        "LootTable": "abza:chests/clinic/office"
+      }
+    },
+    {
+      "char": "ъ",
+      "block": "mdm:black_office_desk[facing=east,part=main]"
+    },
+    {
+      "char": "ы",
+      "block": "mdm:black_office_desk[facing=east,part=right]"
+    },
+    {
+      "char": "ь",
+      "block": "mdm:black_office_desk[facing=south,part=left]",
+      "tag": {
+        "LootTable": "abza:chests/bank/office"
+      }
+    },
+    {
+      "char": "э",
+      "block": "mdm:black_office_desk[facing=south,part=main]"
+    },
+    {
+      "char": "ю",
+      "block": "mdm:black_office_desk[facing=south,part=right]"
+    },
+    {
+      "char": "я",
+      "block": "mdm:black_office_desk[facing=west,part=left]",
+      "tag": {
+        "LootTable": "abza:chests/clinic/office"
+      }
+    },
+    {
+      "char": "ѐ",
+      "block": "mdm:black_office_desk[facing=west,part=main]"
+    },
+    {
+      "char": "ё",
+      "block": "mdm:black_office_desk[facing=west,part=right]"
+    },
+    {
+      "char": "ђ",
+      "block": "mdm:chlothesbin[facing=north]"
+    },
+    {
+      "char": "ѓ",
+      "block": "mdm:coffee_table_04[facing=east,part=left]"
+    },
+    {
+      "char": "є",
+      "block": "mdm:coffee_table_04[facing=east,part=main]"
+    },
+    {
+      "char": "ѕ",
+      "block": "mdm:coffee_table_04[facing=east,part=right]"
+    },
+    {
+      "char": "і",
+      "block": "mdm:cork_board[facing=north,part=left]"
+    },
+    {
+      "char": "ї",
+      "block": "mdm:cork_board[facing=north,part=main]"
+    },
+    {
+      "char": "ј",
+      "block": "mdm:cork_board[facing=north,part=right]"
+    },
+    {
+      "char": "љ",
+      "block": "mdm:document_folders[facing=north]"
+    },
+    {
+      "char": "њ",
+      "block": "mdm:door_mat[facing=east]"
+    },
+    {
+      "char": "ћ",
+      "block": "mdm:door_mat[facing=north]"
+    },
+    {
+      "char": "ќ",
+      "block": "mdm:door_mat[facing=south]"
+    },
+    {
+      "char": "ѝ",
+      "block": "mdm:door_mat[facing=west]"
+    },
+    {
+      "char": "ў",
+      "block": "mdm:grey_couch_left[facing=east]"
+    },
+    {
+      "char": "џ",
+      "block": "mdm:grey_couch_middle[facing=east]"
+    },
+    {
+      "char": "А",
+      "block": "mdm:grey_couch_right[facing=east]"
+    },
+    {
+      "char": "Б",
+      "block": "mdm:modern_desk_1[facing=north,part=left]"
+    },
+    {
+      "char": "В",
+      "block": "mdm:modern_desk_1[facing=north,part=main]"
+    },
+    {
+      "char": "Г",
+      "block": "mdm:modern_desk_1[facing=north,part=right]"
+    },
+    {
+      "char": "Д",
+      "block": "mdm:modern_desk_1[facing=south,part=left]"
+    },
+    {
+      "char": "Е",
+      "block": "mdm:modern_desk_1[facing=south,part=main]"
+    },
+    {
+      "char": "Ж",
+      "block": "mdm:modern_desk_1[facing=south,part=right]"
+    },
+    {
+      "char": "З",
+      "block": "mdm:modern_desk_2[facing=east,part=left]"
+    },
+    {
+      "char": "К",
+      "block": "mdm:modern_desk_2[facing=east,part=main]"
+    },
+    {
+      "char": "Л",
+      "block": "mdm:modern_desk_2[facing=east,part=right]"
+    },
+    {
+      "char": "М",
+      "block": "mdm:modern_desk_2[facing=north,part=left]"
+    },
+    {
+      "char": "Н",
+      "block": "mdm:modern_desk_2[facing=north,part=main]"
+    },
+    {
+      "char": "О",
+      "block": "mdm:modern_desk_2[facing=north,part=right]"
+    },
+    {
+      "char": "Р",
+      "block": "mdm:modern_desk_2[facing=south,part=left]"
+    },
+    {
+      "char": "С",
+      "block": "mdm:modern_desk_2[facing=south,part=main]"
+    },
+    {
+      "char": "Т",
+      "block": "mdm:modern_desk_2[facing=south,part=right]"
+    },
+    {
+      "char": "У",
+      "block": "mdm:modern_desk_2[facing=west,part=left]"
+    },
+    {
+      "char": "Х",
+      "block": "mdm:modern_desk_2[facing=west,part=main]"
+    },
+    {
+      "char": "Ч",
+      "block": "mdm:modern_desk_2[facing=west,part=right]"
+    },
+    {
+      "char": "Ъ",
+      "block": "mdm:office_cabinet_1[facing=east]",
+      "tag": {
+        "LootTable": "abza:chests/bank/office"
+      }
+    },
+    {
+      "char": "Ы",
+      "block": "mdm:office_cabinet_1[facing=north]",
+      "tag": {
+        "LootTable": "abza:chests/bank/office"
+      }
+    },
+    {
+      "char": "Ь",
+      "block": "mdm:office_cabinet_1[facing=north]",
+      "tag": {
+        "LootTable": "abza:chests/clinic/records"
+      }
+    },
+    {
+      "char": "Э",
+      "block": "mdm:office_cabinet_1[facing=south]",
+      "tag": {
+        "LootTable": "abza:chests/clinic/office"
+      }
+    },
+    {
+      "char": "Ю",
+      "block": "mdm:office_cabinet_1[facing=south]",
+      "tag": {
+        "LootTable": "abza:chests/clinic/records"
+      }
+    },
+    {
+      "char": "Я",
+      "block": "mdm:office_cabinet_1[facing=west]",
+      "tag": {
+        "LootTable": "abza:chests/bank/office"
+      }
+    },
+    {
+      "char": "Ѐ",
+      "block": "mdm:office_cabinet_1[facing=west]",
+      "tag": {
+        "LootTable": "abza:chests/bank/teller"
+      }
+    },
+    {
+      "char": "Ё",
+      "block": "mdm:office_cabinet_2[facing=east]",
+      "tag": {
+        "LootTable": "abza:chests/bank/deposit"
+      }
+    },
+    {
+      "char": "Ђ",
+      "block": "mdm:office_cabinet_2[facing=west]",
+      "tag": {
+        "LootTable": "abza:chests/bank/deposit"
+      }
+    },
+    {
+      "char": "Ѓ",
+      "block": "mdm:office_set_1_bookshelf_var_1_bottom[facing=east]"
+    },
+    {
+      "char": "Є",
+      "block": "mdm:office_set_1_bookshelf_var_1_bottom[facing=north]"
+    },
+    {
+      "char": "Ѕ",
+      "block": "mdm:office_set_1_bookshelf_var_1_bottom[facing=south]"
+    },
+    {
+      "char": "І",
+      "block": "mdm:office_set_1_bookshelf_var_1_bottom[facing=west]"
+    },
+    {
+      "char": "Ї",
+      "block": "mdm:office_set_1_bookshelf_var_1_top[facing=east]"
+    },
+    {
+      "char": "Ј",
+      "block": "mdm:office_set_1_bookshelf_var_1_top[facing=north]"
+    },
+    {
+      "char": "Љ",
+      "block": "mdm:office_set_1_bookshelf_var_1_top[facing=south]"
+    },
+    {
+      "char": "Њ",
+      "block": "mdm:office_set_1_bookshelf_var_1_top[facing=west]"
+    },
+    {
+      "char": "Ћ",
+      "block": "mdm:office_set_1_chair[facing=east,part=main]"
+    },
+    {
+      "char": "Ќ",
+      "block": "mdm:office_set_1_chair[facing=east,part=top]"
+    },
+    {
+      "char": "Ѝ",
+      "block": "mdm:office_set_1_chair[facing=north,part=main]"
+    },
+    {
+      "char": "Ў",
+      "block": "mdm:office_set_1_chair[facing=north,part=top]"
+    },
+    {
+      "char": "Џ",
+      "block": "mdm:office_set_1_chair[facing=south,part=main]"
+    },
+    {
+      "char": "Ѡ",
+      "block": "mdm:office_set_1_chair[facing=south,part=top]"
+    },
+    {
+      "char": "ѡ",
+      "block": "mdm:office_set_1_chair[facing=west,part=main]"
+    },
+    {
+      "char": "Ѣ",
+      "block": "mdm:office_set_1_chair[facing=west,part=top]"
+    },
+    {
+      "char": "ѣ",
+      "block": "mdm:potted_tree[facing=north,part=main]"
+    },
+    {
+      "char": "Ѥ",
+      "block": "mdm:potted_tree[facing=north,part=top]"
+    },
+    {
+      "char": "ѥ",
+      "block": "mdm:ring_lamp"
+    },
+    {
+      "char": "Ѧ",
+      "block": "mdm:set_1_cabinet[facing=north]",
+      "tag": {
+        "LootTable": "abza:chests/home/kitchen"
+      }
+    },
+    {
+      "char": "ѧ",
+      "block": "mdm:set_1_chair[facing=east,part=main]"
+    },
+    {
+      "char": "Ѩ",
+      "block": "mdm:set_1_chair[facing=east,part=top]"
+    },
+    {
+      "char": "ѩ",
+      "block": "mdm:set_1_chair[facing=north,part=main]"
+    },
+    {
+      "char": "Ѫ",
+      "block": "mdm:set_1_chair[facing=north,part=top]"
+    },
+    {
+      "char": "ѫ",
+      "block": "mdm:set_1_chair[facing=south,part=main]"
+    },
+    {
+      "char": "Ѭ",
+      "block": "mdm:set_1_chair[facing=south,part=top]"
+    },
+    {
+      "char": "ѭ",
+      "block": "mdm:set_1_coffe_table_1_tall[facing=north]"
+    },
+    {
+      "char": "Ѯ",
+      "block": "mdm:set_1_coffe_table_1_tall[facing=south]"
+    },
+    {
+      "char": "ѯ",
+      "block": "mdm:set_1_coffee_table_2_middle[facing=south]"
+    },
+    {
+      "char": "Ѱ",
+      "block": "mdm:set_1_fridge[facing=north,part=main]",
+      "tag": {
+        "LootTable": "abza:chests/home/fridge"
+      }
+    },
+    {
+      "char": "ѱ",
+      "block": "mdm:set_1_fridge[facing=north,part=top]"
+    },
+    {
+      "char": "Ѳ",
+      "block": "mdm:set_1_oven_microwave[facing=north,part=main]",
+      "tag": {
+        "LootTable": "abza:chests/home/kitchen"
+      }
+    },
+    {
+      "char": "ѳ",
+      "block": "mdm:set_1_oven_microwave[facing=north,part=top]"
+    },
+    {
+      "char": "Ѵ",
+      "block": "mdm:set_2_hanging_shelf[facing=north]"
+    },
+    {
+      "char": "ѵ",
+      "block": "mdm:small_table"
+    },
+    {
+      "char": "Ѷ",
+      "block": "mdm:steel_shelf[facing=north,part=main]",
+      "tag": {
+        "LootTable": "abza:chests/bank/cage"
+      }
+    },
+    {
+      "char": "ѷ",
+      "block": "mdm:steel_shelf[facing=north,part=top]"
+    },
+    {
+      "char": "Ѹ",
+      "block": "mdm:toilet[facing=north,part=main]"
+    },
+    {
+      "char": "ѹ",
+      "block": "mdm:toilet[facing=north,part=top]"
+    },
+    {
+      "char": "Ѻ",
+      "block": "mdm:towel_set_1[facing=west]"
+    },
+    {
+      "char": "ѻ",
+      "block": "mdm:wall_lamp[facing=east]"
+    },
+    {
+      "char": "Ѽ",
+      "block": "mdm:wall_lamp[facing=north]"
+    },
+    {
+      "char": "ѽ",
+      "block": "mdm:wall_lamp[facing=south]"
+    },
+    {
+      "char": "Ѿ",
+      "block": "mdm:wall_lamp[facing=west]"
+    },
+    {
+      "char": "ѿ",
+      "block": "mdm:white_board[facing=north,part=left]"
+    },
+    {
+      "char": "Ҁ",
+      "block": "mdm:white_board[facing=north,part=main]"
+    },
+    {
+      "char": "ҁ",
+      "block": "mdm:white_board[facing=north,part=right]"
+    },
+    {
+      "char": "Ҋ",
+      "block": "mdm:white_board[facing=south,part=left]"
+    },
+    {
+      "char": "ҋ",
+      "block": "mdm:white_board[facing=south,part=main]"
+    },
+    {
+      "char": "Ҍ",
+      "block": "mdm:white_board[facing=south,part=right]"
+    },
+    {
+      "char": "ҍ",
+      "block": "minecraft:command_block[conditional=false,facing=up]",
+      "tag": {
+        "Command": "/placeBlock saros__money_mod:atm[facing=south]",
+        "auto": 1,
+        "conditionMet": 1
+      }
+    },
+    {
+      "char": "Ҏ",
+      "block": "minecraft:command_block[conditional=false,facing=up]",
+      "tag": {
+        "Command": "/placeKeypad securitycraft:keypad_door[facing=north,half=lower,hinge=left,open=false] vault 1",
+        "auto": 1,
+        "conditionMet": 1
+      }
+    },
+    {
+      "char": "ҏ",
+      "block": "minecraft:command_block[conditional=false,facing=up]",
+      "tag": {
+        "Command": "/spawnEntity common 1 {Chance:0.5d}",
+        "auto": 1,
+        "conditionMet": 1
+      }
+    },
+    {
+      "char": "Ґ",
+      "block": "minecraft:command_block[conditional=false,facing=up]",
+      "tag": {
+        "Command": "/spawnEntity common 1 {Chance:1d}",
+        "auto": 1,
+        "conditionMet": 1
+      }
+    },
+    {
+      "char": "ґ",
+      "block": "minecraft:command_block[conditional=false,facing=up]",
+      "tag": {
+        "Command": "/spawnEntity common 1",
+        "auto": 1,
+        "conditionMet": 1
+      }
+    },
+    {
+      "char": "Ғ",
+      "block": "minecraft:command_block[conditional=false,facing=up]",
+      "tag": {
+        "Command": "/spawnEntity mini 1 {Chance:0.5d}",
+        "auto": 1,
+        "conditionMet": 1
+      }
+    },
+    {
+      "char": "ғ",
+      "block": "neoncraft:a_yellow[facing=north]"
+    },
+    {
+      "char": "Ҕ",
+      "block": "neoncraft:a_yellow[facing=south]"
+    },
+    {
+      "char": "ҕ",
+      "block": "neoncraft:b_yellow[facing=north]"
+    },
+    {
+      "char": "Җ",
+      "block": "neoncraft:b_yellow[facing=south]"
+    },
+    {
+      "char": "җ",
+      "block": "neoncraft:c_yellow[facing=north]"
+    },
+    {
+      "char": "Ҙ",
+      "block": "neoncraft:c_yellow[facing=south]"
+    },
+    {
+      "char": "ҙ",
+      "block": "neoncraft:e_yellow[facing=north]"
+    },
+    {
+      "char": "Қ",
+      "block": "neoncraft:e_yellow[facing=south]"
+    },
+    {
+      "char": "қ",
+      "block": "neoncraft:k_yellow[facing=north]"
+    },
+    {
+      "char": "Ҝ",
+      "block": "neoncraft:k_yellow[facing=south]"
+    },
+    {
+      "char": "ҝ",
+      "block": "neoncraft:l_yellow[facing=north]"
+    },
+    {
+      "char": "Ҟ",
+      "block": "neoncraft:l_yellow[facing=south]"
+    },
+    {
+      "char": "ҟ",
+      "block": "neoncraft:n_yellow[facing=north]"
+    },
+    {
+      "char": "Ҡ",
+      "block": "neoncraft:n_yellow[facing=south]"
+    },
+    {
+      "char": "ҡ",
+      "block": "neoncraft:s_yellow[facing=north]"
+    },
+    {
+      "char": "Ң",
+      "block": "neoncraft:s_yellow[facing=south]"
+    },
+    {
+      "char": "ң",
+      "block": "neoncraft:t_yellow[facing=north]"
+    },
+    {
+      "char": "Ҥ",
+      "block": "neoncraft:t_yellow[facing=south]"
+    },
+    {
+      "char": "ҥ",
+      "block": "securitycraft:reinforced_gray_concrete"
+    },
+    {
+      "char": "Ҧ",
+      "block": "securitycraft:reinforced_quartz_block"
+    },
+    {
+      "char": "ҧ",
+      "block": "betterblockz:ambercore_blockz_18"
+    },
+    {
+      "char": "Ҩ",
+      "block": "betterblockz:tank_blockz_19"
+    },
+    {
+      "char": "ҩ",
+      "block": "betterblockz:lablink_blockz_0"
+    },
+    {
+      "char": "Ҫ",
+      "block": "abza:glass_door[facing=east,half=lower,hinge=left,open=false]"
+    },
+    {
+      "char": "ҫ",
+      "block": "abza:glass_door[facing=east,half=lower,hinge=right,open=false]"
+    },
+    {
+      "char": "Ҭ",
+      "block": "abza:glass_door[facing=east,half=upper,hinge=left,open=false]"
+    },
+    {
+      "char": "ҭ",
+      "block": "abza:glass_door[facing=east,half=upper,hinge=right,open=false]"
+    },
+    {
+      "char": "Ү",
+      "block": "abza:glass_door[facing=north,half=lower,hinge=left,open=false]"
+    },
+    {
+      "char": "ү",
+      "block": "abza:glass_door[facing=north,half=lower,hinge=right,open=false]"
+    },
+    {
+      "char": "Ұ",
+      "block": "abza:glass_door[facing=north,half=upper,hinge=left,open=false]"
+    },
+    {
+      "char": "ұ",
+      "block": "abza:glass_door[facing=north,half=upper,hinge=right,open=false]"
+    },
+    {
+      "char": "Ҳ",
+      "block": "abza:glass_door[facing=south,half=lower,hinge=left,open=false]"
+    },
+    {
+      "char": "ҳ",
+      "block": "abza:glass_door[facing=south,half=lower,hinge=right,open=false]"
+    },
+    {
+      "char": "Ҵ",
+      "block": "abza:glass_door[facing=south,half=upper,hinge=left,open=false]"
+    },
+    {
+      "char": "ҵ",
+      "block": "abza:glass_door[facing=south,half=upper,hinge=right,open=false]"
+    },
+    {
+      "char": "Ҷ",
+      "block": "abza:glass_door[facing=west,half=lower,hinge=left,open=false]"
+    },
+    {
+      "char": "ҷ",
+      "block": "abza:glass_door[facing=west,half=lower,hinge=right,open=false]"
+    },
+    {
+      "char": "Ҹ",
+      "block": "abza:glass_door[facing=west,half=upper,hinge=left,open=false]"
+    },
+    {
+      "char": "ҹ",
+      "block": "abza:glass_door[facing=west,half=upper,hinge=right,open=false]"
+    },
+    {
+      "char": "Һ",
+      "block": "betterblockz:zeno_brown_blockz_4"
+    },
+    {
+      "char": "һ",
+      "block": "lathe:betterblockz__zeno_brown_blockz_4_stairs[facing=east,half=top,shape=straight]"
+    },
+    {
+      "char": "Ҽ",
+      "block": "betterblockz:agon_blockz_1"
+    },
+    {
+      "char": "ҽ",
+      "block": "lathe:betterblockz__agon_blockz_1_stairs[facing=east,half=bottom,shape=straight]"
+    },
+    {
+      "char": "Ҿ",
+      "block": "lathe:betterblockz__agon_blockz_1_stairs[facing=east,half=top,shape=straight]"
+    },
+    {
+      "char": "ҿ",
+      "block": "lathe:betterblockz__agon_blockz_1_stairs[facing=west,half=bottom,shape=straight]"
+    },
+    {
+      "char": "Ӏ",
+      "block": "lathe:betterblockz__agon_blockz_1_stairs[facing=west,half=top,shape=straight]"
+    },
+    {
+      "char": "Ӂ",
+      "block": "lathe:betterblockz__tintedglass_blockz_11_vslab[facing=east,type=single]"
+    },
+    {
+      "char": "ӂ",
+      "block": "lathe:betterblockz__tintedglass_blockz_11_vslab[facing=north,type=single]"
+    },
+    {
+      "char": "Ӄ",
+      "block": "lathe:betterblockz__tintedglass_blockz_11_vslab[facing=south,type=single]"
+    },
+    {
+      "char": "ӄ",
+      "block": "lathe:betterblockz__tintedglass_blockz_11_vslab[facing=west,type=single]"
+    },
+    {
+      "char": "Ӆ",
+      "block": "abza:interior_door[facing=east,half=lower,hinge=left,open=false]"
+    },
+    {
+      "char": "ӆ",
+      "block": "abza:interior_door[facing=east,half=upper,hinge=left,open=false]"
+    },
+    {
+      "char": "Ӈ",
+      "block": "abza:interior_door[facing=north,half=lower,hinge=left,open=false]"
+    },
+    {
+      "char": "ӈ",
+      "block": "abza:interior_door[facing=north,half=upper,hinge=left,open=false]"
+    },
+    {
+      "char": "Ӊ",
+      "block": "abza:interior_door[facing=south,half=lower,hinge=left,open=false]"
+    },
+    {
+      "char": "ӊ",
+      "block": "abza:interior_door[facing=south,half=upper,hinge=left,open=false]"
+    },
+    {
+      "char": "Ӌ",
+      "block": "abza:interior_door[facing=west,half=lower,hinge=left,open=false]"
+    },
+    {
+      "char": "ӌ",
+      "block": "abza:interior_door[facing=west,half=upper,hinge=left,open=false]"
+    },
+    {
+      "char": "Ӎ",
+      "block": "betterblockz:fort_blockz_10"
+    },
+    {
+      "char": "ӎ",
+      "block": "betterblockz:cyberlight_blockz_0"
+    },
+    {
+      "char": "ӏ",
+      "block": "lathe:betterblockz__cyberlight_blockz_0_vslab[facing=east,type=single]"
+    },
+    {
+      "char": "Ӑ",
+      "block": "lathe:betterblockz__cyberlight_blockz_0_vslab[facing=north,type=single]"
+    },
+    {
+      "char": "ӑ",
+      "block": "lathe:betterblockz__cyberlight_blockz_0_vslab[facing=south,type=single]"
+    },
+    {
+      "char": "Ӓ",
+      "block": "lathe:betterblockz__cyberlight_blockz_0_vslab[facing=west,type=single]"
+    },
+    {
+      "char": "ӓ",
+      "block": "betterblockz:lave_blockz_1"
+    },
+    {
+      "char": "Ӕ",
+      "block": "betterblockz:mint_blockz_8"
+    },
+    {
+      "char": "ӕ",
+      "block": "betterblockz:lave_blockz_0"
+    },
+    {
+      "char": "Ӗ",
+      "block": "lathe:betterblockz__lave_blockz_0_slab[type=top]"
+    },
+    {
+      "char": "ӗ",
+      "block": "lathe:betterblockz__lave_blockz_0_stairs[facing=east,half=bottom,shape=straight]"
+    },
+    {
+      "char": "Ә",
+      "block": "lathe:betterblockz__lave_blockz_0_stairs[facing=east,half=top,shape=straight]"
+    },
+    {
+      "char": "ә",
+      "block": "lathe:betterblockz__lave_blockz_0_stairs[facing=north,half=bottom,shape=straight]"
+    },
+    {
+      "char": "Ӛ",
+      "block": "lathe:betterblockz__lave_blockz_0_stairs[facing=north,half=top,shape=straight]"
+    },
+    {
+      "char": "ӛ",
+      "block": "lathe:betterblockz__lave_blockz_0_stairs[facing=south,half=bottom,shape=straight]"
+    },
+    {
+      "char": "Ӝ",
+      "block": "lathe:betterblockz__lave_blockz_0_stairs[facing=south,half=top,shape=straight]"
+    },
+    {
+      "char": "ӝ",
+      "block": "lathe:betterblockz__lave_blockz_0_stairs[facing=west,half=bottom,shape=straight]"
+    },
+    {
+      "char": "Ӟ",
+      "block": "lathe:betterblockz__lave_blockz_0_stairs[facing=west,half=top,shape=straight]"
+    },
+    {
+      "char": "ӟ",
+      "block": "lathe:betterblockz__lave_blockz_0_vstairs[facing=east]"
+    },
+    {
+      "char": "Ӡ",
+      "block": "lathe:betterblockz__lave_blockz_0_vstairs[facing=north]"
+    },
+    {
+      "char": "ӡ",
+      "block": "lathe:betterblockz__lave_blockz_0_vstairs[facing=south]"
+    },
+    {
+      "char": "Ӣ",
+      "block": "lathe:betterblockz__lave_blockz_0_vstairs[facing=west]"
+    },
+    {
+      "char": "ӣ",
+      "block": "minecraft:black_stained_glass_pane"
+    },
+    {
+      "char": "Ӥ",
+      "block": "betterblockz:lave_blockz_5"
+    },
+    {
+      "char": "ӥ",
+      "block": "betterblockz:zeno_gray_blockz_0"
+    },
+    {
+      "char": "Ӧ",
+      "block": "lathe:betterblockz__zeno_gray_blockz_0_slab[type=bottom]"
+    },
+    {
+      "char": "ӧ",
+      "block": "betterblockz:ironslate_blockz_17"
+    },
+    {
+      "char": "Ө",
+      "block": "betterblockz:ironslate_blockz_1"
+    },
+    {
+      "char": "ө",
+      "block": "lathe:betterblockz__ironslate_blockz_1_quarter[edge=north_east]"
+    },
+    {
+      "char": "Ӫ",
+      "block": "lathe:betterblockz__ironslate_blockz_1_quarter[edge=north_west]"
+    },
+    {
+      "char": "ӫ",
+      "block": "lathe:betterblockz__ironslate_blockz_1_quarter[edge=south_east]"
+    },
+    {
+      "char": "Ӭ",
+      "block": "lathe:betterblockz__ironslate_blockz_1_quarter[edge=south_west]"
+    },
+    {
+      "char": "ӭ",
+      "block": "lathe:betterblockz__ironslate_blockz_1_slab[type=top]"
+    },
+    {
+      "char": "Ӯ",
+      "block": "betterblockz:iszm_blockz_12"
+    },
+    {
+      "char": "ӯ",
+      "block": "betterblockz:lablink_blockz_1"
+    },
+    {
+      "char": "Ӱ",
+      "block": "betterblockz:eclipse_blockz_0"
+    },
+    {
+      "char": "ӱ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_eighth[eighth=bottom_north_east]"
+    },
+    {
+      "char": "Ӳ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_eighth[eighth=bottom_north_west]"
+    },
+    {
+      "char": "ӳ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_eighth[eighth=bottom_south_east]"
+    },
+    {
+      "char": "Ӵ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_eighth[eighth=bottom_south_west]"
+    },
+    {
+      "char": "ӵ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_eighth[eighth=top_north_east]"
+    },
+    {
+      "char": "Ӷ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_eighth[eighth=top_north_west]"
+    },
+    {
+      "char": "ӷ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_eighth[eighth=top_south_east]"
+    },
+    {
+      "char": "Ӹ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_eighth[eighth=top_south_west]"
+    },
+    {
+      "char": "ӹ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_quarter[edge=bottom_east]"
+    },
+    {
+      "char": "Ӻ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_quarter[edge=bottom_north]"
+    },
+    {
+      "char": "ӻ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_quarter[edge=bottom_south]"
+    },
+    {
+      "char": "Ӽ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_quarter[edge=bottom_west]"
+    },
+    {
+      "char": "ӽ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_slab[type=bottom]"
+    },
+    {
+      "char": "Ӿ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_vslab[facing=east,type=single]"
+    },
+    {
+      "char": "ӿ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_vslab[facing=north,type=single]"
+    },
+    {
+      "char": "Ԁ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_vslab[facing=south,type=single]"
+    },
+    {
+      "char": "ԁ",
+      "block": "lathe:betterblockz__eclipse_blockz_0_vslab[facing=west,type=single]"
+    },
+    {
+      "char": "Ԃ",
+      "block": "betterblockz:reactor_1_blockz_2"
+    },
+    {
+      "char": "ԃ",
+      "block": "betterblockz:mint_blockz_8"
+    },
+    {
+      "char": "Ԅ",
+      "blocks": [
+        {
+          "random": 56,
+          "block": "mdm:mug[facing=north]"
+        },
+        {
+          "random": 40,
+          "block": "mdm:plate"
+        },
+        {
+          "random": 32,
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "char": "ԅ",
+      "blocks": [
+        {
+          "random": 56,
+          "block": "mdm:plate"
+        },
+        {
+          "random": 40,
+          "block": "mdm:mug[facing=north]"
+        },
+        {
+          "random": 32,
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ]
+}

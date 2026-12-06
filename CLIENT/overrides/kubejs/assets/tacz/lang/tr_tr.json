@@ -1,0 +1,7 @@
+{
+  "item.tacz.ammo_box.diamond": "Cephane Sandığı",
+  "item.tacz.ammo_box.gold": "Büyük Cephane Kutusu",
+  "item.tacz.ammo_box.iron": "Cephane Kutusu",
+  "tooltip.tacz.ammo_box.usage.deposit": "Tek tür mermi taşır.",
+  "tooltip.tacz.ammo_box.usage.remove": "Kutuyla mermilere ya da boş bir yuvaya sağ tıklayın."
+}

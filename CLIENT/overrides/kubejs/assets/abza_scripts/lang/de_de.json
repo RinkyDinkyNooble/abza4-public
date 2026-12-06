@@ -1,0 +1,20 @@
+{
+  "item.abza.npc_bullet": "Kugel",
+  "tooltip.abza.gun.aiming": "beim Zielen",
+  "tooltip.abza.gun.any_range": "auf jede Distanz",
+  "tooltip.abza.gun.armour_piercing": "Rüstungsdurchdringung",
+  "tooltip.abza.gun.condition": "Zustand",
+  "tooltip.abza.gun.damage": "Schaden",
+  "tooltip.abza.gun.explosion": "Explosion",
+  "tooltip.abza.gun.fire_rate": "Feuerrate",
+  "tooltip.abza.gun.full_damage": "Voller Schaden",
+  "tooltip.abza.gun.headshot": "Kopfschuss",
+  "tooltip.abza.gun.jams_below": "klemmt unter",
+  "tooltip.abza.gun.pellets": "%s in %s Schrotkugeln",
+  "tooltip.abza.gun.per_minute": "%s pro Minute",
+  "tooltip.abza.gun.pierces": "Durchschlägt",
+  "tooltip.abza.gun.reloading": "beim Nachladen",
+  "tooltip.abza.gun.speed": "Tempo",
+  "tooltip.abza.gun.to_blocks": "bis %s Blöcke",
+  "tooltip.abza.gun.up_to_mobs": "bis zu %s Kreaturen"
+}

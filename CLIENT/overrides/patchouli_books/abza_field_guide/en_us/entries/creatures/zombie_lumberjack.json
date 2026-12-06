@@ -1,0 +1,21 @@
+{
+  "name": "Lumberjack Zombie",
+  "icon": "infectious:zombie_lumberjack_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 35,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:zombie_lumberjack",
+      "scale": 0.793,
+      "offset": 0.12,
+      "name": "Lumberjack Zombie",
+      "text": "A Tier 1 zombie. 23 health, 2 armour. Hits hard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, outdoors at night.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+// t2_fishing_harbour_corten_r1_01_cap: t2_fishing_harbour_corten turned 90 degrees clockwise
+{
+  "xsize": 16,
+  "zsize": 16,
+  "refpalette": "abza:t2_fishing_harbour_corten_r1",
+  "slices": [
+    [
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                ",
+      "                "
+    ]
+  ]
+}

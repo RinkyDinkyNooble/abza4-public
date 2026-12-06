@@ -1,0 +1,13 @@
+{
+  "item.sophisticatedbackpacks.backpack": "Рюкзак тира 1",
+  "item.sophisticatedbackpacks.copper_backpack": "Рюкзак тира 2",
+  "item.sophisticatedbackpacks.diamond_backpack": "Рюкзак тира 5",
+  "item.sophisticatedbackpacks.gold_backpack": "Рюкзак тира 4",
+  "item.sophisticatedbackpacks.iron_backpack": "Рюкзак тира 3",
+  "item.sophisticatedbackpacks.netherite_backpack": "Рюкзак тира 6",
+  "item.sophisticatedbackpacks.stack_upgrade_starter_tier": "Улучшение стаков тира 1",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_1": "Улучшение стаков тира 2",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_2": "Улучшение стаков тира 3",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_3": "Улучшение стаков тира 4",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_4": "Улучшение стаков тира 5"
+}

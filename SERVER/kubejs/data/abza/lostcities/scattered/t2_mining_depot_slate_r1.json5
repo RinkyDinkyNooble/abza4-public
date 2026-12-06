@@ -1,0 +1,7 @@
+// Mining depot, outside cities, turned 90 degrees clockwise
+{
+  "multibuilding": "abza:t2_mining_depot_slate_r1",
+  "terrainheight": "highest",
+  "terrainfix": "repeatslice",
+  "heightoffset": -4
+}

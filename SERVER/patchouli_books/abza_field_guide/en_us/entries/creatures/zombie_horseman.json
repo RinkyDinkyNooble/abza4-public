@@ -1,0 +1,26 @@
+{
+  "name": "Zombie Horseman",
+  "icon": "infectious:zombie_horseman_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 71,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:zombie_horseman",
+      "scale": 0.86,
+      "offset": -0.06,
+      "name": "Zombie Horseman",
+      "text": "A Tier 1 zombie. 23 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, outdoors at night.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: $(l:weapons/kinds)Brute$().$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

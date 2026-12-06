@@ -15,9 +15,9 @@ JEIEvents.hideItems(event => {
   event.hide(Item.of('tacz:attachment', '{AttachmentId:"applied_armorer:muzzle_chip_wither_sword"}').weakNBT())
 })
 
-// ParCool's guide and Superb Warfare's manual hidden from JEI
+// ParCool's guide, Superb Warfare's manual and Ad Astra's Astrodux hidden from JEI
 JEIEvents.hideItems(event => {
-  ['parcool:parcool_guide', 'superbwarfare:superb_warfare_manual'].forEach(book => {
+  ['parcool:parcool_guide', 'superbwarfare:superb_warfare_manual', 'ad_astra:astrodux'].forEach(book => {
     event.hide(Item.of('patchouli:guide_book', '{"patchouli:book":"' + book + '"}').weakNBT())
   })
 })

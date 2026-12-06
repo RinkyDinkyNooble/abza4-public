@@ -1,0 +1,26 @@
+{
+  "name": "Bodyless Zombie",
+  "icon": "infectious:bodyless_zombie_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:bodyless_zombie",
+      "scale": 0.952,
+      "offset": -0.03,
+      "name": "Bodyless Zombie",
+      "text": "A Tier 1 zombie. 11 health, 2 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, at night or in the dark.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: $(l:weapons/kinds)Small$().$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

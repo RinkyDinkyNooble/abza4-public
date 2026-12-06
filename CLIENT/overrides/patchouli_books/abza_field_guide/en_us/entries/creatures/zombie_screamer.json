@@ -1,0 +1,21 @@
+{
+  "name": "Screaming Zombie",
+  "icon": "infectious:screamer_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 45,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:zombie_screamer",
+      "scale": 0.786,
+      "offset": -2.01,
+      "name": "Screaming Zombie",
+      "text": "A Tier 1 zombie. 15 health, 2 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/screamer)Screamer$() calls up four when it screams. The $(l:mobs/ancient_zombie_boss)Ancient Zombie$() calls them up in its fight.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    }
+  ]
+}

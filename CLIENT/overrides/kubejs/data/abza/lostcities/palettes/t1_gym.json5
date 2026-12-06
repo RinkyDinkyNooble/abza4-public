@@ -336,35 +336,35 @@
     },
     {
       "char": "Э",
-      "block": "minecraft:dark_oak_door[facing=north,half=lower,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=north,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ю",
-      "block": "minecraft:dark_oak_door[facing=north,half=lower,hinge=right,open=false]"
+      "block": "abza:glass_door[facing=north,half=lower,hinge=right,open=false]"
     },
     {
       "char": "Я",
-      "block": "minecraft:dark_oak_door[facing=north,half=upper,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=north,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ѐ",
-      "block": "minecraft:dark_oak_door[facing=north,half=upper,hinge=right,open=false]"
+      "block": "abza:glass_door[facing=north,half=upper,hinge=right,open=false]"
     },
     {
       "char": "Ё",
-      "block": "minecraft:dark_oak_door[facing=south,half=lower,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=south,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ђ",
-      "block": "minecraft:dark_oak_door[facing=south,half=lower,hinge=right,open=false]"
+      "block": "abza:glass_door[facing=south,half=lower,hinge=right,open=false]"
     },
     {
       "char": "Ѓ",
-      "block": "minecraft:dark_oak_door[facing=south,half=upper,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=south,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Є",
-      "block": "minecraft:dark_oak_door[facing=south,half=upper,hinge=right,open=false]"
+      "block": "abza:glass_door[facing=south,half=upper,hinge=right,open=false]"
     },
     {
       "char": "Ѕ",
@@ -384,19 +384,19 @@
     },
     {
       "char": "Љ",
-      "block": "minecraft:birch_door[facing=north,half=lower,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=north,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Њ",
-      "block": "minecraft:birch_door[facing=north,half=lower,hinge=right,open=false]"
+      "block": "abza:interior_door[facing=north,half=lower,hinge=right,open=false]"
     },
     {
       "char": "Ћ",
-      "block": "minecraft:birch_door[facing=north,half=upper,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=north,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ќ",
-      "block": "minecraft:birch_door[facing=north,half=upper,hinge=right,open=false]"
+      "block": "abza:interior_door[facing=north,half=upper,hinge=right,open=false]"
     },
     {
       "char": "Ѝ",

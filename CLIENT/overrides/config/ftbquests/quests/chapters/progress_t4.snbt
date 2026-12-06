@@ -20,8 +20,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 24.5d
-			x: 10.5d
+			width: 32.67d
+			x: 14.0d
 			y: -2.62d
 		}
 		{
@@ -31,8 +31,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 24.5d
-			x: 10.5d
+			width: 32.67d
+			x: 14.0d
 			y: 2.62d
 		}
 		{
@@ -54,7 +54,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 21.0d
+			x: 28.0d
 			y: 0.0d
 		}
 	]
@@ -182,6 +182,57 @@
 			y: -2.62d
 		}
 		{
+			description: [
+				"The last stage. The &edissolution chamber&r needs &esulfuric acid&r; the washer cleans its slurry with &ewater&r."
+			]
+			icon: "mekanism:crystal_iron"
+			id: "0EDE2F42081ABDC8"
+			shape: "circle"
+			tasks: [
+				{
+					icon: "mekanism:crystal_iron"
+					id: "5122349D31664AE6"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "or(item(mekanism:crystal_iron)item(mekanism:crystal_copper)item(mekanism:crystal_gold)item(mekanism:crystal_tin)item(mekanism:crystal_osmium)item(mekanism:crystal_lead)item(mekanism:crystal_uranium))"
+						}
+					}
+					title: "Any crystals"
+					type: "item"
+				}
+			]
+			title: "Crystals: Ore Stage 4"
+			x: 17.5d
+			y: -2.62d
+		}
+		{
+			icon: "mekanism:qio_drive_hyper_dense"
+			id: "008F24661E90F28C"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "mekanism:qio_drive_hyper_dense"
+					id: "2C831031A7DE84FE"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "or(item(mekanism:qio_drive_hyper_dense)item(mekanism:qio_drive_time_dilating))"
+						}
+					}
+					title: "A bigger QIO drive"
+					type: "item"
+				}
+			]
+			title: "Bigger QIO Drives"
+			x: 21.0d
+			y: -2.62d
+		}
+		{
 			icon: "mekanism:ultimate_energy_cube"
 			id: "635DF559DE6321E3"
 			optional: true
@@ -195,7 +246,7 @@
 				}
 			]
 			title: "Ultimate Energy Cube"
-			x: 17.5d
+			x: 24.5d
 			y: -2.62d
 		}
 		{
@@ -218,7 +269,38 @@
 				}
 			]
 			title: "Tier 4 Backpack"
-			x: 4.2d
+			x: 4.67d
+			y: 2.62d
+		}
+		{
+			description: [
+				"&eCompacting&r packs nuggets and ingots into blocks. &eAuto-Smelting&r smelts ore as it comes in."
+			]
+			icon: "sophisticatedbackpacks:compacting_upgrade"
+			id: "50B41197CE1D2C55"
+			shape: "circle"
+			tasks: [
+				{
+					id: "636337031B7BA83A"
+					item: "sophisticatedbackpacks:compacting_upgrade"
+					title: "Compacting"
+					type: "item"
+				}
+				{
+					id: "66DC0DABA2882C34"
+					item: "sophisticatedbackpacks:auto_smelting_upgrade"
+					title: "Auto Smelting"
+					type: "item"
+				}
+				{
+					id: "7F3C8750400BEB9A"
+					item: "sophisticatedbackpacks:stack_upgrade_tier_3"
+					title: "Stack Upgrade Tier 3"
+					type: "item"
+				}
+			]
+			title: "Tier 4 Backpack Upgrades"
+			x: 9.33d
 			y: 2.62d
 		}
 		{
@@ -252,7 +334,7 @@
 				}
 			]
 			title: "A Tier 4 Vehicle"
-			x: 8.4d
+			x: 14.0d
 			y: 2.62d
 		}
 		{
@@ -290,7 +372,7 @@
 				}
 			]
 			title: "Netherite Space Suit"
-			x: 12.6d
+			x: 18.67d
 			y: 2.62d
 		}
 		{
@@ -308,7 +390,7 @@
 				}
 			]
 			title: "Cryo Fuel"
-			x: 16.8d
+			x: 23.33d
 			y: 2.62d
 		}
 		{
@@ -327,7 +409,7 @@
 				}
 			]
 			title: "Level 2 Rocket"
-			x: 21.0d
+			x: 28.0d
 			y: 0.0d
 		}
 	]

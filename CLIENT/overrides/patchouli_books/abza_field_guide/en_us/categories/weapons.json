@@ -1,0 +1,6 @@
+{
+  "name": "Weapons and creatures",
+  "description": "Which weapons work best on what.",
+  "icon": "lrtactical:melee{MeleeWeaponId:\"lrtactical:baseball_bat\"}",
+  "sortnum": 4
+}

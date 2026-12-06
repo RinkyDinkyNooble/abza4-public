@@ -14,8 +14,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 44.92d
-			x: 19.25d
+			width: 53.08d
+			x: 22.75d
 			y: -5.25d
 		}
 		{
@@ -25,8 +25,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 44.92d
-			x: 19.25d
+			width: 53.08d
+			x: 22.75d
 			y: 0.0d
 		}
 		{
@@ -36,8 +36,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 44.92d
-			x: 19.25d
+			width: 53.08d
+			x: 22.75d
 			y: 5.25d
 		}
 		{
@@ -59,7 +59,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 38.5d
+			x: 45.5d
 			y: 0.0d
 		}
 		{
@@ -67,7 +67,7 @@
 			image: "abza:textures/quests/ores_t1.png"
 			rotation: 0.0d
 			width: 10.0d
-			x: 19.25d
+			x: 22.75d
 			y: 10.74d
 		}
 	]
@@ -137,7 +137,7 @@
 				}
 			]
 			title: "Come Aboard"
-			x: 3.5d
+			x: 3.79d
 			y: -5.25d
 		}
 		{
@@ -160,7 +160,7 @@
 				}
 			]
 			title: "Scavenge"
-			x: 7.0d
+			x: 7.58d
 			y: -5.25d
 		}
 		{
@@ -194,7 +194,7 @@
 				}
 			]
 			title: "First Blood"
-			x: 10.5d
+			x: 11.38d
 			y: -5.25d
 		}
 		{
@@ -226,7 +226,25 @@
 				}
 			]
 			title: "Patch Up"
-			x: 14.0d
+			x: 15.17d
+			y: -5.25d
+		}
+		{
+			description: [
+				"Burn &efuel&r in it and it &awarms the air&r around it; &eice and snow&r cool it instead. A room you can live in, in any season."
+			]
+			icon: "cold_sweat:hearth"
+			id: "440A840F9966264F"
+			shape: "gear"
+			tasks: [
+				{
+					id: "4D5DBEF67A703D9E"
+					item: "cold_sweat:hearth"
+					type: "item"
+				}
+			]
+			title: "The Hearth"
+			x: 18.96d
 			y: -5.25d
 		}
 		{
@@ -247,7 +265,7 @@
 				}
 			]
 			title: "Hold the Night"
-			x: 17.5d
+			x: 22.75d
 			y: -5.25d
 		}
 		{
@@ -273,7 +291,7 @@
 				}
 			]
 			title: "Dollars"
-			x: 21.0d
+			x: 26.54d
 			y: -5.25d
 		}
 		{
@@ -293,7 +311,7 @@
 				}
 			]
 			title: "First Trade"
-			x: 24.5d
+			x: 30.33d
 			y: -5.25d
 		}
 		{
@@ -317,7 +335,7 @@
 				}
 			]
 			title: "Locked Doors"
-			x: 28.0d
+			x: 34.12d
 			y: -5.25d
 		}
 		{
@@ -339,7 +357,7 @@
 				}
 			]
 			title: "Air Drops"
-			x: 31.5d
+			x: 37.92d
 			y: -5.25d
 		}
 		{
@@ -363,7 +381,7 @@
 				}
 			]
 			title: "The Museum"
-			x: 35.0d
+			x: 41.71d
 			y: -5.25d
 		}
 		{
@@ -565,6 +583,60 @@
 			y: 0.0d
 		}
 		{
+			description: [
+				"&e×1.33&r the metal of smelting. Each tier adds a stage: &eclumps&r, &eshards&r, then &ecrystals&r."
+			]
+			icon: "mekanism:dust_iron"
+			id: "0A70C592A34FC985"
+			shape: "circle"
+			tasks: [
+				{
+					icon: "mekanism:dust_iron"
+					id: "3BCB83E9D9793AF0"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "or(item(mekanism:dust_iron)item(mekanism:dust_copper)item(mekanism:dust_gold)item(mekanism:dust_tin)item(mekanism:dust_osmium)item(mekanism:dust_lead)item(mekanism:dust_uranium))"
+						}
+					}
+					title: "Any dust"
+					type: "item"
+				}
+			]
+			title: "Dust: Ore Stage 1"
+			x: 31.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&eSpeed&r makes a machine faster and hungrier; &eEnergy&r cuts what it draws. Up to &e8&r of each."
+			]
+			icon: "mekanism:upgrade_speed"
+			id: "54E6105060D48D9B"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "mekanism:upgrade_speed"
+					id: "6F37F6CC2D406A60"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "or(item(mekanism:upgrade_speed)item(mekanism:upgrade_energy))"
+						}
+					}
+					title: "A speed or energy upgrade"
+					type: "item"
+				}
+			]
+			title: "Speed and Energy Upgrades"
+			x: 35.0d
+			y: 0.0d
+		}
+		{
 			dependencies: [
 				"55135B902D7FA1DD"
 			]
@@ -580,8 +652,8 @@
 					type: "item"
 				}
 			]
-			title: "Factories and Upgrades"
-			x: 31.5d
+			title: "Factories"
+			x: 38.5d
 			y: 0.0d
 		}
 		{
@@ -599,7 +671,7 @@
 				}
 			]
 			title: "Tier 1 Material Pack"
-			x: 35.0d
+			x: 42.0d
 			y: 0.0d
 		}
 		{
@@ -625,35 +697,305 @@
 				}
 			]
 			title: "A Backpack"
-			x: 7.7d
+			x: 4.14d
 			y: 5.25d
 		}
 		{
 			description: [
-				"A &eCrafting&r or &eMagnet Upgrade&r makes scavenging faster."
+				"The backpack takes &e2 upgrades&r: a &eStack Upgrade&r (more in each slot) and the &eMagnet&r (pulls in what's around you). Each tier's backpack adds slots, and this book fills them."
 			]
-			icon: "sophisticatedbackpacks:crafting_upgrade"
+			icon: "sophisticatedbackpacks:magnet_upgrade"
 			id: "793224149B6CDD5C"
+			shape: "circle"
+			tasks: [
+				{
+					id: "5828FA6D876610EB"
+					item: "sophisticatedbackpacks:magnet_upgrade"
+					title: "Magnet"
+					type: "item"
+				}
+				{
+					id: "1A95A389576AADF3"
+					item: "sophisticatedbackpacks:stack_upgrade_starter_tier"
+					title: "Stack Upgrade Starter"
+					type: "item"
+				}
+			]
+			title: "Backpack Upgrades"
+			x: 8.27d
+			y: 5.25d
+		}
+		{
+			description: [
+				"Holds &e3 stacks&r of one round type."
+				"&aRight-click rounds&r with it to fill it. Bigger boxes come with Tiers 2 and 3."
+			]
+			icon: {
+				id: "tacz:ammo_box"
+				Count: 1b
+				tag: {
+					Level: 0
+				}
+			}
+			id: "5E89B85E2E1F97D9"
+			shape: "circle"
+			tasks: [
+				{
+					icon: {
+						id: "tacz:ammo_box"
+						Count: 1b
+						tag: {
+							Level: 0
+						}
+					}
+					id: "43A366444FB008E4"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:ammo_box)or(nbt(fuzzy:{Level:0})nbt(fuzzy:{Level:1})nbt(fuzzy:{Level:2}))"
+						}
+					}
+					title: "Ammo Can or bigger"
+					type: "item"
+				}
+			]
+			title: "Ammo Can"
+			x: 12.41d
+			y: 5.25d
+		}
+		{
+			description: [
+				"Six kinds fit guns: &esights&r, &emuzzles&r, &egrips&r, &elasers&r, &estocks&r and &emagazines&r. They change damage, recoil, armour piercing and weight."
+				""
+				"Found in &eweapon air drops&r and &epolice armouries&r. &eBram&r sells some, the dearest trades in the pack."
+			]
+			icon: {
+				id: "tacz:attachment"
+				Count: 1b
+				tag: {
+					AttachmentId: "tacz:sight_t1"
+				}
+			}
+			id: "6E2D02159253414C"
 			optional: true
 			shape: "circle"
 			size: 0.75d
 			tasks: [
 				{
-					icon: "sophisticatedbackpacks:crafting_upgrade"
-					id: "5828FA6D876610EB"
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "tacz:scope_1873_6x"
+						}
+					}
+					id: "618D5B20933A9213"
 					item: {
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "or(item(sophisticatedbackpacks:crafting_upgrade)item(sophisticatedbackpacks:magnet_upgrade)item(sophisticatedbackpacks:pickup_upgrade)item(sophisticatedbackpacks:feeding_upgrade)item(sophisticatedbackpacks:refill_upgrade)item(sophisticatedbackpacks:restock_upgrade)item(sophisticatedbackpacks:deposit_upgrade)item(sophisticatedbackpacks:filter_upgrade)item(sophisticatedbackpacks:compacting_upgrade)item(sophisticatedbackpacks:smelting_upgrade)item(sophisticatedbackpacks:blasting_upgrade)item(sophisticatedbackpacks:battery_upgrade)item(sophisticatedbackpacks:pump_upgrade)item(sophisticatedbackpacks:tank_upgrade)item(sophisticatedbackpacks:tool_swapper_upgrade)item(sophisticatedbackpacks:stonecutter_upgrade))"
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"tacz:scope_1873_6x\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_98k\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_acog_ta31\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_aug_default\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_contender\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_elcan_4x\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_hamr\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_lpvo_1_6\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_mk5hd\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_qmk152\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_retro_2x\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_standard_8x\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_vudu\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_552\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_acro_pistol\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_acro_rifle\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_coyote\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_deltapoint_pistol\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_deltapoint_rifle\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_exp3\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_fastfire_pistol\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_fastfire_rifle\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_okp7\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_p90\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_pk06_pistol\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_pk06_rifle\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_rmr_dot\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_sro_dot\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_srs_02\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_t1\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_t2\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_uh1\"}))"
 						}
 					}
-					title: "Any backpack upgrade"
+					title: "A sight"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "tacz:bayonet_6h3"
+						}
+					}
+					id: "674255E8AE780359"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"tacz:bayonet_6h3\"})nbt(fuzzy:{AttachmentId:\"tacz:bayonet_m9\"})nbt(fuzzy:{AttachmentId:\"tacz:deagle_golden_long_barrel\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_brake_cthulhu\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_brake_cyclone_d2\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_brake_mastiff_sg\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_brake_pioneer\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_brake_timeless50\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_brake_trex\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_choke_sg\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_compensator_trident\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_silencer_knight_qd\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_silencer_mirage\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_silencer_phantom_s1\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_silencer_ptilopsis\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_silencer_sg\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_silencer_ursus\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_silencer_vulture\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_silencer_wraith\"}))"
+						}
+					}
+					title: "A muzzle"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "tacz:grip_cobra"
+						}
+					}
+					id: "53ED0FB93B7ECB39"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"tacz:grip_cobra\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_cqr\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_magpul_afg_2\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_osovets_black\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_rk0\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_rk1_b25u\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_rk6\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_se_5\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_td\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_vertical_military\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_vertical_ranger\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_vertical_talon\"}))"
+						}
+					}
+					title: "A grip"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "tacz:laser_compact"
+						}
+					}
+					id: "0295FD413B9DC0E2"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"tacz:laser_compact\"})nbt(fuzzy:{AttachmentId:\"tacz:laser_lopro\"})nbt(fuzzy:{AttachmentId:\"tacz:laser_nightstick\"})nbt(fuzzy:{AttachmentId:\"tacz:laser_peq15\"})nbt(fuzzy:{AttachmentId:\"tacz:laser_peq6\"}))"
+						}
+					}
+					title: "A laser"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "tacz:oem_stock_heavy"
+						}
+					}
+					id: "61B69FA8F1F17A46"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"tacz:oem_stock_heavy\"})nbt(fuzzy:{AttachmentId:\"tacz:oem_stock_light\"})nbt(fuzzy:{AttachmentId:\"tacz:oem_stock_tactical\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_ak12\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_carbon_bone_c5\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_heavy_spas_12\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_hk_slim_line\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_m4ss\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_militech_b5\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_moe\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_ripstock\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_sba3\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_tactical_ar\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_tactical_spas_12\"}))"
+						}
+					}
+					title: "A stock"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "tacz:ammo_mod_fmj"
+						}
+					}
+					id: "76A5A99E01DA9162"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"tacz:ammo_mod_fmj\"})nbt(fuzzy:{AttachmentId:\"tacz:ammo_mod_he\"})nbt(fuzzy:{AttachmentId:\"tacz:ammo_mod_hp\"})nbt(fuzzy:{AttachmentId:\"tacz:ammo_mod_i\"})nbt(fuzzy:{AttachmentId:\"tacz:ammo_mod_slug\"})nbt(fuzzy:{AttachmentId:\"tacz:extended_mag_1\"})nbt(fuzzy:{AttachmentId:\"tacz:extended_mag_2\"})nbt(fuzzy:{AttachmentId:\"tacz:extended_mag_3\"})nbt(fuzzy:{AttachmentId:\"tacz:light_extended_mag_1\"})nbt(fuzzy:{AttachmentId:\"tacz:light_extended_mag_2\"})nbt(fuzzy:{AttachmentId:\"tacz:light_extended_mag_3\"})nbt(fuzzy:{AttachmentId:\"tacz:shotgun_extended_mag_1\"})nbt(fuzzy:{AttachmentId:\"tacz:shotgun_extended_mag_2\"})nbt(fuzzy:{AttachmentId:\"tacz:shotgun_extended_mag_3\"})nbt(fuzzy:{AttachmentId:\"tacz:sniper_extended_mag_1\"})nbt(fuzzy:{AttachmentId:\"tacz:sniper_extended_mag_2\"})nbt(fuzzy:{AttachmentId:\"tacz:sniper_extended_mag_3\"}))"
+						}
+					}
+					title: "A magazine"
 					type: "item"
 				}
 			]
-			title: "Backpack Upgrades"
-			x: 15.4d
+			title: "Gun Attachments"
+			x: 16.55d
+			y: 5.25d
+		}
+		{
+			description: [
+				"Slows a fall from any height. It &cwears out&r while open, about 20 minutes of descent; only a trader's repair restores it."
+			]
+			icon: "superbwarfare:parachute"
+			id: "450BB545612F6110"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "35D1F127FE4AD841"
+					item: "superbwarfare:parachute"
+					type: "item"
+				}
+			]
+			title: "Parachute"
+			x: 20.68d
+			y: 5.25d
+		}
+		{
+			description: [
+				"The &eMonitor&r flies it; it needs no energy. It carries a &emortar shell&r, an &eRPG rocket&r or a mine as a kamikaze charge, or drops grenades and mines."
+				""
+				"Found from Tier 1, crafted from Tier 3."
+			]
+			icon: "superbwarfare:drone"
+			id: "003AE6772B2D9179"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "01420A66749AA61C"
+					item: "superbwarfare:drone"
+					type: "item"
+				}
+				{
+					id: "5159AF05875F3D9F"
+					item: "superbwarfare:monitor"
+					type: "item"
+				}
+			]
+			title: "Drone"
+			x: 24.82d
+			y: 5.25d
+		}
+		{
+			description: [
+				"&eSneak and right-click&r a mortar or artillery piece to link it. &eRight-click&r to zoom, &emiddle-click&r to mark a target, &ehold left-click&r to make every linked gun fire."
+				""
+				"In your off-hand it marks targets through a &edrone&r. Found from Tier 1, crafted from Tier 3."
+			]
+			icon: "superbwarfare:artillery_indicator"
+			id: "5C70329943C88211"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0400DC24E05A33DD"
+					item: "superbwarfare:artillery_indicator"
+					type: "item"
+				}
+			]
+			title: "Artillery Indicator"
+			x: 28.95d
+			y: 5.25d
+		}
+		{
+			description: [
+				"For mortars, and a drone's charge. Smoke and white phosphorus shells too."
+			]
+			icon: "superbwarfare:mortar_shell"
+			id: "253BB67CE4EBC4BB"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "superbwarfare:mortar_shell"
+					id: "27F9EE651BD6C3B7"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "or(item(superbwarfare:mortar_shell)item(superbwarfare:mortar_shell_smoke)item(superbwarfare:mortar_shell_wp))"
+						}
+					}
+					title: "Any mortar shell"
+					type: "item"
+				}
+			]
+			title: "Mortar Shells"
+			x: 33.09d
 			y: 5.25d
 		}
 		{
@@ -688,7 +1030,7 @@
 				}
 			]
 			title: "A Tier 1 Vehicle"
-			x: 23.1d
+			x: 37.23d
 			y: 5.25d
 		}
 		{
@@ -728,7 +1070,7 @@
 				}
 			]
 			title: "Cold Gear"
-			x: 30.8d
+			x: 41.36d
 			y: 5.25d
 		}
 		{
@@ -751,7 +1093,7 @@
 				}
 			]
 			title: "Grave Fever Vaccine"
-			x: 38.5d
+			x: 45.5d
 			y: 0.0d
 		}
 	]

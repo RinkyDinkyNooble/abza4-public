@@ -22,5 +22,191 @@
         "stream": true
       }
     ]
+  },
+  "music.t2": {
+    "sounds": [
+      {
+        "name": "abza:music/t2_snowbound",
+        "stream": true
+      },
+      {
+        "name": "abza:music/t2_garrison",
+        "stream": true
+      },
+      {
+        "name": "abza:music/t2_camp",
+        "stream": true
+      }
+    ]
+  },
+  "block.front_door.open": {
+    "subtitle": "subtitles.block.door.toggle",
+    "sounds": [
+      {
+        "name": "minecraft:block/wooden_door/open1",
+        "pitch": 0.85,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:block/wooden_door/open2",
+        "pitch": 0.85,
+        "volume": 1.0
+      }
+    ]
+  },
+  "block.front_door.close": {
+    "subtitle": "subtitles.block.door.toggle",
+    "sounds": [
+      {
+        "name": "minecraft:block/wooden_door/close1",
+        "pitch": 0.8,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:block/wooden_door/close2",
+        "pitch": 0.8,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:block/wooden_door/close3",
+        "pitch": 0.8,
+        "volume": 1.0
+      }
+    ]
+  },
+  "block.interior_door.open": {
+    "subtitle": "subtitles.block.door.toggle",
+    "sounds": [
+      {
+        "name": "minecraft:block/wooden_door/open1",
+        "pitch": 1.1,
+        "volume": 0.8
+      },
+      {
+        "name": "minecraft:block/wooden_door/open2",
+        "pitch": 1.1,
+        "volume": 0.8
+      }
+    ]
+  },
+  "block.interior_door.close": {
+    "subtitle": "subtitles.block.door.toggle",
+    "sounds": [
+      {
+        "name": "minecraft:block/wooden_door/close1",
+        "pitch": 1.1,
+        "volume": 0.8
+      },
+      {
+        "name": "minecraft:block/wooden_door/close2",
+        "pitch": 1.1,
+        "volume": 0.8
+      },
+      {
+        "name": "minecraft:block/wooden_door/close3",
+        "pitch": 1.1,
+        "volume": 0.8
+      }
+    ]
+  },
+  "block.glass_door.open": {
+    "subtitle": "subtitles.block.door.toggle",
+    "sounds": [
+      {
+        "name": "minecraft:block/cherrywood_door/toggle1",
+        "pitch": 1.15,
+        "volume": 0.9
+      },
+      {
+        "name": "minecraft:block/cherrywood_door/toggle2",
+        "pitch": 1.15,
+        "volume": 0.9
+      },
+      {
+        "name": "minecraft:block/cherrywood_door/toggle3",
+        "pitch": 1.15,
+        "volume": 0.9
+      },
+      {
+        "name": "minecraft:block/cherrywood_door/toggle4",
+        "pitch": 1.15,
+        "volume": 0.9
+      }
+    ]
+  },
+  "block.glass_door.close": {
+    "subtitle": "subtitles.block.door.toggle",
+    "sounds": [
+      {
+        "name": "minecraft:block/iron_door/close1",
+        "pitch": 1.4,
+        "volume": 0.6
+      },
+      {
+        "name": "minecraft:block/iron_door/close2",
+        "pitch": 1.4,
+        "volume": 0.6
+      },
+      {
+        "name": "minecraft:block/iron_door/close3",
+        "pitch": 1.4,
+        "volume": 0.6
+      },
+      {
+        "name": "minecraft:block/iron_door/close4",
+        "pitch": 1.4,
+        "volume": 0.6
+      }
+    ]
+  },
+  "block.steel_door.open": {
+    "subtitle": "subtitles.block.door.toggle",
+    "sounds": [
+      {
+        "name": "minecraft:block/iron_door/open1",
+        "pitch": 0.85,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:block/iron_door/open2",
+        "pitch": 0.85,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:block/iron_door/open3",
+        "pitch": 0.85,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:block/iron_door/open4",
+        "pitch": 0.85,
+        "volume": 1.0
+      }
+    ]
+  },
+  "block.steel_door.close": {
+    "subtitle": "subtitles.block.door.toggle",
+    "sounds": [
+      {
+        "name": "minecraft:block/iron_door/close1",
+        "pitch": 0.85,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:block/iron_door/close2",
+        "pitch": 0.85,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:block/iron_door/close3",
+        "pitch": 0.85,
+        "volume": 1.0
+      },
+      {
+        "name": "minecraft:block/iron_door/close4",
+        "pitch": 0.85,
+        "volume": 1.0
+      }
+    ]
   }
 }

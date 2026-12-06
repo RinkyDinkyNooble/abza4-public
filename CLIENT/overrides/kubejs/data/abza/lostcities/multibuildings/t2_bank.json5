@@ -1,0 +1,17 @@
+// t2_bank: 2 by 2 chunks, 16 storeys and 3 cellars
+{
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.1333}, {"name": "corten", "factor": 0.1333}, {"name": "slate", "factor": 0.1333}],
+  "dimx": 2,
+  "dimz": 2,
+  "buildings": [
+    [
+      "abza:t2_bank_00",
+      "abza:t2_bank_01"
+    ],
+    [
+      "abza:t2_bank_10",
+      "abza:t2_bank_11"
+    ]
+  ]
+}

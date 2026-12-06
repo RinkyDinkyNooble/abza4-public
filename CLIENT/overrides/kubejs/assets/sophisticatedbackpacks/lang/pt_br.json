@@ -1,0 +1,13 @@
+{
+  "item.sophisticatedbackpacks.backpack": "Mochila Tier 1",
+  "item.sophisticatedbackpacks.copper_backpack": "Mochila Tier 2",
+  "item.sophisticatedbackpacks.diamond_backpack": "Mochila Tier 5",
+  "item.sophisticatedbackpacks.gold_backpack": "Mochila Tier 4",
+  "item.sophisticatedbackpacks.iron_backpack": "Mochila Tier 3",
+  "item.sophisticatedbackpacks.netherite_backpack": "Mochila Tier 6",
+  "item.sophisticatedbackpacks.stack_upgrade_starter_tier": "Módulo de Empilhamento Tier 1",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_1": "Módulo de Empilhamento Tier 2",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_2": "Módulo de Empilhamento Tier 3",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_3": "Módulo de Empilhamento Tier 4",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_4": "Módulo de Empilhamento Tier 5"
+}

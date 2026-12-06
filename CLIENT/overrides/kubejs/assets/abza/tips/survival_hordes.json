@@ -1,23 +1,11 @@
 {
   "title": {
-    "text": "Survival",
+    "translate": "abza_tips.title.survival",
     "color": "#A3B1FF",
     "bold": true
   },
   "tip": {
-    "text": "",
-    "extra": [
-      {
-        "text": "Every "
-      },
-      {
-        "text": "4th night",
-        "color": "yellow"
-      },
-      {
-        "text": " you play, a horde comes for you at midnight."
-      }
-    ]
+    "translate": "abza_tips.tip.survival_hordes"
   },
   "cycleTime": 6000
 }

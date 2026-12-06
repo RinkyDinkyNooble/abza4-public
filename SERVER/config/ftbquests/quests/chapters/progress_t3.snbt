@@ -14,8 +14,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 44.92d
-			x: 19.25d
+			width: 57.17d
+			x: 24.5d
 			y: -2.62d
 		}
 		{
@@ -25,8 +25,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 44.92d
-			x: 19.25d
+			width: 57.17d
+			x: 24.5d
 			y: 2.62d
 		}
 		{
@@ -48,7 +48,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 38.5d
+			x: 49.0d
 			y: 0.0d
 		}
 		{
@@ -56,7 +56,7 @@
 			image: "abza:textures/quests/ores_t3.png"
 			rotation: 0.0d
 			width: 7.0d
-			x: 19.25d
+			x: 24.5d
 			y: 8.18d
 		}
 	]
@@ -124,7 +124,7 @@
 				}
 			]
 			title: "The Badlands' Ores"
-			x: 3.5d
+			x: 3.77d
 			y: -2.62d
 		}
 		{
@@ -139,7 +139,7 @@
 				}
 			]
 			title: "Hydrogen Chloride"
-			x: 7.0d
+			x: 7.54d
 			y: -2.62d
 		}
 		{
@@ -154,7 +154,7 @@
 				}
 			]
 			title: "Atomic Alloy"
-			x: 10.5d
+			x: 11.31d
 			y: -2.62d
 		}
 		{
@@ -169,7 +169,7 @@
 				}
 			]
 			title: "Elite Control Circuit"
-			x: 14.0d
+			x: 15.08d
 			y: -2.62d
 		}
 		{
@@ -192,7 +192,33 @@
 				}
 			]
 			title: "Chemical Injection Chamber"
-			x: 17.5d
+			x: 18.85d
+			y: -2.62d
+		}
+		{
+			description: [
+				"&e×2.67&r the metal of smelting. The chamber burns &ehydrogen chloride&r."
+			]
+			icon: "mekanism:shard_iron"
+			id: "7D4D1DFA6E55490C"
+			shape: "circle"
+			tasks: [
+				{
+					icon: "mekanism:shard_iron"
+					id: "2FB326FA492FDADA"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "or(item(mekanism:shard_iron)item(mekanism:shard_copper)item(mekanism:shard_gold)item(mekanism:shard_tin)item(mekanism:shard_osmium)item(mekanism:shard_lead)item(mekanism:shard_uranium))"
+						}
+					}
+					title: "Any shards"
+					type: "item"
+				}
+			]
+			title: "Shards: Ore Stage 3"
+			x: 22.62d
 			y: -2.62d
 		}
 		{
@@ -213,7 +239,7 @@
 				}
 			]
 			title: "Fission and Turbine"
-			x: 21.0d
+			x: 26.38d
 			y: -2.62d
 		}
 		{
@@ -234,7 +260,7 @@
 				}
 			]
 			title: "Digital Miner"
-			x: 24.5d
+			x: 30.15d
 			y: -2.62d
 		}
 		{
@@ -257,7 +283,27 @@
 				}
 			]
 			title: "QIO"
-			x: 28.0d
+			x: 33.92d
+			y: -2.62d
+		}
+		{
+			description: [
+				"Drives in the array hold the items. Bigger ones come with Tier 4."
+			]
+			icon: "mekanism:qio_drive_base"
+			id: "55A7E7CCE437ED19"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "02EBCE5EC7723D73"
+					item: "mekanism:qio_drive_base"
+					type: "item"
+				}
+			]
+			title: "QIO Drive"
+			x: 37.69d
 			y: -2.62d
 		}
 		{
@@ -274,7 +320,7 @@
 				}
 			]
 			title: "Elite Energy Cube"
-			x: 31.5d
+			x: 41.46d
 			y: -2.62d
 		}
 		{
@@ -292,7 +338,7 @@
 				}
 			]
 			title: "Tier 3 Material Pack"
-			x: 35.0d
+			x: 45.23d
 			y: -2.62d
 		}
 		{
@@ -315,7 +361,114 @@
 				}
 			]
 			title: "Tier 3 Backpack"
-			x: 4.28d
+			x: 3.5d
+			y: 2.62d
+		}
+		{
+			description: [
+				"&eTool Swapper&r picks the right tool for the block or mob. &eCrafting&r gives the pack a crafting grid."
+			]
+			icon: "sophisticatedbackpacks:tool_swapper_upgrade"
+			id: "035C4B7FD2108B84"
+			shape: "circle"
+			tasks: [
+				{
+					id: "3F024419D10B2379"
+					item: "sophisticatedbackpacks:tool_swapper_upgrade"
+					title: "Tool Swapper"
+					type: "item"
+				}
+				{
+					id: "097ACFB9EAA30CDA"
+					item: "sophisticatedbackpacks:crafting_upgrade"
+					title: "Crafting"
+					type: "item"
+				}
+				{
+					id: "4FD77EA552DDDDDC"
+					item: "sophisticatedbackpacks:stack_upgrade_tier_2"
+					title: "Stack Upgrade Tier 2"
+					type: "item"
+				}
+			]
+			title: "Tier 3 Backpack Upgrades"
+			x: 7.0d
+			y: 2.62d
+		}
+		{
+			description: [
+				"Holds &e9 stacks&r of one round type."
+			]
+			icon: {
+				id: "tacz:ammo_box"
+				Count: 1b
+				tag: {
+					Level: 2
+				}
+			}
+			id: "4B687396688C70DB"
+			shape: "circle"
+			tasks: [
+				{
+					icon: {
+						id: "tacz:ammo_box"
+						Count: 1b
+						tag: {
+							Level: 2
+						}
+					}
+					id: "472CEEB8788A574F"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:ammo_box)or(nbt(fuzzy:{Level:2}))"
+						}
+					}
+					title: "Ammo Crate or bigger"
+					type: "item"
+				}
+			]
+			title: "Ammo Crate"
+			x: 10.5d
+			y: 2.62d
+		}
+		{
+			description: [
+				"Pickaxe, axe and shovel in one, on energy. Its &eVein&r mode mines a whole ore deposit or fells a tree."
+			]
+			icon: "mekanism:atomic_disassembler"
+			id: "217312BDFDB359B8"
+			shape: "circle"
+			tasks: [
+				{
+					id: "1308D4EEE020DD03"
+					item: "mekanism:atomic_disassembler"
+					type: "item"
+				}
+			]
+			title: "Atomic Disassembler"
+			x: 14.0d
+			y: 2.62d
+		}
+		{
+			description: [
+				"Worn, their &ethermal view&r shows the living. They &cwear out&r while it's on."
+			]
+			icon: "superbwarfare:thermal_imaging_goggles"
+			id: "07FBD38B31867383"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0A13F1BA8A4878E3"
+					item: "superbwarfare:thermal_imaging_goggles"
+					type: "item"
+				}
+			]
+			title: "Thermal Imaging Goggles"
+			x: 17.5d
 			y: 2.62d
 		}
 		{
@@ -352,7 +505,7 @@
 				}
 			]
 			title: "A Tier 3 Gun"
-			x: 8.56d
+			x: 21.0d
 			y: 2.62d
 		}
 		{
@@ -389,7 +542,7 @@
 				}
 			]
 			title: "A Rocket Grappling Hook"
-			x: 12.83d
+			x: 24.5d
 			y: 2.62d
 		}
 		{
@@ -423,7 +576,35 @@
 				}
 			]
 			title: "A Tier 3 Vehicle"
-			x: 17.11d
+			x: 28.0d
+			y: 2.62d
+		}
+		{
+			description: [
+				"&eLarge shells&r load tanks' guns and artillery; &eguided missiles&r need a &eSeeker&r."
+			]
+			icon: "superbwarfare:large_shell_he"
+			id: "39BE0F251118BD92"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "superbwarfare:large_shell_he"
+					id: "4B4AECD4A13199F6"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "or(item(superbwarfare:large_shell_he)item(superbwarfare:large_shell_ap)item(superbwarfare:large_shell_gs)item(superbwarfare:medium_anti_ground_missile)item(superbwarfare:large_anti_ground_missile))"
+						}
+					}
+					title: "Any large shell or guided missile"
+					type: "item"
+				}
+			]
+			title: "Large Shells and Missiles"
+			x: 31.5d
 			y: 2.62d
 		}
 		{
@@ -441,7 +622,7 @@
 				}
 			]
 			title: "Rocket Workbench"
-			x: 21.39d
+			x: 35.0d
 			y: 2.62d
 		}
 		{
@@ -479,7 +660,7 @@
 				}
 			]
 			title: "Space Suit"
-			x: 25.67d
+			x: 38.5d
 			y: 2.62d
 		}
 		{
@@ -501,7 +682,7 @@
 				}
 			]
 			title: "Level 1 Rocket"
-			x: 29.94d
+			x: 42.0d
 			y: 2.62d
 		}
 		{
@@ -520,7 +701,7 @@
 				}
 			]
 			title: "Rocket Fuel"
-			x: 34.22d
+			x: 45.5d
 			y: 2.62d
 		}
 		{
@@ -539,7 +720,7 @@
 				}
 			]
 			title: "Brood Fever Vaccine"
-			x: 38.5d
+			x: 49.0d
 			y: 0.0d
 		}
 	]

@@ -1,0 +1,7 @@
+{
+  "item.tacz.ammo_box.diamond": "탄약 궤짝",
+  "item.tacz.ammo_box.gold": "탄약 상자",
+  "item.tacz.ammo_box.iron": "탄약통",
+  "tooltip.tacz.ammo_box.usage.deposit": "한 종류의 탄약만 담습니다.",
+  "tooltip.tacz.ammo_box.usage.remove": "상자를 들고 탄약이나 빈 칸을 우클릭하세요."
+}

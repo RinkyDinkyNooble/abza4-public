@@ -1,0 +1,21 @@
+{
+  "name": "Zombie Painter",
+  "icon": "infectious:zombie_painter_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 73,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:zombie_painter",
+      "scale": 0.743,
+      "offset": 0.18,
+      "name": "Zombie Painter",
+      "text": "A Tier 1 zombie. 15 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, outdoors at night.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    }
+  ]
+}

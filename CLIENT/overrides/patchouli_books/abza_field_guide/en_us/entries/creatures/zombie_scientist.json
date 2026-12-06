@@ -1,0 +1,21 @@
+{
+  "name": "Zombie Scientist",
+  "icon": "infectious:zombie_scientist_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 77,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:zombie_scientist",
+      "scale": 0.874,
+      "offset": -0.0,
+      "name": "Zombie Scientist",
+      "text": "A Tier 1 zombie. 23 health, 8 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, outdoors at night.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    }
+  ]
+}

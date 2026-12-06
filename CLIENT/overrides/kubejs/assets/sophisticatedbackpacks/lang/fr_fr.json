@@ -1,0 +1,13 @@
+{
+  "item.sophisticatedbackpacks.backpack": "Sac à dos de Tier 1",
+  "item.sophisticatedbackpacks.copper_backpack": "Sac à dos de Tier 2",
+  "item.sophisticatedbackpacks.diamond_backpack": "Sac à dos de Tier 5",
+  "item.sophisticatedbackpacks.gold_backpack": "Sac à dos de Tier 4",
+  "item.sophisticatedbackpacks.iron_backpack": "Sac à dos de Tier 3",
+  "item.sophisticatedbackpacks.netherite_backpack": "Sac à dos de Tier 6",
+  "item.sophisticatedbackpacks.stack_upgrade_starter_tier": "Module d'empilement de Tier 1",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_1": "Module d'empilement de Tier 2",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_2": "Module d'empilement de Tier 3",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_3": "Module d'empilement de Tier 4",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_4": "Module d'empilement de Tier 5"
+}

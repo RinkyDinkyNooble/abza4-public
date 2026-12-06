@@ -1,0 +1,30 @@
+// t2_home_bungalow: 2 storeys
+{
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.3333}, {"name": "corten", "factor": 0.3333}, {"name": "slate", "factor": 0.3333}],
+  "refpalette": "abza:t2_home_bungalow",
+  "filler": "Ю",
+  "allowDoors": false,
+  "allowFillers": false,
+  "overrideFloors": true,
+  "minfloors": 2,
+  "maxfloors": 2,
+  "mincellars": 0,
+  "maxcellars": 0,
+  "parts": [
+    {
+      "part": "abza:t2_home_bungalow_ground",
+      "top": false,
+      "ground": true
+    },
+    {
+      "part": "abza:t2_home_bungalow_l1",
+      "top": false,
+      "floor": 1
+    },
+    {
+      "part": "abza:t2_home_bungalow_top",
+      "top": true
+    }
+  ]
+}

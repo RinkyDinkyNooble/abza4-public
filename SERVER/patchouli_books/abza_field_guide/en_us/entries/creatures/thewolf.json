@@ -1,0 +1,26 @@
+{
+  "name": "The Wolf",
+  "icon": "undead_revamp2:thewolf_spawn_egg",
+  "category": "patchouli:minibosses",
+  "sortnum": 93,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "undead_revamp2:thewolf",
+      "scale": 0.511,
+      "offset": 0.15,
+      "name": "The Wolf",
+      "text": "A Tier 1 mini-boss. 57 health, 1.2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Never spawns on its own.$(li)Can turn up in any building with a mini-boss. Each building's page says if it has one.$(li)Rarely in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: $(l:weapons/kinds)Runner$().$(li)Takes 75% more damage from submachine guns and shotguns.$(li)Takes 60% less damage from sniper rifles and explosives."
+    }
+  ]
+}

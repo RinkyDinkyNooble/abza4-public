@@ -1,0 +1,33 @@
+// t2_fishing_harbour_r2_00: t2_fishing_harbour turned 180 degrees clockwise
+{
+  "refpalette": "abza:t2_fishing_harbour_r2",
+  "filler": "Ђ",
+  "allowDoors": false,
+  "allowFillers": false,
+  "overrideFloors": true,
+  "minfloors": 3,
+  "maxfloors": 3,
+  "mincellars": 0,
+  "maxcellars": 0,
+  "parts": [
+    {
+      "part": "abza:t2_fishing_harbour_r2_00_ground",
+      "floor": 0,
+      "top": false
+    },
+    {
+      "part": "abza:t2_fishing_harbour_r2_00_l1",
+      "floor": 1,
+      "top": false
+    },
+    {
+      "part": "abza:t2_fishing_harbour_r2_00_top",
+      "floor": 2,
+      "top": false
+    },
+    {
+      "part": "abza:t2_fishing_harbour_r2_00_cap",
+      "top": true
+    }
+  ]
+}

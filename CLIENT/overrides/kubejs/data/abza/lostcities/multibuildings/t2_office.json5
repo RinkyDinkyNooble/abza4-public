@@ -1,0 +1,24 @@
+// t2_office: 3 by 3 chunks, 32 storeys and 2 cellars
+{
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.1333}, {"name": "corten", "factor": 0.1333}, {"name": "slate", "factor": 0.1333}],
+  "dimx": 3,
+  "dimz": 3,
+  "buildings": [
+    [
+      "abza:t2_office_00",
+      "abza:t2_office_01",
+      "abza:t2_office_02"
+    ],
+    [
+      "abza:t2_office_10",
+      "abza:t2_office_11",
+      "abza:t2_office_12"
+    ],
+    [
+      "abza:t2_office_20",
+      "abza:t2_office_21",
+      "abza:t2_office_22"
+    ]
+  ]
+}

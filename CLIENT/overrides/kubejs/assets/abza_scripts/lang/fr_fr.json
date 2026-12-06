@@ -1,0 +1,20 @@
+{
+  "item.abza.npc_bullet": "Balle",
+  "tooltip.abza.gun.aiming": "en visée",
+  "tooltip.abza.gun.any_range": "à toute distance",
+  "tooltip.abza.gun.armour_piercing": "Pénétration d'armure",
+  "tooltip.abza.gun.condition": "État",
+  "tooltip.abza.gun.damage": "Dégâts",
+  "tooltip.abza.gun.explosion": "Explosion",
+  "tooltip.abza.gun.fire_rate": "Cadence de tir",
+  "tooltip.abza.gun.full_damage": "Pleins dégâts",
+  "tooltip.abza.gun.headshot": "Tir à la tête",
+  "tooltip.abza.gun.jams_below": "s'enraye sous",
+  "tooltip.abza.gun.pellets": "%s en %s plombs",
+  "tooltip.abza.gun.per_minute": "%s par minute",
+  "tooltip.abza.gun.pierces": "Traverse",
+  "tooltip.abza.gun.reloading": "en rechargement",
+  "tooltip.abza.gun.speed": "Vitesse",
+  "tooltip.abza.gun.to_blocks": "jusqu'à %s blocs",
+  "tooltip.abza.gun.up_to_mobs": "jusqu'à %s créatures"
+}

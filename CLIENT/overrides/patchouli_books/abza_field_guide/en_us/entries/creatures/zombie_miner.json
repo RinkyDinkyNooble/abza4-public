@@ -1,0 +1,21 @@
+{
+  "name": "Zombie Miner",
+  "icon": "infectious:zombie_miner_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 72,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:zombie_miner",
+      "scale": 0.776,
+      "offset": -2.04,
+      "name": "Zombie Miner",
+      "text": "A Tier 1 zombie. 23 health, 10 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, at night or in the dark.$(li)Comes alone or in groups of up to 4.$(li)Climbs out of the ground when you come near.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    }
+  ]
+}

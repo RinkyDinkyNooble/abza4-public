@@ -1,0 +1,5 @@
+# ABZA's doors: each door's material class
+
+glass abza:glass_door
+metal abza:steel_door
+paint abza:front_door abza:interior_door

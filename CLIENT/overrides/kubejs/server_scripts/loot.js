@@ -63,31 +63,40 @@ function abzaLootChance(event, table, entry, chance, region) {
 }
 
 // Kinds of things a place holds, drawn from the categories' pools of each tier: only the items listed, or every item
-// but those listed (an id, or an id and its NBT); weights: an item's weight in this kind instead of its rank's
+// but those listed (an id, or an id and its NBT); weights: an item's weight in this kind instead of its rank's;
+// tiers: from a tier on, items added to or dropped from the list and weights changed (each step kept by the tiers after it)
 const ABZA_WOOL = ['white', 'light_gray', 'gray', 'black', 'brown', 'red', 'orange', 'yellow', 'lime', 'green', 'cyan',
     'light_blue', 'blue', 'purple', 'magenta', 'pink'].map(colour => `minecraft:${colour}_wool`)
 const ABZA_LOOT_KINDS = {
     // Kitchen cupboards, beside food
     kitchenware: { from: ['materials', 'gear'], only: ['minecraft:bowl', 'minecraft:glass_bottle', 'minecraft:sugar',
         'mekanism:salt', 'minecraft:paper', 'minecraft:string', 'minecraft:stick', 'minecraft:charcoal', 'minecraft:torch'],
-        weights: { 'minecraft:bowl': 4, 'minecraft:glass_bottle': 4 } },
+        weights: { 'minecraft:bowl': 4, 'minecraft:glass_bottle': 4 },
+        tiers: { 2: { add: ['minecraft:coal'], drop: ['minecraft:stick', 'minecraft:paper'] } } },
     // Wardrobes and beds: cloth and leather
     linen: { from: ['materials'], only: ABZA_WOOL.concat(['minecraft:leather', 'minecraft:string', 'minecraft:feather']),
-        weights: { 'minecraft:leather': 24, 'minecraft:string': 16, 'minecraft:feather': 2 } },
+        weights: { 'minecraft:leather': 24, 'minecraft:string': 16, 'minecraft:feather': 2 },
+        tiers: { 2: { drop: ['minecraft:feather'].concat(['lime', 'magenta', 'pink', 'yellow', 'light_blue', 'cyan', 'orange',
+            'purple', 'red', 'green', 'blue'].map(colour => `minecraft:${colour}_wool`)), weights: { 'minecraft:leather': 32 } } } },
     // Nightstands and keepsakes: papers, books, small valuables
     personal: { from: ['materials'], only: ['minecraft:book', 'minecraft:paper', 'minecraft:ink_sac', 'minecraft:feather',
         'minecraft:string', 'minecraft:gold_nugget', 'minecraft:iron_nugget', 'minecraft:lapis_lazuli'],
-        weights: { 'minecraft:feather': 2, 'minecraft:ink_sac': 4 } },
+        weights: { 'minecraft:feather': 2, 'minecraft:ink_sac': 4 },
+        tiers: { 2: { add: ['minecraft:emerald', 'minecraft:glow_ink_sac'], drop: ['minecraft:iron_nugget', 'minecraft:lapis_lazuli', 'minecraft:feather'],
+            weights: { 'minecraft:emerald': 1, 'minecraft:glow_ink_sac': 1 } } } },
     // Bathrooms, beside medicine
     toiletries: { from: ['materials'], only: ['minecraft:glass_bottle', 'minecraft:paper', 'minecraft:string',
         'minecraft:white_wool', 'minecraft:light_gray_wool', 'minecraft:sugar', 'mekanism:salt', 'minecraft:honeycomb'],
-        weights: { 'minecraft:honeycomb': 1, 'minecraft:white_wool': 4, 'minecraft:light_gray_wool': 4 } },
+        weights: { 'minecraft:honeycomb': 1, 'minecraft:white_wool': 4, 'minecraft:light_gray_wool': 4 },
+        tiers: { 2: { drop: ['minecraft:honeycomb'] } } },
     // Living rooms, desks and anywhere else in a home
     household: { from: ['materials', 'gear'], only: ['minecraft:book', 'minecraft:paper', 'minecraft:ink_sac',
         'minecraft:feather', 'minecraft:string', 'minecraft:leather', 'minecraft:stick', 'minecraft:bowl',
         'minecraft:glass_bottle', 'minecraft:charcoal', 'minecraft:coal', 'minecraft:iron_nugget', 'minecraft:gold_nugget',
         'minecraft:torch'], weights: { 'minecraft:bowl': 4, 'minecraft:glass_bottle': 4, 'minecraft:feather': 2,
-        'minecraft:ink_sac': 4 } },
+        'minecraft:ink_sac': 4 },
+        tiers: { 2: { add: ['mekanism:nugget_lead', 'minecraft:iron_ingot', 'minecraft:glow_ink_sac'],
+            drop: ['minecraft:bowl', 'minecraft:feather', 'minecraft:stick', 'minecraft:iron_nugget'], weights: { 'minecraft:glow_ink_sac': 2 } } } },
     // Things a person keeps and uses again
     homegear: { from: ['gear'], only: ['mekanism:canteen', 'minecraft:clock', 'minecraft:compass',
         'minecraft:flint_and_steel', 'minecraft:lantern', 'minecraft:shears', 'minecraft:bucket'] },
@@ -151,6 +160,11 @@ const ABZA_LOOT_KINDS = {
     exhibits: { from: ['materials'], only: ['minecraft:gold_ingot', 'minecraft:gold_nugget', 'minecraft:lapis_lazuli',
         'minecraft:copper_ingot', 'minecraft:book', 'minecraft:bone', 'minecraft:flint', 'minecraft:brick',
         'minecraft:clay_ball'], weights: { 'minecraft:gold_ingot': 3, 'minecraft:lapis_lazuli': 4, 'minecraft:clay_ball': 2 } },
+    // A mine's ore store: lead and silver the most, the mountain's other ores beside them
+    ore: { from: ['materials'], only: ['minecraft:coal', 'minecraft:flint', 'minecraft:iron_nugget', 'mekanism:dust_iron',
+        'mekanism:dust_copper', 'mekanism:dust_tin', 'mekanism:dust_lead', 'mekanism:ingot_lead', 'mekanism:nugget_lead',
+        'superbwarfare:raw_silver', 'superbwarfare:silver_ingot', 'superbwarfare:scheelite'],
+        weights: { 'mekanism:dust_lead': 16, 'mekanism:ingot_lead': 16, 'superbwarfare:raw_silver': 16, 'superbwarfare:silver_ingot': 12 } },
     // Lethal grenades and charges
     breaching: { from: ['explosives'], only: ['lrtactical:throwable{ThrowableId:"lrtactical:m67"}',
         'lrtactical:throwable{ThrowableId:"lrtactical:rgn"}', 'lrtactical:throwable{ThrowableId:"lrtactical:c4"}',
@@ -173,12 +187,22 @@ function abzaSourceEntries(source, tier) {
     if (ABZA_SOURCE_ENTRIES[key]) return ABZA_SOURCE_ENTRIES[key]
     var kind = ABZA_LOOT_KINDS[source]
     var listed = (list, entry) => list.indexOf(entry[0]) >= 0 || list.indexOf(entry[0] + entry[1]) >= 0
+    var only = kind && kind.only ? kind.only.slice() : null
+    var weights = null
+    var weigh = table => Object.keys(table).forEach(id => { weights = weights || {}; weights[id] = table[id] })
+    if (kind && kind.weights) weigh(kind.weights)
+    if (kind && kind.tiers) Object.keys(kind.tiers).map(Number).sort((a, b) => a - b).forEach(from => {
+        if (from > tier) return
+        var step = kind.tiers[from]
+        if (only) only = only.filter(id => (step.drop || []).indexOf(id) < 0).concat(step.add || [])
+        if (step.weights) weigh(step.weights)
+    })
     var entries = []
     ;(kind ? kind.from : [source]).forEach(category => {
         ;(global.ABZA_LOOT[category + '_t' + (kind && kind.tier ? Math.max(tier, kind.tier) : tier)] || []).forEach(entry => {
-            if (kind && kind.only && !listed(kind.only, entry)) return
+            if (only && !listed(only, entry)) return
             if (kind && kind.not && listed(kind.not, entry)) return
-            var weight = kind && kind.weights ? kind.weights[entry[0]] : undefined
+            var weight = weights ? weights[entry[0]] : undefined
             entries.push(weight === undefined ? entry : [entry[0], entry[1], weight, entry[3], entry[4], entry[5]])
         })
     })
@@ -433,10 +457,13 @@ const ABZA_BUILDING_LOOT_TABLES = [
     ['museum/lab', [['dispensing', 2], ['workshop', 1], ['parts', 1.5], ['supplies', 0.5]], null, [['pool', 'intel', 0.06]]],
     ['museum/strongbox', [['personal', 2], ['medicine', 1], ['ammo', 0.5]], [40, 80], [['pool', 'prize', 1], ['pool', 'bloodpack', 0.2]]],
     // The construction site: the floors' material stacks and site boxes, the welfare cabin's lockers, the blasting
-    // magazine
+    // magazine; a tower's site boxes on its storeys
     ['construction/site', [['workshop', 4], ['supplies', 1], ['defence', 0.5], ['parts', 0.2]]],
+    ['construction/deck', [['workshop', 2.4], ['parts', 0.4], ['supplies', 0.8], ['defence', 0.4], ['shelffood', 0.4], ['medicine', 0.1], ['tools', 0.025]], [1, 3, 0.08]],
     ['construction/locker', [['personal', 3], ['linen', 1], ['supplies', 0.5], ['medicine', 0.15]], [1, 6, 0.3]],
     ['construction/magazine', [['supplies', 2], ['demolition', 1]]],
+    // The mining depot: the ore store's bins and crates
+    ['mining/ore', [['ore', 4], ['workshop', 1], ['supplies', 0.5]]],
     // The bank branch: the tellers' drawers, the managers' and staff desks, the guard's post, the safe-deposit boxes
     // and the cash cage behind the vault's keypad door
     ['bank/teller', [['personal', 1], ['household', 1]], [8, 20]],

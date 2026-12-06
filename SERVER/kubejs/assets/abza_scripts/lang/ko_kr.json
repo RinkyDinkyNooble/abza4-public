@@ -1,0 +1,20 @@
+{
+  "item.abza.npc_bullet": "총알",
+  "tooltip.abza.gun.aiming": "조준 시",
+  "tooltip.abza.gun.any_range": "모든 거리",
+  "tooltip.abza.gun.armour_piercing": "방어구 관통력",
+  "tooltip.abza.gun.condition": "상태",
+  "tooltip.abza.gun.damage": "피해량",
+  "tooltip.abza.gun.explosion": "폭발",
+  "tooltip.abza.gun.fire_rate": "연사력",
+  "tooltip.abza.gun.full_damage": "최대 피해",
+  "tooltip.abza.gun.headshot": "헤드샷",
+  "tooltip.abza.gun.jams_below": "탄 걸림 기준",
+  "tooltip.abza.gun.pellets": "%s (산탄 %s발)",
+  "tooltip.abza.gun.per_minute": "분당 %s발",
+  "tooltip.abza.gun.pierces": "관통",
+  "tooltip.abza.gun.reloading": "재장전 시",
+  "tooltip.abza.gun.speed": "이동속도",
+  "tooltip.abza.gun.to_blocks": "%s블록까지",
+  "tooltip.abza.gun.up_to_mobs": "최대 %s마리"
+}

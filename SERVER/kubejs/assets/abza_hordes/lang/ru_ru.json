@@ -1,0 +1,12 @@
+{
+  "message.abza.horde.arrive.end": "Улицы затихают.",
+  "message.abza.horde.arrive.start": "Мертвецы вас услышали. Они идут.",
+  "message.abza.horde.escape.end": "Улицы затихают.",
+  "message.abza.horde.escape.start": "Внизу всё проснулось. Уходите.",
+  "message.abza.horde.t1.end": "Мертвецы снова затихли.",
+  "message.abza.horde.t1.start": "Мертвецы идут. Держите оборону.",
+  "message.abza.horde.t2.end": "Голод уходит. Пока что.",
+  "message.abza.horde.t2.start": "Из снегов выходит что-то голодное.",
+  "message.abza.horde.t3.end": "Жужжание стихает.",
+  "message.abza.horde.t3.start": "Рой поднимается."
+}

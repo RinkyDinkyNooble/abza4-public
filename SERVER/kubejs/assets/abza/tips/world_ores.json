@@ -1,23 +1,11 @@
 {
   "title": {
-    "text": "The World",
+    "translate": "abza_tips.title.world",
     "color": "#A3B1FF",
     "bold": true
   },
   "tip": {
-    "text": "",
-    "extra": [
-      {
-        "text": "Ores are usually found on "
-      },
-      {
-        "text": "cave walls",
-        "color": "yellow"
-      },
-      {
-        "text": " outside cities."
-      }
-    ]
+    "translate": "abza_tips.tip.world_ores"
   },
   "cycleTime": 6000
 }

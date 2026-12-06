@@ -1,23 +1,11 @@
 {
   "title": {
-    "text": "Combat",
+    "translate": "abza_tips.title.combat",
     "color": "#A3B1FF",
     "bold": true
   },
   "tip": {
-    "text": "",
-    "extra": [
-      {
-        "text": "Landing a helicopter faster than "
-      },
-      {
-        "text": "8 m/s",
-        "color": "yellow"
-      },
-      {
-        "text": " may damage it."
-      }
-    ]
+    "translate": "abza_tips.tip.combat_vehicles"
   },
   "cycleTime": 6000
 }

@@ -1,0 +1,21 @@
+{
+  "name": "Pylon Zombie",
+  "icon": "infectious:pylon_zombie_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 43,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:pylon_zombie",
+      "scale": 0.649,
+      "offset": 0.35,
+      "name": "Pylon Zombie",
+      "text": "A Tier 1 zombie. 15 health, 6 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, outdoors at night.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    }
+  ]
+}

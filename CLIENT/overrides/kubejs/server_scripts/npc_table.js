@@ -11,9 +11,14 @@ const ABZA_NPC_SKINS = {
             'abza_npcs:textures/entity/prospero/prospero_1.png',
             'abza_npcs:textures/entity/prospero/prospero_2.png',
             'abza_npcs:textures/entity/prospero/prospero_3.png',
-            'abza_npcs:textures/entity/prospero/prospero_4_slim.png'
+            'abza_npcs:textures/entity/prospero/prospero_4_slim.png',
+            'abza_npcs:textures/entity/prospero/prospero_6.png',
+            'abza_npcs:textures/entity/prospero/prospero_7.png',
+            'abza_npcs:textures/entity/prospero/prospero_8.png'
         ],
-        female: []
+        female: [
+            'abza_npcs:textures/entity/prospero/prospero_5_slim.png'
+        ]
     },
     // Survivors: field traders, civilians, guards
     survivor: {

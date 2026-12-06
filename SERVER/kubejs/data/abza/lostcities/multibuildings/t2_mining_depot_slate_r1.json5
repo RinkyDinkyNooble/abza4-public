@@ -1,0 +1,8 @@
+// t2_mining_depot_slate_r1: t2_mining_depot_slate turned 90 degrees clockwise
+{
+  "dimx": 1,
+  "dimz": 2,
+  "buildings": [
+    ["abza:t2_mining_depot_slate_r1_00", "abza:t2_mining_depot_slate_r1_01"]
+  ]
+}

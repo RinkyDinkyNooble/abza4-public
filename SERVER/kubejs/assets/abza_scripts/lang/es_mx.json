@@ -1,0 +1,20 @@
+{
+  "item.abza.npc_bullet": "Bala",
+  "tooltip.abza.gun.aiming": "apuntando",
+  "tooltip.abza.gun.any_range": "a cualquier distancia",
+  "tooltip.abza.gun.armour_piercing": "Perforación de armadura",
+  "tooltip.abza.gun.condition": "Estado",
+  "tooltip.abza.gun.damage": "Daño",
+  "tooltip.abza.gun.explosion": "Explosión",
+  "tooltip.abza.gun.fire_rate": "Cadencia de tiro",
+  "tooltip.abza.gun.full_damage": "Daño completo",
+  "tooltip.abza.gun.headshot": "Tiro a la cabeza",
+  "tooltip.abza.gun.jams_below": "se encasquilla por debajo de",
+  "tooltip.abza.gun.pellets": "%s en %s perdigones",
+  "tooltip.abza.gun.per_minute": "%s por minuto",
+  "tooltip.abza.gun.pierces": "Atraviesa",
+  "tooltip.abza.gun.reloading": "recargando",
+  "tooltip.abza.gun.speed": "Velocidad",
+  "tooltip.abza.gun.to_blocks": "hasta %s bloques",
+  "tooltip.abza.gun.up_to_mobs": "hasta %s criaturas"
+}

@@ -1,0 +1,12 @@
+{
+  "message.abza.horde.arrive.end": "Las calles se quedan en silencio.",
+  "message.abza.horde.arrive.start": "Los muertos te han oído. Ya vienen.",
+  "message.abza.horde.escape.end": "Las calles se quedan en silencio.",
+  "message.abza.horde.escape.start": "Ahí abajo se ha despertado todo. Sal de ahí.",
+  "message.abza.horde.t1.end": "Los muertos vuelven a callar.",
+  "message.abza.horde.t1.start": "Vienen los muertos. Resiste.",
+  "message.abza.horde.t2.end": "El hambre se aleja, por ahora.",
+  "message.abza.horde.t2.start": "Algo hambriento sale de la nieve.",
+  "message.abza.horde.t3.end": "El zumbido se apaga.",
+  "message.abza.horde.t3.start": "El enjambre se alza."
+}

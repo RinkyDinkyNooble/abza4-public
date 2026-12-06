@@ -15,5 +15,9 @@
   "planet.abza.interloper_orbit": "Interloper Orbit",
   "planet.abza.umbra": "Umbra",
   "planet.abza.umbra_orbit": "Umbra Orbit",
-  "solar_system.abza.halcyon": "Halcyon"
+  "solar_system.abza.halcyon": "Halcyon",
+  "block.abza.front_door": "Front Door",
+  "block.abza.interior_door": "Interior Door",
+  "block.abza.glass_door": "Glass Door",
+  "block.abza.steel_door": "Steel Door"
 }

@@ -1,0 +1,31 @@
+{
+  "name": "Creature kinds",
+  "icon": "lrtactical:melee{MeleeWeaponId:\"lrtactical:baseball_bat\"}",
+  "category": "patchouli:weapons",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Creature kinds",
+      "text": "Each creature's page names its kind. A kind takes more damage from some weapons and less from others; the rest do normal damage.$(br2)Zombies: 50% more or 40% less. Mini-bosses: 75% more or 60% less. Bosses: twice the damage or 75% less."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The kinds",
+      "text": "$(li)Armoured: more from rifles and sniper rifles; less from pistols, SMGs, shotguns and melee.$(li)Brute: more from sniper rifles and explosives; less from pistols, SMGs and melee."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Runner: more from SMGs and shotguns; less from sniper rifles and explosives.$(li)Small: more from shotguns and melee; less from sniper rifles.$(li)Flyer: more from shotguns and machine guns; less from sniper rifles and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Volatile: more from pistols and rifles; less from shotguns and melee.$(li)Growth: more from explosives and machine guns; less from pistols, SMGs and sniper rifles."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "What counts as what",
+      "text": "Each gun's class is under its name. Launchers, grenades, C4 and vehicle shells are explosives; vehicle guns are machine guns.$(br2)Final bosses have no kind. Bullets do only a tenth of their damage to them."
+    }
+  ]
+}

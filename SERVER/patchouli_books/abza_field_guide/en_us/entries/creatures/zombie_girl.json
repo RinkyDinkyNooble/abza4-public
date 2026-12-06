@@ -1,0 +1,21 @@
+{
+  "name": "Zombie Girl",
+  "icon": "infectious:zombie_girl_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 68,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:zombie_girl",
+      "scale": 0.787,
+      "offset": 0.11,
+      "name": "Zombie Girl",
+      "text": "A Tier 1 zombie. 15 health, 2 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, at night or in the dark.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on every horde night."
+    }
+  ]
+}

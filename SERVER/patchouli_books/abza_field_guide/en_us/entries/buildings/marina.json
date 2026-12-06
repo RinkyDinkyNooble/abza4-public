@@ -1,6 +1,6 @@
 {
   "name": "Marina",
-  "icon": "mekanism:scuba_tank",
+  "icon": "mekanism:scuba_mask",
   "category": "patchouli:buildings",
   "sortnum": 18,
   "pages": [
@@ -20,7 +20,7 @@
     },
     {
       "type": "patchouli:spotlight",
-      "item": "mekanism:scuba_tank",
+      "item": "mekanism:scuba_mask",
       "link_recipe": false,
       "title": "Notable loot",
       "text": "Sometimes scuba gear or a tiny speedboat."

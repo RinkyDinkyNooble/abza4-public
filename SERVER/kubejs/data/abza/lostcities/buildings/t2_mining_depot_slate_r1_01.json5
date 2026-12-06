@@ -1,0 +1,48 @@
+// t2_mining_depot_slate_r1_01: t2_mining_depot_slate turned 90 degrees clockwise
+{
+  "refpalette": "abza:t2_mining_depot_slate_r1",
+  "filler": "Ы",
+  "allowDoors": false,
+  "allowFillers": false,
+  "overrideFloors": true,
+  "minfloors": 6,
+  "maxfloors": 6,
+  "mincellars": 0,
+  "maxcellars": 0,
+  "parts": [
+    {
+      "part": "abza:t2_mining_depot_slate_r1_01_ground",
+      "floor": 0,
+      "top": false
+    },
+    {
+      "part": "abza:t2_mining_depot_slate_r1_01_l1",
+      "floor": 1,
+      "top": false
+    },
+    {
+      "part": "abza:t2_mining_depot_slate_r1_01_l2",
+      "floor": 2,
+      "top": false
+    },
+    {
+      "part": "abza:t2_mining_depot_slate_r1_01_l3",
+      "floor": 3,
+      "top": false
+    },
+    {
+      "part": "abza:t2_mining_depot_slate_r1_01_l4",
+      "floor": 4,
+      "top": false
+    },
+    {
+      "part": "abza:t2_mining_depot_slate_r1_01_top",
+      "floor": 5,
+      "top": false
+    },
+    {
+      "part": "abza:t2_mining_depot_slate_r1_01_cap",
+      "top": true
+    }
+  ]
+}

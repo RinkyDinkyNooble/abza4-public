@@ -3,431 +3,431 @@
   "palette": [
     {
       "char": "а",
-      "block": "betterblockz:cyberlight_thin_0[facing=down]"
+      "block": "abza:interior_door[facing=east,half=lower,hinge=right,open=false,powered=false]"
     },
     {
       "char": "б",
-      "block": "betterblockz:cyberlight_thin_0[facing=up]"
+      "block": "abza:interior_door[facing=east,half=upper,hinge=right,open=false,powered=false]"
     },
     {
       "char": "в",
-      "block": "betterblockz:cyberlight_thin_alt_0[facing=down]"
+      "block": "abza:interior_door[facing=west,half=lower,hinge=left,open=false,powered=false]"
     },
     {
       "char": "г",
-      "block": "betterblockz:eclipse_blockz_0"
+      "block": "abza:interior_door[facing=west,half=lower,hinge=right,open=false,powered=false]"
     },
     {
       "char": "д",
-      "block": "betterblockz:mint_blockz_8"
+      "block": "abza:interior_door[facing=west,half=upper,hinge=left,open=false,powered=false]"
     },
     {
       "char": "е",
+      "block": "abza:interior_door[facing=west,half=upper,hinge=right,open=false,powered=false]"
+    },
+    {
+      "char": "ж",
+      "block": "betterblockz:cyberlight_thin_0[facing=down]"
+    },
+    {
+      "char": "з",
+      "block": "betterblockz:cyberlight_thin_0[facing=up]"
+    },
+    {
+      "char": "и",
+      "block": "betterblockz:cyberlight_thin_alt_0[facing=down]"
+    },
+    {
+      "char": "й",
+      "block": "betterblockz:eclipse_blockz_0"
+    },
+    {
+      "char": "к",
+      "block": "betterblockz:mint_blockz_8"
+    },
+    {
+      "char": "л",
       "block": "lootr:lootr_chest[facing=south,type=single,waterlogged=false]",
       "tag": {
         "LootTable": "abza:chests/note/door"
       }
     },
     {
-      "char": "ж",
+      "char": "м",
       "block": "mdm:bathroom_mirror[facing=north,part=bottom]"
     },
     {
-      "char": "з",
+      "char": "н",
       "block": "mdm:bathroom_mirror[facing=north,part=main]"
     },
     {
-      "char": "и",
+      "char": "о",
       "block": "mdm:bathroom_mirror[facing=west,part=bottom]"
     },
     {
-      "char": "й",
+      "char": "п",
       "block": "mdm:bathroom_mirror[facing=west,part=main]"
     },
     {
-      "char": "к",
+      "char": "р",
       "block": "mdm:bathroom_sink[facing=north]"
     },
     {
-      "char": "л",
+      "char": "с",
       "block": "mdm:bathroom_sink[facing=west]"
     },
     {
-      "char": "м",
+      "char": "т",
       "block": "mdm:bedroom_set_1grey_bunk_bed[facing=west,part=main]",
       "tag": {
         "LootTable": "abza:chests/home/bedroom"
       }
     },
     {
-      "char": "н",
+      "char": "у",
       "block": "mdm:bedroom_set_1grey_bunk_bed[facing=west,part=right]"
     },
     {
-      "char": "о",
+      "char": "ф",
       "block": "mdm:bedroom_set_1grey_bunk_bed[facing=west,part=top]"
     },
     {
-      "char": "п",
+      "char": "х",
       "block": "mdm:bedroom_set_1grey_bunk_bed[facing=west,part=top_right]"
     },
     {
-      "char": "р",
+      "char": "ц",
       "block": "mdm:bedroom_set_1grey_nightstand_1[facing=north]",
       "tag": {
         "LootTable": "abza:chests/home/nightstand"
       }
     },
     {
-      "char": "с",
+      "char": "ч",
       "block": "mdm:bedroom_set_1grey_nightstand_1[facing=west]",
       "tag": {
         "LootTable": "abza:chests/home/nightstand"
       }
     },
     {
-      "char": "т",
+      "char": "ш",
       "block": "mdm:bedroom_set_1grey_single_bed[facing=west,part=front]",
       "tag": {
         "LootTable": "abza:chests/home/bedroom"
       }
     },
     {
-      "char": "у",
+      "char": "щ",
       "block": "mdm:bedroom_set_1grey_single_bed[facing=west,part=main]"
     },
     {
-      "char": "ф",
+      "char": "ъ",
       "block": "mdm:bedroom_set_1greywardrobe[facing=north,part=main]",
       "tag": {
         "LootTable": "abza:chests/emergency/locker"
       }
     },
     {
-      "char": "х",
+      "char": "ы",
       "block": "mdm:bedroom_set_1greywardrobe[facing=north,part=main]",
       "tag": {
         "LootTable": "abza:chests/home/bedroom"
       }
     },
     {
-      "char": "ц",
+      "char": "ь",
       "block": "mdm:bedroom_set_1greywardrobe[facing=north,part=top]"
     },
     {
-      "char": "ч",
+      "char": "э",
       "block": "mdm:bedroom_set_1greywardrobe[facing=south,part=main]",
       "tag": {
         "LootTable": "abza:chests/emergency/locker"
       }
     },
     {
-      "char": "ш",
+      "char": "ю",
       "block": "mdm:bedroom_set_1greywardrobe[facing=south,part=top]"
     },
     {
-      "char": "щ",
+      "char": "я",
       "block": "mdm:black_bench[facing=east,part=left]"
     },
     {
-      "char": "ъ",
+      "char": "ѐ",
       "block": "mdm:black_bench[facing=east,part=main]"
     },
     {
-      "char": "ы",
+      "char": "ё",
       "block": "mdm:black_bench[facing=east,part=right]"
     },
     {
-      "char": "ь",
+      "char": "ђ",
       "block": "mdm:black_bench[facing=south,part=left]"
     },
     {
-      "char": "э",
+      "char": "ѓ",
       "block": "mdm:black_bench[facing=south,part=main]"
     },
     {
-      "char": "ю",
+      "char": "є",
       "block": "mdm:black_bench[facing=south,part=right]"
     },
     {
-      "char": "я",
+      "char": "ѕ",
       "block": "mdm:black_desk_lamp[facing=north]"
     },
     {
-      "char": "ѐ",
+      "char": "і",
       "block": "mdm:black_desk_lamp[facing=west]"
     },
     {
-      "char": "ё",
+      "char": "ї",
       "block": "mdm:black_lamp[facing=north,part=main]"
     },
     {
-      "char": "ђ",
+      "char": "ј",
       "block": "mdm:black_lamp[facing=north,part=top]"
     },
     {
-      "char": "ѓ",
+      "char": "љ",
       "block": "mdm:black_modern_fridge_1[facing=north,part=main]",
       "tag": {
         "LootTable": "abza:chests/emergency/drugs"
       }
     },
     {
-      "char": "є",
+      "char": "њ",
       "block": "mdm:black_modern_fridge_1[facing=north,part=top]"
     },
     {
-      "char": "ѕ",
+      "char": "ћ",
       "block": "mdm:black_office_desk[facing=north,part=left]",
       "tag": {
         "LootTable": "abza:chests/emergency/office"
       }
     },
     {
-      "char": "і",
+      "char": "ќ",
       "block": "mdm:black_office_desk[facing=north,part=main]"
     },
     {
-      "char": "ї",
+      "char": "ѝ",
       "block": "mdm:black_office_desk[facing=north,part=right]"
     },
     {
-      "char": "ј",
+      "char": "ў",
       "block": "mdm:black_wall_clock[facing=west]"
     },
     {
-      "char": "љ",
+      "char": "џ",
       "block": "mdm:boxes[facing=north]",
       "tag": {
         "LootTable": "abza:chests/carpark/workshop"
       }
     },
     {
-      "char": "њ",
+      "char": "А",
       "block": "mdm:chlothesbin[facing=north]"
     },
     {
-      "char": "ћ",
+      "char": "Б",
       "block": "mdm:cork_board[facing=west,part=left]"
     },
     {
-      "char": "ќ",
+      "char": "В",
       "block": "mdm:cork_board[facing=west,part=main]"
     },
     {
-      "char": "ѝ",
+      "char": "Г",
       "block": "mdm:cork_board[facing=west,part=right]"
     },
     {
-      "char": "ў",
+      "char": "Д",
       "block": "mdm:document_folders[facing=north]"
     },
     {
-      "char": "џ",
+      "char": "Е",
       "block": "mdm:kitchen_set_3_bar_chair[facing=south]"
     },
     {
-      "char": "А",
+      "char": "Ж",
       "block": "mdm:modern_desk_1[facing=east,part=left]"
     },
     {
-      "char": "Б",
+      "char": "З",
       "block": "mdm:modern_desk_1[facing=east,part=main]"
     },
     {
-      "char": "В",
+      "char": "К",
       "block": "mdm:modern_desk_1[facing=east,part=right]"
     },
     {
-      "char": "Г",
+      "char": "Л",
       "block": "mdm:modern_desk_2[facing=north,part=left]"
     },
     {
-      "char": "Д",
+      "char": "М",
       "block": "mdm:modern_desk_2[facing=north,part=main]"
     },
     {
-      "char": "Е",
+      "char": "Н",
       "block": "mdm:modern_desk_2[facing=north,part=right]"
     },
     {
-      "char": "Ж",
+      "char": "О",
       "block": "mdm:office_set_1_chair[facing=south,part=main]"
     },
     {
-      "char": "З",
+      "char": "Р",
       "block": "mdm:office_set_1_chair[facing=south,part=top]"
     },
     {
-      "char": "К",
+      "char": "С",
       "block": "mdm:office_shelf[facing=east,part=main]",
       "tag": {
         "LootTable": "abza:chests/emergency/drugs"
       }
     },
     {
-      "char": "Л",
+      "char": "Т",
       "block": "mdm:office_shelf[facing=east,part=top]"
     },
     {
-      "char": "М",
+      "char": "У",
       "block": "mdm:pile_of_towels[facing=east]"
     },
     {
-      "char": "Н",
+      "char": "Х",
       "block": "mdm:potted_tree[facing=north,part=main]"
     },
     {
-      "char": "О",
+      "char": "Ч",
       "block": "mdm:potted_tree[facing=north,part=top]"
     },
     {
-      "char": "Р",
+      "char": "Ъ",
       "block": "mdm:rain_shower[facing=south]"
     },
     {
-      "char": "С",
+      "char": "Ы",
       "block": "mdm:ring_lamp"
     },
     {
-      "char": "Т",
+      "char": "Ь",
       "block": "mdm:set_1_cabinet[facing=south]",
       "tag": {
         "LootTable": "abza:chests/home/kitchen"
       }
     },
     {
-      "char": "У",
+      "char": "Э",
       "block": "mdm:set_1_chair[facing=west,part=main]"
     },
     {
-      "char": "Х",
+      "char": "Ю",
       "block": "mdm:set_1_chair[facing=west,part=top]"
     },
     {
-      "char": "Ч",
+      "char": "Я",
       "block": "mdm:set_1_fridge[facing=south,part=main]",
       "tag": {
         "LootTable": "abza:chests/home/fridge"
       }
     },
     {
-      "char": "Ъ",
+      "char": "Ѐ",
       "block": "mdm:set_1_fridge[facing=south,part=top]"
     },
     {
-      "char": "Ы",
+      "char": "Ё",
       "block": "mdm:set_1_hanging_cabinet[facing=south]",
       "tag": {
         "LootTable": "abza:chests/home/kitchen"
       }
     },
     {
-      "char": "Ь",
+      "char": "Ђ",
       "block": "mdm:set_1_oven_microwave[facing=south,part=main]",
       "tag": {
         "LootTable": "abza:chests/home/kitchen"
       }
     },
     {
-      "char": "Э",
+      "char": "Ѓ",
       "block": "mdm:set_1_oven_microwave[facing=south,part=top]"
     },
     {
-      "char": "Ю",
-      "block": "mdm:steel_shelf[facing=south,part=main]",
-      "tag": {
-        "LootTable": "abza:chests/carpark/workshop"
-      }
-    },
-    {
-      "char": "Я",
-      "block": "mdm:steel_shelf[facing=south,part=main]",
-      "tag": {
-        "LootTable": "abza:chests/emergency/kit"
-      }
-    },
-    {
-      "char": "Ѐ",
-      "block": "mdm:steel_shelf[facing=south,part=top]"
-    },
-    {
-      "char": "Ё",
-      "block": "mdm:steel_shelf[facing=west,part=main]",
-      "tag": {
-        "LootTable": "abza:chests/carpark/workshop"
-      }
-    },
-    {
-      "char": "Ђ",
-      "block": "mdm:steel_shelf[facing=west,part=main]",
-      "tag": {
-        "LootTable": "abza:chests/emergency/kit"
-      }
-    },
-    {
-      "char": "Ѓ",
-      "block": "mdm:steel_shelf[facing=west,part=top]"
-    },
-    {
       "char": "Є",
-      "block": "mdm:toilet[facing=north,part=main]"
+      "block": "mdm:steel_shelf[facing=south,part=main]",
+      "tag": {
+        "LootTable": "abza:chests/carpark/workshop"
+      }
     },
     {
       "char": "Ѕ",
-      "block": "mdm:toilet[facing=north,part=top]"
+      "block": "mdm:steel_shelf[facing=south,part=main]",
+      "tag": {
+        "LootTable": "abza:chests/emergency/kit"
+      }
     },
     {
       "char": "І",
-      "block": "mdm:towel_set_1[facing=east]"
+      "block": "mdm:steel_shelf[facing=south,part=top]"
     },
     {
       "char": "Ї",
-      "block": "mdm:wall_lamp[facing=east]"
+      "block": "mdm:steel_shelf[facing=west,part=main]",
+      "tag": {
+        "LootTable": "abza:chests/carpark/workshop"
+      }
     },
     {
       "char": "Ј",
-      "block": "mdm:wall_lamp[facing=north]"
+      "block": "mdm:steel_shelf[facing=west,part=main]",
+      "tag": {
+        "LootTable": "abza:chests/emergency/kit"
+      }
     },
     {
       "char": "Љ",
-      "block": "mdm:wall_lamp[facing=west]"
+      "block": "mdm:steel_shelf[facing=west,part=top]"
     },
     {
       "char": "Њ",
-      "block": "mdm:white_board[facing=south,part=left]"
+      "block": "mdm:toilet[facing=north,part=main]"
     },
     {
       "char": "Ћ",
-      "block": "mdm:white_board[facing=south,part=main]"
+      "block": "mdm:toilet[facing=north,part=top]"
     },
     {
       "char": "Ќ",
-      "block": "mdm:white_board[facing=south,part=right]"
+      "block": "mdm:towel_set_1[facing=east]"
     },
     {
       "char": "Ѝ",
-      "block": "minecraft:birch_door[facing=east,half=lower,hinge=right,open=false,powered=false]"
+      "block": "mdm:wall_lamp[facing=east]"
     },
     {
       "char": "Ў",
-      "block": "minecraft:birch_door[facing=east,half=upper,hinge=right,open=false,powered=false]"
+      "block": "mdm:wall_lamp[facing=north]"
     },
     {
       "char": "Џ",
-      "block": "minecraft:birch_door[facing=west,half=lower,hinge=left,open=false,powered=false]"
+      "block": "mdm:wall_lamp[facing=west]"
     },
     {
       "char": "Ѡ",
-      "block": "minecraft:birch_door[facing=west,half=lower,hinge=right,open=false,powered=false]"
+      "block": "mdm:white_board[facing=south,part=left]"
     },
     {
       "char": "ѡ",
-      "block": "minecraft:birch_door[facing=west,half=upper,hinge=left,open=false,powered=false]"
+      "block": "mdm:white_board[facing=south,part=main]"
     },
     {
       "char": "Ѣ",
-      "block": "minecraft:birch_door[facing=west,half=upper,hinge=right,open=false,powered=false]"
+      "block": "mdm:white_board[facing=south,part=right]"
     },
     {
       "char": "ѣ",
@@ -588,51 +588,51 @@
     },
     {
       "char": "Ҍ",
-      "block": "minecraft:oak_door[facing=east,half=lower,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=east,half=lower,hinge=left,open=false]"
     },
     {
       "char": "ҍ",
-      "block": "minecraft:oak_door[facing=east,half=lower,hinge=right,open=false]"
+      "block": "abza:glass_door[facing=east,half=lower,hinge=right,open=false]"
     },
     {
       "char": "Ҏ",
-      "block": "minecraft:oak_door[facing=east,half=upper,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=east,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ҏ",
-      "block": "minecraft:oak_door[facing=east,half=upper,hinge=right,open=false]"
+      "block": "abza:glass_door[facing=east,half=upper,hinge=right,open=false]"
     },
     {
       "char": "Ґ",
-      "block": "minecraft:oak_door[facing=north,half=lower,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=north,half=lower,hinge=left,open=false]"
     },
     {
       "char": "ґ",
-      "block": "minecraft:oak_door[facing=north,half=lower,hinge=right,open=false]"
+      "block": "abza:glass_door[facing=north,half=lower,hinge=right,open=false]"
     },
     {
       "char": "Ғ",
-      "block": "minecraft:oak_door[facing=north,half=upper,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=north,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ғ",
-      "block": "minecraft:oak_door[facing=north,half=upper,hinge=right,open=false]"
+      "block": "abza:glass_door[facing=north,half=upper,hinge=right,open=false]"
     },
     {
       "char": "Ҕ",
-      "block": "minecraft:oak_door[facing=west,half=lower,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=west,half=lower,hinge=left,open=false]"
     },
     {
       "char": "ҕ",
-      "block": "minecraft:oak_door[facing=west,half=lower,hinge=right,open=false]"
+      "block": "abza:glass_door[facing=west,half=lower,hinge=right,open=false]"
     },
     {
       "char": "Җ",
-      "block": "minecraft:oak_door[facing=west,half=upper,hinge=left,open=false]"
+      "block": "abza:glass_door[facing=west,half=upper,hinge=left,open=false]"
     },
     {
       "char": "җ",
-      "block": "minecraft:oak_door[facing=west,half=upper,hinge=right,open=false]"
+      "block": "abza:glass_door[facing=west,half=upper,hinge=right,open=false]"
     },
     {
       "char": "Ҙ",
@@ -676,19 +676,19 @@
     },
     {
       "char": "Ң",
-      "block": "minecraft:birch_door[facing=east,half=lower,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=east,half=lower,hinge=left,open=false]"
     },
     {
       "char": "ң",
-      "block": "minecraft:birch_door[facing=east,half=upper,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=east,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ҥ",
-      "block": "minecraft:birch_door[facing=south,half=lower,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=south,half=lower,hinge=left,open=false]"
     },
     {
       "char": "ҥ",
-      "block": "minecraft:birch_door[facing=south,half=upper,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=south,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ҧ",

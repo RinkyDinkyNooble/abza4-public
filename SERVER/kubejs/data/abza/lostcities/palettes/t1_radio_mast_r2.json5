@@ -314,19 +314,19 @@
     },
     {
       "char": "О",
-      "block": "minecraft:dark_oak_door[facing=north,half=lower,hinge=left,open=false]"
+      "block": "abza:steel_door[facing=north,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Р",
-      "block": "minecraft:dark_oak_door[facing=north,half=lower,hinge=right,open=false]"
+      "block": "abza:steel_door[facing=north,half=lower,hinge=right,open=false]"
     },
     {
       "char": "С",
-      "block": "minecraft:dark_oak_door[facing=north,half=upper,hinge=left,open=false]"
+      "block": "abza:steel_door[facing=north,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Т",
-      "block": "minecraft:dark_oak_door[facing=north,half=upper,hinge=right,open=false]"
+      "block": "abza:steel_door[facing=north,half=upper,hinge=right,open=false]"
     },
     {
       "char": "У",

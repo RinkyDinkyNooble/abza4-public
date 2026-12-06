@@ -1,0 +1,7 @@
+{
+  "item.tacz.ammo_box.diamond": "弹药箱",
+  "item.tacz.ammo_box.gold": "弹药盒",
+  "item.tacz.ammo_box.iron": "弹药罐",
+  "tooltip.tacz.ammo_box.usage.deposit": "只能装一种弹药。",
+  "tooltip.tacz.ammo_box.usage.remove": "拿起它右击弹药或空槽位。"
+}

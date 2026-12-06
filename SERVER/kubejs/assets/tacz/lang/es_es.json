@@ -1,0 +1,7 @@
+{
+  "item.tacz.ammo_box.diamond": "Cajón de munición",
+  "item.tacz.ammo_box.gold": "Caja de munición",
+  "item.tacz.ammo_box.iron": "Lata de munición",
+  "tooltip.tacz.ammo_box.usage.deposit": "Guarda un solo tipo de bala.",
+  "tooltip.tacz.ammo_box.usage.remove": "Haz clic derecho con la caja en balas o en una ranura vacía."
+}

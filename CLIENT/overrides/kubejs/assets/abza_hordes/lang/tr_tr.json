@@ -1,0 +1,12 @@
+{
+  "message.abza.horde.arrive.end": "Sokaklar sessizleşiyor.",
+  "message.abza.horde.arrive.start": "Ölüler sizi duydu. Geliyorlar.",
+  "message.abza.horde.escape.end": "Sokaklar sessizleşiyor.",
+  "message.abza.horde.escape.start": "Aşağıdaki her şey uyandı. Çıkın oradan.",
+  "message.abza.horde.t1.end": "Ölüler yine sessizleşti.",
+  "message.abza.horde.t1.start": "Ölüler geliyor. Mevzinizi koruyun.",
+  "message.abza.horde.t2.end": "Açlık uzaklaşıyor, şimdilik.",
+  "message.abza.horde.t2.start": "Karın içinden aç bir şey çıkıyor.",
+  "message.abza.horde.t3.end": "Vızıltı diniyor.",
+  "message.abza.horde.t3.start": "Böcek sürüsü havalanıyor."
+}

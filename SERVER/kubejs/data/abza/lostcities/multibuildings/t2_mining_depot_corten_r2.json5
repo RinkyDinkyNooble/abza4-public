@@ -1,0 +1,9 @@
+// t2_mining_depot_corten_r2: t2_mining_depot_corten turned 180 degrees clockwise
+{
+  "dimx": 2,
+  "dimz": 1,
+  "buildings": [
+    ["abza:t2_mining_depot_corten_r2_00"],
+    ["abza:t2_mining_depot_corten_r2_10"]
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "message.abza.horde.arrive.end": "Le silence retombe sur les rues.",
+  "message.abza.horde.arrive.start": "Les morts vous ont entendu. Ils arrivent.",
+  "message.abza.horde.escape.end": "Le silence retombe sur les rues.",
+  "message.abza.horde.escape.start": "Tout est réveillé là-dessous. Sortez.",
+  "message.abza.horde.t1.end": "Les morts se taisent à nouveau.",
+  "message.abza.horde.t1.start": "Les morts arrivent. Tenez bon.",
+  "message.abza.horde.t2.end": "La faim s'éloigne, pour l'instant.",
+  "message.abza.horde.t2.start": "Quelque chose d'affamé sort de la neige.",
+  "message.abza.horde.t3.end": "Le bourdonnement s'estompe.",
+  "message.abza.horde.t3.start": "L'essaim se lève."
+}

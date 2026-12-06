@@ -1,23 +1,11 @@
 {
   "title": {
-    "text": "Survival",
+    "translate": "abza_tips.title.survival",
     "color": "#A3B1FF",
     "bold": true
   },
   "tip": {
-    "text": "",
-    "extra": [
-      {
-        "text": "You don't heal over time until you take your region's "
-      },
-      {
-        "text": "vaccine",
-        "color": "yellow"
-      },
-      {
-        "text": "."
-      }
-    ]
+    "translate": "abza_tips.tip.survival_no_regen"
   },
   "cycleTime": 6000
 }

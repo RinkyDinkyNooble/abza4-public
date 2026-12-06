@@ -1,4 +1,4 @@
-// Earth, T1: city styles, scattered buildings, highways
+// Earth, T1 and T2: city styles, scattered buildings, highways
 {
   // Blocks outside cities: highways, bridges, scattered buildings
   "outsidestyle": "abza:earth",
@@ -193,21 +193,207 @@
         "biomes": {
           "if_any": ["#abza:tier1_wilds"]
         }
+      },
+      {
+        "name": "abza:t2_fishing_harbour",
+        "weight": 4,
+        "maxheightdiff": 4,
+        "biomes": {
+          "if_any": ["minecraft:snowy_beach"]
+        }
+      },
+      {
+        "name": "abza:t2_fishing_harbour_r1",
+        "weight": 4,
+        "maxheightdiff": 4,
+        "biomes": {
+          "if_any": ["minecraft:snowy_beach"]
+        }
+      },
+      {
+        "name": "abza:t2_fishing_harbour_r2",
+        "weight": 4,
+        "maxheightdiff": 4,
+        "biomes": {
+          "if_any": ["minecraft:snowy_beach"]
+        }
+      },
+      {
+        "name": "abza:t2_fishing_harbour_r3",
+        "weight": 4,
+        "maxheightdiff": 4,
+        "biomes": {
+          "if_any": ["minecraft:snowy_beach"]
+        }
+      },
+      {
+        "name": "abza:t2_mining_depot",
+        "weight": 2,
+        "maxheightdiff": 8,
+        "biomes": {
+          "if_any": ["minecraft:grove", "minecraft:snowy_slopes"]
+        }
+      },
+      {
+        "name": "abza:t2_mining_depot_r1",
+        "weight": 3,
+        "maxheightdiff": 8,
+        "biomes": {
+          "if_any": ["minecraft:grove", "minecraft:snowy_slopes"]
+        }
+      },
+      {
+        "name": "abza:t2_mining_depot_r2",
+        "weight": 2,
+        "maxheightdiff": 8,
+        "biomes": {
+          "if_any": ["minecraft:grove", "minecraft:snowy_slopes"]
+        }
+      },
+      {
+        "name": "abza:t2_mining_depot_r3",
+        "weight": 3,
+        "maxheightdiff": 8,
+        "biomes": {
+          "if_any": ["minecraft:grove", "minecraft:snowy_slopes"]
+        }
+      },
+      {
+        "name": "abza:t2_fishing_harbour_slate",
+        "weight": 4,
+        "maxheightdiff": 4,
+        "biomes": {
+          "if_any": ["minecraft:snowy_beach"]
+        }
+      },
+      {
+        "name": "abza:t2_fishing_harbour_slate_r1",
+        "weight": 5,
+        "maxheightdiff": 4,
+        "biomes": {
+          "if_any": ["minecraft:snowy_beach"]
+        }
+      },
+      {
+        "name": "abza:t2_fishing_harbour_slate_r2",
+        "weight": 4,
+        "maxheightdiff": 4,
+        "biomes": {
+          "if_any": ["minecraft:snowy_beach"]
+        }
+      },
+      {
+        "name": "abza:t2_fishing_harbour_slate_r3",
+        "weight": 4,
+        "maxheightdiff": 4,
+        "biomes": {
+          "if_any": ["minecraft:snowy_beach"]
+        }
+      },
+      {
+        "name": "abza:t2_fishing_harbour_corten",
+        "weight": 4,
+        "maxheightdiff": 4,
+        "biomes": {
+          "if_any": ["minecraft:snowy_beach"]
+        }
+      },
+      {
+        "name": "abza:t2_fishing_harbour_corten_r1",
+        "weight": 4,
+        "maxheightdiff": 4,
+        "biomes": {
+          "if_any": ["minecraft:snowy_beach"]
+        }
+      },
+      {
+        "name": "abza:t2_fishing_harbour_corten_r2",
+        "weight": 4,
+        "maxheightdiff": 4,
+        "biomes": {
+          "if_any": ["minecraft:snowy_beach"]
+        }
+      },
+      {
+        "name": "abza:t2_fishing_harbour_corten_r3",
+        "weight": 5,
+        "maxheightdiff": 4,
+        "biomes": {
+          "if_any": ["minecraft:snowy_beach"]
+        }
+      },
+      {
+        "name": "abza:t2_mining_depot_slate",
+        "weight": 2,
+        "maxheightdiff": 8,
+        "biomes": {
+          "if_any": ["minecraft:grove", "minecraft:snowy_slopes"]
+        }
+      },
+      {
+        "name": "abza:t2_mining_depot_slate_r1",
+        "weight": 3,
+        "maxheightdiff": 8,
+        "biomes": {
+          "if_any": ["minecraft:grove", "minecraft:snowy_slopes"]
+        }
+      },
+      {
+        "name": "abza:t2_mining_depot_slate_r2",
+        "weight": 2,
+        "maxheightdiff": 8,
+        "biomes": {
+          "if_any": ["minecraft:grove", "minecraft:snowy_slopes"]
+        }
+      },
+      {
+        "name": "abza:t2_mining_depot_slate_r3",
+        "weight": 3,
+        "maxheightdiff": 8,
+        "biomes": {
+          "if_any": ["minecraft:grove", "minecraft:snowy_slopes"]
+        }
+      },
+      {
+        "name": "abza:t2_mining_depot_corten",
+        "weight": 2,
+        "maxheightdiff": 8,
+        "biomes": {
+          "if_any": ["minecraft:grove", "minecraft:snowy_slopes"]
+        }
+      },
+      {
+        "name": "abza:t2_mining_depot_corten_r1",
+        "weight": 3,
+        "maxheightdiff": 8,
+        "biomes": {
+          "if_any": ["minecraft:grove", "minecraft:snowy_slopes"]
+        }
+      },
+      {
+        "name": "abza:t2_mining_depot_corten_r2",
+        "weight": 2,
+        "maxheightdiff": 8,
+        "biomes": {
+          "if_any": ["minecraft:grove", "minecraft:snowy_slopes"]
+        }
+      },
+      {
+        "name": "abza:t2_mining_depot_corten_r3",
+        "weight": 3,
+        "maxheightdiff": 8,
+        "biomes": {
+          "if_any": ["minecraft:grove", "minecraft:snowy_slopes"]
+        }
       }
     ]
   },
-  // City density by biome: none in the wilds, T2, T3, few on water
+  // City density by biome: none in the wilds, T3, few on water
   "citybiomemultipliers": [
     {
       "multiplier": 0.0,
       "biomes": {
         "if_any": ["#abza:wilds"]
-      }
-    },
-    {
-      "multiplier": 0.0,
-      "biomes": {
-        "if_any": ["#abza:tier2"]
       }
     },
     {
@@ -244,6 +430,20 @@
         "if_any": ["#abza:tier1"]
       },
       "citystyle": "abza:t1_town"
+    },
+    {
+      "factor": 1.0,
+      "biomes": {
+        "if_any": ["#abza:tier2"]
+      },
+      "citystyle": "abza:t2_city"
+    },
+    {
+      "factor": 1.5,
+      "biomes": {
+        "if_any": ["#abza:tier2"]
+      },
+      "citystyle": "abza:t2_town"
     },
     {
       "factor": 0.001,

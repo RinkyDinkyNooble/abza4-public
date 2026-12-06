@@ -1,6 +1,6 @@
 {
   "name": "Field Guide",
-  "landing_text": "Bosses, and the buildings worth looting.",
+  "landing_text": "Bosses, creatures, and the buildings worth looting.",
   "version": 1,
   "model": "patchouli:book_brown",
   "show_progress": false,

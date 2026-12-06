@@ -1,0 +1,19 @@
+{
+  "name": "Zombie",
+  "icon": "minecraft:rotten_flesh",
+  "category": "patchouli:zombies",
+  "sortnum": 55,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:zombie",
+      "name": "Zombie",
+      "text": "A Tier 1 zombie. 22 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, at night or in the dark.$(li)Comes in groups of 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on every horde night."
+    }
+  ]
+}

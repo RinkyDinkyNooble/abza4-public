@@ -1,0 +1,98 @@
+// T2, towns
+{
+  "inherit": "abza:earth_tunits",
+  "style": "abza:earth",
+  "buildingsettings": {
+    "maxfloors": 4,
+    "mincellars": 0,
+    "maxcellars": 2,
+    "buildingchance": 0.45
+  },
+  "streetblocks": {
+    "border": "Գ",
+    "wall": " ",
+    "street": "Գ",
+    "frontchance": 0.0,
+    "parts": {
+      "full": "abza:t2_street_all",
+      "straight": "abza:t2_street_straight",
+      "bend": "abza:t2_street_bend",
+      "t": "abza:t2_street_t",
+      "all": "abza:t2_street_all",
+      "end": "abza:t2_street_end",
+      "none": "abza:t2_street_none",
+      "connector": "abza:t2_avenue_connector",
+      "stair": "abza:t2_street_stair"
+    },
+    "largeparts": {
+      "full": "abza:t2_avenue_all",
+      "straight": "abza:t2_avenue_straight",
+      "bend": "abza:t2_avenue_bend",
+      "t": "abza:t2_avenue_t",
+      "all": "abza:t2_avenue_all",
+      "end": "abza:t2_avenue_end",
+      "none": "abza:t2_avenue_none",
+      "connector": "abza:t2_avenue_connector",
+      "stair": "abza:t2_avenue_stair"
+    },
+    "tertiaryparts": {
+      "full": "abza:t2_lane_all",
+      "straight": "abza:t2_lane_straight",
+      "bend": "abza:t2_lane_bend",
+      "t": "abza:t2_lane_t",
+      "all": "abza:t2_lane_all",
+      "end": "abza:t2_lane_end",
+      "none": "abza:t2_lane_none",
+      "connector": "abza:t2_avenue_connector",
+      "stair": "abza:t2_lane_stair"
+    }
+  },
+  "selectors": {
+    "bridges": [
+      {
+        "factor": 1.0,
+        "value": "abza:t2_bridge"
+      }
+    ],
+    "largebridges": [
+      {
+        "factor": 1.0,
+        "value": "abza:t2_bridge"
+      }
+    ],
+    "buildings": [
+      {
+        "factor": 0.9999,
+        "value": "abza:t2_home_detached"
+      },
+      {
+        "factor": 0.9999,
+        "value": "abza:t2_home_bungalow"
+      },
+      {
+        "factor": 0.9999,
+        "value": "abza:t2_cabin_home"
+      },
+      {
+        "factor": 0.3999,
+        "value": "abza:t2_corner_shop"
+      }
+    ],
+    "multibuildings": [
+      {
+        "factor": 0.3999,
+        "value": "abza:t2_office"
+      },
+      {
+        "factor": 0.3999,
+        "value": "abza:t2_bank"
+      },
+      {
+        "factor": 0.3999,
+        "value": "abza:t2_construction"
+      }
+    ]
+  },
+  "selection": "norepeat",
+  "multiselection": "deck"
+}

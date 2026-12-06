@@ -1,0 +1,13 @@
+{
+  "item.sophisticatedbackpacks.backpack": "Plecak Tier 1",
+  "item.sophisticatedbackpacks.copper_backpack": "Plecak Tier 2",
+  "item.sophisticatedbackpacks.diamond_backpack": "Plecak Tier 5",
+  "item.sophisticatedbackpacks.gold_backpack": "Plecak Tier 4",
+  "item.sophisticatedbackpacks.iron_backpack": "Plecak Tier 3",
+  "item.sophisticatedbackpacks.netherite_backpack": "Plecak Tier 6",
+  "item.sophisticatedbackpacks.stack_upgrade_starter_tier": "Ulepszenie stosów Tier 1",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_1": "Ulepszenie stosów Tier 2",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_2": "Ulepszenie stosów Tier 3",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_3": "Ulepszenie stosów Tier 4",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_4": "Ulepszenie stosów Tier 5"
+}

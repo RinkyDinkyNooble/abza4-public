@@ -1,0 +1,7 @@
+{
+  "item.tacz.ammo_box.diamond": "大型弾薬箱",
+  "item.tacz.ammo_box.gold": "弾薬箱",
+  "item.tacz.ammo_box.iron": "弾薬缶",
+  "tooltip.tacz.ammo_box.usage.deposit": "1種類の弾薬を収納できる。",
+  "tooltip.tacz.ammo_box.usage.remove": "持った状態で弾薬か空きスロットを右クリック。"
+}

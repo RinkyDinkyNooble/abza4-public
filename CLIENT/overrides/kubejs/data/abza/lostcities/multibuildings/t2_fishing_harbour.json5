@@ -1,0 +1,13 @@
+// t2_fishing_harbour: 2 by 1 chunks, 2 storeys, outside cities
+{
+  "dimx": 2,
+  "dimz": 1,
+  "buildings": [
+    [
+      "abza:t2_fishing_harbour_00"
+    ],
+    [
+      "abza:t2_fishing_harbour_10"
+    ]
+  ]
+}

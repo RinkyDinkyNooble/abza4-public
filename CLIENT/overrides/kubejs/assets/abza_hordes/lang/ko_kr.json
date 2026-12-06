@@ -1,0 +1,12 @@
+{
+  "message.abza.horde.arrive.end": "거리가 조용해졌다.",
+  "message.abza.horde.arrive.start": "죽은 자들이 들었다. 몰려온다.",
+  "message.abza.horde.escape.end": "거리가 조용해졌다.",
+  "message.abza.horde.escape.start": "저 아래 모든 것이 깨어났다. 빠져나가라.",
+  "message.abza.horde.t1.end": "죽은 자들이 다시 잠잠해졌다.",
+  "message.abza.horde.t1.start": "죽은 자들이 몰려온다. 버텨라.",
+  "message.abza.horde.t2.end": "굶주림이 물러갔다. 지금은.",
+  "message.abza.horde.t2.start": "굶주린 무언가가 눈 속에서 기어 나온다.",
+  "message.abza.horde.t3.end": "윙윙거림이 잦아든다.",
+  "message.abza.horde.t3.start": "떼가 날아오른다."
+}

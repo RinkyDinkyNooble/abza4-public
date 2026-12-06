@@ -1,0 +1,26 @@
+{
+  "name": "Spore Zombie",
+  "icon": "infectious:spore_zombie_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 47,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:spore_zombie",
+      "scale": 0.629,
+      "offset": 0.37,
+      "name": "Spore Zombie",
+      "text": "A Tier 1 zombie. 23 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, at night or in the dark.$(li)Comes in groups of 2 to 8.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: $(l:weapons/kinds)Volatile$().$(li)Takes 50% more damage from pistols and rifles.$(li)Takes 40% less damage from shotguns and melee."
+    }
+  ]
+}

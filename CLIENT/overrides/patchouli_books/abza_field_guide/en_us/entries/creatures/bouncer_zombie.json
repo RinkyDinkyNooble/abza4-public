@@ -1,0 +1,21 @@
+{
+  "name": "Bouncer Zombie",
+  "icon": "infectious:bouncer_zombie_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:bouncer_zombie",
+      "scale": 0.824,
+      "offset": 0.1,
+      "name": "Bouncer Zombie",
+      "text": "A Tier 1 zombie. 19 health, 8 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, outdoors at night.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    }
+  ]
+}

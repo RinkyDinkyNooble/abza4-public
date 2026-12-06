@@ -1,0 +1,7 @@
+{
+  "item.tacz.ammo_box.diamond": "Munitionskiste",
+  "item.tacz.ammo_box.gold": "Munitionskasten",
+  "item.tacz.ammo_box.iron": "Munitionsdose",
+  "tooltip.tacz.ammo_box.usage.deposit": "Fasst eine Patronensorte.",
+  "tooltip.tacz.ammo_box.usage.remove": "Klicke damit Patronen oder einen leeren Slot rechts an."
+}

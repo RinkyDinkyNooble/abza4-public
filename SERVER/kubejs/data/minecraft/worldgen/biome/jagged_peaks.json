@@ -16,10 +16,12 @@
       "tick_delay": 6000
     },
     "music": {
-      "max_delay": 24000,
-      "min_delay": 12000,
-      "replace_current_music": false,
-      "sound": "minecraft:music.overworld.jagged_peaks"
+      "sound": {
+        "sound_id": "abza:music.t2"
+      },
+      "min_delay": 6000,
+      "max_delay": 12000,
+      "replace_current_music": false
     },
     "sky_color": 8756735,
     "water_color": 4159204,

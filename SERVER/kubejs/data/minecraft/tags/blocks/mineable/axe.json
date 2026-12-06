@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "abza:front_door",
+      "required": false
+    },
+    {
+      "id": "abza:interior_door",
+      "required": false
+    }
+  ]
+}

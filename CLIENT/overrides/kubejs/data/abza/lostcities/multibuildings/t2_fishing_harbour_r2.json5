@@ -1,0 +1,9 @@
+// t2_fishing_harbour_r2: t2_fishing_harbour turned 180 degrees clockwise
+{
+  "dimx": 2,
+  "dimz": 1,
+  "buildings": [
+    ["abza:t2_fishing_harbour_r2_00"],
+    ["abza:t2_fishing_harbour_r2_10"]
+  ]
+}

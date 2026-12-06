@@ -1,0 +1,26 @@
+{
+  "name": "Zombie Tower (5 high)",
+  "icon": "infectious:tower_zombie_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 79,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:tower_zombie",
+      "scale": 0.857,
+      "offset": 0.12,
+      "name": "Zombie Tower (5 high)",
+      "text": "A Tier 1 zombie. 15 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, at night or in the dark.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: $(l:weapons/kinds)Brute$().$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

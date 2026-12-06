@@ -1,0 +1,21 @@
+{
+  "name": "Withered Zombie",
+  "icon": "infectious:withered_zombie_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 54,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:withered_zombie",
+      "scale": 0.793,
+      "offset": 0.12,
+      "name": "Withered Zombie",
+      "text": "A Tier 1 zombie. 15 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, only indoors in the dark.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    }
+  ]
+}

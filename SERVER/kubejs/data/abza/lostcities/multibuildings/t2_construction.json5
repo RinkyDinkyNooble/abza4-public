@@ -1,0 +1,17 @@
+// t2_construction: 2 by 2 chunks, 24 storeys and 2 cellars
+{
+  "rotations": [0, 90, 180, 270],
+  "skins": [{"name": "base", "factor": 0.1333}, {"name": "corten", "factor": 0.1333}, {"name": "slate", "factor": 0.1333}],
+  "dimx": 2,
+  "dimz": 2,
+  "buildings": [
+    [
+      "abza:t2_construction_00",
+      "abza:t2_construction_01"
+    ],
+    [
+      "abza:t2_construction_10",
+      "abza:t2_construction_11"
+    ]
+  ]
+}

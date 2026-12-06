@@ -1,0 +1,13 @@
+{
+  "item.sophisticatedbackpacks.backpack": "1티어 배낭",
+  "item.sophisticatedbackpacks.copper_backpack": "2티어 배낭",
+  "item.sophisticatedbackpacks.diamond_backpack": "5티어 배낭",
+  "item.sophisticatedbackpacks.gold_backpack": "4티어 배낭",
+  "item.sophisticatedbackpacks.iron_backpack": "3티어 배낭",
+  "item.sophisticatedbackpacks.netherite_backpack": "6티어 배낭",
+  "item.sophisticatedbackpacks.stack_upgrade_starter_tier": "1티어 쌓기 기능",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_1": "2티어 쌓기 기능",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_2": "3티어 쌓기 기능",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_3": "4티어 쌓기 기능",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_4": "5티어 쌓기 기능"
+}

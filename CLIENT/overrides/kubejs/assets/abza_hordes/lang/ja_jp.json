@@ -1,0 +1,12 @@
+{
+  "message.abza.horde.arrive.end": "通りが静まり返る。",
+  "message.abza.horde.arrive.start": "死者に気づかれた。来るぞ。",
+  "message.abza.horde.escape.end": "通りが静まり返る。",
+  "message.abza.horde.escape.start": "下にいる奴らが全部目を覚ました。脱出しろ。",
+  "message.abza.horde.t1.end": "死者は再び静まった。",
+  "message.abza.horde.t1.start": "死者が来る。持ちこたえろ。",
+  "message.abza.horde.t2.end": "飢えは去った。今のところは。",
+  "message.abza.horde.t2.start": "飢えた何かが雪の中から現れる。",
+  "message.abza.horde.t3.end": "羽音が遠ざかっていく。",
+  "message.abza.horde.t3.start": "群れが湧き上がる。"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Bucket Zombie",
+  "icon": "infectious:bucket_zombie_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:bucket_zombie",
+      "scale": 0.699,
+      "offset": 0.26,
+      "name": "Bucket Zombie",
+      "text": "A Tier 1 zombie. 15 health, 12 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, at night or in the dark.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: $(l:weapons/kinds)Armoured$().$(li)Takes 50% more damage from rifles and sniper rifles.$(li)Takes 40% less damage from pistols, submachine guns, shotguns and melee."
+    }
+  ]
+}

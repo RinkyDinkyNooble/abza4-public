@@ -333,19 +333,19 @@
     },
     {
       "char": "У",
-      "block": "minecraft:spruce_door[facing=south,half=lower,hinge=left,open=false]"
+      "block": "abza:front_door[facing=south,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Х",
-      "block": "minecraft:spruce_door[facing=south,half=lower,hinge=right,open=false]"
+      "block": "abza:front_door[facing=south,half=lower,hinge=right,open=false]"
     },
     {
       "char": "Ч",
-      "block": "minecraft:spruce_door[facing=south,half=upper,hinge=left,open=false]"
+      "block": "abza:front_door[facing=south,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ъ",
-      "block": "minecraft:spruce_door[facing=south,half=upper,hinge=right,open=false]"
+      "block": "abza:front_door[facing=south,half=upper,hinge=right,open=false]"
     },
     {
       "char": "Ы",
@@ -381,19 +381,19 @@
     },
     {
       "char": "Ѓ",
-      "block": "minecraft:birch_door[facing=south,half=lower,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=south,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Є",
-      "block": "minecraft:birch_door[facing=south,half=upper,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=south,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ѕ",
-      "block": "minecraft:birch_door[facing=west,half=lower,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=west,half=lower,hinge=left,open=false]"
     },
     {
       "char": "І",
-      "block": "minecraft:birch_door[facing=west,half=upper,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=west,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ї",

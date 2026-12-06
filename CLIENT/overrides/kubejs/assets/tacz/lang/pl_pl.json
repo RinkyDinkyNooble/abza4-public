@@ -1,0 +1,7 @@
+{
+  "item.tacz.ammo_box.diamond": "Skrzynia na amunicję",
+  "item.tacz.ammo_box.gold": "Skrzynka na amunicję",
+  "item.tacz.ammo_box.iron": "Puszka na amunicję",
+  "tooltip.tacz.ammo_box.usage.deposit": "Mieści jeden rodzaj amunicji.",
+  "tooltip.tacz.ammo_box.usage.remove": "Kliknij nią prawym przyciskiem na naboje lub pusty slot."
+}

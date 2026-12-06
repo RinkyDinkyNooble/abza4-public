@@ -1,6 +1,6 @@
 {
   "name": "Mid-rise flats",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:springfield1873\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "icon": "minecraft:chest",
   "category": "patchouli:buildings",
   "sortnum": 19,
   "pages": [
@@ -19,11 +19,9 @@
       "text": "$(li)3 to 12 zombies.$(br2)Sometimes a safe locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:springfield1873\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
-      "link_recipe": false,
+      "type": "patchouli:text",
       "title": "Notable loot",
-      "text": "Lots of money, ammo and food. Sometimes a gun."
+      "text": "Lots of money, ammo and food."
     }
   ]
 }

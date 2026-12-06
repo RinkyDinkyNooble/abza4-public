@@ -15,7 +15,7 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)377 health, 5 armour.$(li)Heals if you stop attacking it."
+      "text": "$(li)377 health, 5 armour.$(li)Kind: $(l:weapons/kinds)Brute$().$(li)Takes twice the damage from sniper rifles and explosives.$(li)Takes 75% less damage from pistols, submachine guns and melee.$(li)Heals if you stop attacking it."
     }
   ]
 }

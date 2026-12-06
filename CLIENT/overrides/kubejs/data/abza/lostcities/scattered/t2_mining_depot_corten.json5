@@ -1,0 +1,7 @@
+// Mining depot, outside cities
+{
+  "multibuilding": "abza:t2_mining_depot_corten",
+  "terrainheight": "highest",
+  "terrainfix": "repeatslice",
+  "heightoffset": -4
+}

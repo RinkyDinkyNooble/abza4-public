@@ -14,8 +14,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 36.75d
-			x: 15.75d
+			width: 44.92d
+			x: 19.25d
 			y: -2.62d
 		}
 		{
@@ -25,8 +25,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 36.75d
-			x: 15.75d
+			width: 44.92d
+			x: 19.25d
 			y: 2.62d
 		}
 		{
@@ -48,7 +48,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 31.5d
+			x: 38.5d
 			y: 0.0d
 		}
 		{
@@ -56,7 +56,7 @@
 			image: "abza:textures/quests/ores_t2.png"
 			rotation: 0.0d
 			width: 8.0d
-			x: 15.75d
+			x: 19.25d
 			y: 8.74d
 		}
 	]
@@ -226,6 +226,52 @@
 			y: -2.62d
 		}
 		{
+			description: [
+				"&e×2&r the metal of smelting. The chamber burns &eoxygen&r from the separator."
+			]
+			icon: "mekanism:clump_iron"
+			id: "68A424BD2082E968"
+			shape: "circle"
+			tasks: [
+				{
+					icon: "mekanism:clump_iron"
+					id: "085D634B03909B04"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "or(item(mekanism:clump_iron)item(mekanism:clump_copper)item(mekanism:clump_gold)item(mekanism:clump_tin)item(mekanism:clump_osmium)item(mekanism:clump_lead)item(mekanism:clump_uranium))"
+						}
+					}
+					title: "Any clumps"
+					type: "item"
+				}
+			]
+			title: "Clumps: Ore Stage 2"
+			x: 24.5d
+			y: -2.62d
+		}
+		{
+			description: [
+				"Cuts the gas a chamber burns: oxygen now, hydrogen chloride later."
+			]
+			icon: "mekanism:upgrade_gas"
+			id: "1EE669D95389ABFD"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "64B7902669362653"
+					item: "mekanism:upgrade_gas"
+					type: "item"
+				}
+			]
+			title: "Gas Upgrade"
+			x: 28.0d
+			y: -2.62d
+		}
+		{
 			icon: "mekanism:advanced_energy_cube"
 			id: "2B2E7812E72A4C4B"
 			optional: true
@@ -239,7 +285,7 @@
 				}
 			]
 			title: "Advanced Energy Cube"
-			x: 24.5d
+			x: 31.5d
 			y: -2.62d
 		}
 		{
@@ -257,7 +303,7 @@
 				}
 			]
 			title: "Tier 2 Material Pack"
-			x: 28.0d
+			x: 35.0d
 			y: -2.62d
 		}
 		{
@@ -280,7 +326,78 @@
 				}
 			]
 			title: "Tier 2 Backpack"
-			x: 5.25d
+			x: 4.28d
+			y: 2.62d
+		}
+		{
+			description: [
+				"&eFeeding&r eats for you when you're hungry. &eRefill&r tops up your hotbar from the pack."
+				""
+				"&7Swap the Stack Upgrade for the next tier's; advanced upgrades add filters."
+			]
+			icon: "sophisticatedbackpacks:feeding_upgrade"
+			id: "163AE44F323D60D5"
+			shape: "circle"
+			tasks: [
+				{
+					id: "2632B221262A3111"
+					item: "sophisticatedbackpacks:feeding_upgrade"
+					title: "Feeding"
+					type: "item"
+				}
+				{
+					id: "1B8D1E74B8BC0F50"
+					item: "sophisticatedbackpacks:refill_upgrade"
+					title: "Refill"
+					type: "item"
+				}
+				{
+					id: "074B66E3EB884AFC"
+					item: "sophisticatedbackpacks:stack_upgrade_tier_1"
+					title: "Stack Upgrade Tier 1"
+					type: "item"
+				}
+			]
+			title: "Tier 2 Backpack Upgrades"
+			x: 8.56d
+			y: 2.62d
+		}
+		{
+			description: [
+				"Holds &e6 stacks&r of one round type."
+			]
+			icon: {
+				id: "tacz:ammo_box"
+				Count: 1b
+				tag: {
+					Level: 1
+				}
+			}
+			id: "187A31E2B0B5B4CD"
+			shape: "circle"
+			tasks: [
+				{
+					icon: {
+						id: "tacz:ammo_box"
+						Count: 1b
+						tag: {
+							Level: 1
+						}
+					}
+					id: "652EF608B8248F23"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:ammo_box)or(nbt(fuzzy:{Level:1})nbt(fuzzy:{Level:2}))"
+						}
+					}
+					title: "Ammo Box or bigger"
+					type: "item"
+				}
+			]
+			title: "Ammo Box"
+			x: 12.83d
 			y: 2.62d
 		}
 		{
@@ -317,7 +434,7 @@
 				}
 			]
 			title: "A Tier 2 Gun"
-			x: 10.5d
+			x: 17.11d
 			y: 2.62d
 		}
 		{
@@ -354,7 +471,7 @@
 				}
 			]
 			title: "A Dual Grappling Hook"
-			x: 15.75d
+			x: 21.39d
 			y: 2.62d
 		}
 		{
@@ -388,7 +505,35 @@
 				}
 			]
 			title: "A Tier 2 Vehicle"
-			x: 21.0d
+			x: 25.67d
+			y: 2.62d
+		}
+		{
+			description: [
+				"Feed the &eautocannons&r of helicopters and armoured vehicles."
+			]
+			icon: "superbwarfare:small_shell_he"
+			id: "32572F4DDA8C2FE3"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "superbwarfare:small_shell_he"
+					id: "75AAEF3D508BBBD3"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "or(item(superbwarfare:small_shell_he)item(superbwarfare:small_shell_ap)item(superbwarfare:small_shell_aa)item(superbwarfare:small_shell_gs))"
+						}
+					}
+					title: "Any small shell"
+					type: "item"
+				}
+			]
+			title: "Small Shells"
+			x: 29.94d
 			y: 2.62d
 		}
 		{
@@ -426,7 +571,7 @@
 				}
 			]
 			title: "Heat Gear"
-			x: 26.25d
+			x: 34.22d
 			y: 2.62d
 		}
 		{
@@ -445,7 +590,7 @@
 				}
 			]
 			title: "Whispering Chill Vaccine"
-			x: 31.5d
+			x: 38.5d
 			y: 0.0d
 		}
 	]

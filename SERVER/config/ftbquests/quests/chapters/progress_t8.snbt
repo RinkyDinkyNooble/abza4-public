@@ -20,8 +20,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 16.33d
-			x: 7.0d
+			width: 20.42d
+			x: 8.75d
 			y: -2.62d
 		}
 		{
@@ -31,8 +31,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 16.33d
-			x: 7.0d
+			width: 20.42d
+			x: 8.75d
 			y: 2.62d
 		}
 		{
@@ -54,7 +54,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 14.0d
+			x: 17.5d
 			y: 0.0d
 		}
 	]
@@ -133,6 +133,23 @@
 			y: -2.62d
 		}
 		{
+			icon: "mekanism:qio_drive_supermassive"
+			id: "2264D22A9724400B"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7286A8FD5E438F42"
+					item: "mekanism:qio_drive_supermassive"
+					type: "item"
+				}
+			]
+			title: "Supermassive QIO Drive"
+			x: 10.5d
+			y: -2.62d
+		}
+		{
 			dependencies: [
 				"51D6C5C7E8111A74"
 			]
@@ -151,7 +168,7 @@
 				}
 			]
 			title: "Linking Worlds"
-			x: 10.5d
+			x: 14.0d
 			y: -2.62d
 		}
 		{
@@ -185,7 +202,7 @@
 				}
 			]
 			title: "A Tier 8 Vehicle"
-			x: 4.67d
+			x: 5.83d
 			y: 2.62d
 		}
 		{
@@ -220,7 +237,7 @@
 				}
 			]
 			title: "E-X II"
-			x: 9.33d
+			x: 11.67d
 			y: 2.62d
 		}
 		{
@@ -239,7 +256,7 @@
 				}
 			]
 			title: "Spore Lung Vaccine"
-			x: 14.0d
+			x: 17.5d
 			y: 0.0d
 		}
 	]

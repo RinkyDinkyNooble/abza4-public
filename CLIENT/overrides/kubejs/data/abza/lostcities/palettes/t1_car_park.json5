@@ -489,51 +489,51 @@
     },
     {
       "char": "ѭ",
-      "block": "minecraft:dark_oak_door[facing=east,half=lower,hinge=left,open=false]"
+      "block": "abza:steel_door[facing=east,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ѯ",
-      "block": "minecraft:dark_oak_door[facing=east,half=upper,hinge=left,open=false]"
+      "block": "abza:steel_door[facing=east,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ѯ",
-      "block": "minecraft:dark_oak_door[facing=north,half=lower,hinge=left,open=false]"
+      "block": "abza:steel_door[facing=north,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ѱ",
-      "block": "minecraft:dark_oak_door[facing=north,half=lower,hinge=right,open=false]"
+      "block": "abza:steel_door[facing=north,half=lower,hinge=right,open=false]"
     },
     {
       "char": "ѱ",
-      "block": "minecraft:dark_oak_door[facing=north,half=upper,hinge=left,open=false]"
+      "block": "abza:steel_door[facing=north,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ѳ",
-      "block": "minecraft:dark_oak_door[facing=north,half=upper,hinge=right,open=false]"
+      "block": "abza:steel_door[facing=north,half=upper,hinge=right,open=false]"
     },
     {
       "char": "ѳ",
-      "block": "minecraft:dark_oak_door[facing=south,half=lower,hinge=left,open=false]"
+      "block": "abza:steel_door[facing=south,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ѵ",
-      "block": "minecraft:dark_oak_door[facing=south,half=lower,hinge=right,open=false]"
+      "block": "abza:steel_door[facing=south,half=lower,hinge=right,open=false]"
     },
     {
       "char": "ѵ",
-      "block": "minecraft:dark_oak_door[facing=south,half=upper,hinge=left,open=false]"
+      "block": "abza:steel_door[facing=south,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ѷ",
-      "block": "minecraft:dark_oak_door[facing=south,half=upper,hinge=right,open=false]"
+      "block": "abza:steel_door[facing=south,half=upper,hinge=right,open=false]"
     },
     {
       "char": "ѷ",
-      "block": "minecraft:dark_oak_door[facing=west,half=lower,hinge=left,open=false]"
+      "block": "abza:steel_door[facing=west,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ѹ",
-      "block": "minecraft:dark_oak_door[facing=west,half=upper,hinge=left,open=false]"
+      "block": "abza:steel_door[facing=west,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ѹ",

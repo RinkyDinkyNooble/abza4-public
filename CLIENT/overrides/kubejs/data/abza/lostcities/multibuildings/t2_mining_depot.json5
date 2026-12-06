@@ -1,0 +1,13 @@
+// t2_mining_depot: 2 by 1 chunks, 5 storeys, outside cities
+{
+  "dimx": 2,
+  "dimz": 1,
+  "buildings": [
+    [
+      "abza:t2_mining_depot_00"
+    ],
+    [
+      "abza:t2_mining_depot_10"
+    ]
+  ]
+}

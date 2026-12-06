@@ -91,6 +91,9 @@ remove recipe ad_astra:zip_gun
 hide item ad_astra:ti_69
 remove recipe ad_astra:ti_69
 
+# The Astrodux guide book
+remove recipe ad_astra:astrodux
+
 # One wheel in the pack: the rover takes Superb Warfare's
 hide item ad_astra:wheel
 remove recipe ad_astra:wheel

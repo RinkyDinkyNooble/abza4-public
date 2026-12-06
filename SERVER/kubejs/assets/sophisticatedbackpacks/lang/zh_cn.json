@@ -1,0 +1,13 @@
+{
+  "item.sophisticatedbackpacks.backpack": "T1背包",
+  "item.sophisticatedbackpacks.copper_backpack": "T2背包",
+  "item.sophisticatedbackpacks.diamond_backpack": "T5背包",
+  "item.sophisticatedbackpacks.gold_backpack": "T4背包",
+  "item.sophisticatedbackpacks.iron_backpack": "T3背包",
+  "item.sophisticatedbackpacks.netherite_backpack": "T6背包",
+  "item.sophisticatedbackpacks.stack_upgrade_starter_tier": "T1堆叠升级",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_1": "T2堆叠升级",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_2": "T3堆叠升级",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_3": "T4堆叠升级",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_4": "T5堆叠升级"
+}

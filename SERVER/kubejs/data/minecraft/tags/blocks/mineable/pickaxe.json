@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "abza:glass_door",
+      "required": false
+    },
+    {
+      "id": "abza:steel_door",
+      "required": false
+    }
+  ]
+}

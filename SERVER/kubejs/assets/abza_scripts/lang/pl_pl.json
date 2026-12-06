@@ -1,0 +1,20 @@
+{
+  "item.abza.npc_bullet": "Pocisk",
+  "tooltip.abza.gun.aiming": "przy celowaniu",
+  "tooltip.abza.gun.any_range": "na każdym dystansie",
+  "tooltip.abza.gun.armour_piercing": "Przebicie pancerza",
+  "tooltip.abza.gun.condition": "Stan",
+  "tooltip.abza.gun.damage": "Obrażenia",
+  "tooltip.abza.gun.explosion": "Wybuch",
+  "tooltip.abza.gun.fire_rate": "Szybkostrzelność",
+  "tooltip.abza.gun.full_damage": "Pełne obrażenia",
+  "tooltip.abza.gun.headshot": "Strzał w głowę",
+  "tooltip.abza.gun.jams_below": "zacina się poniżej",
+  "tooltip.abza.gun.pellets": "%s w %s śrucinach",
+  "tooltip.abza.gun.per_minute": "%s na minutę",
+  "tooltip.abza.gun.pierces": "Przebija",
+  "tooltip.abza.gun.reloading": "przy przeładowaniu",
+  "tooltip.abza.gun.speed": "Prędkość",
+  "tooltip.abza.gun.to_blocks": "do %s bloków",
+  "tooltip.abza.gun.up_to_mobs": "do %s stworzeń"
+}

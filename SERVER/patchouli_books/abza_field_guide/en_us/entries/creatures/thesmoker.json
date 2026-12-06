@@ -1,0 +1,26 @@
+{
+  "name": "The Wheezer",
+  "icon": "undead_revamp2:thesmoker_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 52,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "undead_revamp2:thesmoker",
+      "scale": 0.623,
+      "offset": 0.24,
+      "name": "The Wheezer",
+      "text": "A Tier 1 zombie. 14 health, no armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, at night or in the dark.$(li)Uncommon: about 1 spawn in 170.$(li)Comes alone or in pairs.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: $(l:weapons/kinds)Volatile$().$(li)Takes 50% more damage from pistols and rifles.$(li)Takes 40% less damage from shotguns and melee."
+    }
+  ]
+}

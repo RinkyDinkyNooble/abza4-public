@@ -1,5 +1,29 @@
 # Changelog
 
+## [4.3.0] CLIENT and SERVER
+
+**A new world is recommended:** the Snow's new cities only appear where the world hasn't been generated yet. A server needs the 4.3.0 server pack.
+
+### New since 4.2.0
+- Cities in the Snow: 11 new buildings, each in three looks. A café, a bank, offices, a construction site, a TV tower, a corner shop, three kinds of home, a fishing harbour on the frozen coast and a mining depot in the mountains.
+- Weapons and creatures: every creature is armoured, a brute, a runner, small, a flyer, volatile or a growth, and each kind takes more damage from some weapon classes and less from others. Each gun's class is under its name.
+- The Field Guide has a page for every Tier 1 zombie and mini-boss: where it turns up, how rare it is, its kind and the weapons that work on it.
+- New front, glass, steel and interior doors in the cities' buildings, and their recipes.
+- Armour lets you fall further without damage, more with each tier.
+- Buildings' storage holds half the food and rounds it did. Air drops and what creatures drop are unchanged.
+- The Snow's buildings give Tier 2's everyday loot.
+- In the Snow, ordinary zombies no longer drop finds: its buildings hold the loot now. Its bosses still come to you.
+- The questbook follows your gear along the journey: ammo cans, backpack upgrades, gun attachments, the parachute, drones and more, each in the tier where it's useful.
+- Bram sells gun attachments.
+- Items, tooltips and loading tips in German, Spanish, French, Japanese, Korean, Polish, Brazilian Portuguese, Russian, Turkish and Chinese.
+- Three music tracks for the Snow, and new versions of the Plains' dead city track and the one for everywhere else.
+- Prospero's crew has four new faces.
+- The ATM's screen no longer flickers.
+- Long quest titles from Teddy and Lena are no longer cut off.
+- The thermal imaging goggles take a glow ink sac.
+- The Astrodux can't be crafted.
+- ABZA Shader 4.0.0 and Shaders Companion 4.0.0 (beta), Lathe 0.4.0, Ad Astra Flight Expansion 1.0.1.
+
 ## [4.2.0] CLIENT and SERVER
 
 **A new world is recommended:** the new buildings only appear where the world hasn't been generated yet, and a building at the edge of an old world's explored land may come out half built. A server needs the 4.2.0 server pack.
@@ -78,7 +102,7 @@ The first alpha. **Start a new world.** Version numbers are plain from now on: t
 - Lost Cities' default cities are gone: the Snow and the Badlands have no cities until theirs are built.
 - Prospero, the yacht with the traders, on the ocean nearest spawn.
 - ABZA's title screen, menus and loading screen.
-- Tips on the loading screen, and credits (`/credits`).
+- Tips on the loading screen, and credits (/credits).
 - Every player is on one team, with friendly fire off.
 - Vanilla's music is off in game; the menus play their own track.
 - The Plains' common creatures drop no finds (the city's loot replaces them).

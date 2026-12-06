@@ -1,0 +1,21 @@
+{
+  "name": "Zombie Diver",
+  "icon": "infectious:zombie_diver_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 64,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:zombie_diver",
+      "scale": 0.706,
+      "offset": 0.25,
+      "name": "Zombie Diver",
+      "text": "A Tier 1 zombie. 15 health, 5 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns in the sea, day or night.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    }
+  ]
+}

@@ -594,19 +594,19 @@
     },
     {
       "char": "Ѽ",
-      "block": "minecraft:oak_door[facing=north,half=lower,hinge=left,open=false]"
+      "block": "abza:front_door[facing=north,half=lower,hinge=left,open=false]"
     },
     {
       "char": "ѽ",
-      "block": "minecraft:oak_door[facing=north,half=upper,hinge=left,open=false]"
+      "block": "abza:front_door[facing=north,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ѿ",
-      "block": "minecraft:oak_door[facing=south,half=lower,hinge=left,open=false]"
+      "block": "abza:front_door[facing=south,half=lower,hinge=left,open=false]"
     },
     {
       "char": "ѿ",
-      "block": "minecraft:oak_door[facing=south,half=upper,hinge=left,open=false]"
+      "block": "abza:front_door[facing=south,half=upper,hinge=left,open=false]"
     },
     {
       "char": "Ҁ",
@@ -638,27 +638,27 @@
     },
     {
       "char": "ҏ",
-      "block": "minecraft:birch_door[facing=east,half=lower,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=east,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ґ",
-      "block": "minecraft:birch_door[facing=east,half=upper,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=east,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ґ",
-      "block": "minecraft:birch_door[facing=north,half=lower,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=north,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ғ",
-      "block": "minecraft:birch_door[facing=north,half=upper,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=north,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ғ",
-      "block": "minecraft:birch_door[facing=south,half=lower,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=south,half=lower,hinge=left,open=false]"
     },
     {
       "char": "Ҕ",
-      "block": "minecraft:birch_door[facing=south,half=upper,hinge=left,open=false]"
+      "block": "abza:interior_door[facing=south,half=upper,hinge=left,open=false]"
     },
     {
       "char": "ҕ",

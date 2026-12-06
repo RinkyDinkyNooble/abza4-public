@@ -1,0 +1,26 @@
+{
+  "name": "Football Player Zombie",
+  "icon": "infectious:football_player_zombie_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 27,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:football_player_zombie",
+      "scale": 0.787,
+      "offset": 0.11,
+      "name": "Football Player Zombie",
+      "text": "A Tier 1 zombie. 26 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, outdoors at night.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: $(l:weapons/kinds)Armoured$().$(li)Takes 50% more damage from rifles and sniper rifles.$(li)Takes 40% less damage from pistols, submachine guns, shotguns and melee."
+    }
+  ]
+}

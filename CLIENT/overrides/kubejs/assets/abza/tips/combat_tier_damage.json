@@ -1,23 +1,11 @@
 {
   "title": {
-    "text": "Combat",
+    "translate": "abza_tips.title.combat",
     "color": "#A3B1FF",
     "bold": true
   },
   "tip": {
-    "text": "",
-    "extra": [
-      {
-        "text": "Mobs' health, damage and power "
-      },
-      {
-        "text": "double",
-        "color": "yellow"
-      },
-      {
-        "text": " with each region."
-      }
-    ]
+    "translate": "abza_tips.tip.combat_tier_damage"
   },
   "cycleTime": 6000
 }

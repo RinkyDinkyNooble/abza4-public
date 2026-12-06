@@ -1,0 +1,21 @@
+{
+  "name": "Mummy",
+  "icon": "infectious:mummy_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 38,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:mummy",
+      "scale": 0.787,
+      "offset": 0.11,
+      "name": "Mummy",
+      "text": "A Tier 1 zombie. 15 health, 5 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Never spawns on its own.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on every horde night."
+    }
+  ]
+}

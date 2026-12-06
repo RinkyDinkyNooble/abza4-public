@@ -1,0 +1,20 @@
+{
+  "item.abza.npc_bullet": "子弹",
+  "tooltip.abza.gun.aiming": "瞄准时",
+  "tooltip.abza.gun.any_range": "不限",
+  "tooltip.abza.gun.armour_piercing": "穿甲",
+  "tooltip.abza.gun.condition": "耐久",
+  "tooltip.abza.gun.damage": "伤害",
+  "tooltip.abza.gun.explosion": "爆炸",
+  "tooltip.abza.gun.fire_rate": "射速",
+  "tooltip.abza.gun.full_damage": "满伤距离",
+  "tooltip.abza.gun.headshot": "爆头",
+  "tooltip.abza.gun.jams_below": "卡壳阈值",
+  "tooltip.abza.gun.pellets": "%s（%s颗弹丸）",
+  "tooltip.abza.gun.per_minute": "%s发/分钟",
+  "tooltip.abza.gun.pierces": "穿透",
+  "tooltip.abza.gun.reloading": "换弹时",
+  "tooltip.abza.gun.speed": "移速",
+  "tooltip.abza.gun.to_blocks": "%s格内",
+  "tooltip.abza.gun.up_to_mobs": "最多%s个生物"
+}

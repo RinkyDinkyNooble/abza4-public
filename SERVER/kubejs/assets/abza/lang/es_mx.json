@@ -1,0 +1,19 @@
+{
+  "biome.abza.ash_wastes": "Páramo de ceniza",
+  "biome.abza.burning_gardens": "Jardines ardientes",
+  "biome.abza.eye_lands": "Tierras eYe",
+  "biome.abza.frozen_husks": "Cascarones helados",
+  "biome.abza.frozen_wastes": "Páramo helado",
+  "biome.abza.ochre_highlands": "Altiplano ocre",
+  "biome.abza.overgrowth": "Espesura",
+  "biome.abza.the_bloom": "La Floración",
+  "planet.abza.cinder": "Cinder",
+  "planet.abza.cinder_orbit": "Órbita de Cinder",
+  "planet.abza.eden": "Eden",
+  "planet.abza.eden_orbit": "Órbita de Eden",
+  "planet.abza.interloper": "Interloper",
+  "planet.abza.interloper_orbit": "Órbita de Interloper",
+  "planet.abza.umbra": "Umbra",
+  "planet.abza.umbra_orbit": "Órbita de Umbra",
+  "solar_system.abza.halcyon": "Halcyon"
+}

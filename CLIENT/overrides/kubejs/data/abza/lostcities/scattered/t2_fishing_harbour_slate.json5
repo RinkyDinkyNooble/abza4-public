@@ -1,0 +1,7 @@
+// Fishing harbour, outside cities
+{
+  "multibuilding": "abza:t2_fishing_harbour_slate",
+  "terrainheight": "highest",
+  "terrainfix": "repeatslice",
+  "heightoffset": -4
+}

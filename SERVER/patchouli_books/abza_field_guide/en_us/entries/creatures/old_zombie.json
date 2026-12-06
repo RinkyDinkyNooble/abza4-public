@@ -1,0 +1,21 @@
+{
+  "name": "Old Zombie",
+  "icon": "infectious:old_zombie_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 39,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:old_zombie",
+      "scale": 0.79,
+      "offset": 0.11,
+      "name": "Old Zombie",
+      "text": "A Tier 1 zombie. 15 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, at night or in the dark.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on every horde night."
+    }
+  ]
+}

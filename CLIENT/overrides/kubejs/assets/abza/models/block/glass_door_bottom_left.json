@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/door_bottom_left",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "bottom": "abza:block/glass_door_bottom",
+    "top": "abza:block/glass_door_top"
+  }
+}

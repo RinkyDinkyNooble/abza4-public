@@ -1,23 +1,11 @@
 {
   "title": {
-    "text": "Survival",
+    "translate": "abza_tips.title.survival",
     "color": "#A3B1FF",
     "bold": true
   },
   "tip": {
-    "text": "",
-    "extra": [
-      {
-        "text": "You can't "
-      },
-      {
-        "text": "cook or craft",
-        "color": "yellow"
-      },
-      {
-        "text": " any food."
-      }
-    ]
+    "translate": "abza_tips.tip.survival_food"
   },
   "cycleTime": 6000
 }

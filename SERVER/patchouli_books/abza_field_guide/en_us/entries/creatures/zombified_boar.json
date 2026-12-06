@@ -1,0 +1,26 @@
+{
+  "name": "Zombified Boar",
+  "icon": "infectious:zombified_boar_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 82,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:zombified_boar",
+      "scale": 0.434,
+      "offset": 0.3,
+      "name": "Zombified Boar",
+      "text": "A Tier 1 zombie. 30 health, 5 armour. Hits hard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, outdoors at night.$(li)Comes in groups of 3 to 6.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: $(l:weapons/kinds)Brute$().$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

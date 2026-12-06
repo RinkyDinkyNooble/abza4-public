@@ -1,0 +1,24 @@
+{
+  "name": "Zombie Horse",
+  "icon": "minecraft:rotten_flesh",
+  "category": "patchouli:zombies",
+  "sortnum": 70,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "minecraft:zombie_horse",
+      "name": "Zombie Horse",
+      "text": "A Tier 1 zombie. 16 health, no armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A killed $(l:creatures/zombie_horseman)Zombie Horseman$() sometimes leaves it behind.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: $(l:weapons/kinds)Brute$().$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

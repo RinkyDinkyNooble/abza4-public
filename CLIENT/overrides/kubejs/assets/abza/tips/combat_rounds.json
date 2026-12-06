@@ -1,23 +1,11 @@
 {
   "title": {
-    "text": "Combat",
+    "translate": "abza_tips.title.combat",
     "color": "#A3B1FF",
     "bold": true
   },
   "tip": {
-    "text": "",
-    "extra": [
-      {
-        "text": "Mobs drop "
-      },
-      {
-        "text": "ammo for the gun that killed them",
-        "color": "yellow"
-      },
-      {
-        "text": ". Explosion kills drop nothing."
-      }
-    ]
+    "translate": "abza_tips.tip.combat_rounds"
   },
   "cycleTime": 6000
 }

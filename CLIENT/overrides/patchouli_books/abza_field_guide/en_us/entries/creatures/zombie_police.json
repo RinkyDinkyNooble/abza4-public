@@ -1,0 +1,26 @@
+{
+  "name": "Zombie Police",
+  "icon": "infectious:zombie_police_spawn_egg",
+  "category": "patchouli:zombies",
+  "sortnum": 74,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "infectious:zombie_police",
+      "scale": 0.777,
+      "offset": 0.13,
+      "name": "Zombie Police",
+      "text": "A Tier 1 zombie. 30 health, 8 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 1's land, outdoors at night.$(li)Comes in groups of 2 to 7.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: $(l:weapons/kinds)Armoured$().$(li)Takes 50% more damage from rifles and sniper rifles.$(li)Takes 40% less damage from pistols, submachine guns, shotguns and melee."
+    }
+  ]
+}

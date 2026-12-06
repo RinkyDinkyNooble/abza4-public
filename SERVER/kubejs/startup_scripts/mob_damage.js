@@ -1,6 +1,6 @@
-// Mob damage to players, final bosses against plain bullets, armour that grows with wounds, bosses' last hits, credit
-// for final boss kills, and natural spawns of mini-bosses, bosses and final bosses. The numbers are in
-// server_scripts/mob_stats_table.js.
+// Mob damage to players, final bosses against plain bullets, creatures against weapon classes, armour that grows with
+// wounds, bosses' last hits, credit for final boss kills, and natural spawns of mini-bosses, bosses and final bosses.
+// The numbers are in server_scripts/mob_stats_table.js.
 const $AbzaEntityType = Java.loadClass('net.minecraft.world.entity.EntityType')
 const $AbzaPlayer = Java.loadClass('net.minecraft.world.entity.player.Player')
 
@@ -128,7 +128,45 @@ try {
     console.error('mob_damage.js: the player hurt listener could not be registered: ' + error)
 }
 
-// Before armour: plain bullets do a tenth to final bosses; Spore's wounded Knight and Inquisitor
+// A hit's weapon class: a TaCZ gun's own type (its launchers are explosives), any explosion, Superb Warfare's vehicle
+// guns and shells, a player's melee hit; null for anything else
+const $AbzaDamageTypeTags = Java.loadClass('net.minecraft.tags.DamageTypeTags')
+var $AbzaTimelessAPI = null
+try {
+    $AbzaTimelessAPI = Java.loadClass('com.tacz.guns.api.TimelessAPI')
+} catch (error) {
+    console.error('mob_damage.js: the gun index of TaCZ could not be loaded: ' + error)
+}
+const ABZA_GUN_TYPES = { pistol: 'pistol', smg: 'smg', rifle: 'rifle', shotgun: 'shotgun', sniper: 'sniper', mg: 'mg', rpg: 'explosive' }
+const ABZA_DAMAGE_CLASSES = {
+    'superbwarfare:gunfire': 'mg', 'superbwarfare:gunfire_headshot': 'mg', 'superbwarfare:gunfire_absolute': 'mg',
+    'superbwarfare:gunfire_headshot_absolute': 'mg', 'superbwarfare:projectile_hit': 'explosive',
+    'superbwarfare:projectile_hit_headshot': 'explosive', 'superbwarfare:grapeshot_hit': 'explosive',
+    'superbwarfare:mine': 'explosive', 'superbwarfare:vehicle_explosion': 'explosive',
+    'superbwarfare:drone_hit': 'explosive', 'minecraft:player_attack': 'melee'
+}
+const ABZA_GUN_CLASS = {}
+
+function abzaGunClass(bullet) {
+    if (!bullet || !bullet.getGunId || !$AbzaTimelessAPI) return null
+    var id = bullet.getGunId()
+    var key = String(id)
+    if (!(key in ABZA_GUN_CLASS)) {
+        var index = $AbzaTimelessAPI.getCommonGunIndex(id)
+        ABZA_GUN_CLASS[key] = index.isPresent() ? ABZA_GUN_TYPES[String(index.get().getType())] || null : null
+    }
+    return ABZA_GUN_CLASS[key]
+}
+
+function abzaWeaponClass(source) {
+    var type = abzaDamageType(source)
+    if (type.indexOf('tacz:bullet') == 0) return abzaGunClass(source.getImmediate())
+    if (source.is($AbzaDamageTypeTags.IS_EXPLOSION)) return 'explosive'
+    return ABZA_DAMAGE_CLASSES[type] || null
+}
+
+// Before armour: plain bullets do a tenth to final bosses; every other creature takes more or less from a weapon
+// class by its kind (ABZA_AFFINITY); Spore's wounded Knight and Inquisitor
 ForgeEvents.onEvent('net.minecraftforge.event.entity.living.LivingHurtEvent', event => {
     var target = event.getEntity()
     var source = event.getSource()
@@ -138,6 +176,10 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.living.LivingHurtEvent', ev
     if (own && own[1] == 'final' && ABZA_PLAIN_BULLETS.indexOf(abzaDamageType(source)) >= 0) {
         event.setAmount(event.getAmount() * ABZA_FINAL_BULLET_SHARE)
     }
+    var affinity = own && own[1] != 'final' ? (global.ABZA_AFFINITY || {})[String($AbzaEntityType.getKey(target.getType()))] : null
+    if (!affinity) return
+    var weapon = abzaWeaponClass(source)
+    if (weapon && affinity[weapon]) event.setAmount(event.getAmount() * affinity[weapon])
 })
 
 // After armour: the time of a player's last hit on a boss or final boss, and the damage each player deals to a final

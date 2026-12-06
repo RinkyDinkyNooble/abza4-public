@@ -1,23 +1,11 @@
 {
   "title": {
-    "text": "Trade",
+    "translate": "abza_tips.title.trade",
     "color": "#A3B1FF",
     "bold": true
   },
   "tip": {
-    "text": "",
-    "extra": [
-      {
-        "text": "Better "
-      },
-      {
-        "text": "standing",
-        "color": "yellow"
-      },
-      {
-        "text": " with a faction unlocks its traders' best stock and guards for hire."
-      }
-    ]
+    "translate": "abza_tips.tip.trade_standing"
   },
   "cycleTime": 6000
 }

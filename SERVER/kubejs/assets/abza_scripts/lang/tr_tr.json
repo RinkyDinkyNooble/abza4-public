@@ -1,0 +1,20 @@
+{
+  "item.abza.npc_bullet": "Mermi",
+  "tooltip.abza.gun.aiming": "nişan alırken",
+  "tooltip.abza.gun.any_range": "her mesafede",
+  "tooltip.abza.gun.armour_piercing": "Zırh delme",
+  "tooltip.abza.gun.condition": "Durum",
+  "tooltip.abza.gun.damage": "Hasar",
+  "tooltip.abza.gun.explosion": "Patlama",
+  "tooltip.abza.gun.fire_rate": "Atış hızı",
+  "tooltip.abza.gun.full_damage": "Tam hasar",
+  "tooltip.abza.gun.headshot": "Kafa vuruşu",
+  "tooltip.abza.gun.jams_below": "tutukluk eşiği",
+  "tooltip.abza.gun.pellets": "%s (%s saçma)",
+  "tooltip.abza.gun.per_minute": "dakikada %s",
+  "tooltip.abza.gun.pierces": "Delip geçer",
+  "tooltip.abza.gun.reloading": "doldururken",
+  "tooltip.abza.gun.speed": "Hız",
+  "tooltip.abza.gun.to_blocks": "%s bloğa kadar",
+  "tooltip.abza.gun.up_to_mobs": "en fazla %s canlı"
+}

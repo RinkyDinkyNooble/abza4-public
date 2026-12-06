@@ -1,0 +1,20 @@
+{
+  "item.abza.npc_bullet": "弾丸",
+  "tooltip.abza.gun.aiming": "エイム時",
+  "tooltip.abza.gun.any_range": "全距離",
+  "tooltip.abza.gun.armour_piercing": "防具貫通",
+  "tooltip.abza.gun.condition": "状態",
+  "tooltip.abza.gun.damage": "ダメージ",
+  "tooltip.abza.gun.explosion": "爆発",
+  "tooltip.abza.gun.fire_rate": "連射速度",
+  "tooltip.abza.gun.full_damage": "減衰なし",
+  "tooltip.abza.gun.headshot": "ヘッドショット",
+  "tooltip.abza.gun.jams_below": "ジャム閾値",
+  "tooltip.abza.gun.pellets": "%s（散弾%s発）",
+  "tooltip.abza.gun.per_minute": "毎分%s発",
+  "tooltip.abza.gun.pierces": "貫通",
+  "tooltip.abza.gun.reloading": "リロード時",
+  "tooltip.abza.gun.speed": "移動速度",
+  "tooltip.abza.gun.to_blocks": "%sブロックまで",
+  "tooltip.abza.gun.up_to_mobs": "最大%s体"
+}

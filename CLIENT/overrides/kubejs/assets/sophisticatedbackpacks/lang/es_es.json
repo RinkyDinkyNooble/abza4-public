@@ -1,0 +1,13 @@
+{
+  "item.sophisticatedbackpacks.backpack": "Mochila de nivel 1",
+  "item.sophisticatedbackpacks.copper_backpack": "Mochila de nivel 2",
+  "item.sophisticatedbackpacks.diamond_backpack": "Mochila de nivel 5",
+  "item.sophisticatedbackpacks.gold_backpack": "Mochila de nivel 4",
+  "item.sophisticatedbackpacks.iron_backpack": "Mochila de nivel 3",
+  "item.sophisticatedbackpacks.netherite_backpack": "Mochila de nivel 6",
+  "item.sophisticatedbackpacks.stack_upgrade_starter_tier": "Mejora de stack de nivel 1",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_1": "Mejora de stack de nivel 2",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_2": "Mejora de stack de nivel 3",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_3": "Mejora de stack de nivel 4",
+  "item.sophisticatedbackpacks.stack_upgrade_tier_4": "Mejora de stack de nivel 5"
+}

@@ -1,20 +1,11 @@
 {
   "title": {
-    "text": "Tech",
+    "translate": "abza_tips.title.tech",
     "color": "#A3B1FF",
     "bold": true
   },
   "tip": {
-    "text": "",
-    "extra": [
-      {
-        "text": "Redstone",
-        "color": "yellow"
-      },
-      {
-        "text": " powers Mekanism machines: put it in the energy slot. No generator needed."
-      }
-    ]
+    "translate": "abza_tips.tip.tech_redstone_power"
   },
   "cycleTime": 6000
 }

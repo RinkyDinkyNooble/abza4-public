@@ -1,0 +1,7 @@
+// Fishing harbour, outside cities, turned 270 degrees clockwise
+{
+  "multibuilding": "abza:t2_fishing_harbour_slate_r3",
+  "terrainheight": "highest",
+  "terrainfix": "repeatslice",
+  "heightoffset": -4
+}
