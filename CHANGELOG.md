@@ -22,6 +22,7 @@
 - Long quest titles from Teddy and Lena are no longer cut off.
 - The thermal imaging goggles take a glow ink sac.
 - The Astrodux can't be crafted.
+- The title screen's Test Server button is gone.
 - ABZA Shader 4.0.0 and Shaders Companion 4.0.0 (beta), Lathe 0.4.0, Ad Astra Flight Expansion 1.0.1.
 
 ## [4.2.0] CLIENT and SERVER
