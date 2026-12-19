@@ -1,6 +1,6 @@
 // Encounters, finds and chest loot by region:
-// - each player meets a mini-boss or boss every 15 minutes spent in a fought region, and from the region's first
-//   hour on, its final boss at most once an hour
+// - each player meets a mini-boss or boss every 15 minutes spent in a fought region without a boss building, and from
+//   the region's first hour on, its final boss at most once an hour
 // - mini-bosses, bosses and final bosses drop finds from their region's loot; every common outside the Plains and the
 //   Snow drops a find from what a city's containers hold (food and materials most often, guns and armour least)
 // - the Badlands' final boss drops two Alien Navigation Cores, its bosses sometimes one
@@ -18,6 +18,7 @@ const $AbzaTempDamageTags = Java.loadClass('net.minecraft.tags.DamageTypeTags')
 const $AbzaTempTagParser = Java.loadClass('net.minecraft.nbt.TagParser')
 
 const ABZA_TEMP = {
+    bossBuildings: [1],         // regions whose bosses wait in their boss building: no encounters there
     encounterSeconds: 900,      // time in a region between encounters
     finalAfterSeconds: 3600,    // time in a region before its final boss can come, and between two of them
     bossShare: 0.4,             // of encounters that aren't a final boss, the share that are bosses
@@ -201,6 +202,7 @@ PlayerEvents.tick(event => {
     var time = data.getInt(`t${region}`) + 1
     data.putInt(`t${region}`, time)
     root.put('abza_temp', data)
+    if (ABZA_TEMP.bossBuildings.indexOf(region) >= 0) return
     if (time % ABZA_TEMP.encounterSeconds == 0) abzaTempEncounter(player, region, data)
 })
 
