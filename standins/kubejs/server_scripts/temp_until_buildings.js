@@ -6,6 +6,8 @@
 // - the Badlands' final boss drops two Alien Navigation Cores, its bosses sometimes one
 // - the first time a player is in a region (the Moon included), its traders and guards for hire make camp nearby,
 //   once per world, and chat gives everyone its place
+// - the first time a player is on the Moon, a chest with the core vaults' keycard is placed nearby, once per world, a
+//   keycard for every player, and chat gives everyone its place
 
 const $AbzaTempEntityType = Java.loadClass('net.minecraft.world.entity.EntityType')
 const $AbzaTempMob = Java.loadClass('net.minecraft.world.entity.Mob')
@@ -34,6 +36,7 @@ const ABZA_TEMP = {
     core: 'superbwarfare:ancient_cpu',
     coreRegion: 3,
     coreBossChance: 0.25,
+    vaultKeycard: 'abza:chests/keycard/cores',  // on the Moon
     regionNames: { 1: 'the Plains', 2: 'the Snow', 3: 'the Badlands', 5: 'Cinder', 6: 'Eden', 7: 'Umbra', 8: 'Interloper' }
 }
 
@@ -181,6 +184,17 @@ function abzaTempCamp(player, region) {
     return middle
 }
 
+// The chest with the core vaults' keycard, near a player on the Moon, for every player to open once; its spot, or null
+function abzaTempKeycard(player) {
+    var pos = abzaTempSpot(player)
+    if (!pos) return null
+    var at = `${pos.getX()} ${pos.getY()} ${pos.getZ()}`
+    player.server.runCommandSilent(`execute in ad_astra:moon run setblock ${at} lootr:lootr_chest[facing=south]{LootTable:"${ABZA_TEMP.vaultKeycard}"}`)
+    if (String(player.level.getBlock(pos).id) != 'lootr:lootr_chest') return null
+    player.server.runCommandSilent(`tellraw @a {"text":"The core vaults' keycard is in a chest nearby: ${pos.getX()}, ${pos.getZ()}.","color":"green"}`)
+    return pos
+}
+
 // Time in each fought region, counted per player every second; an encounter every 15 minutes of it. A region's camp
 // is made the first time anyone is there.
 PlayerEvents.tick(event => {
@@ -194,6 +208,10 @@ PlayerEvents.tick(event => {
             camps.putBoolean(String(campRegion), true)
             world.put('abza_temp_camps', camps)
         }
+    }
+    if (campRegion == 4) {
+        var kept = player.server.persistentData
+        if (!kept.getBoolean('abza_temp_keycard') && abzaTempKeycard(player)) kept.putBoolean('abza_temp_keycard', true)
     }
     var region = abzaPlayerRegion(player)
     if (!ABZA_TEMP.regionNames[region]) return
@@ -232,7 +250,7 @@ EntityEvents.death(event => {
 
 
 // /abzatemp encounter: an encounter now where the player stands; /abzatemp final: its region's final boss now;
-// /abzatemp camp: the region's camp again, near the player
+// /abzatemp camp: the region's camp again, near the player; /abzatemp keycard: the Moon's keycard chest again
 ServerEvents.commandRegistry(event => {
     var Commands = event.commands
     var run = (ctx, final) => {
@@ -264,10 +282,17 @@ ServerEvents.commandRegistry(event => {
         player.tell('No camp: no dry, loaded ground 24 to 40 blocks away.')
         return 0
     }
+    var keycard = ctx => {
+        var player = ctx.source.getPlayerOrException()
+        if (abzaTempCampRegion(player) == 4 && abzaTempKeycard(player)) return 1
+        player.tell('No chest: stand on the Moon, with dry, loaded ground 24 to 40 blocks away.')
+        return 0
+    }
     event.register(Commands.literal('abzatemp').requires(source => source.hasPermission(2))
         .then(Commands.literal('encounter').executes(ctx => run(ctx, false)))
         .then(Commands.literal('final').executes(ctx => run(ctx, true)))
-        .then(Commands.literal('camp').executes(ctx => camp(ctx))))
+        .then(Commands.literal('camp').executes(ctx => camp(ctx)))
+        .then(Commands.literal('keycard').executes(ctx => keycard(ctx))))
 })
 
 // Every chest Lost Cities places
