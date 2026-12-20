@@ -179,7 +179,7 @@ function abzaTempKeycard(player) {
 // time anyone is there.
 PlayerEvents.tick(event => {
     var player = event.player
-    if (player.tickCount % 20 != 0 || player.isCreative() || player.isSpectator()) return
+    if (player.age % 20 != 0 || player.isCreative() || player.isSpectator()) return
     var campRegion = abzaTempCampRegion(player)
     if (ABZA_TEMP_CAMPS[campRegion]) {
         var world = player.server.persistentData
