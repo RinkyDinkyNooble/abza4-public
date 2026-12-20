@@ -171,7 +171,7 @@ key_key.superbwarfare.move_space:key.keyboard.space:NONE
 key_key.superbwarfare.move_shift:key.keyboard.left.shift:NONE
 key_key.superbwarfare.move_ctrl:key.keyboard.left.control:NONE
 key_key.superbwarfare.reload:key.keyboard.r:NONE
-key_key.superbwarfare.fire_mode:key.keyboard.unknown:NONE
+key_key.superbwarfare.fire_mode:key.keyboard.n:NONE
 key_key.superbwarfare.sensitivity_increase:key.keyboard.unknown:NONE
 key_key.superbwarfare.sensitivity_reduce:key.keyboard.unknown:NONE
 key_key.superbwarfare.interact:key.keyboard.unknown:NONE

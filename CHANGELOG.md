@@ -57,7 +57,7 @@
 - Keycards, lock notes and trophies on the ground can't be blown up or burnt.
 - The Snow's banks always have their vault.
 - The muzzle flash stays on the barrel near reflecting floors.
-- Superb Warfare's Fire key is set to left click. If you update an old profile, set it yourself in Controls.
+- Superb Warfare's Fire key is set to left click and its fire mode key to N. If you update an old profile, set them yourself in Controls.
 
 **Mods**
 - New: Superb Warfare Vehicle Overhaul, Pufferfish's Skills and TaCZ Attributes.
