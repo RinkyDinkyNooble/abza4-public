@@ -1,0 +1,69 @@
+// Your fog settings, for a shader pack that draws Shaders Companion's fog (ABZA Shader: World-Space Fog).
+// Only what you change goes in here. Everything else follows the mod's own settings, which are listed with what they do in
+// shaderscompanion/fog-defaults.json (written again at every start).
+//
+// The file is read again when you save it. The chat says what is wrong with it and where;
+// /shaderscompanion fog status lists everything, and which fog there is where you stand.
+//
+// Dimensions: ABZA Shader draws this fog in minecraft:overworld and abza:eden, and nowhere else, whatever is written here.
+// The Moon, Interloper, Cinder, Umbra and the orbits have no air for it; the Nether, the End and other mods' dimensions
+// keep the shader pack's own fog. A dimension set to false keeps the pack's own fog too.
+//
+// A style here takes the place of the built-in one of the same name. Lists (biomes, layers, vehicles) take the place of the
+// built-in list. To keep the built-in entries of one, put "built-in" where they should go.
+//
+// An example: thicker fog that stays until noon, and dust over a mod's wasteland.
+//   "minecraft:overworld": {
+//     "density": 1.5,
+//     "times": { "noon": 0.3 },
+//     "biomes": [ { "match": ["somemod:wasteland"], "style": "dust" }, "built-in" ]
+//   }
+{
+  "format": 3,
+  "styles": {
+    "plains": { "layers": [{ "from": "hollows", "thickness": 12, "density": 1.0, "color": "#FFFFFF", "patches": 0.35, "swell": 5, "size": 32, "soft": 0.8, "gathers": 1.0, "wind": 1.0, "turn": 0 }, { "from": "land", "height": 24, "thickness": 12, "density": 0.35, "color": "#FFFFFF", "patches": 0.7, "swell": 9, "size": 48, "soft": 0.9, "gathers": 0.8, "wind": 1.8, "turn": 12 }] },
+    "sea": { "layers": [{ "from": "hollows", "thickness": 10, "density": 0.9, "color": "#F4FAFF", "patches": 0.5, "swell": 4, "size": 40, "soft": 0.9, "gathers": 1.0, "wind": 1.6, "turn": 0 }, { "from": "altitude", "height": 92, "thickness": 18, "density": 0.35, "color": "#F4FAFF", "patches": 0.75, "swell": 10, "size": 80, "soft": 1.0, "gathers": 0.0, "wind": 2.6, "turn": 14 }] },
+    "snow": {
+      "layers": [
+        { "from": "land", "height": 1, "thickness": 7, "density": 0.8, "color": "#F0F6FF", "patches": 0.45, "swell": 2, "size": 16, "soft": 0.8, "gathers": 0.0, "wind": 3.0, "turn": 0, "times": { "dawn": 1.0, "noon": 0.45, "dusk": 0.8, "night": 1.0 }, "rain": 1.0, "afterRain": 0.6 },
+        { "from": "land", "height": 20, "thickness": 16, "density": 0.4, "color": "#E6EFFC", "patches": 0.6, "swell": 8, "size": 48, "soft": 0.9, "gathers": 0.0, "wind": 4.0, "turn": 10, "times": { "dawn": 0.9, "noon": 0.35, "dusk": 0.7, "night": 0.8 }, "rain": 1.0, "afterRain": 0.5 },
+        { "from": "land", "height": 54, "thickness": 24, "density": 0.25, "color": "#E6EFFC", "patches": 0.7, "swell": 14, "size": 88, "soft": 1.0, "gathers": 0.0, "wind": 5.0, "turn": 20, "times": { "dawn": 0.8, "noon": 0.3, "dusk": 0.6, "night": 0.6 }, "rain": 1.0, "afterRain": 0.4 }
+      ]
+    },
+    "desert": {
+      "layers": [
+        { "from": "land", "height": 3, "thickness": 12, "density": 1.1, "color": "#DDB27A", "patches": 0.25, "swell": 3, "size": 22, "soft": 0.7, "gathers": 0.0, "wind": 2.0, "turn": 0, "times": { "dawn": 0.6, "noon": 0.75, "dusk": 1.0, "night": 0.6 }, "rain": 0.1, "afterRain": 0.0 },
+        { "from": "land", "height": 23, "thickness": 14, "density": 0.85, "color": "#E4BD8A", "patches": 0.45, "swell": 8, "size": 40, "soft": 0.8, "gathers": 0.0, "wind": 3.0, "turn": 8, "times": { "dawn": 0.7, "noon": 0.9, "dusk": 1.0, "night": 0.5 }, "rain": 0.1, "afterRain": 0.0 },
+        { "from": "land", "height": 50, "thickness": 18, "density": 0.65, "color": "#EACB9F", "patches": 0.55, "swell": 12, "size": 64, "soft": 0.9, "gathers": 0.0, "wind": 4.2, "turn": 18, "times": { "dawn": 0.6, "noon": 0.9, "dusk": 1.0, "night": 0.4 }, "rain": 0.1, "afterRain": 0.0 },
+        { "from": "land", "height": 90, "thickness": 28, "density": 0.4, "color": "#F0D9B8", "patches": 0.65, "swell": 18, "size": 96, "soft": 1.0, "gathers": 0.0, "wind": 5.5, "turn": 28, "times": { "dawn": 0.5, "noon": 0.8, "dusk": 1.0, "night": 0.3 }, "rain": 0.1, "afterRain": 0.0 }
+      ]
+    },
+    "badlands": {
+      "layers": [
+        { "from": "land", "height": 3, "thickness": 12, "density": 1.0, "color": "#C98A5E", "patches": 0.3, "swell": 3, "size": 22, "soft": 0.7, "gathers": 0.0, "wind": 1.8, "turn": 0, "times": { "dawn": 0.7, "noon": 0.7, "dusk": 1.0, "night": 0.7 }, "rain": 0.1, "afterRain": 0.0 },
+        { "from": "altitude", "height": 92, "thickness": 14, "density": 0.95, "color": "#CF9468", "patches": 0.4, "swell": 5, "size": 44, "soft": 0.7, "gathers": 0.0, "wind": 2.6, "turn": 8, "times": { "dawn": 0.9, "noon": 0.8, "dusk": 1.0, "night": 0.6 }, "rain": 0.1, "afterRain": 0.0 },
+        { "from": "altitude", "height": 118, "thickness": 18, "density": 0.75, "color": "#D8A47C", "patches": 0.5, "swell": 8, "size": 64, "soft": 0.8, "gathers": 0.0, "wind": 3.6, "turn": 18, "times": { "dawn": 0.8, "noon": 0.8, "dusk": 1.0, "night": 0.5 }, "rain": 0.1, "afterRain": 0.0 },
+        { "from": "altitude", "height": 152, "thickness": 28, "density": 0.5, "color": "#E4BC9A", "patches": 0.6, "swell": 14, "size": 96, "soft": 1.0, "gathers": 0.0, "wind": 5.0, "turn": 28, "times": { "dawn": 0.6, "noon": 0.7, "dusk": 1.0, "night": 0.4 }, "rain": 0.1, "afterRain": 0.0 }
+      ]
+    }
+  },
+  "vehicles": [
+    { "match": ["superbwarfare:ac_130h", "superbwarfare:kirov"], "clear": [2.5, 2.5, 4.0] },
+    { "match": ["superbwarfare:a_10a", "superbwarfare:j_16", "superbwarfare:ju_87", "superbwarfare:mi_28", "superbwarfare:ah_6"], "clear": [1.2, 1.2, 2.2] },
+    { "match": ["superbwarfare:sodayo_pick_up", "superbwarfare:sodayo_pick_up_hmg", "superbwarfare:sodayo_pick_up_rocket", "superbwarfare:sodayo_pick_up_tow", "superbwarfare:truck"], "clear": [1.6, 1.2, 1.8] },
+    { "match": ["superbwarfare:bmp_2", "superbwarfare:bradley", "superbwarfare:lav_150", "superbwarfare:lav_25", "superbwarfare:lav_ad", "superbwarfare:m_1a_2", "superbwarfare:t_90a", "superbwarfare:yx_100", "superbwarfare:ztz_99a", "superbwarfare:kv_16", "superbwarfare:plz_05", "superbwarfare:prism_tank", "superbwarfare:fh_77bw"], "clear": [1.8, 1.5, 2.5] }
+  ],
+  "dimensions": {
+    "minecraft:overworld": {
+      "style": "plains",
+      "biomes": [
+        { "match": ["minecraft:desert"], "style": "desert" },
+        { "match": ["minecraft:badlands", "#minecraft:is_badlands"], "style": "badlands" },
+        { "match": ["minecraft:snowy_plains", "minecraft:snowy_slopes", "minecraft:snowy_beach", "minecraft:grove", "minecraft:frozen_peaks", "minecraft:jagged_peaks", "minecraft:frozen_river"], "style": "snow" },
+        { "match": ["#minecraft:is_ocean"], "style": "sea" },
+        { "match": ["minecraft:cherry_grove"], "style": "plains", "color": "#FFF0F4", "moisture": 0.8 }
+      ]
+    },
+    "abza:eden": { "style": "plains" }
+  }
+}

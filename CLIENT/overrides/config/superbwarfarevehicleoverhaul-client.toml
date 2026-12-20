@@ -1,0 +1,62 @@
+
+#What riding a fast Superb Warfare vehicle looks and sounds like. Only for this player. 0 turns an effect off.
+[effects]
+	#All of these effects. Off leaves everything as in Superb Warfare.
+	enabled = true
+	#Degrees the field of view widens by at full speed: a little less at a steady speed, a little more while
+	#speeding up. Minecraft's FOV Effects setting scales it too. Never while zoomed in.
+	#Range: 0.0 ~ 40.0
+	fieldOfView = 14.0
+	#Blocks the third person camera of planes and helicopters falls back by at full speed while still speeding up.
+	#At a steady full speed a bit more than half of it.
+	#Range: 0.0 ~ 20.0
+	cameraDistance = 3.0
+	#Camera shake at high speed, stronger low over the ground and in hard turns. Never while zoomed in.
+	#Range: 0.0 ~ 3.0
+	cameraShake = 0.5
+	#Volume of the wind, which gets louder and higher with speed.
+	#Range: 0.0 ~ 1.0
+	windVolume = 0.7
+	#How many streaks of air fly past. Never while zoomed in.
+	#Range: 0.0 ~ 4.0
+	streaks = 1.0
+	#How visible each streak is.
+	#Range: 0.0 ~ 1.0
+	streakOpacity = 0.5
+	#How visible the vapour trails from a plane's wingtips are in hard turns and at top speed. On every plane nearby.
+	#Range: 0.0 ~ 1.0
+	wingtipVapour = 0.8
+	#How much dirt or water a fast plane throws up low over the ground, on every plane nearby. 0 is off, 1 is plenty.
+	#Minecraft's Particles setting counts too: less on Decreased, none on Minimal.
+	#Range: 0.0 ~ 4.0
+	groundSpray = 0.0
+
+#How fast each kind of vehicle has to be.
+[speeds]
+	#Planes: speed in blocks per second where the effects start.
+	#Range: 0.0 ~ 1000.0
+	planesStart = 25.0
+	#Planes: speed in blocks per second where the effects are in full.
+	#Range: 0.1 ~ 1000.0
+	planesFull = 85.0
+	#Helicopters and airships: speed in blocks per second where the effects start.
+	#Range: 0.0 ~ 1000.0
+	helicoptersStart = 10.0
+	#Helicopters and airships: speed in blocks per second where the effects are in full.
+	#Range: 0.1 ~ 1000.0
+	helicoptersFull = 35.0
+	#Boats, cars, tanks and everything else: speed in blocks per second where the effects start.
+	#Range: 0.0 ~ 1000.0
+	othersStart = 8.0
+	#Boats, cars, tanks and everything else: speed in blocks per second where the effects are in full.
+	#Range: 0.1 ~ 1000.0
+	othersFull = 35.0
+
+#Superb Warfare's ground warning in planes and helicopters: "pull up", "sink rate", "terrain", "too low".
+#These two work on their own, whatever the effects above are set to.
+[groundWarning]
+	#The voice.
+	voice = false
+	#The red text in the middle of the screen.
+	text = false
+
