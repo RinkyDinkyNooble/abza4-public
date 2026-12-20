@@ -888,7 +888,9 @@
 		}
 		{
 			description: [
-				"Every creature takes more damage from some kinds of gun and less from others. The &eField Guide&r says which."
+				"&eRifles&r and &esniper rifles&r do more damage to armoured creatures, &eshotguns&r and &esubmachine guns&r to fast ones, &emachine guns&r to ones that fly or never move, and &epistols&r to ones that burst."
+				""
+				"The &eField Guide&r shows what does more and less damage to each creature."
 				""
 				"&ePistols&r: .22 Model 943 Revolver, Glock 17, CZ 75, M1911"
 				"&eSubmachine guns&r: UZI"

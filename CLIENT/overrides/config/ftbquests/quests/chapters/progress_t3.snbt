@@ -720,6 +720,10 @@
 		}
 		{
 			description: [
+				"&eLaunchers&r do more damage to big creatures and ones that never move."
+				""
+				"The &eTier 3 Field Guide&r shows what does more and less damage to each creature here."
+				""
 				"&ePistols&r: Timeless .50 Z-Type, B93R, Sidewinder"
 				"&eSubmachine guns&r: HK-MP5A5"
 				"&eRifles&r: FN FAL Battle Rifle, HK G3 Battle rifle, MK14 EBR, M16A4 Service Rifle"

@@ -1,5 +1,70 @@
 # Changelog
 
+## [6.0.0] CLIENT and SERVER
+
+**Start a new world:** worlds from 4.3.0 and before aren't supported. A server needs the 6.0.0 server pack.
+
+### New since 4.3.0
+
+**Cities and buildings**
+- Cities in the Badlands: 17 new buildings in a military sci-fi style, among them a command tower, a hospital, a mall, a research site, a space centre and the tallest tower on Earth.
+- 9 more buildings in the Snow, among them a grocery, a pharmacy, a terrace of homes, a rescue station and a survivors' holdout.
+- Two more boss buildings: the Hive's arena in the Snow and a dome in the Badlands.
+- Earth's bosses wait in their buildings. They no longer come to you, and Earth's creatures no longer drop finds: the buildings hold the loot.
+- Traders live in the holdouts, the Corps' posts and two camps that stand once in each world.
+- The bigger a building, the better its worst loot.
+- Alien Navigation Cores are in the Badlands' research sites, behind a keycard found on the Moon.
+- New signs on every building, and steel ladders.
+
+**Guns**
+- A skill tree for each of six kinds of gun: 101 skills, 60 points, and a choice of two every ten points. Kills with that kind of gun earn the points. Press P.
+- Four guns made for ABZA: the Thresher, a Tier 1 machine gun, and the Nightjar, the Frogmouth and the Bittern for Umbra.
+- Every tier with guns has a craftable pistol, submachine gun, rifle, shotgun, sniper rifle and machine gun.
+- Hit markers show what works: gold for more damage, blue for less, red for a headshot.
+- Stronger guns kick harder.
+- Attachments change a gun's handling half as much and cost half as much. Ines, Teddy and Bram sell them by type.
+- Every Applied Armorer gun is Tier 8, crafted with Living Cores.
+- 25 guns that fire another round than the real one have new names.
+- Crush the rounds from Earth you don't need into ammo scrap, and craft it into other rounds.
+- Every shell says which vehicle fires it, and more of them have versions for the planets.
+- Bullets break every shape of glass.
+
+**Survival**
+- Health vials and amber vials raise your max health and your hunger bar for good. They are found or earned, never sold or crafted.
+- Some dishes give Speed or Haste.
+- The 10th, 25th, 50th and 100th horde nights are bigger.
+- Zombies close to you no longer hesitate, so rooms are harder.
+- The planets have crowds of creatures around you.
+- People guard the air drops that come by themselves.
+- The last suits hold their own oxygen, and the E-X suits fly on energy. E-X armour doesn't wear down on Interloper or in acid rain.
+
+**People and quests**
+- 22 new quests from people, across every tier. Only people give rewards now, never the questbook.
+- 29 new tech steps in the questbook, and a chart of the ores of Tiers 4 to 8.
+- A Field Guide for Tier 2 and one for Tier 3, sold by traders there. Tier 1's comes with Ines's first order instead of the starter kits.
+- The Bestiary and Records are gone from the questbook.
+
+**Music**
+- Tracks for the Badlands, the Moon and the planets.
+- Music for horde nights, boss fights, deaths, the underground, your first lift-off and the credits.
+
+**Fixes**
+- Faster loading.
+- Explosives hurt the eYes, the Clogger and the Heavy.
+- Kill quests count the raiders and soldiers inside buildings.
+- A final boss that vanished without dying comes back when someone walks into its room.
+- Keycards, lock notes and trophies on the ground can't be blown up or burnt.
+- The Snow's banks always have their vault.
+- The muzzle flash stays on the barrel near reflecting floors.
+- Superb Warfare's Fire key is set to left click. If you update an old profile, set it yourself in Controls.
+
+**Mods**
+- New: Superb Warfare Vehicle Overhaul, Pufferfish's Skills and TaCZ Attributes.
+- Updated: ABZA Shader 4.1.0 and Shaders Companion 4.1.0 (both beta), Ad Astra Flight Expansion 2.0.0, Lost Cities DevTool 3.5.0 and Prion Performance Patch 1.1.1.
+- Mekanism's scuba gear is gone.
+
+**Not in yet:** buildings on the Moon and the planets. Until they are, the planets' bosses and traders come to you.
+
 ## [4.3.0] CLIENT and SERVER
 
 **A new world is recommended:** the Snow's new cities only appear where the world hasn't been generated yet. A server needs the 4.3.0 server pack.
