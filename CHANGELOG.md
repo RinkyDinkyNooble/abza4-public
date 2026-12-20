@@ -36,6 +36,7 @@
 - Zombies close to you no longer hesitate, so rooms are harder.
 - The planets have crowds of creatures around you.
 - People guard the air drops that come by themselves.
+- With the shader on, each region has its own fog: blowing snow in the Snow, dust over the desert and the Badlands.
 - The last suits hold their own oxygen, and the E-X suits fly on energy. E-X armour doesn't wear down on Interloper or in acid rain.
 
 **People and quests**
