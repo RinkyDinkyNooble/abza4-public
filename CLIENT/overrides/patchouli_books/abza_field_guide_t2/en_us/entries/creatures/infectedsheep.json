@@ -1,0 +1,26 @@
+{
+  "name": "Infected Sheep",
+  "icon": "prionmod:infectedsheep_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "prionmod:infectedsheep",
+      "scale": 0.503,
+      "offset": 0.21,
+      "name": "Infected Sheep",
+      "text": "A Tier 2 creature. 27 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 2's land, day or night.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

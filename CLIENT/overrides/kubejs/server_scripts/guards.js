@@ -30,21 +30,22 @@ function abzaHire(player, what) {
     var taken = role.hasOwner() && role.getDays() > 0 && !mine
     var rate = global.ABZA_HIRE[String(Number(mcNpc.wrappedNPC.getStoreddata().get('abza_tier')) || 1)] * 100
     if (what == 'rate') {
-        var left = mine && role.getDays() > 0 ? ` ${role.getDays()} day${role.getDays() == 1 ? '' : 's'} left.` : ''
-        player.tell(Text.gray(`${abzaCashText(rate)} a day.${left}`))
+        var days = mine ? role.getDays() : 0
+        var kind = days > 1 ? 'rate_days' : days == 1 ? 'rate_day' : 'rate'
+        player.tell(Text.translate('message.abza.hire.' + kind, abzaCashText(rate), String(days)).gray())
         return true
     }
     if (taken) {
-        player.tell(Text.gray(`${mcNpc.getName().getString()} is working for someone else.`))
+        player.tell(Text.translate('message.abza.hire.taken', mcNpc.getName().getString()).gray())
         return true
     }
     if (what == 'stay' || what == 'follow') {
         if (!mine) {
-            player.tell(Text.gray(`${mcNpc.getName().getString()} isn't working for you.`))
+            player.tell(Text.translate('message.abza.hire.not_yours', mcNpc.getName().getString()).gray())
             return true
         }
         role.isFollowing = what == 'follow'
-        player.tell(Text.gray(what == 'follow' ? 'Following you.' : 'Waiting here.'))
+        player.tell(Text.translate('message.abza.hire.' + what).gray())
         return true
     }
     var days = parseInt(what)
@@ -52,14 +53,14 @@ function abzaHire(player, what) {
     var price = rate * days
     var cash = abzaCarriedCash(player)
     if (cash[0] < price) {
-        player.tell(Text.red(`Not enough cash: ${abzaCashText(price - cash[0])} short.`))
+        player.tell(Text.translate('message.abza.cash_short', abzaCashText(price - cash[0])).red())
         return true
     }
     abzaTakeCash(player, cash, price)
     role.setOwner(player)
     role.addDays(days)
     role.isFollowing = true
-    player.tell(Text.gray(`Hired: ${role.getDays()} day${role.getDays() == 1 ? '' : 's'} left, ${abzaCashText(price)} paid.`))
+    player.tell(Text.translate('message.abza.hire.' + (role.getDays() == 1 ? 'hired_day' : 'hired_days'), String(role.getDays()), abzaCashText(price)).gray())
     return true
 }
 

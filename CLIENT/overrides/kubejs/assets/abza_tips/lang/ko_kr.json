@@ -3,6 +3,7 @@
   "abza_tips.tip.combat_final_bosses": "최종 보스는 일반 탄환에 §e10%%§r의 피해만 받습니다.",
   "abza_tips.tip.combat_repairs": "§e총기 기술자§r는 돈을 받고 장비를 수리해 줍니다.",
   "abza_tips.tip.combat_rounds": "몹은 §e자신을 죽인 총의 탄약§r을 떨어뜨립니다. 폭발로 죽이면 아무것도 떨어뜨리지 않습니다.",
+  "abza_tips.tip.combat_skills": "총 종류마다 처치할수록 성장하는 §e스킬 트리§r가 있습니다. §eP§r 키를 누르면 열립니다.",
   "abza_tips.tip.combat_tier_damage": "몹의 생명력, 피해량, 능력은 지역마다 §e두 배§r가 됩니다.",
   "abza_tips.tip.combat_vehicles": "헬리콥터를 §e8 m/s§r보다 빠르게 착륙시키면 기체가 손상될 수 있습니다.",
   "abza_tips.tip.scavenging_airdrops": "열지 않은 §e보급품§r은 32블록 안에 아무도 없으면 §e5분§r 뒤에 도둑맞습니다.",

@@ -1,0 +1,27 @@
+{
+  "model": "abza:gun/frogmouth_geo",
+  "texture": "abza:gun/uv/frogmouth",
+  "lod": {"model": "abza:gun/lod/frogmouth", "texture": "abza:gun/lod/frogmouth"},
+  "hud": "abza:gun/hud/frogmouth",
+  "slot": "abza:gun/slot/frogmouth",
+  "animation": "abza:frogmouth",
+  "use_default_animation": "rifle",
+  "third_person_animation": "default",
+  "state_machine": "tacz:default_state_machine",
+  "iron_zoom": 1.15,
+  "transform": {
+    "scale": {"thirdperson": [0.6, 0.6, 0.6], "ground": [0.6, 0.6, 0.6], "fixed": [1.2, 1.2, 1.2]}
+  },
+  "muzzle_flash": {"texture": "tacz:flash/common_muzzle_flash", "scale": 1.0},
+  "sounds": {
+    "shoot": "tacz:m1014/m1014_shoot",
+    "shoot_3p": "tacz:m1014/m1014_shoot_3p",
+    "silence": "tacz:m1014/m1014_silence",
+    "silence_3p": "tacz:m1014/m1014_silence_3p",
+    "melee_stock": "tacz:melee_stock/melee_stock_02"
+  },
+  "offhand_show": {"pos": [1, 18, 4], "rotate": [0, 0, 30], "scale": [0.5, 0.5, 0.5]},
+  "hotbar_show": {
+    "0": {"pos": [1, 15, -2], "rotate": [0, 0, 20], "scale": [0.5, 0.5, 0.5]}
+  }
+}

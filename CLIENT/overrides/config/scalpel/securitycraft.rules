@@ -15,6 +15,9 @@ hide item securitycraft:universal_block_modifier
 # Mine remote access tool
 redact item securitycraft:remote_access_mine
 
+# Codebreaker
+redact item securitycraft:codebreaker
+
 # Security sea boats
 remove item securitycraft:*_security_sea_boat
 remove item securitycraft:bamboo_security_sea_raft

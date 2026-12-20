@@ -1,0 +1,21 @@
+{
+  "gui.saros__money_mod.atmgui.balance": "Kontostand: %s",
+  "gui.saros__money_mod.atmgui.balance_label": "Kontostand: $",
+  "gui.saros__money_mod.atmgui.button_deposit": "Einzahlen",
+  "gui.saros__money_mod.atmgui.button_payout": "Abheben",
+  "gui.saros__money_mod.atmgui.output": "Ausgezahlt",
+  "gui.saros__money_mod.atmgui.title": "Geldautomat",
+  "gui.saros__money_mod.atmgui.withdraw": "Betrag",
+  "gui.saros__money_mod.balance": "Kontostand: %d",
+  "lang.deposit.added_amount": "Eingezahlter Betrag: ",
+  "lang.deposit.new_balance": "Neuer Kontostand: ",
+  "lang.deposit.previous_balance": "Alter Kontostand: ",
+  "lang.withdraw.account_not_found": "Bankkonto nicht gefunden!",
+  "lang.withdraw.enter_positive_number": "Bitte gib eine positive Zahl ein!",
+  "lang.withdraw.enter_valid_number": "Bitte gib eine gültige Zahl ein!",
+  "lang.withdraw.new_balance": "Neuer Kontostand: ",
+  "lang.withdraw.not_enough_balance": "Nicht genug Guthaben auf dem Konto!",
+  "lang.withdraw.not_enough_inventory": "Nicht genug Platz im Inventar!",
+  "lang.withdraw.previous_balance": "Alter Kontostand: ",
+  "lang.withdraw.withdrawn_amount": "Abgehobener Betrag: "
+}

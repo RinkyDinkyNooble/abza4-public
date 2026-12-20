@@ -9,6 +9,14 @@
     "terms": [
       {
         "type": "obscure_tooltips:nbt",
+        "nbt": "{GunId:\"abza:bittern\"}"
+      },
+      {
+        "type": "obscure_tooltips:nbt",
+        "nbt": "{GunId:\"abza:thresher\"}"
+      },
+      {
+        "type": "obscure_tooltips:nbt",
         "nbt": "{GunId:\"applied_armorer:moritz_mg_emg_prototype\"}"
       },
       {

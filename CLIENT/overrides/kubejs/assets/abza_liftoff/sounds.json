@@ -1,0 +1,10 @@
+{
+  "liftoff": {
+    "sounds": [
+      {
+        "name": "abza_liftoff:liftoff",
+        "stream": true
+      }
+    ]
+  }
+}

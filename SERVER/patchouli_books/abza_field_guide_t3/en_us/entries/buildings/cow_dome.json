@@ -1,0 +1,33 @@
+{
+  "name": "Agri-biotech dome",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:rpg7\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "category": "patchouli:buildings",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t3_cow_dome.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "4x4 chunk building. Uncommon in Tier 3 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)24 to 28 creatures.$(li)3 $(l:creatures/celestial_carrion)Celestial Carrions$() every time.$(li)Tier 3's final boss, $(l:mobs/myiatic_cow)the Myiatic Cow$().$(br2)One room needs a keycard. Another room needs the keycard $(l:mobs/myiatic_cow)the Myiatic Cow$() drops."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:rpg7\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},abza:health_vial_t3,abza:amber_vial,sophisticatedbackpacks:backpack,tacz:ammo_box{Level:0},superbwarfare:drone,grapplemod:grapplinghook,dyairdrop:flaregun3,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:epic_blueprint_data_chip,trol_armor:rigmk_1_chestplate",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Attachments, explosives and seeds, and lots of money, ammo and medicine. A gun and a health vial every time. One prize every time: a backpack, an ammo box, a drone, a grappling hook or a flare gun."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Usually data chips and an amber vial, and sometimes blood packs or RIG Hazard armour."
+    }
+  ]
+}

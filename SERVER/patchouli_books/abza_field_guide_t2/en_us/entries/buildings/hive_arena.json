@@ -1,0 +1,33 @@
+{
+  "name": "Hive's arena",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:rhino357\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "category": "patchouli:buildings",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t2_hive_arena.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "5x4 chunk building. Uncommon in Tier 2 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)30 to 34 creatures.$(li)5 mini-bosses every time.$(li)2 bosses every time.$(li)Tier 2's final boss, $(l:mobs/hive)the Hive$().$(br2)One room needs a keycard. Another room needs the keycard $(l:mobs/hive)the Hive$() drops."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:rhino357\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},abza:health_vial_t2,abza:amber_vial,sophisticatedbackpacks:backpack,tacz:ammo_box{Level:0},grapplemod:grapplinghook,dyairdrop:flaregun2,superbwarfare:drone,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:common_blueprint_data_chip,trol_armor:rigmk_1_chestplate",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Ammo, attachments and explosives, and lots of medicine, parts and ingots. A gun and a health vial every time. One prize every time: a backpack, an ammo box, a grappling hook, a flare gun or a drone."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Usually an amber vial and data chips, and sometimes blood packs or RIG Hazard armour."
+    }
+  ]
+}

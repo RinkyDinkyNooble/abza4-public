@@ -1,0 +1,21 @@
+{
+  "gui.saros__money_mod.atmgui.balance": "Баланс: %s",
+  "gui.saros__money_mod.atmgui.balance_label": "Баланс: $",
+  "gui.saros__money_mod.atmgui.button_deposit": "Внести",
+  "gui.saros__money_mod.atmgui.button_payout": "Снять",
+  "gui.saros__money_mod.atmgui.output": "Выдано",
+  "gui.saros__money_mod.atmgui.title": "Банкомат",
+  "gui.saros__money_mod.atmgui.withdraw": "Сумма",
+  "gui.saros__money_mod.balance": "Баланс: %d",
+  "lang.deposit.added_amount": "Внесено: ",
+  "lang.deposit.new_balance": "Новый баланс: ",
+  "lang.deposit.previous_balance": "Прежний баланс: ",
+  "lang.withdraw.account_not_found": "Банковский счёт не найден!",
+  "lang.withdraw.enter_positive_number": "Введите положительное число!",
+  "lang.withdraw.enter_valid_number": "Введите корректное число!",
+  "lang.withdraw.new_balance": "Новый баланс: ",
+  "lang.withdraw.not_enough_balance": "Недостаточно средств на счёте!",
+  "lang.withdraw.not_enough_inventory": "Недостаточно места в инвентаре!",
+  "lang.withdraw.previous_balance": "Прежний баланс: ",
+  "lang.withdraw.withdrawn_amount": "Снято: "
+}

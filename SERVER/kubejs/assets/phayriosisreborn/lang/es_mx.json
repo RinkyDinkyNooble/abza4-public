@@ -44,7 +44,7 @@
   "item.phayriosisreborn.raw_plutonium.description_3": "§7Fúndelo en Plutonium-238 Ingot o quémalo: arde mucho tiempo.",
   "item.phayriosisreborn.redstone_battery.description_2": "§7Sirve para hacer Plasma Battery.",
   "item.phayriosisreborn.refined_plasma.description_1": "§8Se refina a partir de Unrefined Plasma en una cámara de enriquecimiento.",
-  "item.phayriosisreborn.refined_plasma.description_2": "§7Se usa en el Plasma Ingot, las armas y balas de Applied Armorer y el Paquete de materiales de nivel 7.",
+  "item.phayriosisreborn.refined_plasma.description_2": "§7Se usa en el Plasma Ingot.",
   "item.phayriosisreborn.unrefined_plasma.description_1": "§8Se extrae de Rich Plasmaslate, en Umbra.",
   "item.phayriosisreborn.unrefined_plasma.description_2": "§7Se refina en Refined Plasma en una cámara de enriquecimiento."
 }

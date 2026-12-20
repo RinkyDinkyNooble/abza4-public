@@ -59,7 +59,7 @@
 	#says so before the restart does.
 	#
 	#Reports only. Nothing is prevented from loading.
-	validateOnLoad = true
+	validateOnLoad = false
 	#Accept comments and trailing commas in Lost Cities asset files.
 	#
 	#Both are rejected by strict JSON with a message that names an

@@ -411,58 +411,8 @@ global.ABZA_REGIONS = {
     }
 }
 
-// Max health each stage adds (final boss rewards, the Moon's reward and bestiary milestones)
+// Max health each stage adds (final boss rewards and the Moon's reward)
 global.ABZA_STAGE_HEALTH = {
-    "abza_bestiary_t1_1": 2,
-    "abza_bestiary_t1_2": 2,
-    "abza_bestiary_t2_1": 2,
-    "abza_bestiary_t2_2": 2,
-    "abza_bestiary_t2_3": 2,
-    "abza_bestiary_t3_1": 2,
-    "abza_bestiary_t3_2": 2,
-    "abza_bestiary_t3_3": 2,
-    "abza_bestiary_t3_4": 2,
-    "abza_bestiary_t3_5": 2,
-    "abza_bestiary_t5_1": 2,
-    "abza_bestiary_t5_2": 2,
-    "abza_bestiary_t5_3": 2,
-    "abza_bestiary_t5_4": 2,
-    "abza_bestiary_t5_5": 2,
-    "abza_bestiary_t5_6": 2,
-    "abza_bestiary_t5_7": 2,
-    "abza_bestiary_t5_8": 2,
-    "abza_bestiary_t6_1": 2,
-    "abza_bestiary_t6_2": 2,
-    "abza_bestiary_t6_3": 2,
-    "abza_bestiary_t6_4": 2,
-    "abza_bestiary_t6_5": 2,
-    "abza_bestiary_t6_6": 2,
-    "abza_bestiary_t6_7": 2,
-    "abza_bestiary_t6_8": 2,
-    "abza_bestiary_t6_9": 2,
-    "abza_bestiary_t7_1": 2,
-    "abza_bestiary_t7_2": 2,
-    "abza_bestiary_t7_3": 2,
-    "abza_bestiary_t7_4": 2,
-    "abza_bestiary_t7_5": 2,
-    "abza_bestiary_t7_6": 2,
-    "abza_bestiary_t7_7": 2,
-    "abza_bestiary_t7_8": 2,
-    "abza_bestiary_t7_9": 2,
-    "abza_bestiary_t7_10": 2,
-    "abza_bestiary_t7_11": 2,
-    "abza_bestiary_t8_1": 2,
-    "abza_bestiary_t8_2": 2,
-    "abza_bestiary_t8_3": 2,
-    "abza_bestiary_t8_4": 2,
-    "abza_bestiary_t8_5": 2,
-    "abza_bestiary_t8_6": 2,
-    "abza_bestiary_t8_7": 2,
-    "abza_bestiary_t8_8": 2,
-    "abza_bestiary_t8_9": 2,
-    "abza_bestiary_t8_10": 2,
-    "abza_bestiary_t8_11": 2,
-    "abza_bestiary_t8_12": 2,
     "abza_final_t1": 5,
     "abza_final_t2": 10,
     "abza_final_t3": 15,
@@ -475,27 +425,6 @@ global.ABZA_STAGE_HEALTH = {
 
 // Bosses and final bosses without a boss bar of their own
 global.ABZA_BOSS_BARS = ["entomophobia:hive_heart", "entomophobia:myiatic_cow", "infectious:giant_zombie", "phayriosisreborn:dreadmind", "phayriosisreborn:gory_titan", "phayriosisreborn:immaculate_kingdom", "phayriosisreborn:immaculate_resistor", "prionmod:breacher", "prionmod:hive", "prionmod:tank", "prionmod:vomiter", "spore:gazenbreacher", "spore:hindenburg", "spore:hohlfresser", "spore:howitzer", "spore:kraken", "spore:leviathan", "spore:proto", "spore:sieger", "spore:stahl", "spore:verfall", "the_eyes_are_back:crawling_ender_eyemination", "the_eyes_are_back:extreme_eye_humanoid", "the_flesh_that_hates:flesh_community", "the_flesh_that_hates:flesh_hunter_three", "the_flesh_that_hates:plaquethreelegcreature", "undead_revamp2:clogger"]
-
-// Bestiary stages of creatures with several forms: killing any form gives its creature's stage
-global.ABZA_FORM_STAGES = {
-    "infectious:balloon_zombie": "abza_killed_infectious_balloon_zombie",
-    "infectious:balloon_zombie_no_balloon": "abza_killed_infectious_balloon_zombie",
-    "infectious:tower_zombie": "abza_killed_infectious_tower_zombie",
-    "infectious:tower_zombie_1": "abza_killed_infectious_tower_zombie",
-    "infectious:tower_zombie_2": "abza_killed_infectious_tower_zombie",
-    "infectious:tower_zombie_3": "abza_killed_infectious_tower_zombie",
-    "infectious:tower_zombie_4": "abza_killed_infectious_tower_zombie",
-    "infectious:zombie_horseman": "abza_killed_infectious_zombie_horseman",
-    "infectious:zombie_horseman_no_horse": "abza_killed_infectious_zombie_horseman",
-    "infectious:zombified_bird": "abza_killed_infectious_zombified_bird",
-    "infectious:zombified_bird_flying": "abza_killed_infectious_zombified_bird",
-    "the_eyes_are_back:eye_colony_stage_3": "abza_killed_the_eyes_are_back_eye_colony_stage_3",
-    "the_eyes_are_back:eye_colony": "abza_killed_the_eyes_are_back_eye_colony_stage_3",
-    "the_eyes_are_back:eye_colony_stage_2": "abza_killed_the_eyes_are_back_eye_colony_stage_3",
-    "the_eyes_are_back:eye_tree_stage_3": "abza_killed_the_eyes_are_back_eye_tree_stage_3",
-    "the_eyes_are_back:eye_source_stage_1": "abza_killed_the_eyes_are_back_eye_tree_stage_3",
-    "the_eyes_are_back:eye_tree_stage_2": "abza_killed_the_eyes_are_back_eye_tree_stage_3"
-}
 
 // Weapon classes: the damage each creature takes from a class that isn't normal for its kind
 global.ABZA_AFFINITY = {"entomophobia:celestial_carrion":{"explosive":1.75,"mg":1.75,"pistol":0.4,"smg":0.4,"sniper":0.4},

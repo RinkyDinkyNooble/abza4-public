@@ -17,6 +17,11 @@
       "type": "patchouli:text",
       "title": "Who's inside",
       "text": "$(li)6 to 11 zombies.$(li)Sometimes a mini-boss."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Notable loot",
+      "text": "Parts, and lots of medicine and ingots."
     }
   ]
 }

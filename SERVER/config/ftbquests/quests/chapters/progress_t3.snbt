@@ -14,9 +14,9 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 57.17d
-			x: 24.5d
-			y: -2.62d
+			width: 73.5d
+			x: 31.5d
+			y: -5.25d
 		}
 		{
 			alpha: 150
@@ -25,14 +25,25 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 57.17d
-			x: 24.5d
-			y: 2.62d
+			width: 73.5d
+			x: 31.5d
+			y: 0.0d
 		}
 		{
 			alpha: 150
 			color: 5531903
-			height: 6.12d
+			height: 0.14d
+			image: "abza:textures/quests/track.png"
+			order: -1
+			rotation: 0.0d
+			width: 73.5d
+			x: 31.5d
+			y: 5.25d
+		}
+		{
+			alpha: 150
+			color: 5531903
+			height: 12.25d
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
@@ -43,12 +54,12 @@
 		{
 			alpha: 150
 			color: 5531903
-			height: 6.12d
+			height: 12.25d
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 49.0d
+			x: 63.0d
 			y: 0.0d
 		}
 		{
@@ -56,8 +67,8 @@
 			image: "abza:textures/quests/ores_t3.png"
 			rotation: 0.0d
 			width: 7.0d
-			x: 24.5d
-			y: 8.18d
+			x: 31.5d
+			y: 10.8d
 		}
 	]
 	order_index: 2
@@ -124,23 +135,8 @@
 				}
 			]
 			title: "The Badlands' Ores"
-			x: 3.77d
-			y: -2.62d
-		}
-		{
-			icon: "mekanism:chemical_infuser"
-			id: "1CDE9DF8DFA620DF"
-			shape: "gear"
-			tasks: [
-				{
-					id: "49F6BA09F8F19BBD"
-					item: "mekanism:chemical_infuser"
-					type: "item"
-				}
-			]
-			title: "Hydrogen Chloride"
-			x: 7.54d
-			y: -2.62d
+			x: 5.73d
+			y: -5.25d
 		}
 		{
 			icon: "mekanism:alloy_atomic"
@@ -154,8 +150,8 @@
 				}
 			]
 			title: "Atomic Alloy"
-			x: 11.31d
-			y: -2.62d
+			x: 11.45d
+			y: -5.25d
 		}
 		{
 			icon: "mekanism:elite_control_circuit"
@@ -169,8 +165,23 @@
 				}
 			]
 			title: "Elite Control Circuit"
-			x: 15.08d
-			y: -2.62d
+			x: 17.18d
+			y: -5.25d
+		}
+		{
+			icon: "mekanism:chemical_infuser"
+			id: "1CDE9DF8DFA620DF"
+			shape: "gear"
+			tasks: [
+				{
+					id: "49F6BA09F8F19BBD"
+					item: "mekanism:chemical_infuser"
+					type: "item"
+				}
+			]
+			title: "Hydrogen Chloride"
+			x: 22.91d
+			y: -5.25d
 		}
 		{
 			dependencies: [
@@ -192,8 +203,8 @@
 				}
 			]
 			title: "Chemical Injection Chamber"
-			x: 18.85d
-			y: -2.62d
+			x: 28.64d
+			y: -5.25d
 		}
 		{
 			description: [
@@ -218,29 +229,8 @@
 				}
 			]
 			title: "Shards: Ore Stage 3"
-			x: 22.62d
-			y: -2.62d
-		}
-		{
-			dependencies: [
-				"538730CFCC1D4D1F"
-			]
-			description: [
-				"Burns the Badlands' &euranium&r. &cWithout coolant it melts down and explodes."
-			]
-			icon: "mekanismgenerators:fission_reactor_port"
-			id: "76CE743608643EC4"
-			shape: "gear"
-			tasks: [
-				{
-					id: "163A8776F9E31500"
-					item: "mekanismgenerators:fission_reactor_port"
-					type: "item"
-				}
-			]
-			title: "Fission and Turbine"
-			x: 26.38d
-			y: -2.62d
+			x: 34.36d
+			y: -5.25d
 		}
 		{
 			dependencies: [
@@ -260,12 +250,31 @@
 				}
 			]
 			title: "Digital Miner"
-			x: 30.15d
-			y: -2.62d
+			x: 40.09d
+			y: -5.25d
+		}
+		{
+			description: [
+				"Every Tier 3 gun and vehicle needs some."
+			]
+			icon: "superbwarfare:epic_material_pack"
+			id: "4D51FB4A634FF567"
+			shape: "circle"
+			tasks: [
+				{
+					id: "3F0645EC54B6C92E"
+					item: "superbwarfare:epic_material_pack"
+					type: "item"
+				}
+			]
+			title: "Tier 3 Material Pack"
+			x: 45.82d
+			y: -5.25d
 		}
 		{
 			dependencies: [
 				"538730CFCC1D4D1F"
+				"42DEDA1ADFAD67F9"
 			]
 			description: [
 				"Every stored item in one network. &cIt works only on Earth."
@@ -283,10 +292,14 @@
 				}
 			]
 			title: "QIO"
-			x: 33.92d
-			y: -2.62d
+			x: 51.55d
+			y: -5.25d
 		}
 		{
+			dependencies: [
+				"538730CFCC1D4D1F"
+				"42DEDA1ADFAD67F9"
+			]
 			description: [
 				"Drives in the array hold the items. Bigger ones come with Tier 4."
 			]
@@ -303,8 +316,182 @@
 				}
 			]
 			title: "QIO Drive"
-			x: 37.69d
-			y: -2.62d
+			x: 57.27d
+			y: -5.25d
+		}
+		{
+			description: [
+				"Makes &ebrine&r, for chlorine and sodium."
+				""
+				"It runs on heat. The &aBadlands&r are hot enough; the &cPlains&r and the &cSnow&r need a &eResistive Heater&r on its valve."
+			]
+			icon: "mekanism:thermal_evaporation_controller"
+			id: "77E772ACCE168CA9"
+			shape: "gear"
+			tasks: [
+				{
+					id: "66F6CB693FAD03B5"
+					item: "mekanism:thermal_evaporation_controller"
+					type: "item"
+				}
+			]
+			title: "Evaporation Plant"
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			icon: "mekanism:chemical_oxidizer"
+			id: "4B96FDEE3C0E0E6D"
+			shape: "gear"
+			tasks: [
+				{
+					id: "39AD7C5051730A97"
+					item: "mekanism:chemical_oxidizer"
+					type: "item"
+				}
+			]
+			title: "Sulfuric Acid"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"538730CFCC1D4D1F"
+			]
+			description: [
+				"Each side touching &elava&r adds power."
+			]
+			icon: "mekanismgenerators:heat_generator"
+			id: "192E8788BC6BD7DC"
+			optional: true
+			shape: "gear"
+			size: 0.75d
+			tasks: [
+				{
+					id: "3406C193972F20B9"
+					item: "mekanismgenerators:heat_generator"
+					type: "item"
+				}
+			]
+			title: "Heat Generator"
+			x: 15.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"538730CFCC1D4D1F"
+			]
+			description: [
+				"Reactor fuel needs it, and Tier 5's &eostrum&r dissolves in nothing else."
+			]
+			icon: "mekanism:chemical_dissolution_chamber"
+			id: "091BE8AEC8126FE8"
+			shape: "gear"
+			tasks: [
+				{
+					id: "630D103CD49FEB95"
+					item: "mekanism:chemical_dissolution_chamber"
+					type: "item"
+				}
+			]
+			title: "Hydrofluoric Acid"
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"538730CFCC1D4D1F"
+			]
+			icon: "mekanism:isotopic_centrifuge"
+			id: "339623AA1D758397"
+			shape: "gear"
+			tasks: [
+				{
+					id: "142691698D9C2FEC"
+					item: "mekanism:isotopic_centrifuge"
+					type: "item"
+				}
+			]
+			title: "Fissile Fuel"
+			x: 26.25d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"538730CFCC1D4D1F"
+			]
+			description: [
+				"Burns the Badlands' &euranium&r. &cWithout coolant it melts down and explodes."
+			]
+			icon: "mekanismgenerators:fission_reactor_port"
+			id: "76CE743608643EC4"
+			shape: "gear"
+			tasks: [
+				{
+					id: "163A8776F9E31500"
+					item: "mekanismgenerators:fission_reactor_port"
+					type: "item"
+				}
+			]
+			title: "Fission Reactor"
+			x: 31.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&cFull batteries stop it.&r The steam backs up and the reactor overheats."
+			]
+			icon: "mekanismgenerators:rotational_complex"
+			id: "0B9BA374079BB9A6"
+			shape: "gear"
+			tasks: [
+				{
+					id: "4E8B2EEBD53C321F"
+					item: "mekanismgenerators:rotational_complex"
+					type: "item"
+				}
+			]
+			title: "Turbine"
+			x: 36.75d
+			y: 0.0d
+		}
+		{
+			description: [
+				"One adapter on &eHigh Temperature&r signals when the reactor overheats. Another on &eActivation&r runs the reactor only while it's powered."
+				""
+				"&aPut a redstone torch between them&r and the reactor shuts itself down."
+			]
+			icon: "mekanismgenerators:fission_reactor_logic_adapter"
+			id: "2706CC211294306F"
+			shape: "circle"
+			tasks: [
+				{
+					id: "1FDEC5AA6B9E3B83"
+					item: "mekanismgenerators:fission_reactor_logic_adapter"
+					type: "item"
+				}
+			]
+			title: "Reactor Safety"
+			x: 42.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Made from the reactor's &enuclear waste&r. All of &eQIO&r needs it."
+			]
+			icon: "mekanism:pellet_polonium"
+			id: "42DEDA1ADFAD67F9"
+			shape: "circle"
+			tasks: [
+				{
+					id: "336243E03303509B"
+					item: "mekanism:pellet_polonium"
+					type: "item"
+				}
+			]
+			title: "Polonium"
+			x: 47.25d
+			y: 0.0d
 		}
 		{
 			icon: "mekanism:elite_energy_cube"
@@ -320,26 +507,86 @@
 				}
 			]
 			title: "Elite Energy Cube"
-			x: 41.46d
-			y: -2.62d
+			x: 52.5d
+			y: 0.0d
 		}
 		{
-			description: [
-				"Every Tier 3 gun and vehicle needs some."
+			dependencies: [
+				"538730CFCC1D4D1F"
 			]
-			icon: "superbwarfare:epic_material_pack"
-			id: "4D51FB4A634FF567"
-			shape: "circle"
+			icon: "mekanism:induction_port"
+			id: "1A8AE8488785A6C7"
+			optional: true
+			shape: "gear"
+			size: 0.75d
 			tasks: [
 				{
-					id: "3F0645EC54B6C92E"
-					item: "superbwarfare:epic_material_pack"
+					id: "1DA5232B5C4F0C17"
+					item: "mekanism:induction_port"
 					type: "item"
 				}
 			]
-			title: "Tier 3 Material Pack"
-			x: 45.23d
-			y: -2.62d
+			title: "Induction Matrix"
+			x: 57.75d
+			y: 0.0d
+		}
+		{
+			description: [
+				"A &eradio call&r gives you its place when you first walk into the Badlands."
+				""
+				"&eMajor Bello&r sells guns and pays for what his planes need. A trader there sells the &eTier 3 Field Guide&r."
+			]
+			icon: "superbwarfare:propeller"
+			id: "5851161F6565D927"
+			shape: "circle"
+			tasks: [
+				{
+					icon: "superbwarfare:propeller"
+					id: "00BB4C7A304F8EAB"
+					stage: "abza_q_met_bello"
+					title: "Talk to Major Bello"
+					type: "gamestage"
+				}
+			]
+			title: "The Corps' Airfield"
+			x: 3.5d
+			y: 5.25d
+		}
+		{
+			description: [
+				"&eRuth&r, &eBram&r and &eMajor Bello&r each want something. They ask when you talk to them."
+			]
+			icon: "minecraft:writable_book"
+			id: "2D2011BA66F2FC15"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "minecraft:writable_book"
+					id: "4F9DE8441D6B6DDC"
+					stage: "abza_q_order_ruth_t3"
+					title: "Ruth's order"
+					type: "gamestage"
+				}
+				{
+					icon: "minecraft:writable_book"
+					id: "4650A088AF6466C7"
+					stage: "abza_q_order_bram_t3"
+					title: "Bram's order"
+					type: "gamestage"
+				}
+				{
+					icon: "minecraft:writable_book"
+					id: "75C3DC510B68B2E6"
+					stage: "abza_q_order_bello_t3"
+					title: "Major Bello's order"
+					type: "gamestage"
+				}
+			]
+			title: "Work in the Badlands"
+			x: 7.0d
+			y: 5.25d
 		}
 		{
 			icon: "sophisticatedbackpacks:iron_backpack"
@@ -361,8 +608,8 @@
 				}
 			]
 			title: "Tier 3 Backpack"
-			x: 3.5d
-			y: 2.62d
+			x: 10.5d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -392,8 +639,8 @@
 				}
 			]
 			title: "Tier 3 Backpack Upgrades"
-			x: 7.0d
-			y: 2.62d
+			x: 14.0d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -430,8 +677,8 @@
 				}
 			]
 			title: "Ammo Crate"
-			x: 10.5d
-			y: 2.62d
+			x: 17.5d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -448,8 +695,8 @@
 				}
 			]
 			title: "Atomic Disassembler"
-			x: 14.0d
-			y: 2.62d
+			x: 21.0d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -468,15 +715,24 @@
 				}
 			]
 			title: "Thermal Imaging Goggles"
-			x: 17.5d
-			y: 2.62d
+			x: 24.5d
+			y: 5.25d
 		}
 		{
+			description: [
+				"&ePistols&r: Timeless .50 Z-Type, B93R, Sidewinder"
+				"&eSubmachine guns&r: HK-MP5A5"
+				"&eRifles&r: FN FAL Battle Rifle, HK G3 Battle rifle, MK14 EBR, M16A4 Service Rifle"
+				"&eShotguns&r: Javelina"
+				"&eSniper rifles&r: Pronghorn"
+				"&eMachine guns&r: FN EVOLYS Machine Gun"
+				"&eLaunchers&r: M320 Grenade Launcher, RPG-7"
+			]
 			icon: {
 				id: "tacz:modern_kinetic_gun"
 				Count: 1b
 				tag: {
-					GunId: "tacz:m700"
+					GunId: "tacz:fn_fal"
 				}
 			}
 			id: "1569B72AC00DC5CB"
@@ -497,16 +753,130 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:timeless50\"})nbt(fuzzy:{GunId:\"tacz:fn_fal\"})nbt(fuzzy:{GunId:\"tacz:hk_g3\"})nbt(fuzzy:{GunId:\"tacz:mk14\"})nbt(fuzzy:{GunId:\"tacz:m700\"})nbt(fuzzy:{GunId:\"tacz:fn_evolys\"})nbt(fuzzy:{GunId:\"tacz:m1014\"})nbt(fuzzy:{GunId:\"tacz:m320\"})nbt(fuzzy:{GunId:\"tacz:rpg7\"})nbt(fuzzy:{GunId:\"tacz:b93r\"})nbt(fuzzy:{GunId:\"tacz:m16a4\"})nbt(fuzzy:{GunId:\"tacz:hk_mk23\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:timeless50\"})nbt(fuzzy:{GunId:\"tacz:b93r\"})nbt(fuzzy:{GunId:\"tacz:hk_mk23\"}))"
 						}
 					}
-					title: "Any Tier 3 gun"
+					title: "A pistol"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:hk_mp5a5"
+						}
+					}
+					id: "47F5D598E0078426"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:hk_mp5a5\"}))"
+						}
+					}
+					title: "A submachine gun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:fn_fal"
+						}
+					}
+					id: "7B6E09EDCAF0588E"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:fn_fal\"})nbt(fuzzy:{GunId:\"tacz:hk_g3\"})nbt(fuzzy:{GunId:\"tacz:mk14\"})nbt(fuzzy:{GunId:\"tacz:m16a4\"}))"
+						}
+					}
+					title: "A rifle"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:m1014"
+						}
+					}
+					id: "391499B9CD4A0C52"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m1014\"}))"
+						}
+					}
+					title: "A shotgun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:m700"
+						}
+					}
+					id: "45B7AD0DCEAFAF03"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m700\"}))"
+						}
+					}
+					title: "A sniper rifle"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:fn_evolys"
+						}
+					}
+					id: "10AB88A05ACA6EAE"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:fn_evolys\"}))"
+						}
+					}
+					title: "A machine gun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:m320"
+						}
+					}
+					id: "7FA4D05A6A264B0A"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m320\"})nbt(fuzzy:{GunId:\"tacz:rpg7\"}))"
+						}
+					}
+					title: "A launcher"
 					type: "item"
 				}
 			]
-			title: "A Tier 3 Gun"
-			x: 21.0d
-			y: 2.62d
+			title: "Tier 3 Guns"
+			x: 28.0d
+			y: 5.25d
 		}
 		{
 			icon: {
@@ -542,8 +912,8 @@
 				}
 			]
 			title: "A Rocket Grappling Hook"
-			x: 24.5d
-			y: 2.62d
+			x: 31.5d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -576,8 +946,30 @@
 				}
 			]
 			title: "A Tier 3 Vehicle"
-			x: 28.0d
-			y: 2.62d
+			x: 35.0d
+			y: 5.25d
+		}
+		{
+			description: [
+				"The Badlands' final boss: &e+15 max health&r for everyone who deals a tenth of its health."
+			]
+			icon: "entomophobia:myiatic_cow_spawn"
+			id: "0A030F0CFA8F64E6"
+			optional: true
+			shape: "hexagon"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "entomophobia:myiatic_cow_spawn"
+					id: "0A3FBF87F3DBF587"
+					stage: "abza_final_t3"
+					title: "Defeat the Myiatic Cow"
+					type: "gamestage"
+				}
+			]
+			title: "The Myiatic Cow"
+			x: 38.5d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -604,8 +996,8 @@
 				}
 			]
 			title: "Large Shells and Missiles"
-			x: 31.5d
-			y: 2.62d
+			x: 42.0d
+			y: 5.25d
 		}
 		{
 			dependencies: [
@@ -622,8 +1014,26 @@
 				}
 			]
 			title: "Rocket Workbench"
-			x: 35.0d
-			y: 2.62d
+			x: 45.5d
+			y: 5.25d
+		}
+		{
+			description: [
+				"The &eOxygen Loader&r takes &eliquid&r oxygen, not gas."
+			]
+			icon: "mekanism:rotary_condensentrator"
+			id: "1E0C8CEB15F09774"
+			shape: "gear"
+			tasks: [
+				{
+					id: "17960E153813BEDE"
+					item: "mekanism:rotary_condensentrator"
+					type: "item"
+				}
+			]
+			title: "Liquid Oxygen"
+			x: 49.0d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -660,8 +1070,8 @@
 				}
 			]
 			title: "Space Suit"
-			x: 38.5d
-			y: 2.62d
+			x: 52.5d
+			y: 5.25d
 		}
 		{
 			dependencies: [
@@ -682,8 +1092,8 @@
 				}
 			]
 			title: "Level 1 Rocket"
-			x: 42.0d
-			y: 2.62d
+			x: 56.0d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -701,8 +1111,8 @@
 				}
 			]
 			title: "Rocket Fuel"
-			x: 45.5d
-			y: 2.62d
+			x: 59.5d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -720,7 +1130,7 @@
 				}
 			]
 			title: "Brood Fever Vaccine"
-			x: 49.0d
+			x: 63.0d
 			y: 0.0d
 		}
 	]

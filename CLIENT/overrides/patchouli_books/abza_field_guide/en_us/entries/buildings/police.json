@@ -1,6 +1,6 @@
 {
   "name": "Police station",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:m1911\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:cz75\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
   "category": "patchouli:buildings",
   "sortnum": 24,
   "pages": [
@@ -20,10 +20,10 @@
     },
     {
       "type": "patchouli:spotlight",
-      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:m1911\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},lrtactical:flash_shield,trol_armor:police_chestplate,trol_armor:ltv_chestplate",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:cz75\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61},abza:health_vial_t1,abza:amber_vial,lrtactical:flash_shield,trol_armor:police_chestplate,trol_armor:ltv_chestplate",
       "link_recipe": false,
       "title": "Notable loot",
-      "text": "Attachments and explosives, and lots of ammo. Sometimes Police armour, a gun, a flash shield or Light Tactical armour."
+      "text": "Attachments and explosives, and lots of ammo. Sometimes Police armour, a gun, a health vial, a flash shield, Light Tactical armour or an amber vial."
     }
   ]
 }

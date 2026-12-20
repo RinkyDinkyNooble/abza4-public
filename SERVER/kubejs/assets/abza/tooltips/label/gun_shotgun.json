@@ -9,6 +9,10 @@
     "terms": [
       {
         "type": "obscure_tooltips:nbt",
+        "nbt": "{GunId:\"abza:frogmouth\"}"
+      },
+      {
+        "type": "obscure_tooltips:nbt",
         "nbt": "{GunId:\"applied_armorer:moritz_shotgun_sg914\"}"
       },
       {

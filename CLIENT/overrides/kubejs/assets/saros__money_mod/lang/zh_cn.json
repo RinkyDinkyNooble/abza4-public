@@ -1,0 +1,21 @@
+{
+  "gui.saros__money_mod.atmgui.balance": "余额：%s",
+  "gui.saros__money_mod.atmgui.balance_label": "余额：$",
+  "gui.saros__money_mod.atmgui.button_deposit": "存款",
+  "gui.saros__money_mod.atmgui.button_payout": "取款",
+  "gui.saros__money_mod.atmgui.output": "已取出",
+  "gui.saros__money_mod.atmgui.title": "自动取款机",
+  "gui.saros__money_mod.atmgui.withdraw": "金额",
+  "gui.saros__money_mod.balance": "余额：%d",
+  "lang.deposit.added_amount": "存入金额：",
+  "lang.deposit.new_balance": "新余额：",
+  "lang.deposit.previous_balance": "原余额：",
+  "lang.withdraw.account_not_found": "未找到银行账户！",
+  "lang.withdraw.enter_positive_number": "请输入正数！",
+  "lang.withdraw.enter_valid_number": "请输入有效的数字！",
+  "lang.withdraw.new_balance": "新余额：",
+  "lang.withdraw.not_enough_balance": "账户余额不足！",
+  "lang.withdraw.not_enough_inventory": "物品栏空间不足！",
+  "lang.withdraw.previous_balance": "原余额：",
+  "lang.withdraw.withdrawn_amount": "取款金额："
+}

@@ -1,0 +1,10 @@
+{
+  "abza_vials.used": "体力バイアル：最大体力が%s増えた。",
+  "item.abza.health_vial_t1": "ティア1体力バイアル",
+  "item.abza.health_vial_t2": "ティア2体力バイアル",
+  "item.abza.health_vial_t3": "ティア3体力バイアル",
+  "item.abza.health_vial_t5": "ティア5体力バイアル",
+  "item.abza.health_vial_t6": "ティア6体力バイアル",
+  "item.abza.health_vial_t7": "ティア7体力バイアル",
+  "item.abza.health_vial_t8": "ティア8体力バイアル"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Space centre",
+  "icon": "abza:health_vial_t3",
+  "category": "patchouli:buildings",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t3_space_centre.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "5x4 chunk building. Uncommon in Tier 3 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)20 to 27 creatures.$(li)Up to 2 $(l:creatures/celestial_carrion)Celestial Carrions$().$(br2)One room is locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t3,abza:amber_vial,superbwarfare:common_blueprint_data_chip",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of parts and ingots. Usually data chips, and sometimes a health vial or an amber vial."
+    }
+  ]
+}

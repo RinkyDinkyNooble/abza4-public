@@ -1,0 +1,11 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bestiary_t5"
+	group: ""
+	id: "20B2FC59D077AD47"
+	order_index: 93
+	quest_links: [ ]
+	quests: [ ]
+}

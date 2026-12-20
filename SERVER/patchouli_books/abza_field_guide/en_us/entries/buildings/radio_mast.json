@@ -17,11 +17,6 @@
       "type": "patchouli:text",
       "title": "Who's inside",
       "text": "$(li)Up to 2 zombies."
-    },
-    {
-      "type": "patchouli:text",
-      "title": "Notable loot",
-      "text": "Parts and ingots."
     }
   ]
 }

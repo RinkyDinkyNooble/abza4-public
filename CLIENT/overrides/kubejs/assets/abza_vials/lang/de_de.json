@@ -1,0 +1,10 @@
+{
+  "abza_vials.used": "Gesundheitsampulle: +%s maximale Gesundheit.",
+  "item.abza.health_vial_t1": "Gesundheitsampulle der Stufe 1",
+  "item.abza.health_vial_t2": "Gesundheitsampulle der Stufe 2",
+  "item.abza.health_vial_t3": "Gesundheitsampulle der Stufe 3",
+  "item.abza.health_vial_t5": "Gesundheitsampulle der Stufe 5",
+  "item.abza.health_vial_t6": "Gesundheitsampulle der Stufe 6",
+  "item.abza.health_vial_t7": "Gesundheitsampulle der Stufe 7",
+  "item.abza.health_vial_t8": "Gesundheitsampulle der Stufe 8"
+}

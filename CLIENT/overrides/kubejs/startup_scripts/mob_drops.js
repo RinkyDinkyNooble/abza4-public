@@ -2,7 +2,6 @@
 // (mob_drops_table.js); everything else they would drop is cleared
 const $EntityType = Java.loadClass('net.minecraft.world.entity.EntityType')
 const $ItemEntity = Java.loadClass('net.minecraft.world.entity.item.ItemEntity')
-const $DamageTypeTags = Java.loadClass('net.minecraft.tags.DamageTypeTags')
 
 const DROPLESS_MODS = ['infectious', 'undead_revamp2', 'prionmod', 'entomophobia', 'the_eyes_are_back',
     'the_flesh_that_hates', 'phayriosisreborn', 'spore', 'hordes']
@@ -15,6 +14,11 @@ const ABZA_CLASS_DROPS = {
     boss: [['boss', 1], ['mini', 2]],
     final: [['boss', 3], ['mini', 4], ['common', 6], ['unique', 1]]
 }
+
+// Vials the planets' creatures drop, by class: [chance of the region's health vial, of an amber vial, how many rolls of
+// each]. Commons and mini-bosses drop them to players' kills alone
+const ABZA_VIAL_DROPS = { common: [0.004, 0.0025, 1], mini: [0.12, 0.08, 1], boss: [1, 0.6, 1], final: [1, 0.6, 3] }
+const ABZA_VIAL_REGIONS = [5, 6, 7, 8]
 
 function abzaRoll(entry) {
     if (Math.random() >= entry[3]) return 0
@@ -34,7 +38,7 @@ function abzaNaturalDrops(event, mobId) {
     var plan = ABZA_CLASS_DROPS[row[1]]
     if (!table || !plan) return
     // Commons killed by explosions drop nothing
-    if (row[1] == 'common' && event.getSource().is($DamageTypeTags.IS_EXPLOSION)) return
+    if (row[1] == 'common' && abzaDiedToBlast(event.getEntity(), event.getSource())) return
     plan.forEach(part => {
         (table[part[0]] || []).forEach(entry => {
             var total = 0
@@ -46,7 +50,21 @@ function abzaNaturalDrops(event, mobId) {
     if (row[1] == 'common' && specimens.length > 0 && Math.random() < global.ABZA_SPECIMEN_CHANCE) {
         abzaDrop(event, specimens[Math.floor(Math.random() * specimens.length)], 1)
     }
+    abzaVialDrops(event, row)
     abzaAmmoDrops(event, row)
+}
+
+function abzaVialDrops(event, row) {
+    var chances = ABZA_VIAL_DROPS[row[1]]
+    if (!chances || ABZA_VIAL_REGIONS.indexOf(row[0]) < 0) return
+    if ((row[1] == 'common' || row[1] == 'mini') && !event.isRecentlyHit()) return
+    var roll = chance => {
+        var n = 0
+        for (var i = 0; i < chances[2]; i++) if (Math.random() < chance) n++
+        return n
+    }
+    abzaDrop(event, global.ABZA_HEALTH_VIALS[String(row[0])].item, roll(chances[0]))
+    abzaDrop(event, 'abza:amber_vial', roll(chances[1]))
 }
 
 // Ammo: the region's rounds only; the killer's gun's round when it fires one of them, else one at random
@@ -88,8 +106,9 @@ const ABZA_LATE_DROP_MODS = ['phayriosisreborn']
 const ABZA_LATE_DROP_TICKS = 120
 const ABZA_LATE_DROP_SPOTS = []
 
+// Spots past their time, and those another world's clock set ahead of this one's, are forgotten
 function abzaForgetLateDropSpots(now) {
-    while (ABZA_LATE_DROP_SPOTS.length > 0 && ABZA_LATE_DROP_SPOTS[0].time + ABZA_LATE_DROP_TICKS < now) {
+    while (ABZA_LATE_DROP_SPOTS.length > 0 && (ABZA_LATE_DROP_SPOTS[0].time + ABZA_LATE_DROP_TICKS < now || ABZA_LATE_DROP_SPOTS[0].time > now)) {
         ABZA_LATE_DROP_SPOTS.shift()
     }
 }

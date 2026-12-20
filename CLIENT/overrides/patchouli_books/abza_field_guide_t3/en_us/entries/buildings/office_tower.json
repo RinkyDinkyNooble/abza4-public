@@ -1,0 +1,29 @@
+{
+  "name": "Intelligence tower",
+  "icon": "abza:health_vial_t3",
+  "category": "patchouli:buildings",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t3_office_tower.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x2 chunk building. Uncommon in Tier 3 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)9 Garrison soldiers, one of them their leader. They attack on sight.$(br2)One room is locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t3,abza:amber_vial,superbwarfare:epic_blueprint_data_chip,trol_armor:rigmk_1_chestplate",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of money. Usually data chips, and sometimes RIG Hazard armour, a health vial or an amber vial."
+    }
+  ]
+}

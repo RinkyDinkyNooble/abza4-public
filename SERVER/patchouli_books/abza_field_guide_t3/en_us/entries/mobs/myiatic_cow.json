@@ -1,0 +1,29 @@
+{
+  "name": "Myiatic Cow",
+  "icon": "entomophobia:myiatic_cow_spawn",
+  "category": "patchouli:mobs",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "entomophobia:myiatic_cow",
+      "scale": 0.293,
+      "offset": 0.56,
+      "name": "Myiatic Cow",
+      "text": "Tier 3's final boss. You find it in every $(l:buildings/cow_dome)agri-biotech dome$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)3590 health, 8 armour.$(li)Takes only 10% damage from normal bullets. Bring grenades and charges.$(li)An $(l:buildings/cow_dome)agri-biotech dome$() usually has some."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)If you stand 3.5 blocks above it or 24 away, it roars, then blasts you. Any block between you stops the blast.$(li)Paws the ground, then charges where you stood. Hitting a wall stuns it for 3 seconds.$(li)Under half health it charges more often and calls up pests."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)The venom in its bite takes you down to 1 health, but never kills.$(li)Heals if you stop attacking it.$(li)Your first kill gives you 15 more max health."
+    }
+  ]
+}

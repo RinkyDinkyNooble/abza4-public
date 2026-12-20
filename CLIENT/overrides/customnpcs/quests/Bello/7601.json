@@ -1,0 +1,74 @@
+{
+    "Id": 7601,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "The stove",
+    "Text": "Umbra's camp can't keep warm. Build two Hearths and two Ultimate Energy Cubes and bring them to Major Bello.",
+    "CompleteText": "(He holds his hands over it for a while.) If it knocks tonight, it can wait outside like everybody else.",
+    "CompleterNpc": "Bello",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 10b
+            },
+            {
+                "Slot": 1b,
+                "id": "tacz:attachment",
+                "Count": 1b,
+                "tag": {
+                    "AttachmentId": "tacz:ammo_mod_he"
+                }
+            },
+            {
+                "Slot": 2b,
+                "id": "abza:amber_vial",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 2,
+        "OptionFaction1Points": 100,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "cold_sweat:hearth",
+                "Count": 2b
+            },
+            {
+                "Slot": 1b,
+                "id": "mekanism:ultimate_energy_cube",
+                "Count": 2b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 1b
+}

@@ -44,7 +44,7 @@
   "item.phayriosisreborn.raw_plutonium.description_3": "§7精錬してPlutonium-238 Ingotにするか、長持ちする燃料として燃やす。",
   "item.phayriosisreborn.redstone_battery.description_2": "§7Plasma Batteryの材料。",
   "item.phayriosisreborn.refined_plasma.description_1": "§8濃縮室でUnrefined Plasmaから精製する。",
-  "item.phayriosisreborn.refined_plasma.description_2": "§7Plasma Ingot、Applied Armorerの銃と弾薬、ティア7素材パックに使う。",
+  "item.phayriosisreborn.refined_plasma.description_2": "§7Plasma Ingotに使う。",
   "item.phayriosisreborn.unrefined_plasma.description_1": "§8アンブラのRich Plasmaslateから採掘する。",
   "item.phayriosisreborn.unrefined_plasma.description_2": "§7濃縮室でRefined Plasmaに精製する。"
 }

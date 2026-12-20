@@ -1,0 +1,168 @@
+{
+  "ammo": "abza:umbra_shell",
+  "rpm": 180,
+  "bullet": {
+    "life": 0.6,
+    "bullet_amount": 8,
+    "damage": 700,
+    "tracer_count_interval": 0,
+    "extra_damage": {
+      "armor_ignore": 0.15,
+      "head_shot_multiplier": 1.5,
+      "damage_adjust": [
+        {
+          "distance": 16,
+          "damage": 700
+        },
+        {
+          "distance": 32,
+          "damage": 525
+        },
+        {
+          "distance": "infinite",
+          "damage": 350
+        }
+      ]
+    },
+    "speed": 160,
+    "gravity": 0.15,
+    "knockback": 0.2,
+    "friction": 0.05,
+    "ignite": false,
+    "pierce": 1
+  },
+  "ammo_amount": 8,
+  "extended_mag_ammo_amount": [
+    10,
+    12,
+    14
+  ],
+  "bolt": "open_bolt",
+  "reload": {
+    "type": "magazine",
+    "feed": {
+      "empty": 1.46,
+      "tactical": 1.62
+    },
+    "cooldown": {
+      "empty": 2.6,
+      "tactical": 2.3
+    }
+  },
+  "draw_time": 0.6,
+  "put_away_time": 0.36,
+  "sprint_time": 0.17,
+  "aim_time": 0.2,
+  "weight": 4.8,
+  "movement_speed": {
+    "base": 0.0,
+    "aim": -0.2,
+    "reload": -0.1
+  },
+  "crawl_recoil_multiplier": 0.5,
+  "fire_mode": [
+    "semi"
+  ],
+  "allow_attachment_types": [
+    "scope",
+    "muzzle",
+    "laser",
+    "extended_mag"
+  ],
+  "recoil": {
+    "pitch": [
+      {
+        "time": 0,
+        "value": [
+          10.385,
+          10.385
+        ]
+      },
+      {
+        "time": 0.06,
+        "value": [
+          8.788,
+          8.788
+        ]
+      },
+      {
+        "time": 0.13,
+        "value": [
+          9.586,
+          9.586
+        ]
+      },
+      {
+        "time": 0.42,
+        "value": [
+          -1.098,
+          -1.098
+        ]
+      },
+      {
+        "time": 0.56,
+        "value": [
+          0.399,
+          0.399
+        ]
+      },
+      {
+        "time": 0.68,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ],
+    "yaw": [
+      {
+        "time": 0,
+        "value": [
+          -1.398,
+          2.796
+        ]
+      },
+      {
+        "time": 0.12,
+        "value": [
+          -1.198,
+          2.397
+        ]
+      },
+      {
+        "time": 0.34,
+        "value": [
+          0.2,
+          0.2
+        ]
+      },
+      {
+        "time": 0.6,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "inaccuracy": {
+    "stand": 3.5,
+    "move": 3.7,
+    "sneak": 3.3,
+    "lie": 3.1,
+    "aim": 3.0
+  },
+  "melee": {
+    "distance": 1,
+    "cooldown": 0.7,
+    "default": {
+      "animation_type": "melee_stock",
+      "distance": 1,
+      "range_angle": 30,
+      "cooldown": 0.1,
+      "damage": 2,
+      "knockback": 0.6,
+      "prep": 0.1
+    }
+  }
+}

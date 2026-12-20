@@ -14,9 +14,9 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 44.92d
-			x: 19.25d
-			y: -2.62d
+			width: 57.17d
+			x: 24.5d
+			y: -5.25d
 		}
 		{
 			alpha: 150
@@ -25,14 +25,25 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 44.92d
-			x: 19.25d
-			y: 2.62d
+			width: 57.17d
+			x: 24.5d
+			y: 0.0d
 		}
 		{
 			alpha: 150
 			color: 5531903
-			height: 6.12d
+			height: 0.14d
+			image: "abza:textures/quests/track.png"
+			order: -1
+			rotation: 0.0d
+			width: 57.17d
+			x: 24.5d
+			y: 5.25d
+		}
+		{
+			alpha: 150
+			color: 5531903
+			height: 12.25d
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
@@ -43,12 +54,12 @@
 		{
 			alpha: 150
 			color: 5531903
-			height: 6.12d
+			height: 12.25d
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 38.5d
+			x: 49.0d
 			y: 0.0d
 		}
 		{
@@ -56,8 +67,8 @@
 			image: "abza:textures/quests/ores_t2.png"
 			rotation: 0.0d
 			width: 8.0d
-			x: 19.25d
-			y: 8.74d
+			x: 24.5d
+			y: 11.36d
 		}
 	]
 	order_index: 1
@@ -84,6 +95,86 @@
 			title: "The Snow"
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			description: [
+				"A &eradio call&r gives you its place when you first walk into the Snow."
+				""
+				"&eLena&r pays for &especimens&r in cash and &eVials&r. A trader there sells the &eTier 2 Field Guide&r."
+			]
+			icon: "minecraft:campfire"
+			id: "702D974C949C7A5E"
+			shape: "circle"
+			tasks: [
+				{
+					icon: "minecraft:campfire"
+					id: "5BCF22426DA21DBB"
+					stage: "abza_q_met_lena"
+					title: "Talk to Lena"
+					type: "gamestage"
+				}
+			]
+			title: "Lena's Camp"
+			x: 12.25d
+			y: -5.25d
+		}
+		{
+			description: [
+				"Ask &eLena&r the way. The &cGarrison&r holds it."
+				""
+				"&eBram&r pays for the papers inside."
+			]
+			icon: "minecraft:packed_ice"
+			id: "2598F12BC0131785"
+			shape: "circle"
+			tasks: [
+				{
+					icon: "minecraft:packed_ice"
+					id: "17F6D0B6E8121553"
+					stage: "abza_q_order_dig_site"
+					title: "Bring Bram the survey"
+					type: "gamestage"
+				}
+			]
+			title: "The Dig Site"
+			x: 24.5d
+			y: -5.25d
+		}
+		{
+			description: [
+				"&eRuth&r, &eBram&r and &eLena&r each want something. They ask when you talk to them."
+			]
+			icon: "minecraft:writable_book"
+			id: "62046D4534EAB6EB"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "minecraft:writable_book"
+					id: "185A36A44BC7CE51"
+					stage: "abza_q_order_ruth_t2"
+					title: "Ruth's question"
+					type: "gamestage"
+				}
+				{
+					icon: "minecraft:writable_book"
+					id: "47253BBD7B765725"
+					stage: "abza_q_order_bram_t2"
+					title: "Bram's order"
+					type: "gamestage"
+				}
+				{
+					icon: "minecraft:writable_book"
+					id: "63A7CA22FC26DC0B"
+					stage: "abza_q_order_lena_t2"
+					title: "Lena's order"
+					type: "gamestage"
+				}
+			]
+			title: "Work in the Snow"
+			x: 36.75d
+			y: -5.25d
 		}
 		{
 			description: [
@@ -132,7 +223,7 @@
 			]
 			title: "The Snow's Ores"
 			x: 3.5d
-			y: -2.62d
+			y: 0.0d
 		}
 		{
 			icon: "mekanism:electrolytic_separator"
@@ -147,7 +238,25 @@
 			]
 			title: "Electrolytic Separator"
 			x: 7.0d
-			y: -2.62d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Makes &eethylene&r, the next generator's fuel."
+			]
+			icon: "mekanism:pressurized_reaction_chamber"
+			id: "712B8F127590E091"
+			shape: "gear"
+			tasks: [
+				{
+					id: "5A5DC1213CC43EAC"
+					item: "mekanism:pressurized_reaction_chamber"
+					type: "item"
+				}
+			]
+			title: "Pressurized Reaction Chamber"
+			x: 10.5d
+			y: 0.0d
 		}
 		{
 			icon: "mekanism:alloy_reinforced"
@@ -161,8 +270,8 @@
 				}
 			]
 			title: "Reinforced Alloy"
-			x: 10.5d
-			y: -2.62d
+			x: 14.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -170,8 +279,6 @@
 			]
 			description: [
 				"Burns &eethylene&r."
-				""
-				"&eWind Generators&r give the most on high peaks."
 			]
 			icon: "mekanismgenerators:gas_burning_generator"
 			id: "2C78E5ED69EBBDA0"
@@ -184,8 +291,8 @@
 				}
 			]
 			title: "Gas-Burning Generator"
-			x: 14.0d
-			y: -2.62d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			icon: "mekanism:advanced_control_circuit"
@@ -199,8 +306,31 @@
 				}
 			]
 			title: "Advanced Control Circuit"
-			x: 17.5d
-			y: -2.62d
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"477DF5445E014311"
+			]
+			description: [
+				"Height decides its power: &e24 FE/t&r low down, &e600&r at y 256."
+			]
+			icon: "mekanismgenerators:wind_generator"
+			id: "773F70766F31C248"
+			optional: true
+			shape: "gear"
+			size: 0.75d
+			tasks: [
+				{
+					id: "549880DBE0ED623B"
+					item: "mekanismgenerators:wind_generator"
+					type: "item"
+				}
+			]
+			title: "Wind Generator"
+			x: 24.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -222,8 +352,8 @@
 				}
 			]
 			title: "Purification Chamber"
-			x: 21.0d
-			y: -2.62d
+			x: 28.0d
+			y: 0.0d
 		}
 		{
 			description: [
@@ -248,8 +378,8 @@
 				}
 			]
 			title: "Clumps: Ore Stage 2"
-			x: 24.5d
-			y: -2.62d
+			x: 31.5d
+			y: 0.0d
 		}
 		{
 			description: [
@@ -268,8 +398,8 @@
 				}
 			]
 			title: "Gas Upgrade"
-			x: 28.0d
-			y: -2.62d
+			x: 35.0d
+			y: 0.0d
 		}
 		{
 			icon: "mekanism:advanced_energy_cube"
@@ -285,8 +415,26 @@
 				}
 			]
 			title: "Advanced Energy Cube"
-			x: 31.5d
-			y: -2.62d
+			x: 38.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Only the &eOsmium Compressor&r makes it. The Tier 3 Material Pack takes it."
+			]
+			icon: "superbwarfare:cemented_carbide_ingot"
+			id: "5CA660AA4D88BF56"
+			shape: "circle"
+			tasks: [
+				{
+					id: "74E487C6FC3DD1F3"
+					item: "superbwarfare:cemented_carbide_ingot"
+					type: "item"
+				}
+			]
+			title: "Cemented Carbide"
+			x: 42.0d
+			y: 0.0d
 		}
 		{
 			description: [
@@ -303,8 +451,8 @@
 				}
 			]
 			title: "Tier 2 Material Pack"
-			x: 35.0d
-			y: -2.62d
+			x: 45.5d
+			y: 0.0d
 		}
 		{
 			icon: "sophisticatedbackpacks:copper_backpack"
@@ -326,8 +474,8 @@
 				}
 			]
 			title: "Tier 2 Backpack"
-			x: 4.28d
-			y: 2.62d
+			x: 4.9d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -359,8 +507,8 @@
 				}
 			]
 			title: "Tier 2 Backpack Upgrades"
-			x: 8.56d
-			y: 2.62d
+			x: 9.8d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -397,10 +545,18 @@
 				}
 			]
 			title: "Ammo Box"
-			x: 12.83d
-			y: 2.62d
+			x: 14.7d
+			y: 5.25d
 		}
 		{
+			description: [
+				"&ePistols&r: .357 Rhino Revolver, Golden Deagle 357"
+				"&eSubmachine guns&r: P90 PDW"
+				"&eRifles&r: AKM, Type 81-1 Service Rifle, Sks Tactical Rifle, M16A1 Service Rifle, M4A1 Carbine"
+				"&eShotguns&r: AA12 Shotgun"
+				"&eSniper rifles&r: Mauser Kar98k Rifle"
+				"&eMachine guns&r: RPK"
+			]
 			icon: {
 				id: "tacz:modern_kinetic_gun"
 				Count: 1b
@@ -426,16 +582,111 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:rhino357\"})nbt(fuzzy:{GunId:\"tacz:deagle_golden\"})nbt(fuzzy:{GunId:\"tacz:p90\"})nbt(fuzzy:{GunId:\"tacz:ak47\"})nbt(fuzzy:{GunId:\"tacz:type_81\"})nbt(fuzzy:{GunId:\"tacz:sks_tactical\"})nbt(fuzzy:{GunId:\"tacz:rpk\"})nbt(fuzzy:{GunId:\"tacz:m16a1\"})nbt(fuzzy:{GunId:\"tacz:m4a1\"})nbt(fuzzy:{GunId:\"tacz:kar98\"})nbt(fuzzy:{GunId:\"tacz:aa12\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:rhino357\"})nbt(fuzzy:{GunId:\"tacz:deagle_golden\"}))"
 						}
 					}
-					title: "Any Tier 2 gun"
+					title: "A pistol"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:p90"
+						}
+					}
+					id: "66515224F60A8A7D"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:p90\"}))"
+						}
+					}
+					title: "A submachine gun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:ak47"
+						}
+					}
+					id: "0E18A222FD6B7228"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:ak47\"})nbt(fuzzy:{GunId:\"tacz:type_81\"})nbt(fuzzy:{GunId:\"tacz:sks_tactical\"})nbt(fuzzy:{GunId:\"tacz:m16a1\"})nbt(fuzzy:{GunId:\"tacz:m4a1\"}))"
+						}
+					}
+					title: "A rifle"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:aa12"
+						}
+					}
+					id: "6DB012D6E14912EB"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:aa12\"}))"
+						}
+					}
+					title: "A shotgun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:kar98"
+						}
+					}
+					id: "05082B769D7BBB69"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:kar98\"}))"
+						}
+					}
+					title: "A sniper rifle"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:rpk"
+						}
+					}
+					id: "14BB12EA079E7899"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:rpk\"}))"
+						}
+					}
+					title: "A machine gun"
 					type: "item"
 				}
 			]
-			title: "A Tier 2 Gun"
-			x: 17.11d
-			y: 2.62d
+			title: "Tier 2 Guns"
+			x: 19.6d
+			y: 5.25d
 		}
 		{
 			icon: {
@@ -471,8 +722,8 @@
 				}
 			]
 			title: "A Dual Grappling Hook"
-			x: 21.39d
-			y: 2.62d
+			x: 24.5d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -505,8 +756,30 @@
 				}
 			]
 			title: "A Tier 2 Vehicle"
-			x: 25.67d
-			y: 2.62d
+			x: 29.4d
+			y: 5.25d
+		}
+		{
+			description: [
+				"The Snow's final boss: &e+10 max health&r for everyone who deals a tenth of its health."
+			]
+			icon: "prionmod:hive_spawn_egg"
+			id: "1DBF219C7434F248"
+			optional: true
+			shape: "hexagon"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "prionmod:hive_spawn_egg"
+					id: "40B58FDC0B66E5A4"
+					stage: "abza_final_t2"
+					title: "Defeat the Hive"
+					type: "gamestage"
+				}
+			]
+			title: "The Hive"
+			x: 34.3d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -533,8 +806,8 @@
 				}
 			]
 			title: "Small Shells"
-			x: 29.94d
-			y: 2.62d
+			x: 39.2d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -571,8 +844,8 @@
 				}
 			]
 			title: "Heat Gear"
-			x: 34.22d
-			y: 2.62d
+			x: 44.1d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -590,7 +863,7 @@
 				}
 			]
 			title: "Whispering Chill Vaccine"
-			x: 38.5d
+			x: 49.0d
 			y: 0.0d
 		}
 	]

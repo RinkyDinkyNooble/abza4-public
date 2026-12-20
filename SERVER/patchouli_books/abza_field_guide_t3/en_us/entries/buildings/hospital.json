@@ -1,0 +1,29 @@
+{
+  "name": "Military hospital",
+  "icon": "abza:health_vial_t3",
+  "category": "patchouli:buildings",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t3_hospital.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x2 chunk building. Common in Tier 3 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)13 to 19 creatures.$(li)Up to 2 $(l:creatures/celestial_carrion)Celestial Carrions$().$(br2)One room is locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t3,abza:amber_vial,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:epic_blueprint_data_chip,trol_armor:trauma_team_chestplate,trol_armor:rigmk_1_chestplate",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of medicine. Sometimes a health vial, Trauma Team armour, data chips, an amber vial, an Mi-28 helicopter, blood packs or RIG Hazard armour. The Mi-28's battery is empty."
+    }
+  ]
+}

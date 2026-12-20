@@ -1,0 +1,30 @@
+{
+  "name": "Hive Heart",
+  "icon": "entomophobia:twined_flesh",
+  "category": "patchouli:mobs",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "entomophobia:hive_heart",
+      "scale": 0.397,
+      "offset": -0.25,
+      "name": "Hive Heart",
+      "text": "A Tier 3 boss. You find it in nests, and rarely in the streets."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Myiatics gather in swarms. A swarm of 15 digs a nest underground.$(li)A line in chat tells you when a nest starts.$(li)A tunnel runs from the surface down to its biggest chamber. The Hive Heart is in there.$(li)Nests are about 2,000 blocks apart."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)1600 health, 5 armour.$(li)Doesn't move. Hitting it can bring up to 16 myiatics out of the nest at once.$(li)Under a fifth of its health, more come out every 5 seconds.$(li)Killing it stops the nest.$(li)Kind: Growth."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes twice the damage from machine guns and explosives.$(li)Takes 75% less damage from pistols, submachine guns and sniper rifles.$(li)Heals if you stop attacking it."
+    }
+  ]
+}

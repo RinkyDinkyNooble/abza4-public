@@ -1,0 +1,75 @@
+{
+    "Id": 8601,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "For the runway",
+    "Text": "Major Bello wants an Annihilator for Earth, in case Interloper ever comes for it. Build one and bring him its crate.",
+    "CompleteText": "(He walks all the way round the crate.) The Corps never had one of these. Nobody did. (He salutes. Not the crate. You.)",
+    "CompleterNpc": "Bello",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 30b
+            },
+            {
+                "Slot": 1b,
+                "id": "tacz:attachment",
+                "Count": 1b,
+                "tag": {
+                    "AttachmentId": "tacz:ammo_mod_i"
+                }
+            },
+            {
+                "Slot": 2b,
+                "id": "abza:health_vial_t8",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 2,
+        "OptionFaction1Points": 200,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "superbwarfare:container",
+                "Count": 1b,
+                "tag": {
+                    "BlockEntityTag": {
+                        "EntityType": "superbwarfare:annihilator",
+                        "id": "superbwarfare:container"
+                    }
+                }
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

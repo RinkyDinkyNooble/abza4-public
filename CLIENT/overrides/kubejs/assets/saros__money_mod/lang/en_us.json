@@ -1,0 +1,21 @@
+{
+  "gui.saros__money_mod.balance": "Balance: %d",
+  "gui.saros__money_mod.atmgui.title": "ATM",
+  "gui.saros__money_mod.atmgui.balance": "Balance: %s",
+  "gui.saros__money_mod.atmgui.balance_label": "Balance: $",
+  "gui.saros__money_mod.atmgui.withdraw": "Amount",
+  "gui.saros__money_mod.atmgui.output": "Withdrawn",
+  "gui.saros__money_mod.atmgui.button_payout": "Withdraw",
+  "gui.saros__money_mod.atmgui.button_deposit": "Deposit",
+  "lang.withdraw.enter_valid_number": "Please enter a valid number!",
+  "lang.withdraw.enter_positive_number": "Please enter a positive number!",
+  "lang.withdraw.not_enough_balance": "Not enough balance in the account!",
+  "lang.withdraw.not_enough_inventory": "Not enough inventory space!",
+  "lang.withdraw.account_not_found": "Bank account not found!",
+  "lang.withdraw.previous_balance": "Previous balance: ",
+  "lang.withdraw.withdrawn_amount": "Withdrawn amount: ",
+  "lang.withdraw.new_balance": "New balance: ",
+  "lang.deposit.previous_balance": "Previous balance: ",
+  "lang.deposit.added_amount": "Added amount: ",
+  "lang.deposit.new_balance": "New balance: "
+}

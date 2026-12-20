@@ -1,0 +1,12 @@
+{
+  "weight": 0.7,
+  "ads": {
+    "addend": 0.025
+  },
+  "recoil": {
+    "pitch": {
+      "multiplier": 0.975
+    }
+  },
+  "extended_mag_level": 3
+}

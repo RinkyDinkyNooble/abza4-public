@@ -1,9 +1,5 @@
 [
   {
-    "entity": "prionmod:bloodseeker",
-    "weight": 20
-  },
-  {
     "entity": "prionmod:boomer",
     "weight": 20
   },

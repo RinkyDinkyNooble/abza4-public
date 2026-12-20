@@ -1,0 +1,12 @@
+{
+  "weight": 0.13,
+  "aim_inaccuracy": {
+    "multiplier": 0.8
+  },
+  "inaccuracy": {
+    "multiplier": 0.85
+  },
+  "sneak_inaccuracy": {
+    "multiplier": 0.85
+  }
+}

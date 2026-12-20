@@ -1,9 +1,5 @@
 [
   {
-    "entity": "prionmod:bloodseeker",
-    "weight": 20
-  },
-  {
     "entity": "prionmod:boomer",
     "weight": 20
   },
@@ -81,22 +77,22 @@
   },
   {
     "entity": "prionmod:expletor",
-    "weight": 3,
+    "weight": 2,
     "max_spawns": 1
   },
   {
     "entity": "prionmod:hellhound",
-    "weight": 3,
+    "weight": 2,
     "max_spawns": 1
   },
   {
     "entity": "prionmod:slammer",
-    "weight": 3,
+    "weight": 2,
     "max_spawns": 1
   },
   {
     "entity": "prionmod:wendigo",
-    "weight": 3,
+    "weight": 2,
     "max_spawns": 1
   }
 ]

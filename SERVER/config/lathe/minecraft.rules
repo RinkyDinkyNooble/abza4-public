@@ -1,9 +1,20 @@
 # Minecraft: the shapes the cities' buildings use
 slab vslab stairs vstairs minecraft:black_concrete
 slab vslab minecraft:black_stained_glass
+quarters elbows minecraft:brown_stained_glass
+slab minecraft:cyan_terracotta
 slab vslab stairs vstairs minecraft:gray_concrete
+slab vslab vstairs quarters eighths elbows minecraft:ice
+slab stairs minecraft:light_blue_concrete
 slab vslab stairs vstairs minecraft:light_gray_concrete
+stairs minecraft:lime_concrete
+quarters elbows minecraft:lime_stained_glass
+slab stairs corners minecraft:obsidian
 stairs minecraft:orange_concrete
+vslab minecraft:orange_wool
+stairs minecraft:purple_concrete
 stairs minecraft:red_concrete
+slab vslab stairs minecraft:snow_block
 slab vslab stairs vstairs corners minecraft:white_concrete
-slab minecraft:yellow_concrete
+slab vslab minecraft:white_wool
+slab vslab stairs quarters eighths elbows minecraft:yellow_concrete

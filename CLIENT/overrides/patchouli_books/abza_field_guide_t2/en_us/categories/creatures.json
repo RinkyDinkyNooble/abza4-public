@@ -1,0 +1,6 @@
+{
+  "name": "Tier 2 creatures",
+  "description": "Where each one turns up. Most never spawn within 14 blocks of a lamp or a torch. Each of their hits takes 1% off your armour's durability.",
+  "icon": "prionmod:cannibal_spawn_egg",
+  "sortnum": 3
+}

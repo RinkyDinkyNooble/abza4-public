@@ -187,7 +187,7 @@ key_key.superbwarfare.change_fire_mode_backward:key.keyboard.down:NONE
 key_key.superbwarfare.unload:key.keyboard.unknown:NONE
 key_key.superbwarfare.unload_passengers:key.keyboard.unknown:NONE
 key_key.superbwarfare.disconnect_towing:key.keyboard.unknown:NONE
-key_key.superbwarfare.fire:key.keyboard.unknown:NONE
+key_key.superbwarfare.fire:key.mouse.left:NONE
 key_key.superbwarfare.hold_zoom:key.mouse.right:NONE
 key_key.superbwarfare.switch_zoom:key.keyboard.unknown:NONE
 key_key.superbwarfare.release_decoy:key.keyboard.unknown:NONE
@@ -196,6 +196,7 @@ key_key.superbwarfare.melee:key.keyboard.unknown:NONE
 key_key.superbwarfare.vehicle_seek:key.keyboard.i:NONE
 key_key.superbwarfare.mark:key.mouse.middle:NONE
 key_key.superbwarfare.active_thermal_imaging:key.keyboard.k:NONE
+key_key.puffish_skills.open:key.keyboard.p:NONE
 key_key.superbwarfare.loiter_config:key.keyboard.unknown:NONE
 key_key.superbwarfare.toggle_tactical_map:key.keyboard.unknown:NONE
 key_key.betterblockz.switch:key.keyboard.unknown:NONE

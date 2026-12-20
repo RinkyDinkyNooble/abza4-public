@@ -1,0 +1,26 @@
+{
+  "name": "Impaler",
+  "icon": "prionmod:impaler_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "prionmod:impaler",
+      "scale": 0.843,
+      "offset": 0.0,
+      "name": "Impaler",
+      "text": "A Tier 2 creature. 40 health, 4 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 2's land, day or night.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Runner.$(li)Takes 50% more damage from submachine guns and shotguns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

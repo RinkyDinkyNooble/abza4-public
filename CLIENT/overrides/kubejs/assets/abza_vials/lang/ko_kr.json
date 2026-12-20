@@ -1,0 +1,10 @@
+{
+  "abza_vials.used": "생명력 앰플: 최대 생명력이 %s 증가했습니다.",
+  "item.abza.health_vial_t1": "1티어 생명력 앰플",
+  "item.abza.health_vial_t2": "2티어 생명력 앰플",
+  "item.abza.health_vial_t3": "3티어 생명력 앰플",
+  "item.abza.health_vial_t5": "5티어 생명력 앰플",
+  "item.abza.health_vial_t6": "6티어 생명력 앰플",
+  "item.abza.health_vial_t7": "7티어 생명력 앰플",
+  "item.abza.health_vial_t8": "8티어 생명력 앰플"
+}

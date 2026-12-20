@@ -44,7 +44,7 @@
   "item.phayriosisreborn.raw_plutonium.description_3": "§7Przetop na Plutonium-238 Ingot albo spal jako długotrwałe paliwo.",
   "item.phayriosisreborn.redstone_battery.description_2": "§7Służy do wytwarzania Plasma Battery.",
   "item.phayriosisreborn.refined_plasma.description_1": "§8Powstaje z Unrefined Plasma w komorze wzbogacania.",
-  "item.phayriosisreborn.refined_plasma.description_2": "§7Składnik Plasma Ingot, broni i naboi Applied Armorer oraz pakietu materiałów Tier 7.",
+  "item.phayriosisreborn.refined_plasma.description_2": "§7Składnik Plasma Ingot.",
   "item.phayriosisreborn.unrefined_plasma.description_1": "§8Wypada z Rich Plasmaslate na Umbrze.",
   "item.phayriosisreborn.unrefined_plasma.description_2": "§7W komorze wzbogacania daje Refined Plasma."
 }

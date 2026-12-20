@@ -1,0 +1,26 @@
+{
+  "name": "Wendigo",
+  "icon": "prionmod:wendigo_spawn_egg",
+  "category": "patchouli:minibosses",
+  "sortnum": 31,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "prionmod:wendigo",
+      "scale": 0.706,
+      "offset": 0.01,
+      "name": "Wendigo",
+      "text": "A Tier 2 mini-boss. 89 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/tumor)Tumor$() can burst into one, and a $(l:creatures/starved)Starved$() that has killed five times can turn into one.$(li)Can turn up in any building with a mini-boss. Each building's page says if it has one.$(li)Rarely in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Can leave $(l:creatures/lure)Lures$() behind when it dies.$(li)Kind: Armoured.$(li)Takes 75% more damage from rifles and sniper rifles.$(li)Takes 60% less damage from pistols, submachine guns, shotguns and melee."
+    }
+  ]
+}

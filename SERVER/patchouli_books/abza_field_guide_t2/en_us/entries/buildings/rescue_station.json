@@ -1,0 +1,29 @@
+{
+  "name": "Rescue station",
+  "icon": "abza:health_vial_t2",
+  "category": "patchouli:buildings",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t2_rescue_station.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x2 chunk building. Uncommon in Tier 2 cities and towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)9 to 14 creatures.$(li)Up to 2 mini-bosses.$(br2)One room is locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t2,abza:amber_vial,grapplemod:grapplinghook,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},trol_armor:trauma_team_chestplate",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of medicine. Sometimes a health vial, Trauma Team armour, an amber vial, blood packs, an AH-6 helicopter or a grappling hook."
+    }
+  ]
+}

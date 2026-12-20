@@ -1,0 +1,29 @@
+{
+  "name": "Armoured patrol",
+  "icon": "superbwarfare:container{BlockEntityTag:{EntityType:\"superbwarfare:lav_150\",id:\"superbwarfare:container\"}}",
+  "category": "patchouli:buildings",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t3_objm_garrison_patrol.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk lot. Uncommon in Tier 3, common by highways."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)4 Garrison soldiers. They attack on sight."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "superbwarfare:container{BlockEntityTag:{EntityType:\"superbwarfare:lav_150\",id:\"superbwarfare:container\"}}",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Munitions. Sometimes a LAV-150. Its battery is empty."
+    }
+  ]
+}

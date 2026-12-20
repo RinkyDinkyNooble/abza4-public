@@ -1,0 +1,84 @@
+{
+    "Id": 1001,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "Keep the light on",
+    "Text": "Prospero's light burns fuel the crew is running out of. Build a Bio-Generator and a Basic Energy Cube and bring them to Ines.",
+    "CompleteText": "That's the light, for as long as things rot. So, for good.
+
+This was on the watch's rifle. And take the book. Everyone who's come aboard has written in it: what's where, and what bites.",
+    "CompleterNpc": "Ines",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_100",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_50",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "tacz:attachment",
+                "Count": 1b,
+                "tag": {
+                    "AttachmentId": "tacz:sight_t2"
+                }
+            },
+            {
+                "Slot": 3b,
+                "id": "patchouli:guide_book",
+                "Count": 1b,
+                "tag": {
+                    "patchouli:book": "patchouli:abza_field_guide"
+                }
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 0,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "mekanismgenerators:bio_generator",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "mekanism:basic_energy_cube",
+                "Count": 1b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 1b
+}

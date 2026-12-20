@@ -212,7 +212,7 @@
                             "Radium Reforged  §7Asek3",
                             "Realistic Airdrop  §7naughty_keller85",
                             "Realistic Nametag  §7hikoma0000",
-                            "Redirected  §7Txni",
+                            "Redirected  §7ol1v3",
                             "Resourceful Config",
                             "  §7ThatGravyBoat, epic_oreo",
                             "Resourceful Lib",
@@ -235,15 +235,17 @@
                             "spawnpoints)",
                             "  §7kleiders3010",
                             "Smooth Boot (Reloaded)  §7AbdElAziz333",
-                            "Sodium/Embeddium Dynamic Lights  §7Txni",
-                            "Sodium/Embeddium Extras  §7Txni",
-                            "Sodium/Embeddium Options API  §7Txni",
+                            "Sodium/Embeddium Dynamic Lights  §7ol1v3",
+                            "Sodium/Embeddium Extras  §7ol1v3",
+                            "Sodium/Embeddium Options API  §7ol1v3",
                             "Sophisticated Backpacks  §7P3pp3rF1y",
                             "Sophisticated Core  §7P3pp3rF1y",
                             "Sound Physics Remastered  §7henkelmax",
                             "Sounds  §7IMB11",
                             "Starter Kit  §7Serilum",
                             "Stylish Effects  §7Fuzs",
+                            "Superb Warfare Vehicle Overhaul",
+                            "  §7RinkyNooble",
                             "SuperMartijn642's Config Lib",
                             "  §7SuperMartijn642",
                             "TaCZ Ad Astra Arm Fix  §7RinkyNooble",
@@ -264,8 +266,9 @@
                             "Toast Control  §7Shadows_of_Fire",
                             "Too Fast  §7Noobanidus, ZestyBlaze",
                             "TrashSlot  §7BlayTheNinth",
-                            "Traveler's Titles  §7YUNGNICKYOUNG, will_bl",
-                            "TxniLib  §7Txni",
+                            "Traveler's Titles",
+                            "  §7YUNGNICKYOUNG, the_will_bl",
+                            "TxniLib  §7ol1v3",
                             "Unified Xaero Worldmap  §7Navrelis",
                             "Wabbanode Companion",
                             "  §7wabbanode, wabbamarkus",
@@ -294,6 +297,23 @@
                             "  §7RinkyNooble,",
                             "  §7Sundial Lite by GeForceLegend",
                             "Tissou's Zombie Pack  §7Tissou"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "section": "Gun Packs",
+        "disciplines": [
+            {
+                "discipline": "",
+                "titles": [
+                    {
+                        "title": "",
+                        "names": [
+                            "Applied Armorer  §7Koei, Ithaqua",
+                            "  §7CC BY-NC-ND 4.0"
                         ]
                     }
                 ]
@@ -354,7 +374,17 @@
                             "Gas Mask And Hazmat Suit With Blood On It",
                             "Tr 40 Gold Eagle Helldiver Armour",
                             "Astro 5",
-                            "Scientest"
+                            "Scientest",
+                            "Jedidiah A A Martin Camp Here There",
+                            "Victoria V3 Closed Lab Coat",
+                            "Scp Level 3 Scientist",
+                            "Lab Technician",
+                            "White Hazmat Scientist",
+                            "White Hazmat Suit",
+                            "Business Suit Woman",
+                            "Protective Security Officer",
+                            "Female Protective Security Officer",
+                            "Scp Security Guard"
                         ]
                     }
                 ]

@@ -3,6 +3,7 @@
   "abza_tips.tip.combat_final_bosses": "Les boss finaux ne subissent que §e10%%§r des dégâts des balles normales.",
   "abza_tips.tip.combat_repairs": "Les §earmuriers§r réparent votre équipement contre paiement.",
   "abza_tips.tip.combat_rounds": "Les créatures lâchent §edes munitions pour l'arme qui les a tuées§r. Tuées par une explosion, elles ne lâchent rien.",
+  "abza_tips.tip.combat_skills": "Chaque type d'arme à feu a son §earbre de compétences§r, qui progresse à mesure que vous tuez. Appuyez sur §eP§r pour l'ouvrir.",
   "abza_tips.tip.combat_tier_damage": "La vie, les dégâts et les pouvoirs des créatures §edoublent§r à chaque région.",
   "abza_tips.tip.combat_vehicles": "Poser un hélicoptère à plus de §e8 m/s§r peut l'endommager.",
   "abza_tips.tip.scavenging_airdrops": "Un §elargage§r non ouvert est volé au bout de §e5 minutes§r si personne n'est à moins de 32 blocs.",

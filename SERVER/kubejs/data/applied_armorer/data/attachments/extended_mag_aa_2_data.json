@@ -1,0 +1,12 @@
+{
+  "weight": 0.3,
+  "ads": {
+    "addend": 0.01
+  },
+  "recoil": {
+    "yaw": {
+      "multiplier": 0.975
+    }
+  },
+  "extended_mag_level": 2
+}

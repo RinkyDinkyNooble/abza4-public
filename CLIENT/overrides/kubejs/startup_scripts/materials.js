@@ -5,6 +5,7 @@ StartupEvents.registry('item', event => {
     event.create('abza:brood_sac').displayName('Brood Sac').texture('abza:item/brood_sac')
     event.create('abza:eye_lens').displayName('eYe Lens').texture('abza:item/eye_lens')
     event.create('abza:silver_dust').displayName('Silver Dust').texture('abza:item/silver_dust')
+    event.create('abza:ammo_scrap').displayName('Ammo Scrap').texture('abza:item/ammo_scrap')
     event.create('abza:desh_crystal').displayName('Desh Crystal').texture('abza:item/desh_crystal')
     event.create('abza:desh_shard').displayName('Desh Shard').texture('abza:item/desh_shard')
     event.create('abza:desh_clump').displayName('Desh Clump').texture('abza:item/desh_clump')

@@ -3,6 +3,7 @@
   "abza_tips.tip.combat_final_bosses": "普通子弹对最终Boss只造成§e10%%§r的伤害。",
   "abza_tips.tip.combat_repairs": "§e军械师§r可以有偿修理你的装备。",
   "abza_tips.tip.combat_rounds": "生物会掉落§e击杀它的那把枪的弹药§r。被炸死的生物什么都不掉。",
+  "abza_tips.tip.combat_skills": "每类枪都有一棵§e技能树§r，会随你的击杀成长。按§eP§r打开。",
   "abza_tips.tip.combat_tier_damage": "每高一个区域，生物的生命值、伤害和能力就§e翻倍§r。",
   "abza_tips.tip.combat_vehicles": "直升机降落速度超过§e8 m/s§r可能会受损。",
   "abza_tips.tip.scavenging_airdrops": "未打开的§e空投§r如果32格内无人，§e5分钟§r后就会被偷走。",

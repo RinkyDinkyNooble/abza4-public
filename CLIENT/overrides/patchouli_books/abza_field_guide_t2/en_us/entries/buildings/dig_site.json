@@ -1,0 +1,33 @@
+{
+  "name": "Dig site",
+  "icon": "abza:health_vial_t2",
+  "category": "patchouli:buildings",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t2_dig_site.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "4x4 chunk lot. One in each world. Lena knows the way."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)2 to 3 creatures.$(li)9 Garrison soldiers, one of them their leader. They attack on sight.$(br2)One room is locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t2,abza:amber_vial,sophisticatedbackpacks:backpack,tacz:ammo_box{Level:0},grapplemod:grapplinghook,superbwarfare:drone,dyairdrop:flaregun2,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:rare_blueprint_data_chip,trol_armor:ltv_chestplate",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Munitions, and lots of ammo and medicine. A health vial every time. One prize every time: a backpack, an ammo box, a grappling hook, a drone or a flare gun."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Usually an amber vial and data chips, and sometimes blood packs or Light Tactical armour."
+    }
+  ]
+}

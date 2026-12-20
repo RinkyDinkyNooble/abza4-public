@@ -54,6 +54,26 @@
         {
             "OptionSlot": 3,
             "Option": {
+                "OptionType": 4,
+                "Title": "Grips.",
+                "Dialog": -1,
+                "DialogCommand": "abza market @dp teddy_grips",
+                "DialogColor": 14737632
+            }
+        },
+        {
+            "OptionSlot": 4,
+            "Option": {
+                "OptionType": 4,
+                "Title": "Stocks.",
+                "Dialog": -1,
+                "DialogCommand": "abza market @dp teddy_stocks",
+                "DialogColor": 14737632
+            }
+        },
+        {
+            "OptionSlot": 5,
+            "Option": {
                 "OptionType": 0,
                 "Title": "[Leave.]",
                 "Dialog": -1,

@@ -390,7 +390,41 @@
       }
     },
     "Rocket": {
-      "AmmoType": "superbwarfare:small_rocket",
+      "AmmoType": [
+        "superbwarfare:small_rocket",
+        {
+          "Ammo": "abza:cinder_small_rocket",
+          "Override": {
+            "Damage": 170,
+            "ExplosionDamage": 84,
+            "Name": "weapon.abza.cinder_small_rocket"
+          }
+        },
+        {
+          "Ammo": "abza:eden_small_rocket",
+          "Override": {
+            "Damage": 340,
+            "ExplosionDamage": 168,
+            "Name": "weapon.abza.eden_small_rocket"
+          }
+        },
+        {
+          "Ammo": "abza:umbra_small_rocket",
+          "Override": {
+            "Damage": 680,
+            "ExplosionDamage": 336,
+            "Name": "weapon.abza.umbra_small_rocket"
+          }
+        },
+        {
+          "Ammo": "abza:interloper_small_rocket",
+          "Override": {
+            "Damage": 1360,
+            "ExplosionDamage": 672,
+            "Name": "weapon.abza.interloper_small_rocket"
+          }
+        }
+      ],
       "Icon": "superbwarfare:textures/overlay/vehicle/weapon/icons/small_rocket.png",
       "DefaultZoom": 2,
       "DefaultFireMode": "Auto",

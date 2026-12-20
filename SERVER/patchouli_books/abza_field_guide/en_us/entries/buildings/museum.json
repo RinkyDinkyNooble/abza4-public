@@ -1,6 +1,6 @@
 {
   "name": "Museum",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:taurus943\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:spr15hb\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
   "category": "patchouli:buildings",
   "sortnum": 20,
   "pages": [
@@ -20,14 +20,14 @@
     },
     {
       "type": "patchouli:spotlight",
-      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:taurus943\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},tacz:ammo_box{Level:0},sophisticatedbackpacks:backpack,grapplemod:grapplinghook,dyairdrop:flaregun1,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:common_blueprint_data_chip,trol_armor:eods_chestplate",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:spr15hb\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},abza:health_vial_t1,abza:amber_vial,tacz:ammo_box{Level:0},sophisticatedbackpacks:backpack,grapplemod:grapplinghook,dyairdrop:flaregun1,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:common_blueprint_data_chip,trol_armor:eods_chestplate",
       "link_recipe": false,
       "title": "Notable loot",
-      "text": "Attachments and explosives, and lots of money, ammo and ingots. A gun every time. One prize every time: an ammo box, a backpack, a grappling hook or a flare gun."
+      "text": "Attachments and explosives, and lots of ammo, parts and ingots. A gun and a health vial every time. One prize every time: an ammo box, a backpack, a grappling hook or a flare gun."
     },
     {
       "type": "patchouli:text",
-      "text": "Sometimes blood packs, EOD armour or data chips."
+      "text": "Usually an amber vial, and sometimes blood packs, EOD armour or data chips."
     }
   ]
 }

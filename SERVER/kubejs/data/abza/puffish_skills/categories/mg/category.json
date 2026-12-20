@@ -1,0 +1,51 @@
+{
+  "title": {
+    "translate": "abza_skills.tree.mg.title"
+  },
+  "description": {
+    "translate": "abza_skills.tree.mg.line"
+  },
+  "extra_description": {
+    "translate": "abza_skills.tree.more"
+  },
+  "icon": {
+    "type": "texture",
+    "data": {
+      "texture": "tacz:textures/gun/slot/m249.png"
+    }
+  },
+  "background": {
+    "texture": "abza:textures/gui/quest_background.png",
+    "width": 64,
+    "height": 64,
+    "position": "tile"
+  },
+  "colors": {
+    "connections": {
+      "locked": {
+        "fill": "#2A3543",
+        "stroke": "#07090D"
+      },
+      "available": {
+        "fill": "#647386",
+        "stroke": "#07090D"
+      },
+      "affordable": {
+        "fill": "#7B8DFF",
+        "stroke": "#07090D"
+      },
+      "unlocked": {
+        "fill": "#5468FF",
+        "stroke": "#07090D"
+      },
+      "excluded": {
+        "fill": "#FF3347",
+        "stroke": "#07090D"
+      }
+    },
+    "points": {
+      "fill": "#A3B1FF",
+      "stroke": "#07090D"
+    }
+  }
+}

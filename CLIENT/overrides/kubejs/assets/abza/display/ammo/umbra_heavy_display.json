@@ -1,0 +1,8 @@
+{
+  "slot": "abza:ammo/slot/umbra_heavy",
+  "tracer_color": "#4DFF9A",
+  "shell": {
+    "model": "tacz:shell/308_shell",
+    "texture": "tacz:shell/308_shell"
+  }
+}

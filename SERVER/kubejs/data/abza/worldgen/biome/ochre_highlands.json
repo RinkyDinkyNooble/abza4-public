@@ -10,9 +10,11 @@
     "grass_color": 9416544,
     "foliage_color": 10121136,
     "music": {
-      "sound": "minecraft:music.overworld.jungle",
-      "min_delay": 12000,
-      "max_delay": 24000,
+      "sound": {
+        "sound_id": "abza:music.eden"
+      },
+      "min_delay": 6000,
+      "max_delay": 12000,
       "replace_current_music": false
     }
   },

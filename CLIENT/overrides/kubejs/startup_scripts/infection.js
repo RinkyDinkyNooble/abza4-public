@@ -79,7 +79,7 @@ ForgeEvents.onEvent('net.minecraftforge.event.TickEvent$PlayerTickEvent', event 
         }
         return
     }
-    if (player.tickCount % ABZA_EFFECT_SWEEP_TICKS != 0) return
+    if (player.level.getTime() % ABZA_EFFECT_SWEEP_TICKS != 0) return
     abzaBlockedEffects().forEach(effect => {
         if (player.hasEffect(effect)) player.removeEffect(effect)
     })

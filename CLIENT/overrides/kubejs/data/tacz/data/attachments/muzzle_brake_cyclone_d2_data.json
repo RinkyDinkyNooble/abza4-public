@@ -1,0 +1,16 @@
+{
+  "ads": {
+    "addend": 0.01
+  },
+  "inaccuracy": {
+    "multiplier": 1.05
+  },
+  "recoil": {
+    "pitch": {
+      "multiplier": 0.9
+    },
+    "yaw": {
+      "multiplier": 0.85
+    }
+  }
+}

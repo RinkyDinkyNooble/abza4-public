@@ -6,9 +6,9 @@
     "Text": "Ruth wants to see the Snow's antigen, made from a Snow mini-boss's tissue. Show it to her on Prospero.",
     "CompleteText": "Nothing like the Plains' one. It learned the cold, so we learn it back.
 
-(She labels the vial.) Go on. Before it learns something else.",
+(She labels the vial.) One more thing. The scientist up there worked for Everwell. Ask her something for me. Ask her if anybody knew.",
     "CompleterNpc": "Ruth",
-    "NextQuestId": -1,
+    "NextQuestId": 2102,
     "RewardExp": 0,
     "Rewards": {
         "NpcMiscInv": [
@@ -19,6 +19,11 @@
                 "tag": {
                     "ConsumableId": "abza:blood_pack"
                 }
+            },
+            {
+                "Slot": 1b,
+                "id": "abza:health_vial_t2",
+                "Count": 1b
             }
         ]
     },

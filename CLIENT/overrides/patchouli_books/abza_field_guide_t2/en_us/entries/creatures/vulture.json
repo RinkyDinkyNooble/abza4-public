@@ -1,0 +1,26 @@
+{
+  "name": "Vulture",
+  "icon": "prionmod:infbone",
+  "category": "patchouli:creatures",
+  "sortnum": 22,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "prionmod:vulture",
+      "scale": 0.6,
+      "offset": 0.01,
+      "name": "Vulture",
+      "text": "A Tier 2 creature. 40 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/starved)Starved$() that has killed five times can turn into one.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Armoured.$(li)Takes 50% more damage from rifles and sniper rifles.$(li)Takes 40% less damage from pistols, submachine guns, shotguns and melee."
+    }
+  ]
+}

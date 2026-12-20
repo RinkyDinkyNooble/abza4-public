@@ -1,0 +1,71 @@
+{
+    "Id": 1102,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "A warm sickbay",
+    "Text": "Ruth's sickbay has no heat. Build a Hearth and bring it to her on Prospero.",
+    "CompleteText": "There. Listen. Nobody's teeth are chattering.
+
+A patient left this behind. He walked out of here, so don't look at me like that. Point it away from your eyes.",
+    "CompleterNpc": "Ruth",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_100",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "tacz:attachment",
+                "Count": 1b,
+                "tag": {
+                    "AttachmentId": "tacz:laser_nightstick"
+                }
+            },
+            {
+                "Slot": 2b,
+                "id": "abza:amber_vial",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 0,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "cold_sweat:hearth",
+                "Count": 1b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 1b
+}

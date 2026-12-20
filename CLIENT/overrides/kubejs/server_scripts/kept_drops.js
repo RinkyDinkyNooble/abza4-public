@@ -1,5 +1,5 @@
-// Dropped items that stay on the ground: each is named over it as it lands (Clear Lag spares a named item) and never
-// despawns. Keycards, lock code notes (kept_keys.js's titles) and the final bosses' trophies
+// Dropped items that stay on the ground: each is named over it as it lands (Clear Lag spares a named item), never
+// despawns, and neither a blast, fire nor lava destroys it. Keycards, lock code notes (kept_keys.js's titles) and the final bosses' trophies
 const ABZA_KEPT_DROPS = ['securitycraft:keycard_lv1', 'securitycraft:keycard_lv2', 'securitycraft:keycard_lv3',
     'securitycraft:keycard_lv4', 'securitycraft:keycard_lv5', 'securitycraft:limited_use_keycard',
     'prionmod:element_120', 'entomophobia:milk_bucket', 'the_flesh_that_hates:brain',
@@ -22,4 +22,5 @@ EntityEvents.spawned(event => {
         item.setCustomNameVisible(true)
     }
     item.setUnlimitedLifetime()
+    item.setInvulnerable(true)
 })

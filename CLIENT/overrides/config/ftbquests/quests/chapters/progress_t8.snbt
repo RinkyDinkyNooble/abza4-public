@@ -20,8 +20,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 20.42d
-			x: 8.75d
+			width: 32.67d
+			x: 14.0d
 			y: -2.62d
 		}
 		{
@@ -31,8 +31,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 20.42d
-			x: 8.75d
+			width: 32.67d
+			x: 14.0d
 			y: 2.62d
 		}
 		{
@@ -54,8 +54,16 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 17.5d
+			x: 28.0d
 			y: 0.0d
+		}
+		{
+			height: 9.17d
+			image: "abza:textures/quests/ores_t8.png"
+			rotation: 0.0d
+			width: 19.5d
+			x: 14.0d
+			y: 8.15d
 		}
 	]
 	order_index: 7
@@ -69,6 +77,8 @@
 				"A level 1 rocket reaches it. &cIt kills anyone who comes early.&r"
 				""
 				"Every ore of the Plains, the Snow and the Badlands, at &e2×&r Earth's rate. No metal of its own."
+				""
+				"The chart under the map shows each ore's heights. &6Gold frame&r: the signature ore."
 			]
 			icon: {
 				id: "ftbquests:custom_icon"
@@ -116,6 +126,42 @@
 		}
 		{
 			description: [
+				"Made from nuclear waste. The &eSPS&r is built from it and &epolonium&r."
+			]
+			icon: "mekanism:pellet_plutonium"
+			id: "1949C5192D024A85"
+			shape: "circle"
+			tasks: [
+				{
+					id: "50741EAD675C5C6F"
+					item: "mekanism:pellet_plutonium"
+					type: "item"
+				}
+			]
+			title: "Plutonium"
+			x: 7.0d
+			y: -2.62d
+		}
+		{
+			dependencies: [
+				"51D6C5C7E8111A74"
+			]
+			icon: "mekanism:sps_port"
+			id: "41A77790D166C842"
+			shape: "gear"
+			tasks: [
+				{
+					id: "74BFFE04CEA7AB48"
+					item: "mekanism:sps_port"
+					type: "item"
+				}
+			]
+			title: "SPS"
+			x: 10.5d
+			y: -2.62d
+		}
+		{
+			description: [
 				"Needs fusion-scale power."
 			]
 			icon: "mekanism:pellet_antimatter"
@@ -129,10 +175,34 @@
 				}
 			]
 			title: "Antimatter"
-			x: 7.0d
+			x: 14.0d
 			y: -2.62d
 		}
 		{
+			dependencies: [
+				"1999C5B8381BFE38"
+			]
+			description: [
+				"Turns Earth's ingots into the &eplanets' metals&r. Interloper has none of its own."
+			]
+			icon: "mekanism:antiprotonic_nucleosynthesizer"
+			id: "66B6FCD4AAC961E4"
+			shape: "gear"
+			tasks: [
+				{
+					id: "5086040E06612B4D"
+					item: "mekanism:antiprotonic_nucleosynthesizer"
+					type: "item"
+				}
+			]
+			title: "Antiprotonic Nucleosynthesizer"
+			x: 17.5d
+			y: -2.62d
+		}
+		{
+			dependencies: [
+				"1999C5B8381BFE38"
+			]
 			icon: "mekanism:qio_drive_supermassive"
 			id: "2264D22A9724400B"
 			optional: true
@@ -146,7 +216,7 @@
 				}
 			]
 			title: "Supermassive QIO Drive"
-			x: 10.5d
+			x: 21.0d
 			y: -2.62d
 		}
 		{
@@ -168,8 +238,170 @@
 				}
 			]
 			title: "Linking Worlds"
-			x: 14.0d
+			x: 24.5d
 			y: -2.62d
+		}
+		{
+			description: [
+				"The last guns, crafted only. Each takes a &eLiving Core&r."
+				""
+				"&ePistols&r: Right, Pride, Win-Win, Union"
+				"&eSubmachine guns&r: Freedom"
+				"&eRifles&r: Vigenere, AR-77"
+				"&eShotguns&r: SG-914"
+				"&eSniper rifles&r: K30"
+				"&eMachine guns&r: EMG-Prototype Exoskeleton Machine Gun, HMG-22"
+				"&eLaunchers&r: GL-3"
+			]
+			icon: {
+				id: "tacz:modern_kinetic_gun"
+				Count: 1b
+				tag: {
+					GunId: "applied_armorer:niklas_lever_vigenere"
+				}
+			}
+			id: "126A112ACC085870"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "applied_armorer:niklas_pistol_semi_right"
+						}
+					}
+					id: "4A224901180E9CB8"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"applied_armorer:niklas_pistol_semi_right\"})nbt(fuzzy:{GunId:\"applied_armorer:niklas_pistol_semi_pride\"})nbt(fuzzy:{GunId:\"applied_armorer:niklas_pistol_double_win_win\"})nbt(fuzzy:{GunId:\"applied_armorer:niklas_pistol_semi_union\"}))"
+						}
+					}
+					title: "A pistol"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "applied_armorer:niklas_smg_freedom"
+						}
+					}
+					id: "328554A6088C4A69"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"applied_armorer:niklas_smg_freedom\"}))"
+						}
+					}
+					title: "A submachine gun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "applied_armorer:niklas_lever_vigenere"
+						}
+					}
+					id: "6DC16383A1018447"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"applied_armorer:niklas_lever_vigenere\"})nbt(fuzzy:{GunId:\"applied_armorer:moritz_rifle_ar77\"}))"
+						}
+					}
+					title: "A rifle"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "applied_armorer:moritz_shotgun_sg914"
+						}
+					}
+					id: "263E4FBB8B07EEC0"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"applied_armorer:moritz_shotgun_sg914\"}))"
+						}
+					}
+					title: "A shotgun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "applied_armorer:moritz_sniper_semi_k30"
+						}
+					}
+					id: "758B68E81AF58FB6"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"applied_armorer:moritz_sniper_semi_k30\"}))"
+						}
+					}
+					title: "A sniper rifle"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "applied_armorer:moritz_mg_emg_prototype"
+						}
+					}
+					id: "194E47ECEA4EB1DA"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"applied_armorer:moritz_mg_emg_prototype\"})nbt(fuzzy:{GunId:\"applied_armorer:moritz_mg_hmg22\"}))"
+						}
+					}
+					title: "A machine gun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "applied_armorer:moritz_gernade_gl3"
+						}
+					}
+					id: "281C11F431901204"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"applied_armorer:moritz_gernade_gl3\"}))"
+						}
+					}
+					title: "A launcher"
+					type: "item"
+				}
+			]
+			title: "Tier 8 Guns"
+			x: 4.67d
+			y: 2.62d
 		}
 		{
 			description: [
@@ -202,7 +434,29 @@
 				}
 			]
 			title: "A Tier 8 Vehicle"
-			x: 5.83d
+			x: 9.33d
+			y: 2.62d
+		}
+		{
+			description: [
+				"Interloper's final boss: &e+140 max health&r for everyone who deals a tenth of its health."
+			]
+			icon: "spore:howitzer_spawnegg"
+			id: "3A1D9F407B360633"
+			optional: true
+			shape: "hexagon"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "spore:howitzer_spawnegg"
+					id: "1BB389D0994F3F1E"
+					stage: "abza_final_t8"
+					title: "Defeat the Howitzer"
+					type: "gamestage"
+				}
+			]
+			title: "The Howitzer"
+			x: 14.0d
 			y: 2.62d
 		}
 		{
@@ -237,7 +491,36 @@
 				}
 			]
 			title: "E-X II"
-			x: 11.67d
+			x: 18.67d
+			y: 2.62d
+		}
+		{
+			description: [
+				"&eMajor Bello&r, at the camp, and &eRuth&r, on Prospero, each want something."
+			]
+			icon: "minecraft:writable_book"
+			id: "735B4A51F87A24FD"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "minecraft:writable_book"
+					id: "45BCFE98C1C1AE19"
+					stage: "abza_q_order_bello_t8"
+					title: "Major Bello's order"
+					type: "gamestage"
+				}
+				{
+					icon: "minecraft:writable_book"
+					id: "152F59CF704D27C6"
+					stage: "abza_q_order_ruth_t8"
+					title: "Ruth's order"
+					type: "gamestage"
+				}
+			]
+			title: "Work on Interloper"
+			x: 23.33d
 			y: 2.62d
 		}
 		{
@@ -256,7 +539,7 @@
 				}
 			]
 			title: "Spore Lung Vaccine"
-			x: 17.5d
+			x: 28.0d
 			y: 0.0d
 		}
 	]

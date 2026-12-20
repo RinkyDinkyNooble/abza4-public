@@ -1,0 +1,25 @@
+{
+  "ads": {
+    "addend": 0.025
+  },
+  "inaccuracy": {
+    "multiplier": 0.825
+  },
+  "aim_inaccuracy": {
+    "multiplier": 0.825
+  },
+  "sneak_inaccuracy": {
+    "multiplier": 0.825
+  },
+  "lie_inaccuracy": {
+    "multiplier": 0.825
+  },
+  "recoil": {
+    "pitch": {
+      "multiplier": 1.225
+    },
+    "yaw": {
+      "multiplier": 1.225
+    }
+  }
+}

@@ -26,11 +26,16 @@ const ABZA_NPC_SKINS = {
             'abza_npcs:textures/entity/survivor/survivor_1.png',
             'abza_npcs:textures/entity/survivor/survivor_2.png',
             'abza_npcs:textures/entity/survivor/survivor_4.png',
-            'abza_npcs:textures/entity/survivor/survivor_5_slim.png'
+            'abza_npcs:textures/entity/survivor/survivor_5_slim.png',
+            'abza_npcs:textures/entity/survivor/survivor_9.png',
+            'abza_npcs:textures/entity/survivor/survivor_10.png',
+            'abza_npcs:textures/entity/survivor/survivor_11.png'
         ],
         female: [
             'abza_npcs:textures/entity/survivor/survivor_3.png',
-            'abza_npcs:textures/entity/survivor/survivor_6.png'
+            'abza_npcs:textures/entity/survivor/survivor_6.png',
+            'abza_npcs:textures/entity/survivor/survivor_7_slim.png',
+            'abza_npcs:textures/entity/survivor/survivor_8_slim.png'
         ]
     },
     // the Free Air Corps' soldiers and pilots
@@ -93,6 +98,30 @@ const ABZA_NPC_SKINS = {
         ],
         female: [
             'abza_npcs:textures/entity/scientist/scientist_1_slim.png'
+        ]
+    },
+    // Everwell's researchers, clean room workers and directors
+    everwell_staff: {
+        male: [
+            'abza_npcs:textures/entity/everwell/everwell_staff_1_slim.png',
+            'abza_npcs:textures/entity/everwell/everwell_staff_5.png',
+            'abza_npcs:textures/entity/everwell/everwell_staff_6.png'
+        ],
+        female: [
+            'abza_npcs:textures/entity/everwell/everwell_staff_2.png',
+            'abza_npcs:textures/entity/everwell/everwell_staff_3_slim.png',
+            'abza_npcs:textures/entity/everwell/everwell_staff_4_slim.png',
+            'abza_npcs:textures/entity/everwell/everwell_staff_7_slim.png'
+        ]
+    },
+    // Everwell's guards
+    everwell_guard: {
+        male: [
+            'abza_npcs:textures/entity/everwell/everwell_guard_1.png',
+            'abza_npcs:textures/entity/everwell/everwell_guard_3.png'
+        ],
+        female: [
+            'abza_npcs:textures/entity/everwell/everwell_guard_2.png'
         ]
     }
 }

@@ -27,6 +27,11 @@
                     ],
                     "resolved": 1b
                 }
+            },
+            {
+                "Slot": 2b,
+                "id": "abza:amber_vial",
+                "Count": 1b
             }
         ]
     },

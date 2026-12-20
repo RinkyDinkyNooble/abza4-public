@@ -80,10 +80,6 @@
     "weight": 20
   },
   {
-    "entity": "infectious:deep_sea_diver_zombie",
-    "weight": 20
-  },
-  {
     "entity": "infectious:disco_zombie",
     "weight": 20
   },
@@ -221,10 +217,6 @@
   },
   {
     "entity": "infectious:zombie_dancer",
-    "weight": 20
-  },
-  {
-    "entity": "infectious:zombie_diver",
     "weight": 20
   },
   {
@@ -397,12 +389,12 @@
   },
   {
     "entity": "infectious:giant_zombie",
-    "weight": 23,
+    "weight": 22,
     "max_spawns": 1
   },
   {
     "entity": "undead_revamp2:clogger",
-    "weight": 23,
+    "weight": 22,
     "max_spawns": 1
   }
 ]

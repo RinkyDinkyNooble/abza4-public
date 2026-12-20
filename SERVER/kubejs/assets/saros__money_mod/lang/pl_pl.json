@@ -1,0 +1,21 @@
+{
+  "gui.saros__money_mod.atmgui.balance": "Saldo: %s",
+  "gui.saros__money_mod.atmgui.balance_label": "Saldo: $",
+  "gui.saros__money_mod.atmgui.button_deposit": "Wpłać",
+  "gui.saros__money_mod.atmgui.button_payout": "Wypłać",
+  "gui.saros__money_mod.atmgui.output": "Wypłacono",
+  "gui.saros__money_mod.atmgui.title": "Bankomat",
+  "gui.saros__money_mod.atmgui.withdraw": "Kwota",
+  "gui.saros__money_mod.balance": "Saldo: %d",
+  "lang.deposit.added_amount": "Wpłacona kwota: ",
+  "lang.deposit.new_balance": "Nowe saldo: ",
+  "lang.deposit.previous_balance": "Poprzednie saldo: ",
+  "lang.withdraw.account_not_found": "Nie znaleziono konta bankowego!",
+  "lang.withdraw.enter_positive_number": "Wpisz liczbę dodatnią!",
+  "lang.withdraw.enter_valid_number": "Wpisz prawidłową liczbę!",
+  "lang.withdraw.new_balance": "Nowe saldo: ",
+  "lang.withdraw.not_enough_balance": "Za mało środków na koncie!",
+  "lang.withdraw.not_enough_inventory": "Za mało miejsca w ekwipunku!",
+  "lang.withdraw.previous_balance": "Poprzednie saldo: ",
+  "lang.withdraw.withdrawn_amount": "Wypłacona kwota: "
+}

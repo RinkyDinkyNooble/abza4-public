@@ -44,6 +44,90 @@
   },
   {
     "when": "onjoin",
+    "mob": "the_eyes_are_back:extreme_eye_humanoid",
+    "dimension": "abza:cinder",
+    "spawntype": [
+      "command",
+      "spawn_egg"
+    ],
+    "result": "allow"
+  },
+  {
+    "when": "onjoin",
+    "mob": "the_eyes_are_back:extreme_eye_humanoid",
+    "dimension": "abza:cinder",
+    "mincount": {
+      "amount": 3,
+      "mob": "the_eyes_are_back:extreme_eye_humanoid",
+      "perplayer": true
+    },
+    "result": "deny"
+  },
+  {
+    "when": "onjoin",
+    "mob": "the_eyes_are_back:eye_colony",
+    "dimension": "abza:cinder",
+    "spawntype": [
+      "command",
+      "spawn_egg"
+    ],
+    "result": "allow"
+  },
+  {
+    "when": "onjoin",
+    "mob": "the_eyes_are_back:eye_colony",
+    "dimension": "abza:cinder",
+    "mincount": {
+      "amount": 2,
+      "mob": "the_eyes_are_back:eye_colony_stage_3",
+      "perplayer": true
+    },
+    "result": "deny"
+  },
+  {
+    "when": "onjoin",
+    "mob": "phayriosisreborn:gory_beast",
+    "dimension": "abza:umbra",
+    "spawntype": [
+      "command",
+      "spawn_egg"
+    ],
+    "result": "allow"
+  },
+  {
+    "when": "onjoin",
+    "mob": "phayriosisreborn:gory_beast",
+    "dimension": "abza:umbra",
+    "mincount": {
+      "amount": 3,
+      "mob": "phayriosisreborn:gory_beast",
+      "perplayer": true
+    },
+    "result": "deny"
+  },
+  {
+    "when": "onjoin",
+    "mob": "phayriosisreborn:gory_titan",
+    "dimension": "abza:umbra",
+    "spawntype": [
+      "command",
+      "spawn_egg"
+    ],
+    "result": "allow"
+  },
+  {
+    "when": "onjoin",
+    "mob": "phayriosisreborn:gory_titan",
+    "dimension": "abza:umbra",
+    "mincount": {
+      "amount": 2,
+      "mob": "phayriosisreborn:gory_titan",
+      "perplayer": true
+    },
+    "result": "deny"
+  },
+  {
+    "when": "onjoin",
     "mod": "infectious",
     "biometags": "abza:tier1",
     "result": "allow"

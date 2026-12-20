@@ -1,0 +1,22 @@
+{
+  "name": "Hit markers",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:glock_17\"}",
+  "category": "patchouli:weapons",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/hit_markers.png"
+      ],
+      "title": "Hit markers",
+      "border": true,
+      "text": "Headshots are below."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "The colours",
+      "text": "$(li)White: normal damage.$(li)Gold: the creature takes more damage from that gun.$(li)Blue: it takes less. Try another gun.$(li)Red: a headshot. Its edge is gold or blue when the gun does more or less damage.$(li)Final bosses show blue for every bullet."
+    }
+  ]
+}

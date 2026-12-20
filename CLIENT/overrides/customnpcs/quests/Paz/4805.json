@@ -1,0 +1,63 @@
+{
+    "Id": 4805,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "Weight",
+    "Text": "A baby is due in Hab 3 on the Moon, and bones need weight to grow. Build Paz a Gravity Normalizer.",
+    "CompleteText": "(Down the corridor something drops, and a whole room cheers.) Hear that? They're all dropping spoons.
+
+They asked me for a name. I said wait and see who it looks like.",
+    "CompleterNpc": "Paz",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 2b
+            },
+            {
+                "Slot": 1b,
+                "id": "abza:amber_vial",
+                "Count": 2b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 3,
+        "OptionFaction1Points": 100,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "ad_astra:gravity_normalizer",
+                "Count": 1b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 1b
+}

@@ -1,0 +1,73 @@
+{
+    "Id": 3102,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "A second nurse",
+    "Text": "Ruth needs another pair of hands in the sickbay. Build her a Robit.",
+    "CompleteText": "(It holds up the lamp. They look at each other.) Hello. Wash your hands. (It hasn't any. She washes hers, and it watches.) We'll get on.
+
+Take these. I was saving them for a bad day, and this isn't one.",
+    "CompleterNpc": "Ruth",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_100",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "abza:health_vial_t3",
+                "Count": 1b
+            },
+            {
+                "Slot": 3b,
+                "id": "abza:amber_vial",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 0,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "mekanism:robit",
+                "Count": 1b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 1b
+}

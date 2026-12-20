@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "type": "forge:partial_nbt",
+      "item": "tacz:ammo",
+      "nbt": {
+        "AmmoId": "tacz:57x28"
+      }
+    },
+    {
+      "item": "mekanism:nugget_lead"
+    },
+    {
+      "item": "abza:ammo_scrap"
+    },
+    {
+      "item": "abza:ammo_scrap"
+    },
+    {
+      "item": "abza:ammo_scrap"
+    },
+    {
+      "item": "abza:ammo_scrap"
+    }
+  ],
+  "result": {
+    "item": "tacz:ammo",
+    "count": 21,
+    "nbt": "{AmmoId:\"tacz:57x28\"}"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "weight": 0.15,
+  "ads": {
+    "multiplier": 0.875
+  },
+  "rpm": {
+    "multiplier": 1.1
+  },
+  "ammo_speed": {
+    "multiplier": 1.2
+  },
+  "effective_range": {
+    "multiplier": 1.25
+  },
+  "recoil": {
+    "yaw": {
+      "multiplier": 0.95
+    },
+    "pitch": {
+      "multiplier": 0.95
+    }
+  },
+  "inaccuracy": {
+    "multiplier": 0.9
+  },
+  "ignite": {
+    "entity": true
+  }
+}

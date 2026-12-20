@@ -27,6 +27,16 @@
                     ],
                     "resolved": 1b
                 }
+            },
+            {
+                "Slot": 2b,
+                "id": "abza:health_vial_t7",
+                "Count": 2b
+            },
+            {
+                "Slot": 3b,
+                "id": "abza:amber_vial",
+                "Count": 1b
             }
         ]
     },

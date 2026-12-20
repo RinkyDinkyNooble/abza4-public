@@ -1,0 +1,26 @@
+{
+  "name": "Grub",
+  "icon": "entomophobia:grub_spawn",
+  "category": "patchouli:creatures",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "entomophobia:grub_pest",
+      "scale": 0.621,
+      "offset": -0.42,
+      "name": "Grub",
+      "text": "A Tier 3 creature. 74 health, 3 armour. Hits hard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Breaking the flesh of a nest sometimes lets one out.$(li)$(l:mobs/myiatic_cow)The Myiatic Cow$() calls them up in its fight.$(li)Dies on its own within a few minutes."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

@@ -25,6 +25,16 @@
             "OptionSlot": 0,
             "Option": {
                 "OptionType": 1,
+                "Title": "How do I get there?",
+                "Dialog": 2517,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            }
+        },
+        {
+            "OptionSlot": 1,
+            "Option": {
+                "OptionType": 1,
                 "Title": "Hart?",
                 "Dialog": 2512,
                 "DialogCommand": "",
@@ -32,7 +42,7 @@
             }
         },
         {
-            "OptionSlot": 1,
+            "OptionSlot": 2,
             "Option": {
                 "OptionType": 1,
                 "Title": "And the casing?",
@@ -42,7 +52,7 @@
             }
         },
         {
-            "OptionSlot": 2,
+            "OptionSlot": 3,
             "Option": {
                 "OptionType": 1,
                 "Title": "Something else.",
@@ -52,7 +62,7 @@
             }
         },
         {
-            "OptionSlot": 3,
+            "OptionSlot": 4,
             "Option": {
                 "OptionType": 0,
                 "Title": "[Leave.]",

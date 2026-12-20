@@ -44,7 +44,7 @@
   "item.phayriosisreborn.raw_plutonium.description_3": "§7제련해 Plutonium-238 Ingot을 만들거나, 오래가는 연료로 태웁니다.",
   "item.phayriosisreborn.redstone_battery.description_2": "§7Plasma Battery 제작에 쓰입니다.",
   "item.phayriosisreborn.refined_plasma.description_1": "§8농축기에서 Unrefined Plasma를 정제해 얻습니다.",
-  "item.phayriosisreborn.refined_plasma.description_2": "§7Plasma Ingot, Applied Armorer 총기와 탄약, 7티어 재료 팩에 쓰입니다.",
+  "item.phayriosisreborn.refined_plasma.description_2": "§7Plasma Ingot에 쓰입니다.",
   "item.phayriosisreborn.unrefined_plasma.description_1": "§8움브라의 Rich Plasmaslate에서 캡니다.",
   "item.phayriosisreborn.unrefined_plasma.description_2": "§7농축기에서 정제해 Refined Plasma로 만듭니다."
 }

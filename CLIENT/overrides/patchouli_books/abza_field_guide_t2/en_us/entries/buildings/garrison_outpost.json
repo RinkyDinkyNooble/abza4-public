@@ -1,0 +1,29 @@
+{
+  "name": "Garrison outpost",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:m16a1\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "category": "patchouli:buildings",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t2_garrison_outpost.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Uncommon in Tier 2, common by highways."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)4 Garrison soldiers, one of them their leader. They attack on sight.$(br2)One room needs a keycard."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:m16a1\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61},trol_armor:ltv_chestplate",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Attachments, explosives and munitions, and lots of ammo. Sometimes a gun or Light Tactical armour."
+    }
+  ]
+}

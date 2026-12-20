@@ -1,11 +1,12 @@
-// Encounters, finds and chest loot by region:
-// - each player meets a mini-boss or boss every 15 minutes spent in a fought region, and from the region's first
-//   hour on, its final boss at most once an hour
-// - mini-bosses, bosses and final bosses drop finds from their region's loot; every common outside the Plains and the
-//   Snow drops a find from what a city's containers hold (food and materials most often, guns and armour least)
-// - the Badlands' final boss drops two Alien Navigation Cores, its bosses sometimes one
-// - the first time a player is in a region (the Moon included), its traders and guards for hire make camp nearby,
-//   once per world, and chat gives everyone its place
+// Encounters, finds and camps on the Moon and the planets:
+// - each player meets a mini-boss or boss every 15 minutes spent on a planet, and from their first hour there on, its
+//   final boss at most once an hour
+// - a planet's mini-bosses, bosses and final boss drop finds from its loot; one common in ten drops a find from what a
+//   city's containers hold (food and materials most often, guns and armour least)
+// - the first time a player is on the Moon or a planet, its traders and guards for hire make camp nearby, once per
+//   world, and chat gives everyone its place
+// - the first time a player is on the Moon, a chest with the core vaults' keycard is placed nearby, once per world, a
+//   keycard for every player, and chat gives everyone its place
 
 const $AbzaTempEntityType = Java.loadClass('net.minecraft.world.entity.EntityType')
 const $AbzaTempMob = Java.loadClass('net.minecraft.world.entity.Mob')
@@ -22,26 +23,19 @@ const ABZA_TEMP = {
     finalAfterSeconds: 3600,    // time in a region before its final boss can come, and between two of them
     bossShare: 0.4,             // of encounters that aren't a final boss, the share that are bosses
     distance: [24, 40],         // blocks from the player
-    finds: { common: 1, mini: 1, boss: 2, final: 4 },
-    noCommonFinds: [1, 2],      // regions whose commons drop no find
+    finds: { common: 0.1, mini: 1, boss: 2, final: 4 },   // a common's is its chance of one
     findCategories: {
         // a category listed twice comes up twice as often
         common: ['food', 'food', 'materials', 'materials', 'medical', 'ammo', 'ammo', 'gear', 'parts', 'guns',
             'attachments', 'explosives', 'armour', 'farming', 'defence'],
         loot: ['guns', 'attachments', 'armour', 'gear', 'explosives', 'medical', 'parts', 'ordnance', 'vehicles', 'intel']
     },
-    core: 'superbwarfare:ancient_cpu',
-    coreRegion: 3,
-    coreBossChance: 0.25,
-    regionNames: { 1: 'the Plains', 2: 'the Snow', 3: 'the Badlands', 5: 'Cinder', 6: 'Eden', 7: 'Umbra', 8: 'Interloper' }
+    vaultKeycard: 'abza:chests/keycard/cores',  // on the Moon
+    // the regions with encounters and finds
+    regionNames: { 5: 'Cinder', 6: 'Eden', 7: 'Umbra', 8: 'Interloper' }
 }
 
 // Each region's camp: its chat line, then the /spawnNPC options of each NPC in it
-const ABZA_TEMP_FIELD = (tier) => [
-    { skin: 'survivor', name: 'random', title: 'Trader', faction: 1, market: `survivor_t${tier}`, respawn: 300 },
-    { skin: 'survivor', name: 'random', title: 'Grocer', faction: 1, market: `food_t${tier}`, respawn: 300 },
-    { skin: 'survivor', name: 'random', title: 'Supplier', faction: 1, market: `materials_t${tier}`, respawn: 300 }
-]
 const ABZA_TEMP_JOINT = (planet, lenaPage) => [
     lenaPage ? { cast: 'lena', dialogs: `lena_${planet}`, lines: 'lena_camp', market: lenaPage } : { cast: 'lena', dialogs: `lena_${planet}`, lines: 'lena_camp' },
     { cast: 'bello', dialogs: 'bello_camp', lines: 'camp' },
@@ -50,16 +44,6 @@ const ABZA_TEMP_JOINT = (planet, lenaPage) => [
     { skin: 'corps', name: 'random', faction: 2, kit: 'corps_rifle', hire: 1, dialogs: 'hire_corps', lines: 'camp', respawn: 300 }
 ]
 const ABZA_TEMP_CAMPS = {
-    1: { line: 'Survivors are trading nearby', npcs: ABZA_TEMP_FIELD(1) },
-    2: { line: "Lena's camp is nearby", npcs: [
-        { cast: 'lena', dialogs: 'lena', lines: 'lena', market: 'lena_t2' },
-        { skin: 'survivor', name: 'random', title: 'Quartermaster', faction: 1, market: 'camp_t2', dialogs: 'quartermaster', lines: 'survivor_t2', respawn: 300 },
-        { skin: 'survivor', name: 'random', faction: 1, kit: 'survivor_guard', hire: 1, dialogs: 'hire_survivors', lines: 'survivor_t2', respawn: 300 }
-    ].concat(ABZA_TEMP_FIELD(2)) },
-    3: { line: 'The Free Air Corps have landed nearby', npcs: [
-        { cast: 'bello', dialogs: 'bello', lines: 'bello', market: 'bello_arms' },
-        { skin: 'corps', name: 'random', faction: 2, kit: 'corps_rifle', hire: 1, dialogs: 'hire_corps', lines: 'corps', respawn: 300 }
-    ].concat(ABZA_TEMP_FIELD(3)) },
     4: { line: 'Station Crew are nearby', npcs: [
         { cast: 'paz', dialogs: 'paz', lines: 'paz', market: 'paz_supplies' },
         { skin: 'crew', name: 'random', faction: 3, kit: 'crew_guard', hire: 1, dialogs: 'hire_crew', lines: 'crew', respawn: 300 }
@@ -152,7 +136,7 @@ function abzaTempEncounter(player, region, data) {
     return id && abzaTempSpawn(player, id, pos) ? id : null
 }
 
-// The region a player is in for camps: a fought region, or 4 on the Moon
+// The region a player is in for camps: their own, or 4 on the Moon
 function abzaTempCampRegion(player) {
     var region = abzaPlayerRegion(player)
     if (region) return region
@@ -180,11 +164,22 @@ function abzaTempCamp(player, region) {
     return middle
 }
 
-// Time in each fought region, counted per player every second; an encounter every 15 minutes of it. A region's camp
-// is made the first time anyone is there.
+// The chest with the core vaults' keycard, near a player on the Moon, for every player to open once; its spot, or null
+function abzaTempKeycard(player) {
+    var pos = abzaTempSpot(player)
+    if (!pos) return null
+    var at = `${pos.getX()} ${pos.getY()} ${pos.getZ()}`
+    player.server.runCommandSilent(`execute in ad_astra:moon run setblock ${at} lootr:lootr_chest[facing=south]{LootTable:"${ABZA_TEMP.vaultKeycard}"}`)
+    if (String(player.level.getBlock(pos).id) != 'lootr:lootr_chest') return null
+    player.server.runCommandSilent(`tellraw @a {"text":"The core vaults' keycard is in a chest nearby: ${pos.getX()}, ${pos.getZ()}.","color":"green"}`)
+    return pos
+}
+
+// Time on each planet, counted per player every second; an encounter every 15 minutes of it. A camp is made the first
+// time anyone is there.
 PlayerEvents.tick(event => {
     var player = event.player
-    if (player.tickCount % 20 != 0 || player.isCreative() || player.isSpectator()) return
+    if (player.age % 20 != 0 || player.isCreative() || player.isSpectator()) return
     var campRegion = abzaTempCampRegion(player)
     if (ABZA_TEMP_CAMPS[campRegion]) {
         var world = player.server.persistentData
@@ -193,6 +188,10 @@ PlayerEvents.tick(event => {
             camps.putBoolean(String(campRegion), true)
             world.put('abza_temp_camps', camps)
         }
+    }
+    if (campRegion == 4) {
+        var kept = player.server.persistentData
+        if (!kept.getBoolean('abza_temp_keycard') && abzaTempKeycard(player)) kept.putBoolean('abza_temp_keycard', true)
     }
     var region = abzaPlayerRegion(player)
     if (!ABZA_TEMP.regionNames[region]) return
@@ -204,16 +203,14 @@ PlayerEvents.tick(event => {
     if (time % ABZA_TEMP.encounterSeconds == 0) abzaTempEncounter(player, region, data)
 })
 
-// Finds from a region's loot when its creatures die to a player or a vehicle
+// Finds from a planet's loot when its creatures die to a player or a vehicle
 EntityEvents.death(event => {
     var entity = event.entity
     var row = global.ABZA_MOBS[String($AbzaTempEntityType.getKey(entity.getType()))]
-    if (!row || !event.source.getActual()) return
-    var region = row[0], mobClass = row[1]
-    var tier = Math.min(region, 8)
+    if (!row || !ABZA_TEMP.regionNames[row[0]] || !event.source.getActual()) return
+    var tier = row[0], mobClass = row[1]
     var finds = ABZA_TEMP.finds[mobClass]
     if (mobClass == 'common') {
-        if (ABZA_TEMP.noCommonFinds.indexOf(region) >= 0) return
         if (event.source.is($AbzaTempDamageTags.IS_EXPLOSION) || Math.random() >= finds) return
         var common = abzaTempFind(ABZA_TEMP.findCategories.common, tier)
         if (common) abzaTempDrop(entity, common)
@@ -223,14 +220,10 @@ EntityEvents.death(event => {
         var stack = abzaTempFind(ABZA_TEMP.findCategories.loot, tier)
         if (stack) abzaTempDrop(entity, stack)
     }
-    if (region != ABZA_TEMP.coreRegion) return
-    if (mobClass == 'final') abzaTempDrop(entity, Item.of(ABZA_TEMP.core, 2))
-    else if (mobClass == 'boss' && Math.random() < ABZA_TEMP.coreBossChance) abzaTempDrop(entity, Item.of(ABZA_TEMP.core))
 })
 
-
 // /abzatemp encounter: an encounter now where the player stands; /abzatemp final: its region's final boss now;
-// /abzatemp camp: the region's camp again, near the player
+// /abzatemp camp: the region's camp again, near the player; /abzatemp keycard: the Moon's keycard chest again
 ServerEvents.commandRegistry(event => {
     var Commands = event.commands
     var run = (ctx, final) => {
@@ -262,15 +255,15 @@ ServerEvents.commandRegistry(event => {
         player.tell('No camp: no dry, loaded ground 24 to 40 blocks away.')
         return 0
     }
+    var keycard = ctx => {
+        var player = ctx.source.getPlayerOrException()
+        if (abzaTempCampRegion(player) == 4 && abzaTempKeycard(player)) return 1
+        player.tell('No chest: stand on the Moon, with dry, loaded ground 24 to 40 blocks away.')
+        return 0
+    }
     event.register(Commands.literal('abzatemp').requires(source => source.hasPermission(2))
         .then(Commands.literal('encounter').executes(ctx => run(ctx, false)))
         .then(Commands.literal('final').executes(ctx => run(ctx, true)))
-        .then(Commands.literal('camp').executes(ctx => camp(ctx))))
-})
-
-// Every chest Lost Cities places
-LootJS.modifiers(event => {
-    abzaRegionLoot(event, /^(lostcities|minecraft):chests\/.*/, [['food', [0, 2]], ['medical', [0, 2]], ['ammo', [0, 1]],
-        ['materials', [1, 3]], ['gear', [0, 1]], ['parts', [0, 1]], ['guns', [0, 1]], ['attachments', [0, 1]],
-        ['explosives', [0, 1]], ['armour', [0, 1]], ['farming', [0, 1]], ['defence', [0, 1]]])
+        .then(Commands.literal('camp').executes(ctx => camp(ctx)))
+        .then(Commands.literal('keycard').executes(ctx => keycard(ctx))))
 })

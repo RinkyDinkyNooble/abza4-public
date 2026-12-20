@@ -1,0 +1,26 @@
+{
+  "name": "Myiatic Pig",
+  "icon": "entomophobia:myiatic_pig_spawn",
+  "category": "patchouli:creatures",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "entomophobia:myiatic_pig",
+      "scale": 0.353,
+      "offset": -0.11,
+      "name": "Myiatic Pig",
+      "text": "A Tier 3 creature. 74 health, 1 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 3's land, at night or in the dark.$(li)Comes alone or in pairs.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on every horde night."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

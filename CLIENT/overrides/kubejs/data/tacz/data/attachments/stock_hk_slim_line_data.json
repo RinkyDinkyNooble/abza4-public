@@ -1,0 +1,14 @@
+{
+  "weight": 0.695,
+  "ads": {
+    "addend": 0.005
+  },
+  "recoil": {
+    "pitch": {
+      "multiplier": 0.875
+    },
+    "yaw": {
+      "multiplier": 0.86
+    }
+  }
+}

@@ -80,10 +80,6 @@
     "weight": 20
   },
   {
-    "entity": "infectious:deep_sea_diver_zombie",
-    "weight": 20
-  },
-  {
     "entity": "infectious:disco_zombie",
     "weight": 20
   },
@@ -224,10 +220,6 @@
     "weight": 20
   },
   {
-    "entity": "infectious:zombie_diver",
-    "weight": 20
-  },
-  {
     "entity": "infectious:zombie_doctor",
     "weight": 20
   },
@@ -337,72 +329,72 @@
   },
   {
     "entity": "infectious:mecha_zombie",
-    "weight": 9,
+    "weight": 8,
     "max_spawns": 1
   },
   {
     "entity": "infectious:muscular_zombie",
-    "weight": 9,
+    "weight": 8,
     "max_spawns": 1
   },
   {
     "entity": "infectious:mutant_zombie",
-    "weight": 9,
+    "weight": 8,
     "max_spawns": 1
   },
   {
     "entity": "infectious:radioactive_zombie",
-    "weight": 9,
+    "weight": 8,
     "max_spawns": 1
   },
   {
     "entity": "infectious:screamer",
-    "weight": 9,
+    "weight": 8,
     "max_spawns": 1
   },
   {
     "entity": "infectious:swat_zombie",
-    "weight": 9,
+    "weight": 8,
     "max_spawns": 1
   },
   {
     "entity": "infectious:zombie_breeder",
-    "weight": 9,
+    "weight": 8,
     "max_spawns": 1
   },
   {
     "entity": "infectious:zombie_soldier",
-    "weight": 9,
+    "weight": 8,
     "max_spawns": 1
   },
   {
     "entity": "infectious:zombified_bear",
-    "weight": 9,
+    "weight": 8,
     "max_spawns": 1
   },
   {
     "entity": "undead_revamp2:theheavy",
-    "weight": 9,
+    "weight": 8,
     "max_spawns": 1
   },
   {
     "entity": "undead_revamp2:thepregnant",
-    "weight": 9,
+    "weight": 8,
     "max_spawns": 1
   },
   {
     "entity": "undead_revamp2:thewolf",
-    "weight": 9,
+    "weight": 8,
     "max_spawns": 1
   },
   {
     "entity": "infectious:giant_zombie",
-    "weight": 9,
+    "weight": 8,
     "max_spawns": 1
   },
   {
     "entity": "undead_revamp2:clogger",
-    "weight": 9,
+    "weight": 8,
     "max_spawns": 1
   }
 ]

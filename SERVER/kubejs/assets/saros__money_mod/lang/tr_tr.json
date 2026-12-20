@@ -1,0 +1,21 @@
+{
+  "gui.saros__money_mod.atmgui.balance": "Bakiye: %s",
+  "gui.saros__money_mod.atmgui.balance_label": "Bakiye: $",
+  "gui.saros__money_mod.atmgui.button_deposit": "Para Yatır",
+  "gui.saros__money_mod.atmgui.button_payout": "Para Çek",
+  "gui.saros__money_mod.atmgui.output": "Çekilen",
+  "gui.saros__money_mod.atmgui.title": "ATM",
+  "gui.saros__money_mod.atmgui.withdraw": "Tutar",
+  "gui.saros__money_mod.balance": "Bakiye: %d",
+  "lang.deposit.added_amount": "Yatırılan tutar: ",
+  "lang.deposit.new_balance": "Yeni bakiye: ",
+  "lang.deposit.previous_balance": "Önceki bakiye: ",
+  "lang.withdraw.account_not_found": "Banka hesabı bulunamadı!",
+  "lang.withdraw.enter_positive_number": "Lütfen pozitif bir sayı gir!",
+  "lang.withdraw.enter_valid_number": "Lütfen geçerli bir sayı gir!",
+  "lang.withdraw.new_balance": "Yeni bakiye: ",
+  "lang.withdraw.not_enough_balance": "Hesapta yeterli bakiye yok!",
+  "lang.withdraw.not_enough_inventory": "Envanterde yeterli yer yok!",
+  "lang.withdraw.previous_balance": "Önceki bakiye: ",
+  "lang.withdraw.withdrawn_amount": "Çekilen tutar: "
+}

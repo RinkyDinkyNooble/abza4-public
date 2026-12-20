@@ -44,7 +44,7 @@
   "item.phayriosisreborn.raw_plutonium.description_3": "§7Funda para obter Plutonium-238 Ingot, ou queime como combustível duradouro.",
   "item.phayriosisreborn.redstone_battery.description_2": "§7Serve para fazer Plasma Battery.",
   "item.phayriosisreborn.refined_plasma.description_1": "§8Refinado de Unrefined Plasma numa câmara de enriquecimento.",
-  "item.phayriosisreborn.refined_plasma.description_2": "§7Serve para fazer Plasma Ingot, as armas e munições da Applied Armorer e o Pacote de Materiais Tier 7.",
+  "item.phayriosisreborn.refined_plasma.description_2": "§7Serve para fazer Plasma Ingot.",
   "item.phayriosisreborn.unrefined_plasma.description_1": "§8Minerado de Rich Plasmaslate em Umbra.",
   "item.phayriosisreborn.unrefined_plasma.description_2": "§7Refinado em Refined Plasma numa câmara de enriquecimento."
 }

@@ -1,0 +1,26 @@
+{
+  "name": "Myiatic Creeper",
+  "icon": "entomophobia:myiatic_creeper_spawn",
+  "category": "patchouli:creatures",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "entomophobia:myiatic_creeper",
+      "scale": 0.649,
+      "offset": 0.2,
+      "name": "Myiatic Creeper",
+      "text": "A Tier 3 creature. 147 health, 4 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 3's land, at night or in the dark.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Explodes, and leaves a cloud of Frenzy. Creatures in it hit 75% harder and run 50% faster.$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

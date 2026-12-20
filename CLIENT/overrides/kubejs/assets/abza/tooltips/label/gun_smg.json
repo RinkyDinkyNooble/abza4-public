@@ -9,6 +9,10 @@
     "terms": [
       {
         "type": "obscure_tooltips:nbt",
+        "nbt": "{GunId:\"abza:nightjar\"}"
+      },
+      {
+        "type": "obscure_tooltips:nbt",
         "nbt": "{GunId:\"applied_armorer:niklas_smg_freedom\"}"
       },
       {

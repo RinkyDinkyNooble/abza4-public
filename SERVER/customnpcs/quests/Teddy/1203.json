@@ -1,0 +1,76 @@
+{
+    "Id": 1203,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "The ship's launch",
+    "Text": "Teddy lost what made Prospero's launch go, at cards. Build two motors, two propellers and an energy tablet, and bring them to him.",
+    "CompleteText": "(He listens to it turn over.) Lovely. If Ines asks, it was always this quiet.
+
+The stock's off a rifle I won. I do win, sometimes.",
+    "CompleterNpc": "Teddy",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "tacz:attachment",
+                "Count": 1b,
+                "tag": {
+                    "AttachmentId": "tacz:stock_carbon_bone_c5"
+                }
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 0,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "superbwarfare:motor",
+                "Count": 2b
+            },
+            {
+                "Slot": 1b,
+                "id": "superbwarfare:propeller",
+                "Count": 2b
+            },
+            {
+                "Slot": 2b,
+                "id": "mekanism:energy_tablet",
+                "Count": 1b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 1b
+}

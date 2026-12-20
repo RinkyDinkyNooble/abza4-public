@@ -3,6 +3,7 @@
   "abza_tips.tip.combat_final_bosses": "最終ボスには、通常の弾丸のダメージが§e10%%§rしか入らない。",
   "abza_tips.tip.combat_repairs": "§eガンスミス§rは有料で装備を修理してくれる。",
   "abza_tips.tip.combat_rounds": "モブは§eとどめを刺した銃の弾薬§rを落とす。爆発で倒すと何も落とさない。",
+  "abza_tips.tip.combat_skills": "銃の種類ごとに§eスキルツリー§rがあり、倒した数に応じて成長する。§eP§rキーで開く。",
   "abza_tips.tip.combat_tier_damage": "モブの体力、ダメージ、能力は地域ごとに§e2倍§rになる。",
   "abza_tips.tip.combat_vehicles": "ヘリコプターを§e8 m/s§rより速く着陸させると、壊れることがある。",
   "abza_tips.tip.scavenging_airdrops": "未開封の§eエアドロップ§rは、32ブロック以内に誰もいないと§e5分§rで盗まれる。",

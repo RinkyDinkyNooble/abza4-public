@@ -20,8 +20,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 32.67d
-			x: 14.0d
+			width: 40.83d
+			x: 17.5d
 			y: -2.62d
 		}
 		{
@@ -31,8 +31,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 32.67d
-			x: 14.0d
+			width: 40.83d
+			x: 17.5d
 			y: 2.62d
 		}
 		{
@@ -54,8 +54,16 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 28.0d
+			x: 35.0d
 			y: 0.0d
+		}
+		{
+			height: 9.22d
+			image: "abza:textures/quests/ores_t6.png"
+			rotation: 0.0d
+			width: 3.85d
+			x: 17.5d
+			y: 8.18d
 		}
 	]
 	order_index: 5
@@ -101,6 +109,8 @@
 			description: [
 				"&6&lCalorite&r: y -64 to 32"
 				"&eBiometal&r: y -48 to 96"
+				""
+				"The chart under the map shows each ore's heights. &6Gold frame&r: the signature ore."
 			]
 			icon: "ad_astra:raw_calorite"
 			id: "405013BF615DA690"
@@ -120,7 +130,43 @@
 				}
 			]
 			title: "Eden's Ores"
-			x: 9.33d
+			x: 7.0d
+			y: -2.62d
+		}
+		{
+			description: [
+				"Made from stomachs in the &ePressurized Reaction Chamber&r. &eCalorite&r dissolves in nothing else."
+			]
+			icon: "the_flesh_that_hates:stomach"
+			id: "4DFD7F0D5DB69C3D"
+			shape: "circle"
+			tasks: [
+				{
+					id: "08A222388B29365B"
+					item: "the_flesh_that_hates:stomach"
+					type: "item"
+				}
+			]
+			title: "Digestive Acid"
+			x: 14.0d
+			y: -2.62d
+		}
+		{
+			description: [
+				"The Level 4 Rocket's engine takes &e2&r."
+			]
+			icon: "abza:calorite_crystal"
+			id: "47C7B36C22125FB4"
+			shape: "circle"
+			tasks: [
+				{
+					id: "07333BCC7E372771"
+					item: "abza:calorite_crystal"
+					type: "item"
+				}
+			]
+			title: "Calorite Crystal"
+			x: 21.0d
 			y: -2.62d
 		}
 		{
@@ -138,7 +184,7 @@
 				}
 			]
 			title: "Tier 6 Material Pack"
-			x: 18.67d
+			x: 28.0d
 			y: -2.62d
 		}
 		{
@@ -184,11 +230,19 @@
 			y: 2.62d
 		}
 		{
+			description: [
+				"&ePistols&r: Nettle, Mandrake"
+				"&eSubmachine guns&r: Bramble"
+				"&eRifles&r: Foxglove, Larkspur, Oleander"
+				"&eShotguns&r: Hogweed"
+				"&eSniper rifles&r: Hemlock"
+				"&eMachine guns&r: Wolfsbane"
+			]
 			icon: {
 				id: "tacz:modern_kinetic_gun"
 				Count: 1b
 				tag: {
-					GunId: "tacz:p320"
+					GunId: "tacz:aug"
 				}
 			}
 			id: "7125A6CA14A332EF"
@@ -209,14 +263,109 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:p320\"})nbt(fuzzy:{GunId:\"tacz:deagle\"})nbt(fuzzy:{GunId:\"tacz:lonetrail\"})nbt(fuzzy:{GunId:\"tacz:spas_12\"})nbt(fuzzy:{GunId:\"tacz:aug\"})nbt(fuzzy:{GunId:\"tacz:g36k\"})nbt(fuzzy:{GunId:\"tacz:hk416d\"})nbt(fuzzy:{GunId:\"tacz:m95\"})nbt(fuzzy:{GunId:\"tacz:vector45\"})nbt(fuzzy:{GunId:\"tacz:qbz_191\"})nbt(fuzzy:{GunId:\"tacz:minigun\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:p320\"})nbt(fuzzy:{GunId:\"tacz:lonetrail\"}))"
 						}
 					}
-					title: "Any Tier 6 gun"
+					title: "A pistol"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:vector45"
+						}
+					}
+					id: "403B7E10ADDB5CAF"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:vector45\"}))"
+						}
+					}
+					title: "A submachine gun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:aug"
+						}
+					}
+					id: "4444BAA794EEE61F"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:aug\"})nbt(fuzzy:{GunId:\"tacz:g36k\"})nbt(fuzzy:{GunId:\"tacz:hk416d\"}))"
+						}
+					}
+					title: "A rifle"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:spas_12"
+						}
+					}
+					id: "30ACB5378CF81667"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:spas_12\"}))"
+						}
+					}
+					title: "A shotgun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:m95"
+						}
+					}
+					id: "5B0A90165455EA94"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m95\"}))"
+						}
+					}
+					title: "A sniper rifle"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:minigun"
+						}
+					}
+					id: "4183E5B7280A128A"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:minigun\"}))"
+						}
+					}
+					title: "A machine gun"
 					type: "item"
 				}
 			]
-			title: "A Tier 6 Gun"
+			title: "Tier 6 Guns"
 			x: 10.5d
 			y: 2.62d
 		}
@@ -256,6 +405,28 @@
 		}
 		{
 			description: [
+				"Eden's final boss: &e+30 max health&r for everyone who deals a tenth of its health."
+			]
+			icon: "the_flesh_that_hates:flesh_community_spawn_egg"
+			id: "23B07F627C7E55E1"
+			optional: true
+			shape: "hexagon"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "the_flesh_that_hates:flesh_community_spawn_egg"
+					id: "25A67F97532D2499"
+					stage: "abza_final_t6"
+					title: "Defeat the Flesh Community"
+					type: "gamestage"
+				}
+			]
+			title: "The Flesh Community"
+			x: 17.5d
+			y: 2.62d
+		}
+		{
+			description: [
 				"Flies. &eCold protection 3&r: Umbra needs it."
 			]
 			icon: "ad_astra:jet_suit"
@@ -289,7 +460,7 @@
 				}
 			]
 			title: "Jet Suit"
-			x: 17.5d
+			x: 21.0d
 			y: 2.62d
 		}
 		{
@@ -308,7 +479,7 @@
 				}
 			]
 			title: "Level 4 Rocket"
-			x: 21.0d
+			x: 24.5d
 			y: 2.62d
 		}
 		{
@@ -326,7 +497,43 @@
 				}
 			]
 			title: "Sodium Fuel"
-			x: 24.5d
+			x: 28.0d
+			y: 2.62d
+		}
+		{
+			description: [
+				"&eLena&r and &eMajor Bello&r, at the camp, and &eBram&r, on Prospero, each want something."
+			]
+			icon: "minecraft:writable_book"
+			id: "21DB09AF925FE442"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "minecraft:writable_book"
+					id: "1DBC69D87545C1AB"
+					stage: "abza_q_order_lena_t6"
+					title: "Lena's order"
+					type: "gamestage"
+				}
+				{
+					icon: "minecraft:writable_book"
+					id: "23EB79D6392F6C2E"
+					stage: "abza_q_order_bello_t6"
+					title: "Major Bello's order"
+					type: "gamestage"
+				}
+				{
+					icon: "minecraft:writable_book"
+					id: "21652BB70C389296"
+					stage: "abza_q_order_bram_t6"
+					title: "Bram's order"
+					type: "gamestage"
+				}
+			]
+			title: "Work on Eden"
+			x: 31.5d
 			y: 2.62d
 		}
 		{
@@ -345,7 +552,7 @@
 				}
 			]
 			title: "Flesh Hunger Vaccine"
-			x: 28.0d
+			x: 35.0d
 			y: 0.0d
 		}
 	]

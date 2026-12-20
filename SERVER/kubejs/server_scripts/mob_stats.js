@@ -1,5 +1,5 @@
 // Mob stats on spawn, runners, boss bars, bosses healing when left alone, final boss rewards, max health from rewards
-// and bestiary milestones less what deaths took, and the /abza command. The numbers are in mob_stats_table.js,
+// and vials less what deaths took, and the /abza command. The numbers are in mob_stats_table.js,
 // horde_table.js (runners), boss_regen_table.js and startup_scripts/medical_table.js.
 const $AbzaAttributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
 const $AbzaModifier = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
@@ -188,12 +188,15 @@ ServerEvents.tick(event => {
     })
 })
 
-// Earned max health: 20, plus every reward and bestiary milestone the player holds (as stages)
+// Earned max health: 20, plus every reward the player holds (as stages), plus what vials gave (health_vials.js). A
+// milestone of the Bestiary that earlier versions had still counts for those who hold it
+const ABZA_OLD_MILESTONE = 2
+
 function abzaEarnedHealth(player) {
-    var total = global.ABZA_BASE_HEALTH
+    var total = global.ABZA_BASE_HEALTH + abzaVialHealth(player)
     var table = global.ABZA_STAGE_HEALTH
     player.stages.getAll().forEach(stage => {
-        var extra = table[String(stage)]
+        var extra = String(stage).indexOf('abza_bestiary_') == 0 ? ABZA_OLD_MILESTONE : table[String(stage)]
         if (extra) total += extra
     })
     return total
@@ -220,7 +223,7 @@ function abzaDeathPenalty(player) {
     var next = Math.min(earned * (1 - death.floor), lost + Math.max(death.minimum, Math.round(earned * death.share)))
     if (next <= lost) return
     abzaSetLostHealth(player, next)
-    player.tell(Text.red(`Death cost you ${next - lost} max health (${next} lost in all). A blood pack can restore it.`))
+    player.tell(Text.translate('message.abza.death', String(next - lost), String(next)).red())
 }
 
 // Max health: earned, less what deaths took
@@ -249,7 +252,7 @@ function abzaGrantReward(server, uuid, tier) {
     player.stages.add(stage)
     abzaRebuildHealth(player)
     var reward = global.ABZA_REGIONS[String(tier)].reward
-    player.tell(Text.gold(`You grow stronger: +${reward} max health.`))
+    player.tell(Text.translate('message.abza.stronger', String(reward)).gold())
 }
 
 function abzaGrantPending(player) {
@@ -282,19 +285,6 @@ EntityEvents.death(event => {
     })
 })
 
-// Bestiary entries of creatures with several forms: killing any form gives the killer its creature's stage,
-// or every player aboard the vehicle that killed it
-EntityEvents.death(event => {
-    var stage = global.ABZA_FORM_STAGES[abzaMobKey(event.entity)]
-    if (!stage) return
-    var killer = event.source.getActual()
-    if (!killer) return
-    if (killer.isPlayer()) killer.stages.add(stage)
-    else killer.getPassengers().forEach(p => {
-        if (p.isPlayer()) p.stages.add(stage)
-    })
-})
-
 PlayerEvents.loggedIn(event => {
     abzaGrantPending(event.player)
     abzaRebuildHealth(event.player)
@@ -307,16 +297,7 @@ PlayerEvents.respawned(event => {
     event.player.setHealth(event.player.getMaxHealth())
 })
 
-// Bestiary milestones arrive as stages from FTB Quests: health is rebuilt the tick after a quest completes
-// (its rewards are claimed by then), and every 2 seconds for stages from anywhere else
-FTBQuestsEvents.completed(event => {
-    event.getOnlineMembers().forEach(player => {
-        event.server.scheduleInTicks(1, () => {
-            if (!player.isRemoved()) abzaRebuildHealth(player)
-        })
-    })
-})
-
+// Stages can come from anywhere: health is rebuilt every 2 seconds
 PlayerEvents.tick(event => {
     if (event.server.getTickCount() % 40 == 0) abzaRebuildHealth(event.player)
 })

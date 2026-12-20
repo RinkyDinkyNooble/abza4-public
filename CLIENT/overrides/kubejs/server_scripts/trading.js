@@ -48,8 +48,14 @@ function abzaFillMarket(npc, page) {
     npc.getStoreddata().put('abza_page', page)
 }
 
-// Whether another player has this trader's market open
+// The last to open each trader's market, {player, until} by the trader's id: its screen opens a moment later
+const ABZA_MARKET_OPENING = {}
+const ABZA_MARKET_OPENS = 20    // ticks
+
+// Whether another player has this trader's market open, or about to open
 function abzaMarketBusy(player, mcNpc) {
+    var opening = ABZA_MARKET_OPENING[String(mcNpc.getStringUuid())]
+    if (opening && opening.player != String(player.getStringUuid()) && player.server.getTickCount() < opening.until) return true
     var players = player.server.getPlayerList().getPlayers()
     for (var i = 0; i < players.size(); i++) {
         var other = players.get(i)
@@ -70,10 +76,11 @@ function abzaOpenMarket(player, page) {
         return false
     }
     if (abzaMarketBusy(player, mcNpc)) {
-        player.tell(Text.gray(`${mcNpc.getName().getString()} is serving someone else.`))
+        player.tell(Text.translate('message.abza.trade_busy', mcNpc.getName().getString()).gray())
         return true
     }
     abzaFillMarket(mcNpc.wrappedNPC, page)
+    ABZA_MARKET_OPENING[String(mcNpc.getStringUuid())] = { player: String(player.getStringUuid()), until: player.server.getTickCount() + ABZA_MARKET_OPENS }
     mcNpc.role.interact(player)
     return true
 }
@@ -112,7 +119,7 @@ function abzaTradeRefused(iplayer, npc, sold, record) {
         var last = mine.contains(key) ? mine.getLong(key) : -ABZA_TRADE_WEEK
         if (now - last < ABZA_TRADE_WEEK) {
             var days = Math.ceil((ABZA_TRADE_WEEK - (now - last)) / 24000)
-            return `One a week: the next in ${days} day${days == 1 ? '' : 's'}.`
+            return Text.translate('message.abza.trade_weekly_' + (days == 1 ? 'day' : 'days'), String(days))
         }
     }
     var counted = 'bought:' + String(sold.getId())
@@ -144,8 +151,16 @@ function abzaCashText(cents) {
     return '$' + (cents % 100 ? (cents / 100).toFixed(2) : String(cents / 100))
 }
 
+// Whether the player still carries a trade's payment: a shift-click asks once more after the last one it could pay for
+function abzaTradeCovered(event, player) {
+    var stack = item => item ? item.getMCItemStack() : $AbzaTradeStack.EMPTY
+    var menu = player.containerMenu
+    return !(menu instanceof $AbzaTradeMenu) || menu.canBuy(stack(event.currency1), stack(event.currency2), player)
+}
+
 // A trade with the exact payment: refused when its rule says so
 global.abzaTradeChecked = event => {
+    if (!abzaTradeCovered(event, event.player.getMCEntity())) return
     var refused = abzaTradeRefused(event.player, event.npc, event.sold.getMCItemStack(), true)
     if (!refused) {
         if (global.abzaQuestStage) global.abzaQuestStage(event.player.getMCEntity(), 'trade')
@@ -196,7 +211,7 @@ global.abzaTradeFailed = event => {
     var player = event.player.getMCEntity()
     var cash = abzaCarriedCash(player)
     if (cash[0] < price) {
-        player.tell(Text.red(`Not enough cash: ${abzaCashText(price - cash[0])} short.`))
+        player.tell(Text.translate('message.abza.cash_short', abzaCashText(price - cash[0])).red())
         return
     }
     var refused = abzaTradeRefused(event.player, event.npc, event.sold.getMCItemStack(), true)

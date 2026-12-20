@@ -44,7 +44,7 @@
   "item.phayriosisreborn.raw_plutonium.description_3": "§7Переплавьте в Plutonium-238 Ingot или сожгите как долгое топливо.",
   "item.phayriosisreborn.redstone_battery.description_2": "§7Идёт на Plasma Battery.",
   "item.phayriosisreborn.refined_plasma.description_1": "§8Получается из Unrefined Plasma в камере обогащения.",
-  "item.phayriosisreborn.refined_plasma.description_2": "§7Идёт на Plasma Ingot, оружие и патроны Applied Armorer и набор деталей тира 7.",
+  "item.phayriosisreborn.refined_plasma.description_2": "§7Идёт на Plasma Ingot.",
   "item.phayriosisreborn.unrefined_plasma.description_1": "§8Добывается из Rich Plasmaslate на Umbra.",
   "item.phayriosisreborn.unrefined_plasma.description_2": "§7В камере обогащения перерабатывается в Refined Plasma."
 }

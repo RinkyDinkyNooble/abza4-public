@@ -1,0 +1,6 @@
+{
+  "name": "Tier 3 creatures",
+  "description": "Where each one turns up. Their hits give you Myiasis. It gets worse with every hit, and wears off once they stop.",
+  "icon": "entomophobia:myiatic_zombie_spawn",
+  "sortnum": 3
+}

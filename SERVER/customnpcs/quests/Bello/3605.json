@@ -1,0 +1,77 @@
+{
+    "Id": 3605,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "The roof",
+    "Text": "The Corps can feed people on a rooftop, but can't land there. Build an AH-6 and bring Major Bello its crate.",
+    "CompleteText": "(He signs for it as if it were any other crate.) Good. (He's already reaching for his jacket.)
+
+These are for you. I've been keeping them for somebody who'd use them.",
+    "CompleterNpc": "Bello",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 2b
+            },
+            {
+                "Slot": 1b,
+                "id": "tacz:attachment",
+                "Count": 1b,
+                "tag": {
+                    "AttachmentId": "tacz:extended_mag_3"
+                }
+            },
+            {
+                "Slot": 2b,
+                "id": "abza:health_vial_t3",
+                "Count": 2b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 2,
+        "OptionFaction1Points": 100,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "superbwarfare:container",
+                "Count": 1b,
+                "tag": {
+                    "BlockEntityTag": {
+                        "EntityType": "superbwarfare:ah_6",
+                        "id": "superbwarfare:container"
+                    }
+                }
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

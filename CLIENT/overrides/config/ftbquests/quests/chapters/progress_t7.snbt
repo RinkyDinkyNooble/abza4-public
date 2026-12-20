@@ -20,8 +20,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 16.33d
-			x: 7.0d
+			width: 32.67d
+			x: 14.0d
 			y: -2.62d
 		}
 		{
@@ -31,8 +31,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 16.33d
-			x: 7.0d
+			width: 32.67d
+			x: 14.0d
 			y: 2.62d
 		}
 		{
@@ -54,8 +54,16 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 14.0d
+			x: 28.0d
 			y: 0.0d
+		}
+		{
+			height: 9.22d
+			image: "abza:textures/quests/ores_t7.png"
+			rotation: 0.0d
+			width: 7.0d
+			x: 14.0d
+			y: 8.18d
 		}
 	]
 	order_index: 6
@@ -104,6 +112,8 @@
 				"&ePlasma&r: y -64 to 24"
 				"&eCrimsonscale&r: y -32 to 64"
 				"&eMeteoric rock&r: y -16 to 128"
+				""
+				"The chart under the map shows each ore's heights. &6Gold frame&r: the signature ore."
 			]
 			icon: "phayriosisreborn:unrefined_dravarium_495"
 			id: "1B1AB8C790136105"
@@ -146,6 +156,45 @@
 		}
 		{
 			description: [
+				"Refined as uranium is, through the &ecentrifuge&r."
+			]
+			icon: "abza:dravarium_crystal"
+			id: "7F30064306C1B392"
+			shape: "circle"
+			tasks: [
+				{
+					id: "496D1C7F6F50D130"
+					item: "abza:dravarium_crystal"
+					type: "item"
+				}
+			]
+			title: "Dravarium Crystal"
+			x: 7.0d
+			y: -2.62d
+		}
+		{
+			description: [
+				"The &efusion reactor&r and &eE-X I&r are built from it."
+			]
+			icon: "phayriosisreborn:dravarium_495_ingot"
+			id: "3880F3DF18D02202"
+			shape: "circle"
+			tasks: [
+				{
+					id: "61FC72127C5EB76B"
+					item: "phayriosisreborn:dravarium_495_ingot"
+					type: "item"
+				}
+			]
+			title: "Dravarium-495 Ingot"
+			x: 10.5d
+			y: -2.62d
+		}
+		{
+			dependencies: [
+				"3880F3DF18D02202"
+			]
+			description: [
 				"Burns &edeuterium&r and &etritium&r."
 			]
 			icon: "mekanismgenerators:fusion_reactor_controller"
@@ -159,12 +208,63 @@
 				}
 			]
 			title: "Fusion Reactor"
-			x: 7.0d
+			x: 14.0d
 			y: -2.62d
 		}
 		{
 			description: [
-				"Applied Armorer's guns need it."
+				"An Electric Pump with a &eFilter Upgrade&r draws &eheavy water&r, for deuterium."
+				""
+				"Lithium in a &eSolar Neutron Activator&r makes tritium. &cUmbra has no sun&r: make it on Earth."
+			]
+			icon: "mekanism:upgrade_filter"
+			id: "15CBDF5BC3F7DFB5"
+			shape: "circle"
+			tasks: [
+				{
+					id: "51D310B9C71059DB"
+					item: "mekanism:upgrade_filter"
+					type: "item"
+				}
+			]
+			title: "Fusion Fuel"
+			x: 17.5d
+			y: -2.62d
+		}
+		{
+			description: [
+				"Fill the &eHohlraum&r with D-T fuel and put it in the controller. Then fire the laser into the &efocus matrix&r."
+			]
+			icon: "mekanismgenerators:hohlraum"
+			id: "7A12FF875714CD46"
+			shape: "circle"
+			tasks: [
+				{
+					id: "13F9DDFFF21CAB71"
+					item: "mekanism:laser_amplifier"
+					type: "item"
+				}
+				{
+					id: "7C01EA2780015E0C"
+					item: "mekanismgenerators:laser_focus_matrix"
+					type: "item"
+				}
+				{
+					id: "366F0D9601B53058"
+					item: "mekanismgenerators:hohlraum"
+					type: "item"
+				}
+			]
+			title: "Ignition"
+			x: 21.0d
+			y: -2.62d
+		}
+		{
+			dependencies: [
+				"3880F3DF18D02202"
+			]
+			description: [
+				"Umbra's guns need some, and Interloper's."
 			]
 			icon: "superbwarfare:superb_material_pack"
 			id: "5F9057BD3FA1AE4B"
@@ -177,7 +277,7 @@
 				}
 			]
 			title: "Tier 7 Material Pack"
-			x: 10.5d
+			x: 24.5d
 			y: -2.62d
 		}
 		{
@@ -211,12 +311,34 @@
 				}
 			]
 			title: "A Tier 7 Vehicle"
-			x: 3.5d
+			x: 4.67d
 			y: 2.62d
 		}
 		{
 			description: [
-				"Endless air, and flight."
+				"Umbra's final boss: &e+35 max health&r for everyone who deals a tenth of its health."
+			]
+			icon: "phayriosisreborn:spawn_dreadmind"
+			id: "313ED5F0063127BE"
+			optional: true
+			shape: "hexagon"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "phayriosisreborn:spawn_dreadmind"
+					id: "1DB41BB80756F207"
+					stage: "abza_final_t7"
+					title: "Defeat the Dreadmind"
+					type: "gamestage"
+				}
+			]
+			title: "The Dreadmind"
+			x: 9.33d
+			y: 2.62d
+		}
+		{
+			description: [
+				"Flies on energy, like the Jet Suit. Holds oxygen."
 			]
 			icon: "trol_armor:lowexo_chestplate"
 			id: "1B4E227F743AAE08"
@@ -249,46 +371,176 @@
 				}
 			]
 			title: "E-X I"
-			x: 7.0d
+			x: 14.0d
 			y: 2.62d
 		}
 		{
 			description: [
-				"The last guns, crafted only."
+				"&ePistols&r: Eagle Owl"
+				"&eSubmachine guns&r: Nightjar"
+				"&eRifles&r: Night Heron"
+				"&eShotguns&r: Frogmouth"
+				"&eSniper rifles&r: Snowy Owl"
+				"&eMachine guns&r: Bittern"
 			]
 			icon: {
 				id: "tacz:modern_kinetic_gun"
 				Count: 1b
 				tag: {
-					GunId: "applied_armorer:niklas_pistol_semi_right"
+					GunId: "tacz:qbz_191"
 				}
 			}
-			id: "672596C18551E6B2"
-			shape: "hexagon"
-			size: 1.75d
+			id: "79B919CADA138BCD"
+			optional: true
+			shape: "circle"
+			size: 0.75d
 			tasks: [
 				{
 					icon: {
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "applied_armorer:niklas_pistol_semi_right"
+							GunId: "tacz:deagle"
 						}
 					}
-					id: "7A2343DD58016900"
+					id: "61E3AC1F74FCFA9A"
 					item: {
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"applied_armorer:niklas_pistol_semi_right\"})nbt(fuzzy:{GunId:\"applied_armorer:niklas_pistol_semi_pride\"})nbt(fuzzy:{GunId:\"applied_armorer:niklas_pistol_double_win_win\"})nbt(fuzzy:{GunId:\"applied_armorer:niklas_pistol_semi_union\"})nbt(fuzzy:{GunId:\"applied_armorer:niklas_smg_freedom\"})nbt(fuzzy:{GunId:\"applied_armorer:moritz_shotgun_sg914\"})nbt(fuzzy:{GunId:\"applied_armorer:niklas_lever_vigenere\"})nbt(fuzzy:{GunId:\"applied_armorer:moritz_rifle_ar77\"})nbt(fuzzy:{GunId:\"applied_armorer:moritz_sniper_semi_k30\"})nbt(fuzzy:{GunId:\"applied_armorer:moritz_mg_emg_prototype\"})nbt(fuzzy:{GunId:\"applied_armorer:moritz_mg_hmg22\"})nbt(fuzzy:{GunId:\"applied_armorer:moritz_gernade_gl3\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:deagle\"}))"
 						}
 					}
-					title: "Any Tier 8 gun"
+					title: "A pistol"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "abza:nightjar"
+						}
+					}
+					id: "0BDF207B130A2FD6"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:nightjar\"}))"
+						}
+					}
+					title: "A submachine gun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:qbz_191"
+						}
+					}
+					id: "2FBFFA00BAD1755C"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:qbz_191\"}))"
+						}
+					}
+					title: "A rifle"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "abza:frogmouth"
+						}
+					}
+					id: "22FFBFB65A1027C0"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:frogmouth\"}))"
+						}
+					}
+					title: "A shotgun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:m107"
+						}
+					}
+					id: "59E81F2B8F136DB2"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m107\"}))"
+						}
+					}
+					title: "A sniper rifle"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "abza:bittern"
+						}
+					}
+					id: "5A93B1DA744B79D1"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:bittern\"}))"
+						}
+					}
+					title: "A machine gun"
 					type: "item"
 				}
 			]
-			title: "Applied Armorer"
-			x: 10.5d
+			title: "Tier 7 Guns"
+			x: 18.67d
+			y: 2.62d
+		}
+		{
+			description: [
+				"&eLena&r and &eMajor Bello&r each want something. They're at the camp."
+			]
+			icon: "minecraft:writable_book"
+			id: "51A45197ED5AB7D0"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "minecraft:writable_book"
+					id: "030C5172F793CC90"
+					stage: "abza_q_order_lena_t7"
+					title: "Lena's order"
+					type: "gamestage"
+				}
+				{
+					icon: "minecraft:writable_book"
+					id: "4CA3DF09914798A1"
+					stage: "abza_q_order_bello_t7"
+					title: "Major Bello's order"
+					type: "gamestage"
+				}
+			]
+			title: "Work on Umbra"
+			x: 23.33d
 			y: 2.62d
 		}
 		{
@@ -307,7 +559,7 @@
 				}
 			]
 			title: "Umbral Blight Vaccine"
-			x: 14.0d
+			x: 28.0d
 			y: 0.0d
 		}
 	]

@@ -3,28 +3,28 @@
   "category": "equipment",
   "ingredients": [
     {
-      "item": "superbwarfare:legendary_material_pack"
+      "item": "superbwarfare:common_material_pack"
     },
     {
-      "item": "superbwarfare:crystal_action"
+      "item": "superbwarfare:iron_action"
     },
     {
-      "item": "superbwarfare:crystal_trigger"
+      "item": "superbwarfare:iron_trigger"
     },
     {
-      "item": "ad_astra:ostrum_plate"
+      "item": "superbwarfare:iron_barrel"
     },
     {
-      "item": "ad_astra:ostrum_plate"
+      "item": "superbwarfare:iron_barrel"
     },
     {
-      "item": "ad_astra:ostrum_plate"
+      "item": "superbwarfare:iron_spring"
     },
     {
-      "item": "superbwarfare:crystal_spring"
+      "item": "superbwarfare:iron_spring"
     },
     {
-      "item": "superbwarfare:crystal_spring"
+      "item": "superbwarfare:iron_spring"
     }
   ],
   "result": {

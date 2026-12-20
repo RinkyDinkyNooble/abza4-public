@@ -1,0 +1,26 @@
+{
+  "name": "Lacerator",
+  "icon": "prionmod:lacerator_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "prionmod:lacerator",
+      "scale": 0.569,
+      "offset": 0.0,
+      "name": "Lacerator",
+      "text": "A Tier 2 creature. 16 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 2's land, day or night.$(li)Comes in groups of 2 to 3.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on every horde night."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

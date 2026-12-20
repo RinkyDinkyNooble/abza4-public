@@ -1,0 +1,18 @@
+{
+  "type": "mekanism:combining",
+  "mainInput": {
+    "ingredient": {
+      "item": "superbwarfare:small_shell_aa"
+    },
+    "amount": 4
+  },
+  "extraInput": {
+    "ingredient": {
+      "item": "ad_astra:ostrum_ingot"
+    }
+  },
+  "output": {
+    "item": "abza:cinder_small_aa_shell",
+    "count": 4
+  }
+}

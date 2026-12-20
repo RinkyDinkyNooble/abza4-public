@@ -1,0 +1,21 @@
+{
+  "gui.saros__money_mod.atmgui.balance": "Solde : %s",
+  "gui.saros__money_mod.atmgui.balance_label": "Solde : $",
+  "gui.saros__money_mod.atmgui.button_deposit": "Déposer",
+  "gui.saros__money_mod.atmgui.button_payout": "Retirer",
+  "gui.saros__money_mod.atmgui.output": "Retiré",
+  "gui.saros__money_mod.atmgui.title": "DAB",
+  "gui.saros__money_mod.atmgui.withdraw": "Montant",
+  "gui.saros__money_mod.balance": "Solde : %d",
+  "lang.deposit.added_amount": "Montant déposé : ",
+  "lang.deposit.new_balance": "Nouveau solde : ",
+  "lang.deposit.previous_balance": "Ancien solde : ",
+  "lang.withdraw.account_not_found": "Compte bancaire introuvable !",
+  "lang.withdraw.enter_positive_number": "Entrez un nombre positif !",
+  "lang.withdraw.enter_valid_number": "Entrez un nombre valide !",
+  "lang.withdraw.new_balance": "Nouveau solde : ",
+  "lang.withdraw.not_enough_balance": "Solde insuffisant sur le compte !",
+  "lang.withdraw.not_enough_inventory": "Pas assez de place dans l'inventaire !",
+  "lang.withdraw.previous_balance": "Ancien solde : ",
+  "lang.withdraw.withdrawn_amount": "Montant retiré : "
+}

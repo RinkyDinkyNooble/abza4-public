@@ -1,5 +1,5 @@
 {
-  "ammo": "abza:cinder_heavy",
+  "ammo": "abza:umbra_heavy",
   "ammo_amount": 10,
   "extended_mag_ammo_amount": [
     12,
@@ -11,7 +11,7 @@
   "bullet": {
     "life": 1.1,
     "bullet_amount": 1,
-    "damage": 100,
+    "damage": 398,
     "tracer_count_interval": 0,
     "extra_damage": {
       "armor_ignore": 0.5,
@@ -19,15 +19,15 @@
       "damage_adjust": [
         {
           "distance": 65,
-          "damage": 100
+          "damage": 398
         },
         {
           "distance": 120,
-          "damage": 80
+          "damage": 318
         },
         {
           "distance": "infinite",
-          "damage": 70
+          "damage": 279
         }
       ]
     },
@@ -39,7 +39,7 @@
     "pierce": 5,
     "explosion": {
       "explode": false,
-      "damage": 182,
+      "damage": 724,
       "radius": 1.5,
       "knockback": true,
       "delay": 1
@@ -75,43 +75,43 @@
       {
         "time": 0,
         "value": [
-          6.25,
-          6.25
+          6.315,
+          6.315
         ]
       },
       {
         "time": 0.1,
         "value": [
-          4.5,
-          4.5
+          4.547,
+          4.547
         ]
       },
       {
         "time": 0.21,
         "value": [
-          5.85,
-          5.85
+          5.911,
+          5.911
         ]
       },
       {
         "time": 0.33,
         "value": [
-          4.5,
-          4.5
+          4.547,
+          4.547
         ]
       },
       {
         "time": 0.53,
         "value": [
-          -0.5,
-          -0.5
+          -0.505,
+          -0.505
         ]
       },
       {
         "time": 0.72,
         "value": [
-          0.25,
-          0.25
+          0.253,
+          0.253
         ]
       },
       {
@@ -133,29 +133,29 @@
       {
         "time": 0,
         "value": [
-          -3.75,
-          -3.75
+          -3.789,
+          -3.789
         ]
       },
       {
         "time": 0.12,
         "value": [
-          2.75,
-          2.75
+          2.778,
+          2.778
         ]
       },
       {
         "time": 0.23,
         "value": [
-          -0.75,
-          -0.5
+          -0.758,
+          -0.505
         ]
       },
       {
         "time": 0.33,
         "value": [
-          0.25,
-          0.5
+          0.253,
+          0.505
         ]
       },
       {

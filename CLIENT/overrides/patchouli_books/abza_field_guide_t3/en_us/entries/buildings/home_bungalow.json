@@ -1,0 +1,22 @@
+{
+  "name": "Crew house",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t3_home_bungalow.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Common in Tier 3 towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)Sometimes a creature.$(br2)Sometimes a safe locked by a code."
+    }
+  ]
+}

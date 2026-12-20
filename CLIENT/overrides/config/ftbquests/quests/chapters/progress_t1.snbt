@@ -14,8 +14,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 53.08d
-			x: 22.75d
+			width: 65.33d
+			x: 28.0d
 			y: -5.25d
 		}
 		{
@@ -25,8 +25,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 53.08d
-			x: 22.75d
+			width: 65.33d
+			x: 28.0d
 			y: 0.0d
 		}
 		{
@@ -36,8 +36,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 53.08d
-			x: 22.75d
+			width: 65.33d
+			x: 28.0d
 			y: 5.25d
 		}
 		{
@@ -59,7 +59,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 45.5d
+			x: 56.0d
 			y: 0.0d
 		}
 		{
@@ -67,7 +67,7 @@
 			image: "abza:textures/quests/ores_t1.png"
 			rotation: 0.0d
 			width: 10.0d
-			x: 22.75d
+			x: 28.0d
 			y: 10.74d
 		}
 	]
@@ -81,7 +81,7 @@
 				""
 				"&cEvery 4th night&r of your play time, at midnight, a horde comes for you. &cThe first is tonight.&r Light won't stop it. &aWalls will.&r"
 				""
-				"Final bosses and the &eBestiary&r raise your max health for good. Each death costs &c5%&r of what you've earned, never below half; &eBlood Packs&r give it back."
+				"Final bosses and &eHealth Vials&r raise your max health for good. Each death costs &c5%&r of what you've earned, never below half; &eBlood Packs&r give it back."
 				""
 				"&7No starter kit? Run &e/sk choose&7."
 				"{@pagebreak}"
@@ -137,7 +137,7 @@
 				}
 			]
 			title: "Come Aboard"
-			x: 3.79d
+			x: 4.31d
 			y: -5.25d
 		}
 		{
@@ -160,7 +160,7 @@
 				}
 			]
 			title: "Scavenge"
-			x: 7.58d
+			x: 8.62d
 			y: -5.25d
 		}
 		{
@@ -194,7 +194,7 @@
 				}
 			]
 			title: "First Blood"
-			x: 11.38d
+			x: 12.92d
 			y: -5.25d
 		}
 		{
@@ -226,7 +226,7 @@
 				}
 			]
 			title: "Patch Up"
-			x: 15.17d
+			x: 17.23d
 			y: -5.25d
 		}
 		{
@@ -244,12 +244,14 @@
 				}
 			]
 			title: "The Hearth"
-			x: 18.96d
+			x: 21.54d
 			y: -5.25d
 		}
 		{
 			description: [
 				"The next comes &e4 nights&r later, and each one in a region is &cbigger&r than the last."
+				""
+				"Your &e10th&r, &e25th&r, &e50th&r and &e100th&r are &cfar worse&r."
 			]
 			icon: "minecraft:zombie_head"
 			id: "5FEB4744DC2F966D"
@@ -265,7 +267,7 @@
 				}
 			]
 			title: "Hold the Night"
-			x: 22.75d
+			x: 25.85d
 			y: -5.25d
 		}
 		{
@@ -291,7 +293,7 @@
 				}
 			]
 			title: "Dollars"
-			x: 26.54d
+			x: 30.15d
 			y: -5.25d
 		}
 		{
@@ -311,14 +313,117 @@
 				}
 			]
 			title: "First Trade"
-			x: 30.33d
+			x: 34.46d
+			y: -5.25d
+		}
+		{
+			description: [
+				"&eRuth&r, &eInes&r and &eBram&r each need something built, and pay cash and a &egun attachment&r. Ines adds a &eField Guide&r: the Plains' buildings, creatures and bosses."
+				""
+				"Talk to each of them again after an order. They usually have another."
+			]
+			icon: {
+				id: "tacz:attachment"
+				Count: 1b
+				tag: {
+					AttachmentId: "tacz:laser_nightstick"
+				}
+			}
+			id: "658057CDC55B0AF3"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "tacz:laser_nightstick"
+						}
+					}
+					id: "265EB122F240D1AE"
+					stage: "abza_q_order_ruth"
+					title: "Ruth's order"
+					type: "gamestage"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "tacz:laser_nightstick"
+						}
+					}
+					id: "439BAA80BAED4BF3"
+					stage: "abza_q_order_ines"
+					title: "Ines's order"
+					type: "gamestage"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "tacz:laser_nightstick"
+						}
+					}
+					id: "7CDEFF993467A34B"
+					stage: "abza_q_order_bram"
+					title: "Bram's order"
+					type: "gamestage"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "tacz:laser_nightstick"
+						}
+					}
+					id: "1F5F09F0E680E671"
+					stage: "abza_q_order_ruth_biscuits"
+					title: "Ruth's question"
+					type: "gamestage"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "tacz:laser_nightstick"
+						}
+					}
+					id: "725158D7C33CB88D"
+					stage: "abza_q_order_teddy_launch"
+					title: "Teddy's favour"
+					type: "gamestage"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "tacz:laser_nightstick"
+						}
+					}
+					id: "4F9C326DB2A85049"
+					stage: "abza_q_order_teddy"
+					title: "Teddy's order, after the others"
+					type: "gamestage"
+				}
+			]
+			title: "The Crew's Orders"
+			x: 38.77d
 			y: -5.25d
 		}
 		{
 			description: [
 				"A keypad's code is written down &esomewhere in the same building&r. Every building and every world has its own codes."
 				""
-				"A keycard reader takes its level &eor higher&r; its keycard lies in its building. The rare &eCodebreaker&r sometimes opens a keypad."
+				"Safes and drug stores can hold a &eHealth Vial&r, or an &eAmber Vial&r, which raises max hunger."
+				""
+				"A keycard reader takes its level &eor higher&r; its keycard lies in its building."
 			]
 			icon: "securitycraft:keypad_chest"
 			id: "3813309949AD75DA"
@@ -335,7 +440,7 @@
 				}
 			]
 			title: "Locked Doors"
-			x: 34.12d
+			x: 43.08d
 			y: -5.25d
 		}
 		{
@@ -357,7 +462,7 @@
 				}
 			]
 			title: "Air Drops"
-			x: 37.92d
+			x: 47.38d
 			y: -5.25d
 		}
 		{
@@ -381,7 +486,7 @@
 				}
 			]
 			title: "The Museum"
-			x: 41.71d
+			x: 51.69d
 			y: -5.25d
 		}
 		{
@@ -508,6 +613,21 @@
 			y: 0.0d
 		}
 		{
+			icon: "mekanism:ingot_steel"
+			id: "560C4D5B2B889C9C"
+			shape: "circle"
+			tasks: [
+				{
+					id: "7A8C50FEBD679DD1"
+					item: "mekanism:ingot_steel"
+					type: "item"
+				}
+			]
+			title: "Steel"
+			x: 17.5d
+			y: 0.0d
+		}
+		{
 			icon: "mekanism:basic_control_circuit"
 			id: "55135B902D7FA1DD"
 			shape: "circle"
@@ -519,7 +639,30 @@
 				}
 			]
 			title: "Basic Control Circuit"
-			x: 17.5d
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"The crusher makes &ebio fuel&r for the Bio-Generator."
+			]
+			icon: "mekanism:crusher"
+			id: "60217397FAD85C8C"
+			shape: "gear"
+			tasks: [
+				{
+					id: "3F216CA1660D7893"
+					item: "mekanism:crusher"
+					type: "item"
+				}
+				{
+					id: "59E3FC64393DACA8"
+					item: "mekanism:energized_smelter"
+					type: "item"
+				}
+			]
+			title: "Crusher and Smelter"
+			x: 24.5d
 			y: 0.0d
 		}
 		{
@@ -541,7 +684,7 @@
 				}
 			]
 			title: "Bio-Generator"
-			x: 21.0d
+			x: 28.0d
 			y: 0.0d
 		}
 		{
@@ -556,7 +699,7 @@
 				}
 			]
 			title: "Cables and Storage"
-			x: 24.5d
+			x: 31.5d
 			y: 0.0d
 		}
 		{
@@ -579,7 +722,7 @@
 				}
 			]
 			title: "Enrichment Chamber"
-			x: 28.0d
+			x: 35.0d
 			y: 0.0d
 		}
 		{
@@ -605,7 +748,7 @@
 				}
 			]
 			title: "Dust: Ore Stage 1"
-			x: 31.5d
+			x: 38.5d
 			y: 0.0d
 		}
 		{
@@ -633,7 +776,7 @@
 				}
 			]
 			title: "Speed and Energy Upgrades"
-			x: 35.0d
+			x: 42.0d
 			y: 0.0d
 		}
 		{
@@ -653,12 +796,30 @@
 				}
 			]
 			title: "Factories"
-			x: 38.5d
+			x: 45.5d
 			y: 0.0d
 		}
 		{
 			description: [
-				"Every Tier 1 gun and vehicle needs some."
+				"Sets which sides of a machine or pipe &etake in&r and which &egive out&r."
+			]
+			icon: "mekanism:configurator"
+			id: "05A615C8C347A266"
+			shape: "circle"
+			tasks: [
+				{
+					id: "111798402FB6F5AD"
+					item: "mekanism:configurator"
+					type: "item"
+				}
+			]
+			title: "Configurator"
+			x: 49.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Every Tier 1 gun but the &eThresher&r needs some, and every vehicle."
 			]
 			icon: "superbwarfare:common_material_pack"
 			id: "4E3FE1396CE556F0"
@@ -671,7 +832,7 @@
 				}
 			]
 			title: "Tier 1 Material Pack"
-			x: 42.0d
+			x: 52.5d
 			y: 0.0d
 		}
 		{
@@ -697,7 +858,7 @@
 				}
 			]
 			title: "A Backpack"
-			x: 4.14d
+			x: 4.31d
 			y: 5.25d
 		}
 		{
@@ -722,7 +883,187 @@
 				}
 			]
 			title: "Backpack Upgrades"
-			x: 8.27d
+			x: 8.62d
+			y: 5.25d
+		}
+		{
+			description: [
+				"Every creature takes more damage from some kinds of gun and less from others. The &eField Guide&r says which."
+				""
+				"&ePistols&r: .22 Model 943 Revolver, Glock 17, CZ 75, M1911"
+				"&eSubmachine guns&r: UZI"
+				"&eRifles&r: Harrow"
+				"&eShotguns&r: M870, DB-2 Durin"
+				"&eSniper rifles&r: Springfield 1873 Trapdoor Rifle"
+				"&eMachine guns&r: Thresher"
+			]
+			icon: {
+				id: "tacz:modern_kinetic_gun"
+				Count: 1b
+				tag: {
+					GunId: "tacz:spr15hb"
+				}
+			}
+			id: "1062E1DE43358FFF"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:taurus943"
+						}
+					}
+					id: "353A42A7BAE85426"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:taurus943\"})nbt(fuzzy:{GunId:\"tacz:glock_17\"})nbt(fuzzy:{GunId:\"tacz:cz75\"})nbt(fuzzy:{GunId:\"tacz:m1911\"}))"
+						}
+					}
+					title: "A pistol"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:uzi"
+						}
+					}
+					id: "65880E399F8D8CF6"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:uzi\"}))"
+						}
+					}
+					title: "A submachine gun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:spr15hb"
+						}
+					}
+					id: "2FD75CF6C8824814"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:spr15hb\"}))"
+						}
+					}
+					title: "A rifle"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:m870"
+						}
+					}
+					id: "16524D5D47F91C68"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m870\"})nbt(fuzzy:{GunId:\"tacz:db_short\"}))"
+						}
+					}
+					title: "A shotgun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:springfield1873"
+						}
+					}
+					id: "0A2168E2A7DD57BF"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:springfield1873\"}))"
+						}
+					}
+					title: "A sniper rifle"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "abza:thresher"
+						}
+					}
+					id: "2C3A32671F1BB5F3"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:thresher\"}))"
+						}
+					}
+					title: "A machine gun"
+					type: "item"
+				}
+			]
+			title: "Tier 1 Guns"
+			x: 12.92d
+			y: 5.25d
+		}
+		{
+			description: [
+				"&aPress P.&r Each kind of gun has a &eskill tree&r of 60 points, and grows as you kill with it. Each region's creatures are worth &etwice&r the last one's."
+				""
+				"&cKills by vehicles, guards and explosions don't count.&r Death costs a tree nothing."
+				""
+				"Every tenth point opens a choice of two. &eBram&r resets a tree for cash."
+			]
+			icon: {
+				id: "ftbquests:custom_icon"
+				Count: 1b
+				tag: {
+					Icon: "abza:textures/skills/rifle_steady.png"
+				}
+			}
+			id: "34AFE5192D5B701D"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "ftbquests:custom_icon"
+						Count: 1b
+						tag: {
+							Icon: "abza:textures/skills/rifle_steady.png"
+						}
+					}
+					id: "6678BBA774D9C546"
+					stage: "abza_q_skill"
+					title: "Spend a skill point"
+					type: "gamestage"
+				}
+			]
+			title: "Gun Skills"
+			x: 17.23d
 			y: 5.25d
 		}
 		{
@@ -761,14 +1102,14 @@
 				}
 			]
 			title: "Ammo Can"
-			x: 12.41d
+			x: 21.54d
 			y: 5.25d
 		}
 		{
 			description: [
 				"Six kinds fit guns: &esights&r, &emuzzles&r, &egrips&r, &elasers&r, &estocks&r and &emagazines&r. They change damage, recoil, armour piercing and weight."
 				""
-				"Found in &eweapon air drops&r and &epolice armouries&r. &eBram&r sells some, the dearest trades in the pack."
+				"Found in &eweapon air drops&r and &epolice armouries&r. On Prospero, &eInes&r sells sights, scopes and lasers, &eTeddy&r grips and stocks, &eBram&r muzzles and magazines. They're the dearest trades in the pack."
 			]
 			icon: {
 				id: "tacz:attachment"
@@ -898,7 +1239,7 @@
 				}
 			]
 			title: "Gun Attachments"
-			x: 16.55d
+			x: 25.85d
 			y: 5.25d
 		}
 		{
@@ -918,7 +1259,7 @@
 				}
 			]
 			title: "Parachute"
-			x: 20.68d
+			x: 30.15d
 			y: 5.25d
 		}
 		{
@@ -945,7 +1286,7 @@
 				}
 			]
 			title: "Drone"
-			x: 24.82d
+			x: 34.46d
 			y: 5.25d
 		}
 		{
@@ -967,7 +1308,7 @@
 				}
 			]
 			title: "Artillery Indicator"
-			x: 28.95d
+			x: 38.77d
 			y: 5.25d
 		}
 		{
@@ -995,7 +1336,7 @@
 				}
 			]
 			title: "Mortar Shells"
-			x: 33.09d
+			x: 43.08d
 			y: 5.25d
 		}
 		{
@@ -1030,7 +1371,7 @@
 				}
 			]
 			title: "A Tier 1 Vehicle"
-			x: 37.23d
+			x: 47.38d
 			y: 5.25d
 		}
 		{
@@ -1070,7 +1411,7 @@
 				}
 			]
 			title: "Cold Gear"
-			x: 41.36d
+			x: 51.69d
 			y: 5.25d
 		}
 		{
@@ -1093,7 +1434,7 @@
 				}
 			]
 			title: "Grave Fever Vaccine"
-			x: 45.5d
+			x: 56.0d
 			y: 0.0d
 		}
 	]

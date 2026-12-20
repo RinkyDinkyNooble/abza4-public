@@ -1,0 +1,68 @@
+{
+    "Id": 5504,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "Looking back",
+    "Text": "Lena wants to see what Cinder's eyes are looking at. Make her two eYe Lenses.",
+    "CompleteText": "(She looks for a long time. Then she caps the lens, gently, the way you'd close a door on someone sleeping.)
+
+A light. One, a long way off. It was looking straight at me.",
+    "CompleterNpc": "Lena",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 3b
+            },
+            {
+                "Slot": 1b,
+                "id": "abza:health_vial_t5",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "abza:amber_vial",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 1,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "abza:eye_lens",
+                "Count": 2b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

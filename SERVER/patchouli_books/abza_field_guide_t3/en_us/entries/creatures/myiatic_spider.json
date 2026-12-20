@@ -1,0 +1,26 @@
+{
+  "name": "Myiatic Spider",
+  "icon": "entomophobia:myiatic_spider_spawn",
+  "category": "patchouli:creatures",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "entomophobia:myiatic_spider",
+      "scale": 0.393,
+      "offset": -0.42,
+      "name": "Myiatic Spider",
+      "text": "A Tier 3 creature. 74 health, 3 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 3's land, at night or in the dark.$(li)Comes alone or in pairs.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Each bite in a row makes its poison stronger. A few can kill you.$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

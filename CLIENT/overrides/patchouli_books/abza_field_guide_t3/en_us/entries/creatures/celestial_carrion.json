@@ -1,0 +1,26 @@
+{
+  "name": "Celestial Carrion",
+  "icon": "entomophobia:lustrous_tissue",
+  "category": "patchouli:minibosses",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "entomophobia:celestial_carrion",
+      "scale": 0.234,
+      "offset": 0.27,
+      "name": "Celestial Carrion",
+      "text": "A Tier 3 mini-boss. 269 health, 4 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Never spawns on its own.$(li)Can turn up in many buildings. Each building's page says if it has one.$(li)Rarely in the streets."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move or attack. You catch Myiasis within 6 blocks of it, and a worse one by touching it.$(li)Kind: Growth.$(li)Takes 75% more damage from machine guns and explosives.$(li)Takes 60% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

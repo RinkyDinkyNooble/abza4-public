@@ -1,11 +1,34 @@
 {
+  "entity.generic.explode": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "superbwarfare:explosion/explosion_close",
+        "pitch": 1.35
+      },
+      {
+        "name": "superbwarfare:explosion/explosion_close2",
+        "pitch": 1.35
+      },
+      {
+        "name": "superbwarfare:explosion/explosion_close3",
+        "pitch": 1.35
+      }
+    ],
+    "subtitle": "subtitles.entity.generic.explode"
+  },
   "music.creative": {
     "replace": true,
     "sounds": []
   },
   "music.credits": {
     "replace": true,
-    "sounds": []
+    "sounds": [
+      {
+        "name": "abza:music/credits",
+        "stream": true
+      }
+    ]
   },
   "music.dragon": {
     "replace": true,

@@ -1,0 +1,21 @@
+{
+  "gui.saros__money_mod.atmgui.balance": "Saldo: %s",
+  "gui.saros__money_mod.atmgui.balance_label": "Saldo: $",
+  "gui.saros__money_mod.atmgui.button_deposit": "Depositar",
+  "gui.saros__money_mod.atmgui.button_payout": "Sacar",
+  "gui.saros__money_mod.atmgui.output": "Sacado",
+  "gui.saros__money_mod.atmgui.title": "Caixa Eletrônico",
+  "gui.saros__money_mod.atmgui.withdraw": "Valor",
+  "gui.saros__money_mod.balance": "Saldo: %d",
+  "lang.deposit.added_amount": "Valor depositado: ",
+  "lang.deposit.new_balance": "Novo saldo: ",
+  "lang.deposit.previous_balance": "Saldo anterior: ",
+  "lang.withdraw.account_not_found": "Conta bancária não encontrada!",
+  "lang.withdraw.enter_positive_number": "Digite um número positivo!",
+  "lang.withdraw.enter_valid_number": "Digite um número válido!",
+  "lang.withdraw.new_balance": "Novo saldo: ",
+  "lang.withdraw.not_enough_balance": "Saldo insuficiente na conta!",
+  "lang.withdraw.not_enough_inventory": "Espaço insuficiente no inventário!",
+  "lang.withdraw.previous_balance": "Saldo anterior: ",
+  "lang.withdraw.withdrawn_amount": "Valor sacado: "
+}

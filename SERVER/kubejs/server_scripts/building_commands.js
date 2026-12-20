@@ -8,8 +8,8 @@
 //                                               whose loot holds the lock's note (abzaLockHere)
 //   /placeKeycardReader <block[state]> <lock>   a keycard reader taking the lock's keycards
 //   /placeKeypad or /placeKeycardReader <block[state]> <lock> disabled
-//                                               the lock refusing every code, keycard and codebreaker until its
-//                                               room's boss dies (boss_rooms.js)
+//                                               the lock refusing every code and keycard until its room's
+//                                               boss dies (boss_rooms.js)
 //   /spawnEntity <entity|class> [count] [nbt]   mobs in the middle of the block, as /summon spawns them (spawn type
 //                                               command), persistent unless the NBT says otherwise; a class (common,
 //                                               mini, boss, final) picks one of the region's mobs at random for each;
@@ -17,11 +17,17 @@
 //                                               that spawn anything; a Drop ({Drop:"boss"}) is a lock whose keycard
 //                                               or note each mob carries, for the lock in the command block's chunk,
 //                                               and drops where it dies; Sealed ({Sealed:1b}) leaves out the mobs
-//                                               of ABZA_SEALED_NEVER; a vehicle starts with 1 to 10% of its battery
+//                                               of ABZA_SEALED_NEVER; a vehicle starts with 1 to 10% of its battery,
+//                                               or the Energy its NBT names
 //   /spawnNPC <tab> <name> [options]            a CustomNPCs clone standing in the block, set up by its options
 //                                               (npcs.js), its death permanent unless they give it a respawn
 //   /growPlants [times]                         bone meal on the block under it, as a player's, times over (1 to
 //                                               16): on grass, tall grass and the biome's flowers round it
+//   /digShaft <hatch[state]> <lock>             a buried building's way in, from its command block in the ceiling up: a
+//                                               shaft three wide in walls of the block west of it, under a lid, and in
+//                                               the ground over the middle the hatch with the lock's code
+//   /digExit <trapdoor[state]>                  its way out: a ladder one wide up to the trapdoor, facing as it does,
+//                                               with a lever under it for anyone; the trapdoor opens to nothing else
 const $AbzaBlockProperties = Java.loadClass('net.minecraft.world.level.block.state.properties.BlockStateProperties')
 const $AbzaDoubleBlockHalf = Java.loadClass('net.minecraft.world.level.block.state.properties.DoubleBlockHalf')
 const $AbzaNbtCompound = Java.loadClass('net.minecraft.nbt.CompoundTag')
@@ -34,23 +40,31 @@ const $AbzaSpawnEvents = Java.loadClass('net.minecraftforge.event.ForgeEventFact
 const $AbzaBonemealable = Java.loadClass('net.minecraft.world.level.block.BonemealableBlock')
 const $AbzaHeightmap = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
 const $AbzaVehicle = Java.loadClass('com.atsuishio.superbwarfare.entity.vehicle.base.VehicleEntity')
+const $AbzaNestGoal = Java.loadClass('mod.pilot.entomophobia.entity.AI.FormNestSwarmGoal')
 
 const ABZA_VEHICLE_CHARGE = [0.01, 0.1]
 const $AbzaDropStack = Java.loadClass('net.minecraft.world.item.ItemStack')
 const $AbzaDropEntity = Java.loadClass('net.minecraft.world.entity.item.ItemEntity')
 
-// A lock's keycard or note dropped as an item with its name shown over it, which never despawns
+// A lock's keycard or note dropped as an item with its name shown over it, which never despawns and can't be destroyed
 function abzaDropKept(level, x, y, z, stack) {
     var item = new $AbzaDropEntity(level, x, y, z, stack)
     item.setCustomName(stack.getHoverName())
     item.setCustomNameVisible(true)
     item.setUnlimitedLifetime()
+    item.setInvulnerable(true)
     level.addFreshEntity(item)
 }
 
 const ABZA_MOB_CLASSES = ['common', 'mini', 'boss', 'final']
 // Never in a sealed boss building: a mob that carves through reinforced blocks
 const ABZA_SEALED_NEVER = ['infectious:giant_zombie']
+// Never picked for a class: mobs that only move in water
+const ABZA_WATER_MOBS = ['infectious:zombie_diver', 'infectious:deep_sea_diver_zombie', 'phayriosisreborn:converted_dolphin',
+    'phayriosisreborn:converted_fish', 'phayriosisreborn:converted_squid', 'prionmod:bloodseeker']
+// Never picked for a class in a building: nest pests, which die a minute after they appear
+const ABZA_NEST_PESTS = ['entomophobia:centipede_pest', 'entomophobia:cockroach_pest', 'entomophobia:grub_pest',
+    'entomophobia:spider_pest']
 
 // Where a command ran, for the log
 function abzaCommandWhere(source) {
@@ -113,12 +127,12 @@ function abzaLockHere(level, name, pos, share) {
 }
 
 // /placeKeypad and /placeKeycardReader: the block, then the lock's data in it; nothing in a copy without the lock
-function abzaPlaceLock(source, input, name, keycard, share, disabled) {
+function abzaPlaceLock(source, input, name, keycard, share, disabled, at) {
     var lock = ABZA_LOCKS[name]
     if (!lock) return abzaCommandFail(source, `no lock named ${name}`)
     if (!!lock.keycard != keycard) return abzaCommandFail(source, `${name} is a ${lock.keycard ? 'keycard' : 'keypad'} lock`)
     var level = source.level
-    var pos = BlockPos.containing(source.position)
+    var pos = at || BlockPos.containing(source.position)
     if (share != null) {
         if (!(share > 0 && share <= 1)) return abzaCommandFail(source, `share ${share} isn't above 0 and at most 1`)
         if (!abzaLockHere(level, name, pos, share)) {
@@ -181,7 +195,8 @@ function abzaSpawnOne(level, pos, id, nbt) {
     }
     if (nbt) entity.mergeNbt(nbt)
     if (mob && !(nbt && nbt.contains('PersistenceRequired'))) entity.setPersistenceRequired()
-    if (entity instanceof $AbzaVehicle) abzaChargeVehicle(entity)
+    if (id.startsWith('entomophobia:')) entity.getPersistentData().putBoolean('abza_placed', true)
+    if (entity instanceof $AbzaVehicle && !(nbt && nbt.contains('Energy'))) abzaChargeVehicle(entity)
     level.addFreshEntityWithPassengers(entity)
     if (!entity.isAddedToWorld()) {
         console.warn(`building_commands.js: ${id} was refused (mob locking or a cap) at ${level.getDimension()} ` +
@@ -199,7 +214,8 @@ function abzaSpawnEntities(source, id, count, nbt) {
     var mobClass = id.startsWith('minecraft:') && ABZA_MOB_CLASSES.indexOf(id.substring(10)) >= 0 ? id.substring(10) : null
     var ids = [id]
     if (mobClass) {
-        ids = Object.keys(global.ABZA_MOBS).filter(mobId => global.ABZA_MOBS[mobId][0] == region && global.ABZA_MOBS[mobId][1] == mobClass)
+        ids = Object.keys(global.ABZA_MOBS).filter(mobId => global.ABZA_MOBS[mobId][0] == region && global.ABZA_MOBS[mobId][1] == mobClass &&
+            ABZA_WATER_MOBS.indexOf(mobId) < 0 && ABZA_NEST_PESTS.indexOf(mobId) < 0)
         if (ids.length == 0) return abzaCommandFail(source, `no ${mobClass} mobs in region ${region}`)
     } else if (!$AbzaSpawnEntityType.byString(id).isPresent()) {
         return abzaCommandFail(source, `no entity ${id}`)
@@ -241,6 +257,17 @@ function abzaSpawnEntities(source, id, count, nbt) {
     return count
 }
 
+// A placed myiatic never starts a nest swarm
+EntityEvents.spawned(event => {
+    var mob = event.entity
+    if (!String(mob.type).startsWith('entomophobia:') || !mob.getPersistentData().contains('abza_placed')) return
+    var nests = []
+    mob.goalSelector.getAvailableGoals().forEach(goal => {
+        if (goal.getGoal() instanceof $AbzaNestGoal) nests.push(goal.getGoal())
+    })
+    nests.forEach(goal => mob.goalSelector.removeGoal(goal))
+})
+
 // A mob carrying a lock's keycard or note (/spawnEntity's Drop) drops it where it dies
 EntityEvents.death(event => {
     var data = event.entity.getPersistentData()
@@ -264,6 +291,104 @@ function abzaGrowPlants(source, times) {
         block.performBonemeal(level, level.getRandom(), ground, state)
     }
     return 1
+}
+
+const $AbzaShaftTags = Java.loadClass('net.minecraft.nbt.TagParser')
+// A hatch lies at most this far under the ground over its own cell, and a shaft is at least this long, in blocks
+const ABZA_SHAFT = { hollow: 3, least: 5 }
+// The reinforced blocks that pass for the ground's; grass for any other
+const ABZA_SHAFT_GROUND = ['grass_block', 'dirt', 'coarse_dirt', 'rooted_dirt', 'stone', 'andesite', 'diorite',
+    'granite', 'gravel', 'sand', 'sandstone', 'moss_block', 'calcite', 'tuff']
+
+// The highest solid block of a column that isn't a tree's, over a height; null if there is none
+function abzaGroundOver(level, x, z, from) {
+    for (var y = level.getHeight($AbzaHeightmap.WORLD_SURFACE, x, z) - 1; y > from; y--) {
+        var pos = new BlockPos(x, y, z)
+        var state = level.getBlockState(pos)
+        if (state.isSolidRender(level, pos) && !/_(log|wood)$/.test(String(state.getBlock().id))) return y
+    }
+    return null
+}
+
+// Where a hatch over a cell lies: the lowest ground within two blocks, so nothing under it shows on a slope, but never
+// more than a hollow under its own; {hatch, ground}, or null with too little rock over the cell
+function abzaHatchHeight(level, pos) {
+    var ground = abzaGroundOver(level, pos.getX(), pos.getZ(), pos.getY())
+    if (ground == null) return null
+    var low = ground
+    for (var dx = -2; dx <= 2; dx++) {
+        for (var dz = -2; dz <= 2; dz++) {
+            var near = abzaGroundOver(level, pos.getX() + dx, pos.getZ() + dz, pos.getY())
+            low = Math.min(low, near == null ? pos.getY() : near)
+        }
+    }
+    var hatch = Math.max(low, ground - ABZA_SHAFT.hollow)
+    return hatch - pos.getY() < ABZA_SHAFT.least ? null : { hatch: hatch, ground: ground }
+}
+
+// The ground round a hatch made unbreakable, and the air over it cleared of earth and trees
+function abzaHideHatch(level, pos, at) {
+    for (var dx = -1; dx <= 1; dx++) {
+        for (var dz = -1; dz <= 1; dz++) {
+            for (var y = at.hatch + 1; y <= at.ground + 3; y++) level.removeBlock(new BlockPos(pos.getX() + dx, y, pos.getZ() + dz), false)
+            if (dx == 0 && dz == 0) continue
+            var cell = new BlockPos(pos.getX() + dx, at.hatch, pos.getZ() + dz)
+            var name = String(level.getBlockState(cell).getBlock().id).split(':')[1]
+            if (ABZA_SHAFT_GROUND.indexOf(name) < 0) name = 'grass_block'
+            level.setBlock(cell, Block.id('securitycraft:reinforced_' + name).getBlockState(), 2)
+        }
+    }
+}
+
+function abzaDigShaft(source, input, name) {
+    var level = source.level
+    var pos = BlockPos.containing(source.position)
+    var at = abzaHatchHeight(level, pos)
+    if (!at) return abzaCommandFail(source, 'too little ground over it for a shaft')
+    var wall = level.getBlockState(pos.west())
+    for (var y = pos.getY(); y < at.hatch; y++) {
+        for (var dx = -2; dx <= 2; dx++) {
+            for (var dz = -2; dz <= 2; dz++) {
+                var cell = new BlockPos(pos.getX() + dx, y, pos.getZ() + dz)
+                var open = y == at.hatch - 1 ? dx == 0 && dz == 0 : Math.abs(dx) < 2 && Math.abs(dz) < 2
+                if (open) level.removeBlock(cell, false)
+                else level.setBlock(cell, wall, 2)
+            }
+        }
+    }
+    abzaHideHatch(level, pos, at)
+    return abzaPlaceLock(source, input, name, false, null, false, new BlockPos(pos.getX(), at.hatch, pos.getZ()))
+}
+
+function abzaDigExit(source, input) {
+    var level = source.level
+    var pos = BlockPos.containing(source.position)
+    var at = abzaHatchHeight(level, pos)
+    if (!at) return abzaCommandFail(source, 'too little ground over it for a ladder')
+    var wall = level.getBlockState(pos.west())
+    var facing = input.getState().getValue($AbzaBlockProperties.HORIZONTAL_FACING)
+    var next = pos.relative(facing)
+    var out = [next.getX() - pos.getX(), next.getZ() - pos.getZ()]
+    var ladder = Block.id('securitycraft:reinforced_ladder', { facing: String(facing) }).getBlockState()
+    for (var y = pos.getY(); y < at.hatch; y++) {
+        for (var dx = -2; dx <= 2; dx++) {
+            for (var dz = -2; dz <= 2; dz++) {
+                var along = dx * out[0] + dz * out[1]
+                var across = Math.abs(dx * out[1]) + Math.abs(dz * out[0])
+                if (across > 1 || along < -1 || along > (y == at.hatch - 1 ? 2 : 1)) continue
+                var cell = new BlockPos(pos.getX() + dx, y, pos.getZ() + dz)
+                if (along == 0 && across == 0) level.setBlock(cell, ladder, 2)
+                else level.setBlock(cell, wall, 2)
+            }
+        }
+    }
+    abzaHideHatch(level, pos, at)
+    var lever = new BlockPos(pos.getX() + out[0], at.hatch - 1, pos.getZ() + out[1])
+    level.setBlock(lever, Block.id('securitycraft:reinforced_lever', { face: 'ceiling', facing: String(facing) }).getBlockState(), 2)
+    abzaMergeBlockData(level.getBlockEntity(lever), $AbzaShaftTags.parseTag(
+        '{allowlistEnabled:1b,Modules:[{ModuleSlot:0b,id:"securitycraft:whitelist_module",Count:1b,tag:{affectEveryone:1b}}]}'))
+    return abzaPlaceBlock(level, new BlockPos(pos.getX(), at.hatch, pos.getZ()), input) ? 1 :
+        abzaCommandFail(source, `couldn't place ${input.getState().getBlock().id}`)
 }
 
 // /spawnNPC: a clone in the middle of the block (a % in its name is a space)
@@ -304,6 +429,14 @@ ServerEvents.commandRegistry(event => {
                             return abzaPlaceLock(ctx.source, block(ctx), lock(ctx), entry[1], parseFloat(word), false)
                         })))))
     })
+
+    event.register(Commands.literal('digShaft').requires(operator)
+        .then(Commands.argument('block', Arguments.BLOCK_STATE.create(event))
+            .then(Commands.argument('lock', Arguments.WORD.create(event))
+                .executes(ctx => abzaDigShaft(ctx.source, block(ctx), lock(ctx))))))
+    event.register(Commands.literal('digExit').requires(operator)
+        .then(Commands.argument('block', Arguments.BLOCK_STATE.create(event))
+            .executes(ctx => abzaDigExit(ctx.source, block(ctx)))))
 
     var entity = ctx => String(Arguments.RESOURCE_LOCATION.getResult(ctx, 'entity'))
     var count = ctx => Arguments.INTEGER.getResult(ctx, 'count')

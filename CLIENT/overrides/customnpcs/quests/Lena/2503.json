@@ -19,6 +19,16 @@
                 "Slot": 1b,
                 "id": "saros__money_mod:euro_100",
                 "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "abza:health_vial_t2",
+                "Count": 2b
+            },
+            {
+                "Slot": 3b,
+                "id": "abza:amber_vial",
+                "Count": 1b
             }
         ]
     },

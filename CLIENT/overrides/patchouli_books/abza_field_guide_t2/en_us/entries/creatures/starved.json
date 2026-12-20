@@ -1,0 +1,26 @@
+{
+  "name": "Starved",
+  "icon": "prionmod:starved_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "prionmod:starved",
+      "scale": 0.902,
+      "offset": -0.01,
+      "name": "Starved",
+      "text": "A Tier 2 creature. 29 health, 4 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 2's land, day or night.$(li)Comes alone or in groups of up to 3.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on every horde night."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Runner.$(li)Takes 50% more damage from submachine guns and shotguns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

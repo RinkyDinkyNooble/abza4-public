@@ -1,0 +1,26 @@
+{
+  "name": "Pest Spider",
+  "icon": "entomophobia:spider_pest_spawn",
+  "category": "patchouli:creatures",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "entomophobia:spider_pest",
+      "scale": 0.754,
+      "offset": -0.31,
+      "name": "Pest Spider",
+      "text": "A Tier 3 creature. 44 health, 1 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Breaking the flesh of a nest sometimes lets one out.$(li)$(l:mobs/myiatic_cow)The Myiatic Cow$() calls them up in its fight.$(li)Dies on its own within a few minutes."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

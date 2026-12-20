@@ -107,6 +107,17 @@
       "AmmoType": [
         "superbwarfare:small_shell_ap",
         {
+          "Ammo": "superbwarfare:small_shell_he",
+          "Override": {
+            "Icon": "superbwarfare:textures/overlay/vehicle/weapon/icons/cannon_30mm_he.png",
+            "Velocity": 20,
+            "Damage": 10,
+            "ExplosionDamage": 18,
+            "ExplosionRadius": 4,
+            "Name": "weapon.superbwarfare.30mm_cannon_he"
+          }
+        },
+        {
           "Ammo": "abza:cinder_small_ap_shell",
           "Override": {
             "Damage": 70,
@@ -140,6 +151,50 @@
             "ExplosionDamage": 160,
             "ExplosionRadius": 7,
             "Name": "weapon.abza.interloper_small_ap_shell"
+          }
+        },
+        {
+          "Ammo": "abza:cinder_small_he_shell",
+          "Override": {
+            "Icon": "superbwarfare:textures/overlay/vehicle/weapon/icons/cannon_30mm_he.png",
+            "Velocity": 20,
+            "Damage": 20,
+            "ExplosionDamage": 36,
+            "ExplosionRadius": 5,
+            "Name": "weapon.abza.cinder_small_he_shell"
+          }
+        },
+        {
+          "Ammo": "abza:eden_small_he_shell",
+          "Override": {
+            "Icon": "superbwarfare:textures/overlay/vehicle/weapon/icons/cannon_30mm_he.png",
+            "Velocity": 20,
+            "Damage": 40,
+            "ExplosionDamage": 72,
+            "ExplosionRadius": 6,
+            "Name": "weapon.abza.eden_small_he_shell"
+          }
+        },
+        {
+          "Ammo": "abza:umbra_small_he_shell",
+          "Override": {
+            "Icon": "superbwarfare:textures/overlay/vehicle/weapon/icons/cannon_30mm_he.png",
+            "Velocity": 20,
+            "Damage": 80,
+            "ExplosionDamage": 144,
+            "ExplosionRadius": 7,
+            "Name": "weapon.abza.umbra_small_he_shell"
+          }
+        },
+        {
+          "Ammo": "abza:interloper_small_he_shell",
+          "Override": {
+            "Icon": "superbwarfare:textures/overlay/vehicle/weapon/icons/cannon_30mm_he.png",
+            "Velocity": 20,
+            "Damage": 160,
+            "ExplosionDamage": 288,
+            "ExplosionRadius": 8,
+            "Name": "weapon.abza.interloper_small_he_shell"
           }
         }
       ],

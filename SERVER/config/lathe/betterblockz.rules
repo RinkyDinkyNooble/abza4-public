@@ -2,52 +2,88 @@
 slab vslab stairs vstairs corners betterblockz:agon_blockz_0
 stairs betterblockz:agon_blockz_1
 slab vslab stairs vstairs corners betterblockz:agon_blockz_2
-slab vslab stairs vstairs corners betterblockz:ambercore_blockz_0
+slab vslab stairs vstairs corners quarters elbows betterblockz:ambercore_blockz_0
 slab vslab stairs vstairs corners betterblockz:ambercore_blockz_18
 slab vslab stairs vstairs corners betterblockz:ambercore_blockz_7
+slab vslab stairs vstairs corners quarters eighths elbows betterblockz:bitt_blockz_0
 slab vslab stairs vstairs corners betterblockz:copper_blockz_0
 slab vslab stairs vstairs corners betterblockz:cray_blockz_0
-slab vslab betterblockz:cyberlight_blockz_0
+slab stairs betterblockz:cray_blockz_1
+slab vslab stairs vstairs corners betterblockz:cyberlight_blockz_0
+slab vslab stairs vstairs corners quarters elbows betterblockz:cyberlight_blockz_6
 slab vslab stairs vstairs corners quarters eighths elbows betterblockz:eclipse_blockz_0
 slab vslab stairs quarters eighths elbows betterblockz:forgecopper_blockz_1
 vslab betterblockz:forgecopper_blockz_5
 slab vslab stairs vstairs corners betterblockz:fort_blockz_10
+slab betterblockz:fort_blockz_11
+slab vslab stairs vstairs corners quarters elbows betterblockz:fort_blockz_5
+slab vslab stairs vstairs corners quarters elbows betterblockz:fort_blockz_6
+slab vslab stairs vstairs corners quarters elbows betterblockz:fort_blockz_9
+vslab quarters elbows betterblockz:hazard_blockz_0
+slab vslab stairs vstairs corners quarters elbows betterblockz:iron_blockz_0
+slab vslab stairs vstairs corners betterblockz:iron_blockz_8
 slab vslab stairs vstairs corners quarters eighths elbows betterblockz:ironslate_blockz_1
+slab stairs betterblockz:ironslate_blockz_22
 slab vslab stairs vstairs corners betterblockz:iszm_blockz_10
 slab vslab stairs vstairs corners betterblockz:iszm_blockz_12
 slab vslab stairs vstairs corners betterblockz:iszm_blockz_14
 slab vslab stairs vstairs corners betterblockz:iszm_blockz_2
 slab vslab stairs vstairs corners betterblockz:iszm_blockz_5
 slab vslab stairs vstairs corners betterblockz:iszm_blockz_6
-vslab stairs betterblockz:korp_blockz_1
+vslab stairs corners betterblockz:korp_blockz_1
+slab quarters elbows betterblockz:korp_blockz_3
 vslab betterblockz:korp_blockz_5
 slab vslab stairs vstairs corners betterblockz:kryp_blockz_11
 slab vslab stairs vstairs corners betterblockz:lablink_blockz_0
+slab vslab stairs betterblockz:lablink_blockz_1
 slab vslab stairs vstairs corners betterblockz:lairdecay_blockz_0
 slab vslab stairs vstairs corners quarters eighths elbows betterblockz:lave_blockz_0
+slab vslab stairs betterblockz:lave_blockz_1
 slab vslab stairs vstairs quarters eighths elbows betterblockz:lave_blockz_12
 slab vslab stairs betterblockz:lave_blockz_13
+slab vslab stairs vstairs corners quarters elbows betterblockz:metalzone_iron_blockz_0
+slab vslab stairs vstairs corners betterblockz:metalzone_iron_blockz_2
+slab stairs betterblockz:metalzone_iron_blockz_5
+slab vslab stairs vstairs corners quarters elbows betterblockz:metalzone_iron_blockz_7
 slab vslab stairs vstairs corners betterblockz:myst_blockz_0
 slab vslab stairs vstairs corners betterblockz:myst_blockz_1
 slab vslab stairs vstairs corners betterblockz:myst_blockz_10
+slab vslab stairs vstairs corners betterblockz:reactor_1_blockz_7
 slab vslab stairs vstairs corners betterblockz:stone_blockz_0
 slab vslab stairs vstairs corners betterblockz:synthalloy_blockz_4
+slab quarters elbows betterblockz:tank_blockz_0
 slab vslab stairs vstairs corners betterblockz:tank_blockz_14
 slab vslab stairs vstairs corners betterblockz:tank_blockz_19
-slab vslab stairs vstairs corners betterblockz:tintedglass_blockz_0
+slab vslab stairs vstairs corners quarters elbows betterblockz:tintedglass_blockz_0
 slab vslab stairs vstairs corners betterblockz:tintedglass_blockz_1
 slab vslab stairs vstairs corners betterblockz:tintedglass_blockz_11
+slab vslab stairs vstairs corners betterblockz:tintedglass_blockz_3
 slab vslab stairs vstairs corners betterblockz:tintedglass_blockz_4
 slab vslab stairs vstairs corners betterblockz:vect_blockz_4
+slab vslab stairs vstairs corners betterblockz:zane_blockz_15
 slab vslab stairs vstairs corners betterblockz:zeno_brown_blockz_3
 slab vslab stairs vstairs corners betterblockz:zeno_brown_blockz_4
 slab vslab stairs betterblockz:zeno_cyan_blockz_0
 vslab betterblockz:zeno_cyan_blockz_14
-slab vslab stairs vstairs corners betterblockz:zeno_gray_blockz_0
+slab vslab stairs vstairs corners quarters elbows betterblockz:zeno_gray_blockz_0
 slab vslab stairs vstairs corners betterblockz:zeno_light_gray_blockz_2
 slab vslab stairs vstairs corners betterblockz:zeno_orange_blockz_3
-slab vslab stairs vstairs corners betterblockz:zeno_orange_blockz_4
+slab vslab stairs vstairs corners quarters elbows betterblockz:zeno_orange_blockz_4
+slab vslab stairs vstairs corners quarters elbows betterblockz:zeno_red_blockz_0
 slab vslab stairs vstairs corners betterblockz:zeno_red_blockz_7
-slab vslab stairs vstairs quarters eighths elbows betterblockz:zeno_white_blockz_0
+slab vslab stairs vstairs corners quarters eighths elbows betterblockz:zeno_white_blockz_0
 slab vslab stairs vstairs corners betterblockz:zeno_white_blockz_10
+slab stairs betterblockz:zeno_white_blockz_11
+slab vslab stairs vstairs corners betterblockz:zenohex_blockz_1
+slab vslab stairs vstairs corners quarters elbows betterblockz:zoea_3_blockz_0
+slab vslab stairs vstairs corners quarters eighths elbows betterblockz:zoea_3_blockz_2
+slab betterblockz:zoea_3_blockz_3
+slab vslab stairs vstairs corners quarters elbows betterblockz:zome_black_blockz_3
+slab vslab stairs vstairs corners betterblockz:zome_gray_blockz_3
+stairs betterblockz:zome_gray_blockz_4
+slab vslab stairs vstairs corners betterblockz:zome_light_gray_blockz_3
+stairs betterblockz:zome_light_gray_blockz_4
+slab stairs betterblockz:zome_white_blockz_2
+slab stairs betterblockz:zome_white_blockz_3
+slab vslab stairs vstairs corners betterblockz:zome_white_blockz_4
 slab vslab stairs vstairs corners betterblockz:ztyl_blockz_0

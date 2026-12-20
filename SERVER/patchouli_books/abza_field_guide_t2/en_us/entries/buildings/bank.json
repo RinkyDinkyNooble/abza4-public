@@ -1,0 +1,29 @@
+{
+  "name": "Bank tower",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:sks_tactical\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "category": "patchouli:buildings",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t2_bank.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x2 chunk building. Uncommon in Tier 2 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)8 to 14 creatures.$(li)Sometimes a mini-boss.$(br2)One room is locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:sks_tactical\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},abza:health_vial_t2,abza:amber_vial,sophisticatedbackpacks:backpack,superbwarfare:rare_blueprint_data_chip",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of money. Sometimes data chips, a health vial, an amber vial, a gun or a backpack."
+    }
+  ]
+}

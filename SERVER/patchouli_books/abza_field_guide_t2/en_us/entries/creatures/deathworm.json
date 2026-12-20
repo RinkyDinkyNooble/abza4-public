@@ -1,0 +1,26 @@
+{
+  "name": "Deathworm",
+  "icon": "prionmod:deathworm_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "prionmod:deathworm",
+      "scale": 1.026,
+      "offset": -0.47,
+      "name": "Deathworm",
+      "text": "A Tier 2 creature. 20 health, no armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 2's land, day or night, within 64 blocks of you.$(li)Comes alone or in pairs.$(li)Can turn up in any building.$(li)Sometimes in the streets."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Turns into a $(l:creatures/vile)Vile Entity$() after 40 seconds.$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

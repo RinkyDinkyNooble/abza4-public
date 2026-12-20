@@ -1,6 +1,6 @@
 {
   "name": "Everwell clinic",
-  "icon": "lrtactical:consumable{ConsumableId:\"abza:blood_pack\"}",
+  "icon": "abza:health_vial_t1",
   "category": "patchouli:buildings",
   "sortnum": 11,
   "pages": [
@@ -20,10 +20,10 @@
     },
     {
       "type": "patchouli:spotlight",
-      "item": "lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:common_blueprint_data_chip",
+      "item": "abza:health_vial_t1,abza:amber_vial,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:common_blueprint_data_chip",
       "link_recipe": false,
       "title": "Notable loot",
-      "text": "Medicine. Sometimes data chips or blood packs."
+      "text": "Lots of medicine. Sometimes a health vial, an amber vial, data chips or blood packs."
     }
   ]
 }

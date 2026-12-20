@@ -1,0 +1,27 @@
+{
+  "name": "Café and diner",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t2_cafe.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Common in Tier 2 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)1 to 5 creatures.$(br2)Sometimes a safe locked by a code."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Notable loot",
+      "text": "Lots of food."
+    }
+  ]
+}

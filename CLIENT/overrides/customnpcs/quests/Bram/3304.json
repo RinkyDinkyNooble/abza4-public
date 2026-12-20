@@ -1,0 +1,81 @@
+{
+    "Id": 3304,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "A better sextant",
+    "Text": "Bram wants to track the light in the sky. Build a seeker, a monitor and two Elite Control Circuits and bring them to him.",
+    "CompleteText": "(He watches the number for a full minute.) Rocks don't slow down. That one does. Every time it's over us.
+
+Have the glass off my old rifle. I'll be looking at that instead.",
+    "CompleterNpc": "Bram",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_100",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "tacz:attachment",
+                "Count": 1b,
+                "tag": {
+                    "AttachmentId": "tacz:scope_standard_8x"
+                }
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 0,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "superbwarfare:seeker",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "superbwarfare:monitor",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "mekanism:elite_control_circuit",
+                "Count": 2b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 1b
+}

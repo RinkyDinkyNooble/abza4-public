@@ -61,6 +61,6 @@ function abzaShowThermalTime(player, stack, settings) {
     var left = (stack.getMaxDamage() - stack.getDamageValue()) / settings.amount * settings.interval / 20
     var seconds = Math.max(0, Math.floor(left))
     var time = Math.floor(seconds / 60) + ':' + (seconds % 60 < 10 ? '0' : '') + (seconds % 60)
-    var text = 'Thermal goggles: ' + time + ' left'
-    player.setStatusMessage(seconds <= 60 ? Text.red(text) : Text.gray(text))
+    var text = Text.translate('message.abza.thermal_left', time)
+    player.setStatusMessage(seconds <= 60 ? text.red() : text.gray())
 }

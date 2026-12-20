@@ -1,0 +1,26 @@
+{
+  "name": "Nephthys",
+  "icon": "prionmod:nephthys_spawn_egg",
+  "category": "patchouli:minibosses",
+  "sortnum": 26,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "prionmod:nephthys",
+      "scale": 0.463,
+      "offset": -0.02,
+      "name": "Nephthys",
+      "text": "A Tier 2 mini-boss. 160 health, no armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/lure)Lure$() can turn into one after 75 seconds.$(li)Can turn up in any building with a mini-boss. Each building's page says if it has one.$(li)Rarely in the streets."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move. Throws a $(l:creatures/tumor)Tumor$() at you every 100 seconds.$(li)Kind: Growth.$(li)Takes 75% more damage from machine guns and explosives.$(li)Takes 60% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+    "Id": 2304,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "A new barrel",
+    "Text": "Bram wants a gun that wasn't made before the Turn. Build him a cemented carbide barrel, action and trigger.",
+    "CompleteText": "(He looks down it at the lamp for a long time.) No stamp. No number. (He scratches today's date on it.) There.
+
+Have this. It's the best one I've got. It was.",
+    "CompleterNpc": "Bram",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_100",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "tacz:attachment",
+                "Count": 1b,
+                "tag": {
+                    "AttachmentId": "tacz:muzzle_silencer_ursus"
+                }
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 0,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "superbwarfare:cemented_carbide_barrel",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "superbwarfare:cemented_carbide_action",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "superbwarfare:cemented_carbide_trigger",
+                "Count": 1b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

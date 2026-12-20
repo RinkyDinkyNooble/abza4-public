@@ -31,7 +31,12 @@ function abzaHordeStep(player, region) {
     return Math.min(global.ABZA_HORDES.steps, Math.floor((n - 1) / pace[0]) + 1 + pace[1])
 }
 
-// A table and its settings onto a night: its mobs, wave size, length and messages
+// The horde nights a player has survived, every region's together, kept in the world's data
+function abzaHordesSurvived(player) {
+    return player.getServer().persistentData.getCompound('abza_hordes_survived').getInt(String(player.getStringUuid()))
+}
+
+// A table and its settings onto a night: its mobs, wave size, length, pace and messages
 function abzaHordeApply(data, id) {
     var row = global.ABZA_HORDES.tables[id]
     data.setTable($AbzaHordeTables.INSTANCE.getTable(new $AbzaHordeId(id)))
@@ -39,6 +44,7 @@ function abzaHordeApply(data, id) {
     if (!row) return
     data.setSpawnAmount(row.amount)
     data.setSpawnDuration(row.duration)
+    if (row.interval) data.setSpawnInterval(row.interval)
     data.setStartMessage(row.start)
     data.setEndMessage(row.end)
 }
@@ -61,7 +67,7 @@ ForgeEvents.onEvent('net.smileycorp.hordes.common.event.HordeStartEvent', event 
     if (n < global.ABZA_HORDES.counted) player.stages.add('abza_horde_' + region + '_' + (n + 1))
 })
 
-// The night's table: the region's, at the player's step; an empty one (no horde that night) outside every region
+// The night's table: the region's, at the player's step, or its big one when the night is one of those; an empty one (no horde that night) outside every region
 // and in peaceful
 ForgeEvents.onEvent('net.smileycorp.hordes.common.event.HordeBuildSpawnDataEvent', event => {
     if (!global.ABZA_HORDES) return
@@ -70,7 +76,9 @@ ForgeEvents.onEvent('net.smileycorp.hordes.common.event.HordeBuildSpawnDataEvent
     var id = 'abza:none'
     if (region) {
         var step = abzaHordeStep(player, region)
-        if (step && global.ABZA_HORDES.tables['abza:' + region + '_' + step]) id = 'abza:' + region + '_' + step
+        var night = abzaHordesSurvived(player) + 1
+        var name = 'abza:' + region + '_' + (global.ABZA_HORDES.nights.indexOf(night) >= 0 ? 'night_' + night : step)
+        if (step && global.ABZA_HORDES.tables[name]) id = name
     }
     abzaHordeApply(event.getSpawnData(), id)
 })
@@ -87,26 +95,36 @@ ForgeEvents.onEvent('net.smileycorp.hordes.common.event.HordeSpawnEntityEvent', 
     if (row.health > 0) global.abzaHordeHealth(mob, row.health)
 })
 
-// A horde's end with its player alive: the questbook's stages for a first horde night and for the nights survived,
-// counted by player in the world's data; an event horde a script started (global.ABZA_EVENT_HORDES) isn't a night
-const ABZA_HORDE_RECORDS = [10, 25, 50, 75, 100]
+// Whether a horde runs on an event table
+global.abzaEventHorde = horde => {
+    var data = horde ? horde.getSpawnData() : null
+    if (!data || !data.getTable() || !global.ABZA_HORDES) return false
+    var row = global.ABZA_HORDES.tables[String(data.getTable().getName())]
+    return !!(row && row.event)
+}
 
+// A horde's end with its player alive: the questbook's stage for a first horde night, and one more night survived; a
+// horde on an event table (horde_table.js), started by a script, isn't a night
 ForgeEvents.onEvent('net.smileycorp.hordes.common.event.HordeEndEvent', event => {
     var player = event.getPlayer()
-    var events = global.ABZA_EVENT_HORDES
     var uuid = String(player.getStringUuid())
-    if (events && events[uuid]) {
-        delete events[uuid]
-        return
-    }
+    if (global.abzaEventHorde(event.getHorde())) return
     if (!player.isAlive() || !global.abzaQuestStage) return
     global.abzaQuestStage(player, 'horde')
     var data = player.getServer().persistentData
     var counts = data.getCompound('abza_hordes_survived')
-    var survived = counts.getInt(uuid) + 1
-    counts.putInt(uuid, survived)
+    counts.putInt(uuid, abzaHordesSurvived(player) + 1)
     data.put('abza_hordes_survived', counts)
-    ABZA_HORDE_RECORDS.forEach(n => {
-        if (survived >= n) global.abzaQuestStage(player, 'hordes_' + n)
-    })
+})
+
+// A player who respawns in the Overworld during their horde: the mobs already out follow them again
+const $AbzaHordeData = Java.loadClass('net.smileycorp.hordes.hordeevent.capability.HordeSavedData')
+const $AbzaHordeUUID = Java.loadClass('java.util.UUID')
+
+ForgeEvents.onEvent('net.minecraftforge.event.entity.player.PlayerEvent$PlayerRespawnEvent', event => {
+    var player = event.getEntity()
+    var level = player.level
+    if (String(level.dimension) != 'minecraft:overworld') return
+    var horde = $AbzaHordeData.getData(level)['getEvent(java.util.UUID)']($AbzaHordeUUID.fromString(String(player.getStringUuid())))
+    if (horde && horde.isActive()) horde.setPlayer(player)
 })

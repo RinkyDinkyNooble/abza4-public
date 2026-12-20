@@ -12,13 +12,13 @@
         "NpcMiscInv": [
             {
                 "Slot": 0b,
-                "id": "saros__money_mod:euro_50",
-                "Count": 1b
+                "id": "saros__money_mod:euro_200",
+                "Count": 2b
             },
             {
                 "Slot": 1b,
-                "id": "saros__money_mod:euro_10",
-                "Count": 1b
+                "id": "abza:amber_vial",
+                "Count": 2b
             }
         ]
     },

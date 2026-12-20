@@ -1,0 +1,29 @@
+{
+  "name": "Office tower",
+  "icon": "superbwarfare:common_blueprint_data_chip",
+  "category": "patchouli:buildings",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t2_office.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x3 chunk building. Uncommon in Tier 2 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)13 to 22 creatures.$(li)Sometimes a mini-boss.$(br2)Sometimes a safe locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "superbwarfare:common_blueprint_data_chip",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of parts and ingots. Sometimes data chips."
+    }
+  ]
+}

@@ -55,6 +55,16 @@
             "OptionSlot": 3,
             "Option": {
                 "OptionType": 1,
+                "Title": "I did, actually.",
+                "Dialog": 4140,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            }
+        },
+        {
+            "OptionSlot": 4,
+            "Option": {
+                "OptionType": 1,
                 "Title": "Something from before.",
                 "Dialog": 3110,
                 "DialogCommand": "",
@@ -62,7 +72,7 @@
             }
         },
         {
-            "OptionSlot": 4,
+            "OptionSlot": 5,
             "Option": {
                 "OptionType": 1,
                 "Title": "Let's trade.",

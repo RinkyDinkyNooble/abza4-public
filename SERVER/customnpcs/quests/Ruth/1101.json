@@ -19,6 +19,11 @@ I gave four thousand people that shot. You're the first one I've been able to fi
                 "tag": {
                     "ConsumableId": "abza:blood_pack"
                 }
+            },
+            {
+                "Slot": 1b,
+                "id": "abza:health_vial_t1",
+                "Count": 1b
             }
         ]
     },

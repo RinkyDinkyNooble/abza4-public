@@ -404,7 +404,45 @@
         "FireSoundInstances": "superbwarfare:lav_ad_fire",
         "Change": "superbwarfare:into_cannon"
       },
-      "AmmoType": "superbwarfare:small_shell_aa",
+      "AmmoType": [
+        "superbwarfare:small_shell_aa",
+        {
+          "Ammo": "abza:cinder_small_aa_shell",
+          "Override": {
+            "Damage": 40,
+            "ExplosionDamage": 4,
+            "ExplosionRadius": 2,
+            "Name": "weapon.abza.cinder_small_aa_shell"
+          }
+        },
+        {
+          "Ammo": "abza:eden_small_aa_shell",
+          "Override": {
+            "Damage": 80,
+            "ExplosionDamage": 8,
+            "ExplosionRadius": 3,
+            "Name": "weapon.abza.eden_small_aa_shell"
+          }
+        },
+        {
+          "Ammo": "abza:umbra_small_aa_shell",
+          "Override": {
+            "Damage": 160,
+            "ExplosionDamage": 16,
+            "ExplosionRadius": 4,
+            "Name": "weapon.abza.umbra_small_aa_shell"
+          }
+        },
+        {
+          "Ammo": "abza:interloper_small_aa_shell",
+          "Override": {
+            "Damage": 320,
+            "ExplosionDamage": 32,
+            "ExplosionRadius": 5,
+            "Name": "weapon.abza.interloper_small_aa_shell"
+          }
+        }
+      ],
       "ShootPos": {
         "Transform": "Barrel",
         "Positions": [

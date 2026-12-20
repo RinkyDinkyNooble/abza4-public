@@ -1,0 +1,21 @@
+{
+  "gui.saros__money_mod.atmgui.balance": "잔액: %s",
+  "gui.saros__money_mod.atmgui.balance_label": "잔액: $",
+  "gui.saros__money_mod.atmgui.button_deposit": "입금",
+  "gui.saros__money_mod.atmgui.button_payout": "출금",
+  "gui.saros__money_mod.atmgui.output": "출금됨",
+  "gui.saros__money_mod.atmgui.title": "ATM",
+  "gui.saros__money_mod.atmgui.withdraw": "금액",
+  "gui.saros__money_mod.balance": "잔액: %d",
+  "lang.deposit.added_amount": "입금액: ",
+  "lang.deposit.new_balance": "새 잔액: ",
+  "lang.deposit.previous_balance": "이전 잔액: ",
+  "lang.withdraw.account_not_found": "은행 계좌를 찾을 수 없습니다!",
+  "lang.withdraw.enter_positive_number": "양수를 입력하세요!",
+  "lang.withdraw.enter_valid_number": "올바른 숫자를 입력하세요!",
+  "lang.withdraw.new_balance": "새 잔액: ",
+  "lang.withdraw.not_enough_balance": "계좌 잔액이 부족합니다!",
+  "lang.withdraw.not_enough_inventory": "인벤토리 공간이 부족합니다!",
+  "lang.withdraw.previous_balance": "이전 잔액: ",
+  "lang.withdraw.withdrawn_amount": "출금액: "
+}

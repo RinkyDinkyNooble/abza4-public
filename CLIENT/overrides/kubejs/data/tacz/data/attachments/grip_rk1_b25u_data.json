@@ -1,0 +1,17 @@
+{
+  "weight": 0.18,
+  "ads": {
+    "addend": 0.09
+  },
+  "recoil": {
+    "yaw": {
+      "multiplier": 0.83
+    }
+  },
+  "inaccuracy": {
+    "multiplier": 0.74
+  },
+  "aim_inaccuracy": {
+    "multiplier": 1.125
+  }
+}

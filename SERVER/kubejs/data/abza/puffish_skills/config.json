@@ -1,0 +1,11 @@
+{
+  "version": 3,
+  "categories": [
+    "pistol",
+    "smg",
+    "rifle",
+    "shotgun",
+    "sniper",
+    "mg"
+  ]
+}

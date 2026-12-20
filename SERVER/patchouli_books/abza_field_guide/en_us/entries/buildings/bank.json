@@ -1,6 +1,6 @@
 {
   "name": "Bank",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:springfield1873\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"abza:thresher\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
   "category": "patchouli:buildings",
   "sortnum": 0,
   "pages": [
@@ -20,10 +20,10 @@
     },
     {
       "type": "patchouli:spotlight",
-      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:springfield1873\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},tacz:ammo_box{Level:0},sophisticatedbackpacks:backpack",
+      "item": "tacz:modern_kinetic_gun{GunId:\"abza:thresher\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61},abza:health_vial_t1,abza:amber_vial,sophisticatedbackpacks:backpack,tacz:ammo_box{Level:0}",
       "link_recipe": false,
       "title": "Notable loot",
-      "text": "Lots of money. Sometimes a gun, an ammo box or a backpack."
+      "text": "Lots of money. Sometimes a health vial, an amber vial, a gun, a backpack or an ammo box."
     }
   ]
 }

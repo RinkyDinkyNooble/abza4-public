@@ -44,7 +44,7 @@
   "item.phayriosisreborn.raw_plutonium.description_3": "§7Faites-le fondre en Plutonium-238 Ingot, ou brûlez-le : il dure longtemps.",
   "item.phayriosisreborn.redstone_battery.description_2": "§7Sert à fabriquer la Plasma Battery.",
   "item.phayriosisreborn.refined_plasma.description_1": "§8Raffiné à partir d'Unrefined Plasma dans une chambre d'enrichissement.",
-  "item.phayriosisreborn.refined_plasma.description_2": "§7Sert au Plasma Ingot, aux armes et munitions d'Applied Armorer et au Pack de matériaux de Tier 7.",
+  "item.phayriosisreborn.refined_plasma.description_2": "§7Sert au Plasma Ingot.",
   "item.phayriosisreborn.unrefined_plasma.description_1": "§8Extrait de la Rich Plasmaslate, sur Umbra.",
   "item.phayriosisreborn.unrefined_plasma.description_2": "§7Raffiné en Refined Plasma dans une chambre d'enrichissement."
 }

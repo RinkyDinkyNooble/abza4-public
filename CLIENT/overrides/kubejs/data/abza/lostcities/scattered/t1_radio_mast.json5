@@ -1,7 +1,0 @@
-// Radio mast, outside cities
-{
-  "buildings": ["abza:t1_radio_mast"],
-  "terrainheight": "highest",
-  "terrainfix": "repeatslice",
-  "heightoffset": -3
-}

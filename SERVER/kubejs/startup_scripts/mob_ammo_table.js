@@ -8,10 +8,11 @@ global.ABZA_AMMO = {
             "tacz:cz75": "tacz:9mm",
             "tacz:m1911": "tacz:45acp",
             "tacz:uzi": "tacz:9mm",
-            "tacz:hk_mp5a5": "tacz:9mm",
             "tacz:m870": "tacz:12g",
             "tacz:db_short": "tacz:12g",
-            "tacz:springfield1873": "tacz:45_70"
+            "tacz:springfield1873": "tacz:45_70",
+            "tacz:spr15hb": "tacz:22wmr",
+            "abza:thresher": "tacz:9mm"
         },
         "ammo": [
             "tacz:22wmr",
@@ -57,7 +58,8 @@ global.ABZA_AMMO = {
             "tacz:rpg7": "tacz:rpg_rocket",
             "tacz:b93r": "tacz:9mm",
             "tacz:m16a4": "tacz:556x45",
-            "tacz:hk_mk23": "tacz:50ae"
+            "tacz:hk_mk23": "tacz:50ae",
+            "tacz:hk_mp5a5": "tacz:9mm"
         },
         "ammo": [
             "tacz:50ae",
@@ -76,8 +78,6 @@ global.ABZA_AMMO = {
             "tacz:db_long": "abza:cinder_shell",
             "tacz:qbz_95": "abza:cinder_rifle",
             "tacz:scar_l": "abza:cinder_rifle",
-            "tacz:spr15hb": "abza:cinder_rifle",
-            "tacz:m107": "abza:cinder_heavy",
             "tacz:m249": "abza:cinder_rifle",
             "tacz:taurus500": "abza:cinder_heavy",
             "tacz:scar_h": "abza:cinder_heavy",
@@ -93,7 +93,6 @@ global.ABZA_AMMO = {
     "6": {
         "guns": {
             "tacz:p320": "abza:eden_pistol",
-            "tacz:deagle": "abza:eden_heavy",
             "tacz:lonetrail": "abza:eden_heavy",
             "tacz:spas_12": "abza:eden_shell",
             "tacz:aug": "abza:eden_rifle",
@@ -101,7 +100,6 @@ global.ABZA_AMMO = {
             "tacz:hk416d": "abza:eden_rifle",
             "tacz:m95": "abza:eden_heavy",
             "tacz:vector45": "abza:eden_pistol",
-            "tacz:qbz_191": "abza:eden_rifle",
             "tacz:minigun": "abza:eden_heavy"
         },
         "ammo": [
@@ -109,6 +107,22 @@ global.ABZA_AMMO = {
             "abza:eden_heavy",
             "abza:eden_shell",
             "abza:eden_rifle"
+        ]
+    },
+    "7": {
+        "guns": {
+            "tacz:deagle": "abza:umbra_heavy",
+            "abza:nightjar": "abza:umbra_pistol",
+            "abza:frogmouth": "abza:umbra_shell",
+            "abza:bittern": "abza:umbra_rifle",
+            "tacz:qbz_191": "abza:umbra_rifle",
+            "tacz:m107": "abza:umbra_heavy"
+        },
+        "ammo": [
+            "abza:umbra_heavy",
+            "abza:umbra_pistol",
+            "abza:umbra_shell",
+            "abza:umbra_rifle"
         ]
     },
     "8": {
@@ -132,39 +146,6 @@ global.ABZA_AMMO = {
             "applied_armorer:hard_core_quartz_bullet",
             "applied_armorer:fluix_battery",
             "applied_armorer:fluix_infused_grenade"
-        ]
-    },
-    "7": {
-        "guns": {
-            "tacz:p320": "abza:eden_pistol",
-            "tacz:deagle": "abza:eden_heavy",
-            "tacz:lonetrail": "abza:eden_heavy",
-            "tacz:spas_12": "abza:eden_shell",
-            "tacz:aug": "abza:eden_rifle",
-            "tacz:g36k": "abza:eden_rifle",
-            "tacz:hk416d": "abza:eden_rifle",
-            "tacz:m95": "abza:eden_heavy",
-            "tacz:vector45": "abza:eden_pistol",
-            "tacz:qbz_191": "abza:eden_rifle",
-            "tacz:minigun": "abza:eden_heavy",
-            "applied_armorer:niklas_pistol_semi_right": "applied_armorer:etched_quartz_bullet",
-            "applied_armorer:niklas_pistol_semi_pride": "applied_armorer:etched_quartz_bullet",
-            "applied_armorer:niklas_pistol_double_win_win": "applied_armorer:etched_quartz_bullet",
-            "applied_armorer:niklas_pistol_semi_union": "applied_armorer:etched_quartz_bullet",
-            "applied_armorer:niklas_smg_freedom": "applied_armorer:etched_quartz_bullet",
-            "applied_armorer:moritz_shotgun_sg914": "applied_armorer:cluster_quartz_bullet",
-            "applied_armorer:niklas_lever_vigenere": "applied_armorer:hard_core_quartz_bullet",
-            "applied_armorer:moritz_rifle_ar77": "applied_armorer:etched_quartz_bullet",
-            "applied_armorer:moritz_sniper_semi_k30": "applied_armorer:hard_core_quartz_bullet",
-            "applied_armorer:moritz_mg_emg_prototype": "applied_armorer:fluix_battery",
-            "applied_armorer:moritz_mg_hmg22": "applied_armorer:fluix_battery",
-            "applied_armorer:moritz_gernade_gl3": "applied_armorer:fluix_infused_grenade"
-        },
-        "ammo": [
-            "abza:eden_pistol",
-            "abza:eden_heavy",
-            "abza:eden_shell",
-            "abza:eden_rifle"
         ]
     }
 }

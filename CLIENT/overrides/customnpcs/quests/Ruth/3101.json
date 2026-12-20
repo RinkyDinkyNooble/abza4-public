@@ -17,6 +17,11 @@
                 "tag": {
                     "ConsumableId": "abza:blood_pack"
                 }
+            },
+            {
+                "Slot": 1b,
+                "id": "abza:health_vial_t3",
+                "Count": 1b
             }
         ]
     },

@@ -12,17 +12,17 @@
         "NpcMiscInv": [
             {
                 "Slot": 0b,
-                "id": "saros__money_mod:euro_50",
+                "id": "saros__money_mod:euro_500",
                 "Count": 1b
             },
             {
                 "Slot": 1b,
-                "id": "saros__money_mod:euro_20",
-                "Count": 1b
+                "id": "abza:health_vial_t3",
+                "Count": 2b
             },
             {
                 "Slot": 2b,
-                "id": "saros__money_mod:euro_10",
+                "id": "abza:amber_vial",
                 "Count": 1b
             }
         ]

@@ -1,0 +1,52 @@
+{
+  "type": "forge:remove_spawns",
+  "biomes": {
+    "type": "forge:or",
+    "values": [
+      "#abza:interloper",
+      "#abza:cinder",
+      "#abza:eden",
+      "#abza:umbra"
+    ]
+  },
+  "entity_types": [
+    "spore:inf_human",
+    "spore:inf_villager",
+    "spore:inf_pillager",
+    "spore:inf_wanderer",
+    "spore:inf_witch",
+    "spore:inf_player",
+    "spore:inf_diseased_villager",
+    "the_eyes_are_back:enraged_eye_human",
+    "the_eyes_are_back:eye_humanoid",
+    "the_eyes_are_back:eye_spida",
+    "the_eyes_are_back:flying_eye_squid",
+    "the_eyes_are_back:crawling_eye_human",
+    "the_flesh_that_hates:flesh_human",
+    "the_flesh_that_hates:flesh_villager",
+    "the_flesh_that_hates:plaquecontaminator",
+    "the_flesh_that_hates:flesh_sheep",
+    "the_flesh_that_hates:flesh_pig",
+    "the_flesh_that_hates:flesh_cow",
+    "the_flesh_that_hates:flesh_pillager",
+    "the_flesh_that_hates:flesh_vindicator",
+    "the_flesh_that_hates:plaquecreatureone",
+    "phayriosisreborn:phayrector",
+    "phayriosisreborn:converted_human",
+    "phayriosisreborn:converted_villager",
+    "phayriosisreborn:converted_husk",
+    "phayriosisreborn:converted_spider",
+    "phayriosisreborn:converted_vindicator",
+    "phayriosisreborn:converted_pillager",
+    "phayriosisreborn:converted_witch",
+    "phayriosisreborn:patroller",
+    "phayriosisreborn:carrier",
+    "phayriosisreborn:infester",
+    "phayriosisreborn:gory_mass",
+    "phayriosisreborn:converted_enderman",
+    "phayriosisreborn:converted_ravager",
+    "phayriosisreborn:primal_hunter",
+    "phayriosisreborn:primal_spitter",
+    "phayriosisreborn:primal_assaulter"
+  ]
+}

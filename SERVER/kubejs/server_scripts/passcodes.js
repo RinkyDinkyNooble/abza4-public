@@ -3,6 +3,8 @@
 // Each lock has a loot table giving its note (a keypad lock) or keycard (a keycard lock) for the lock in the chunk
 // where the loot is rolled: abza:chests/note/<lock>, abza:chests/keycard/<lock>.
 // A mystery lock's code is made of parts (ABZA_CODE_PARTS, story_notes.js), each found in story notes; it has no note.
+// A given lock's code comes from a person (orders.js); it has no note in buildings either.
+// An away lock's keycard lies in another building than the lock.
 const $AbzaPasscodeUtils = Java.loadClass('net.geforcemods.securitycraft.util.PasscodeUtils')
 
 // Locks by name: a keypad's digits, or a keycard reader's lowest keycard level (its code has 5 digits), or a mystery
@@ -14,10 +16,13 @@ const ABZA_LOCKS = {
     vault: { digits: 6, scope: 'copy', label: 'Vault' },
     security: { keycard: 1, scope: 'copy', label: 'Security' },
     boss: { keycard: 1, scope: 'copy', label: 'Boss room' },
+    depot: { keycard: 1, scope: 'copy', label: 'Depot' },
     records: { parts: ['batch', 'audit_room'], scope: 'world', label: 'Records' },
     field_lab: { parts: ['hq_day', 'headcount'], scope: 'world', label: 'Field lab' },
     uplink: { parts: ['bearing', 'window'], scope: 'world', label: 'Uplink' },
-    platinum: { parts: ['member'], scope: 'world', label: 'Platinum' }
+    cores: { keycard: 3, scope: 'world', label: 'Core vault', away: true },
+    platinum: { parts: ['member'], scope: 'world', label: 'Platinum' },
+    bunker: { digits: 6, scope: 'world', label: 'Bunker', given: true }
 }
 
 // The owner every lock is placed with: SecurityCraft's default owner, as on its blocks placed without data
@@ -84,9 +89,9 @@ function abzaLockItem(level, name, pos) {
         `pages:[${page}]}`)
 }
 
-// Locks that have a note or keycard: every one but the mystery locks
+// Locks that have a note or keycard: every one but the mystery locks and the given ones
 function abzaNotedLocks() {
-    return Object.keys(ABZA_LOCKS).filter(name => !ABZA_LOCKS[name].parts)
+    return Object.keys(ABZA_LOCKS).filter(name => !ABZA_LOCKS[name].parts && !ABZA_LOCKS[name].given)
 }
 
 ServerEvents.chestLootTables(event => {

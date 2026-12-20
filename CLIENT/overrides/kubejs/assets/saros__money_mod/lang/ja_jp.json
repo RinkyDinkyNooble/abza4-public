@@ -1,0 +1,21 @@
+{
+  "gui.saros__money_mod.atmgui.balance": "残高: %s",
+  "gui.saros__money_mod.atmgui.balance_label": "残高: $",
+  "gui.saros__money_mod.atmgui.button_deposit": "預ける",
+  "gui.saros__money_mod.atmgui.button_payout": "引き出す",
+  "gui.saros__money_mod.atmgui.output": "引き出し済み",
+  "gui.saros__money_mod.atmgui.title": "ATM",
+  "gui.saros__money_mod.atmgui.withdraw": "金額",
+  "gui.saros__money_mod.balance": "残高: %d",
+  "lang.deposit.added_amount": "預けた金額: ",
+  "lang.deposit.new_balance": "新しい残高: ",
+  "lang.deposit.previous_balance": "以前の残高: ",
+  "lang.withdraw.account_not_found": "銀行口座が見つかりません！",
+  "lang.withdraw.enter_positive_number": "正の数を入力してください！",
+  "lang.withdraw.enter_valid_number": "有効な数字を入力してください！",
+  "lang.withdraw.new_balance": "新しい残高: ",
+  "lang.withdraw.not_enough_balance": "口座の残高が足りません！",
+  "lang.withdraw.not_enough_inventory": "インベントリの空きが足りません！",
+  "lang.withdraw.previous_balance": "以前の残高: ",
+  "lang.withdraw.withdrawn_amount": "引き出した金額: "
+}

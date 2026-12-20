@@ -1,0 +1,26 @@
+{
+  "name": "Tumor",
+  "icon": "prionmod:cyst",
+  "category": "patchouli:creatures",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "prionmod:tumor",
+      "scale": 0.57,
+      "offset": -0.06,
+      "name": "Tumor",
+      "text": "A Tier 2 creature. 24 health, no armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/envoy)Envoy$() or a $(l:creatures/nephthys)Nephthys$() throws one at you. So does $(l:mobs/hive)the Hive$().$(li)Can turn up in any building.$(li)Sometimes in the streets."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Bursts two seconds after it lands, into up to six creatures. The more you hurt it first, the fewer come out.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives.$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

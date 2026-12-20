@@ -44,7 +44,7 @@
   "item.phayriosisreborn.raw_plutonium.description_3": "§7可烧炼成Plutonium-238 Ingot，也可直接作为持久的燃料。",
   "item.phayriosisreborn.redstone_battery.description_2": "§7用于制作Plasma Battery。",
   "item.phayriosisreborn.refined_plasma.description_1": "§8在富集仓中由Unrefined Plasma精炼而成。",
-  "item.phayriosisreborn.refined_plasma.description_2": "§7用于制作Plasma Ingot、Applied Armorer的枪械和弹药，以及T7材料包。",
+  "item.phayriosisreborn.refined_plasma.description_2": "§7用于制作Plasma Ingot。",
   "item.phayriosisreborn.unrefined_plasma.description_1": "§8开采自Umbra上的Rich Plasmaslate。",
   "item.phayriosisreborn.unrefined_plasma.description_2": "§7在富集仓中精炼成Refined Plasma。"
 }

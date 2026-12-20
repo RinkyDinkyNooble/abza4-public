@@ -3,7 +3,7 @@
   "category": "equipment",
   "ingredients": [
     {
-      "item": "superbwarfare:virtual_material_pack"
+      "item": "superbwarfare:superb_material_pack"
     },
     {
       "item": "superbwarfare:crystal_action"
@@ -12,10 +12,7 @@
       "item": "superbwarfare:crystal_trigger"
     },
     {
-      "item": "ad_astra:calorite_plate"
-    },
-    {
-      "item": "superbwarfare:crystal_spring"
+      "item": "phayriosisreborn:dravarium_495_ingot"
     },
     {
       "item": "superbwarfare:crystal_spring"

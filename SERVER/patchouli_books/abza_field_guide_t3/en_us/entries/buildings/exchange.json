@@ -1,0 +1,22 @@
+{
+  "name": "Exchange",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t3_exchange.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Common in Tier 3 cities and towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)Up to 4 creatures.$(li)Sometimes a $(l:creatures/celestial_carrion)Celestial Carrion$().$(br2)Sometimes a safe locked by a code."
+    }
+  ]
+}

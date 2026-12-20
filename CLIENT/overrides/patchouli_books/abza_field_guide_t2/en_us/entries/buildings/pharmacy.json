@@ -1,0 +1,29 @@
+{
+  "name": "Pharmacy",
+  "icon": "abza:health_vial_t2",
+  "category": "patchouli:buildings",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t2_pharmacy.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Common in Tier 2 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)1 to 5 creatures.$(br2)One room is locked by a code. Sometimes a safe locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t2,abza:amber_vial,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"}",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of medicine. Usually a health vial, and sometimes an amber vial or blood packs."
+    }
+  ]
+}

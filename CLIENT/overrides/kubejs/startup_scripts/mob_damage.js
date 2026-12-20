@@ -1,5 +1,6 @@
-// Mob damage to players, final bosses against plain bullets, creatures against weapon classes, armour that grows with
-// wounds, bosses' last hits, credit for final boss kills, and natural spawns of mini-bosses, bosses and final bosses.
+// Mob damage to players, final bosses against plain bullets, creatures against weapon classes, blasts on the creatures
+// that ignore them, armour that grows with wounds, bosses' last hits, credit for final boss kills, and natural spawns of
+// mini-bosses, bosses and final bosses.
 // The numbers are in server_scripts/mob_stats_table.js.
 const $AbzaEntityType = Java.loadClass('net.minecraft.world.entity.EntityType')
 const $AbzaPlayer = Java.loadClass('net.minecraft.world.entity.player.Player')
@@ -70,6 +71,7 @@ function abzaUnattributedAttacker(target, source) {
 const ABZA_NEARBY_HITS = { 'minecraft:lightning_bolt': ['spore:verfall', 'spore:verfall_head', 'spore:conductor'] }
 const ABZA_NEARBY_RANGE = 48
 const $AbzaMob = Java.loadClass('net.minecraft.world.entity.Mob')
+const $AbzaLiving = Java.loadClass('net.minecraft.world.entity.LivingEntity')
 
 function abzaNearbyAttacker(target, source) {
     var ids = ABZA_NEARBY_HITS[abzaDamageType(source)]
@@ -107,6 +109,27 @@ function abzaWoundArmour(mob, row) {
     armour.setBaseValue(wound[1] > 0 ? Math.min(value, wound[1]) : value)
 }
 
+// Damage types with a factor of their own, in place of the factor of the mob that deals them: the myiatic creeper's blast
+const ABZA_TYPE_FACTORS = { 'entomophobia:myiatic_explode': 1 }
+
+// The same for explosions, by the mob that makes them ('shot': by what it throws)
+const ABZA_BLAST_FACTORS = {
+    'spore:volatile': 2.82, 'spore:inf_hazmat': 2.82, 'spore:chemist': 3.58,
+    'spore:griefer': 4.9, 'spore:griefer radioactive': 2.47, 'spore:busser': 4.9, 'spore:gargoyle': 4.9,
+    'spore:spitter shot': 4.9, 'spore:hindenburg shot': 5.97,
+    'spore:hindenburg': 0.935, 'spore:tumoroid_nuke': 0.935
+}
+const ABZA_GRIEFER_RADIOACTIVE = 2
+
+function abzaOwnFactor(source, direct, attacker) {
+    var own = ABZA_TYPE_FACTORS[abzaDamageType(source)]
+    if (own !== undefined || !source.is($AbzaDamageTypeTags.IS_EXPLOSION)) return own
+    var id = String($AbzaEntityType.getKey(attacker.getType()))
+    if (direct != attacker) id += ' shot'
+    else if (id == 'spore:griefer' && attacker.getTypeVariant() == ABZA_GRIEFER_RADIOACTIVE) id += ' radioactive'
+    return ABZA_BLAST_FACTORS[id]
+}
+
 // Before armour, after Superb Warfare passes part of a seated player's hit to the vehicle: mobs hit players at their
 // region's numbers; Superb Warfare's own damage (its vehicles, wrecks and shells) isn't a mob's hit
 function abzaPlayerHurt(event) {
@@ -118,7 +141,9 @@ function abzaPlayerHurt(event) {
     var attacker = source.getActual() || abzaUnattributedAttacker(target, source) || abzaNearbyAttacker(target, source)
     if (attacker && !(attacker instanceof $AbzaPlayer)) {
         var row = abzaMobRow(attacker)
-        if (row) event.setAmount(event.getAmount() * row[4])
+        var own = abzaOwnFactor(source, direct, attacker)
+        if (own !== undefined) event.setAmount(event.getAmount() * own)
+        else if (row) event.setAmount(event.getAmount() * row[4])
     }
 }
 
@@ -147,15 +172,19 @@ const ABZA_DAMAGE_CLASSES = {
 }
 const ABZA_GUN_CLASS = {}
 
-function abzaGunClass(bullet) {
-    if (!bullet || !bullet.getGunId || !$AbzaTimelessAPI) return null
-    var id = bullet.getGunId()
+// A gun id's weapon class (hit_markers.js reads it too)
+function abzaGunIdClass(id) {
+    if (!id || !$AbzaTimelessAPI) return null
     var key = String(id)
     if (!(key in ABZA_GUN_CLASS)) {
         var index = $AbzaTimelessAPI.getCommonGunIndex(id)
         ABZA_GUN_CLASS[key] = index.isPresent() ? ABZA_GUN_TYPES[String(index.get().getType())] || null : null
     }
     return ABZA_GUN_CLASS[key]
+}
+
+function abzaGunClass(bullet) {
+    return bullet && bullet.getGunId ? abzaGunIdClass(bullet.getGunId()) : null
 }
 
 function abzaWeaponClass(source) {
@@ -181,6 +210,126 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.living.LivingHurtEvent', ev
     var weapon = abzaWeaponClass(source)
     if (weapon && affinity[weapon]) event.setAmount(event.getAmount() * affinity[weapon])
 })
+
+// Blasts on the creatures that ignore them: any listed creature that takes no explosion, and these two. Each blast hurts
+// them as a projectile hit of Superb Warfare's, once, by the rule of the mod that made it, less with distance and cover.
+// A blast with no maker, or made by a creature of the same mod, leaves them alone.
+const ABZA_BLASTPROOF = ['undead_revamp2:clogger', 'undead_revamp2:theheavy']
+const ABZA_BLAST = { target: null }
+const $AbzaExplosion = Java.loadClass('net.minecraft.world.level.Explosion')
+const $AbzaDetonateEvent = Java.loadClass('net.minecraftforge.event.level.ExplosionEvent$Detonate')
+
+// Whether a creature died to a blast: an explosion's own damage, or the projectile hit below (mob_drops.js reads it)
+function abzaDiedToBlast(entity, source) {
+    return source.is($AbzaDamageTypeTags.IS_EXPLOSION) || ABZA_BLAST.target == entity
+}
+
+function abzaModOf(entity) {
+    return String($AbzaEntityType.getKey(entity.getType())).split(':')[0]
+}
+
+function abzaIgnoresBlasts(entity) {
+    if (!(entity instanceof $AbzaMob) || !entity.isAlive() || !abzaMobRow(entity)) return false
+    return entity.ignoreExplosion() || ABZA_BLASTPROOF.indexOf(String($AbzaEntityType.getKey(entity.getType()))) >= 0
+}
+
+// The explosions of Superb Warfare (shell), TaCZ (gun) and LR Tactical (grenade), and what reading them takes
+const ABZA_BLASTS = {}
+try {
+    ABZA_BLASTS.shell = Java.loadClass('com.atsuishio.superbwarfare.tools.CustomExplosion')
+    ABZA_BLASTS.shellConfig = Java.loadClass('com.atsuishio.superbwarfare.config.server.ExplosionConfig')
+    ABZA_BLASTS.damage = Java.loadClass('com.atsuishio.superbwarfare.init.ModDamageTypes')
+    ABZA_BLASTS.gun = Java.loadClass('com.tacz.guns.util.block.ProjectileExplosion')
+    ABZA_BLASTS.gunConfig = Java.loadClass('com.tacz.guns.config.sync.SyncConfig')
+    ABZA_BLASTS.gunOperator = Java.loadClass('com.tacz.guns.api.entity.IGunOperator')
+    ABZA_BLASTS.grenade = Java.loadClass('me.xjqsh.lrtactical.util.CustomExplosion')
+    $AbzaForgeBus.addListener($AbzaEventPriority.LOWEST, false, $AbzaDetonateEvent, event => abzaBlastproofHurt(event))
+} catch (error) {
+    console.error('mob_damage.js: the blast listener could not be registered: ' + error)
+}
+
+// The blast damage of a TaCZ bullet: from the gun in its shooter's hands with its attachments when the blast is that
+// gun's, else from the bullet's own gun
+function abzaBulletBlast(bullet, shooter, radius) {
+    var data = null
+    if (shooter instanceof $AbzaLiving) {
+        var held = ABZA_BLASTS.gunOperator.fromLivingEntity(shooter).getCacheProperty()
+        data = held ? held.getCache('explosion') : null
+    }
+    if (!data || !data.isExplode() || Math.abs(data.getRadius() - radius) > 0.01) {
+        var index = bullet && bullet.getGunId ? $AbzaTimelessAPI.getCommonGunIndex(bullet.getGunId()) : null
+        data = index && index.isPresent() ? index.get().getBulletData().getExplosionData() : null
+    }
+    return data ? data.getDamage() * ABZA_BLASTS.gunConfig.DAMAGE_BASE_MULTIPLIER.get() : 0
+}
+
+// A blast's reach, its full damage, the least share of it that passes cover, and whether it falls in a straight line
+// with distance (TaCZ's) or on vanilla's curve (Superb Warfare's, LR Tactical's, and any other's from its radius)
+function abzaBlastRule(explosion, maker, direct) {
+    if (explosion instanceof ABZA_BLASTS.shell) {
+        return {
+            reach: explosion.getRadius() * 2, power: explosion.getDamage(), line: false,
+            cover: ABZA_BLASTS.shellConfig.EXPLOSION_PENETRATION_RATIO.get() * 0.01
+        }
+    }
+    var radius = explosion.superbwarfare$getRadius()
+    if (explosion instanceof ABZA_BLASTS.gun) {
+        return { reach: radius, power: abzaBulletBlast(direct, maker, radius), line: true, cover: 0 }
+    }
+    if (explosion instanceof ABZA_BLASTS.grenade) return { reach: radius * 2, power: direct.getDamage(), line: false, cover: 0.01 }
+    return { reach: radius * 2, power: radius * 14, line: false, cover: 0 }
+}
+
+// What a blast does to a creature: a straight fall is measured from the nearest point of its body, the curve from its feet
+function abzaBlastAmount(rule, centre, mob) {
+    var x = centre.x(), y = centre.y(), z = centre.z()
+    if (rule.line) {
+        var body = mob.getBoundingBox()
+        x -= Math.max(body.minX, Math.min(x, body.maxX))
+        y -= Math.max(body.minY, Math.min(y, body.maxY))
+        z -= Math.max(body.minZ, Math.min(z, body.maxZ))
+    } else {
+        x -= mob.getX()
+        y -= mob.getY()
+        z -= mob.getZ()
+    }
+    var distance = Math.sqrt(x * x + y * y + z * z)
+    var share = rule.reach > 0 ? 1 - distance / rule.reach : 0
+    if (share <= 0) return 0
+    share *= Math.max($AbzaExplosion.getSeenPercent(centre, mob), rule.cover)
+    return (rule.line ? share : (share * share + share) / 2) * rule.power
+}
+
+function abzaBlastproofHurt(event) {
+    var level = event.getLevel()
+    if (ABZA_BLAST.target || level.isClientSide()) return
+    var mobs = []
+    event.getAffectedEntities().forEach(entity => {
+        if (abzaIgnoresBlasts(entity)) mobs.push(entity)
+    })
+    if (mobs.length == 0) return
+    var explosion = event.getExplosion()
+    var source = explosion.getDamageSource()
+    var direct = source.getImmediate()
+    var attacker = source.getActual()
+    var maker = attacker || direct
+    if (!maker) return
+    var rule = abzaBlastRule(explosion, maker, direct)
+    var centre = explosion.getPosition()
+    mobs.forEach(mob => {
+        if (abzaModOf(maker) == abzaModOf(mob)) return
+        var amount = abzaBlastAmount(rule, centre, mob)
+        if (amount <= 0 || !mob.isAlive()) return
+        ABZA_BLAST.target = mob
+        try {
+            mob.attack(ABZA_BLASTS.damage.causeProjectileHitDamage(level.registryAccess(), direct, attacker), amount)
+        } finally {
+            ABZA_BLAST.target = null
+        }
+        // Superb Warfare's blasts leave no hit immunity behind
+        if (explosion instanceof ABZA_BLASTS.shell) mob.invulnerableTime = 1
+    })
+}
 
 // After armour: the time of a player's last hit on a boss or final boss, and the damage each player deals to a final
 // boss, kept on the mob

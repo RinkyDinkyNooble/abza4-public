@@ -1,0 +1,74 @@
+{
+    "Id": 1202,
+    "ModRev": 18,
+    "Type": 5,
+    "Title": "Bags for the crew",
+    "Text": "The crew wants to start going ashore. Bring Teddy three Tier 1 Backpacks and a Tier 2 Backpack, all empty.",
+    "CompleteText": "Look at them. They'll want wages next.
+
+My last drop wasn't a bank. It was a hatch in a grove, with a code so I needn't knock. I never stopped the van. Here's the sheet. Nobody's expecting you.",
+    "CompleterNpc": "Teddy",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_100",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "tacz:attachment",
+                "Count": 1b,
+                "tag": {
+                    "AttachmentId": "tacz:grip_vertical_ranger"
+                }
+            },
+            {
+                "Slot": 3b,
+                "id": "abza:amber_vial",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "abza bunker @dp note",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 0,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestManual": [
+        {
+            "Slot": "Empty Tier 1 Backpacks",
+            "Value": 3
+        },
+        {
+            "Slot": "Empty Tier 2 Backpack",
+            "Value": 1
+        }
+    ]
+}

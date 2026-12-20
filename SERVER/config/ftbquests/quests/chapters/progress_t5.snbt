@@ -20,8 +20,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 36.75d
-			x: 15.75d
+			width: 44.92d
+			x: 19.25d
 			y: -2.62d
 		}
 		{
@@ -31,8 +31,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 36.75d
-			x: 15.75d
+			width: 44.92d
+			x: 19.25d
 			y: 2.62d
 		}
 		{
@@ -54,8 +54,16 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 31.5d
+			x: 38.5d
 			y: 0.0d
+		}
+		{
+			height: 9.22d
+			image: "abza:textures/quests/ores_t5.png"
+			rotation: 0.0d
+			width: 3.85d
+			x: 19.25d
+			y: 8.18d
 		}
 	]
 	order_index: 4
@@ -101,6 +109,8 @@
 			description: [
 				"&6&lOstrum&r: y -40 to 64"
 				"&eAmethyst&r: in geodes"
+				""
+				"The chart under the map shows each ore's heights. &6Gold frame&r: the signature ore."
 			]
 			icon: "ad_astra:raw_ostrum"
 			id: "6B0747472CF3DEEE"
@@ -120,25 +130,51 @@
 				}
 			]
 			title: "Cinder's Ores"
-			x: 7.88d
+			x: 7.7d
 			y: -2.62d
 		}
 		{
-			icon: "mekanism:thermal_evaporation_controller"
-			id: "11153C2ECF237C4E"
-			shape: "gear"
+			description: [
+				"&cSulfuric acid does nothing to ostrum.&r &eHydrofluoric acid&r dissolves it."
+				""
+				"The Level 3 Rocket's engine takes &e2&r."
+			]
+			icon: "abza:ostrum_crystal"
+			id: "6D0465F303C64D50"
+			shape: "circle"
 			tasks: [
 				{
-					id: "06673C1B0B69D00B"
-					item: "mekanism:thermal_evaporation_controller"
+					id: "0BAE9029A665FA69"
+					item: "abza:ostrum_crystal"
 					type: "item"
 				}
 			]
-			title: "Liquid Lithium"
-			x: 15.75d
+			title: "Ostrum Crystal"
+			x: 15.4d
 			y: -2.62d
 		}
 		{
+			description: [
+				"The Tier 5 Material Pack takes it."
+			]
+			icon: "abza:eye_lens"
+			id: "27FFB9B14C8B6F34"
+			shape: "circle"
+			tasks: [
+				{
+					id: "6ACD1D378B6C84E5"
+					item: "abza:eye_lens"
+					type: "item"
+				}
+			]
+			title: "eYe Lens"
+			x: 23.1d
+			y: -2.62d
+		}
+		{
+			dependencies: [
+				"27FFB9B14C8B6F34"
+			]
 			description: [
 				"Every Tier 5 gun needs some."
 			]
@@ -153,7 +189,7 @@
 				}
 			]
 			title: "Tier 5 Material Pack"
-			x: 23.62d
+			x: 30.8d
 			y: -2.62d
 		}
 		{
@@ -205,11 +241,19 @@
 			y: 2.62d
 		}
 		{
+			description: [
+				"&ePistols&r: Ember, Firebrand"
+				"&eSubmachine guns&r: Tinder"
+				"&eRifles&r: Pyre, Kiln, Crucible"
+				"&eShotguns&r: Caldera"
+				"&eSniper rifles&r: Flashpoint"
+				"&eMachine guns&r: Bellows"
+			]
 			icon: {
 				id: "tacz:modern_kinetic_gun"
 				Count: 1b
 				tag: {
-					GunId: "tacz:m9a4"
+					GunId: "tacz:qbz_95"
 				}
 			}
 			id: "4DC152D7CCEE2CA4"
@@ -230,14 +274,109 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m9a4\"})nbt(fuzzy:{GunId:\"tacz:ump45\"})nbt(fuzzy:{GunId:\"tacz:db_long\"})nbt(fuzzy:{GunId:\"tacz:qbz_95\"})nbt(fuzzy:{GunId:\"tacz:scar_l\"})nbt(fuzzy:{GunId:\"tacz:spr15hb\"})nbt(fuzzy:{GunId:\"tacz:m107\"})nbt(fuzzy:{GunId:\"tacz:m249\"})nbt(fuzzy:{GunId:\"tacz:taurus500\"})nbt(fuzzy:{GunId:\"tacz:scar_h\"})nbt(fuzzy:{GunId:\"tacz:ai_awp\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m9a4\"})nbt(fuzzy:{GunId:\"tacz:taurus500\"}))"
 						}
 					}
-					title: "Any Tier 5 gun"
+					title: "A pistol"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:ump45"
+						}
+					}
+					id: "7F683F2C3083A351"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:ump45\"}))"
+						}
+					}
+					title: "A submachine gun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:qbz_95"
+						}
+					}
+					id: "7CB4F8B43DC72F09"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:qbz_95\"})nbt(fuzzy:{GunId:\"tacz:scar_l\"})nbt(fuzzy:{GunId:\"tacz:scar_h\"}))"
+						}
+					}
+					title: "A rifle"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:db_long"
+						}
+					}
+					id: "2DE6817D0BBCB18A"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:db_long\"}))"
+						}
+					}
+					title: "A shotgun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:ai_awp"
+						}
+					}
+					id: "382EBCB387828A7D"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:ai_awp\"}))"
+						}
+					}
+					title: "A sniper rifle"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "tacz:m249"
+						}
+					}
+					id: "36367AC6957F932F"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m249\"}))"
+						}
+					}
+					title: "A machine gun"
 					type: "item"
 				}
 			]
-			title: "A Tier 5 Gun"
+			title: "Tier 5 Guns"
 			x: 10.5d
 			y: 2.62d
 		}
@@ -304,6 +443,31 @@
 			y: 2.62d
 		}
 		{
+			description: [
+				"Cinder's final boss: &e+25 max health&r for everyone who deals a tenth of its health."
+			]
+			icon: "the_eyes_are_back:destroyer_spawn_egg"
+			id: "5550F549DC9A84EA"
+			optional: true
+			shape: "hexagon"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "the_eyes_are_back:destroyer_spawn_egg"
+					id: "2DB331CE62073419"
+					stage: "abza_final_t5"
+					title: "Defeat the Destroyer"
+					type: "gamestage"
+				}
+			]
+			title: "The Destroyer"
+			x: 21.0d
+			y: 2.62d
+		}
+		{
+			description: [
+				"Holds oxygen, like the space suits."
+			]
 			icon: "trol_armor:mk_1_chestplate"
 			id: "4BCD6E22E75B9545"
 			shape: "hexagon"
@@ -335,7 +499,7 @@
 				}
 			]
 			title: "Super Earth Armour"
-			x: 21.0d
+			x: 24.5d
 			y: 2.62d
 		}
 		{
@@ -354,12 +518,12 @@
 				}
 			]
 			title: "Level 3 Rocket"
-			x: 24.5d
+			x: 28.0d
 			y: 2.62d
 		}
 		{
 			description: [
-				"The Level 3 Rocket burns &e1 bucket&r a launch."
+				"The Level 3 Rocket burns &e1 bucket&r a launch. The &eEvaporation Plant&r makes it from brine."
 			]
 			icon: "mekanism:lithium_bucket"
 			id: "069CF67890DD4E8B"
@@ -372,7 +536,36 @@
 				}
 			]
 			title: "Lithium Fuel"
-			x: 28.0d
+			x: 31.5d
+			y: 2.62d
+		}
+		{
+			description: [
+				"&eLena&r and &eMajor Bello&r each want something. They're at the camp."
+			]
+			icon: "minecraft:writable_book"
+			id: "54761FDAD92984C8"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "minecraft:writable_book"
+					id: "4CBA0189C3C069E2"
+					stage: "abza_q_order_lena_t5"
+					title: "Lena's order"
+					type: "gamestage"
+				}
+				{
+					icon: "minecraft:writable_book"
+					id: "4EF67C25D2914651"
+					stage: "abza_q_order_bello_t5"
+					title: "Major Bello's order"
+					type: "gamestage"
+				}
+			]
+			title: "Work on Cinder"
+			x: 35.0d
 			y: 2.62d
 		}
 		{
@@ -391,7 +584,7 @@
 				}
 			]
 			title: "Ashen Gaze Vaccine"
-			x: 31.5d
+			x: 38.5d
 			y: 0.0d
 		}
 	]

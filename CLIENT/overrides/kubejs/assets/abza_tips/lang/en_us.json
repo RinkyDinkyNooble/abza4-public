@@ -3,6 +3,7 @@
   "abza_tips.tip.combat_final_bosses": "Final bosses take only §e10%%§r damage from normal bullets.",
   "abza_tips.tip.combat_repairs": "§eGunsmiths§r repair your gear for a price.",
   "abza_tips.tip.combat_rounds": "Mobs drop §eammo for the gun that killed them§r. Explosion kills drop nothing.",
+  "abza_tips.tip.combat_skills": "Each kind of gun has a §eskill tree§r that grows with your kills. Press §eP§r to open it.",
   "abza_tips.tip.combat_tier_damage": "Mobs' health, damage and power §edouble§r with each region.",
   "abza_tips.tip.combat_vehicles": "Landing a helicopter faster than §e8 m/s§r may damage it.",
   "abza_tips.tip.scavenging_airdrops": "An unopened §eair drop§r gets stolen after §e5 minutes§r with nobody within 32 blocks.",

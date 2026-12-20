@@ -1,0 +1,26 @@
+{
+  "name": "Myiatic Chicken",
+  "icon": "entomophobia:myiatic_chicken_spawn",
+  "category": "patchouli:creatures",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "entomophobia:myiatic_chicken",
+      "scale": 0.396,
+      "offset": -0.22,
+      "name": "Myiatic Chicken",
+      "text": "A Tier 3 creature. 44 health, 1 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns across Tier 3's land, at night or in the dark.$(li)Comes alone or in groups of up to 3.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on every horde night."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

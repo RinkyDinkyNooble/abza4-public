@@ -1,0 +1,8 @@
+{
+  "slot": "abza:ammo/slot/umbra_pistol",
+  "shell": {
+    "model": "tacz:shell/9mm_shell",
+    "texture": "tacz:shell/9mm_shell"
+  },
+  "tracer_color": "#4DFF9A"
+}

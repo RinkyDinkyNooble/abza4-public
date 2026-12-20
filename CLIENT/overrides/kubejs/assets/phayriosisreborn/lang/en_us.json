@@ -44,7 +44,7 @@
   "item.phayriosisreborn.raw_plutonium.description_3": "§7Smelt it into Plutonium-238 Ingots, or burn it as a long-lasting fuel.",
   "item.phayriosisreborn.redstone_battery.description_2": "§7Used to make Plasma Batteries.",
   "item.phayriosisreborn.refined_plasma.description_1": "§8Refined from Unrefined Plasma in an enrichment chamber.",
-  "item.phayriosisreborn.refined_plasma.description_2": "§7Used in Plasma Ingots, Applied Armorer's guns and rounds, and the Tier 7 Material Pack.",
+  "item.phayriosisreborn.refined_plasma.description_2": "§7Used in Plasma Ingots.",
   "item.phayriosisreborn.unrefined_plasma.description_1": "§8Mined from Rich Plasmaslate on Umbra.",
   "item.phayriosisreborn.unrefined_plasma.description_2": "§7Refined into Refined Plasma in an enrichment chamber."
 }

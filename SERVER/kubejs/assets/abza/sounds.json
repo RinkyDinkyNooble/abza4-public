@@ -39,6 +39,162 @@
       }
     ]
   },
+  "music.t3": {
+    "sounds": [
+      {
+        "name": "abza:music/t3_lights",
+        "stream": true
+      },
+      {
+        "name": "abza:music/t3_swarm",
+        "stream": true
+      },
+      {
+        "name": "abza:music/t3_corps",
+        "stream": true
+      }
+    ]
+  },
+  "music.cinder": {
+    "sounds": [
+      {
+        "name": "abza:music/cinder_ash",
+        "stream": true
+      },
+      {
+        "name": "abza:music/cinder_watchers",
+        "stream": true
+      },
+      {
+        "name": "abza:music/cinder_gift",
+        "stream": true
+      }
+    ]
+  },
+  "music.eden": {
+    "sounds": [
+      {
+        "name": "abza:music/eden_overgrowth",
+        "stream": true
+      },
+      {
+        "name": "abza:music/eden_body",
+        "stream": true
+      },
+      {
+        "name": "abza:music/eden_many",
+        "stream": true
+      }
+    ]
+  },
+  "music.umbra": {
+    "sounds": [
+      {
+        "name": "abza:music/umbra_dark",
+        "stream": true
+      },
+      {
+        "name": "abza:music/umbra_clock",
+        "stream": true
+      },
+      {
+        "name": "abza:music/umbra_last",
+        "stream": true
+      }
+    ]
+  },
+  "music.interloper": {
+    "sounds": [
+      {
+        "name": "abza:music/interloper_ground",
+        "stream": true
+      },
+      {
+        "name": "abza:music/interloper_collector",
+        "stream": true
+      }
+    ]
+  },
+  "place.underground": {
+    "sounds": [
+      {
+        "name": "abza:music/underground",
+        "stream": true
+      }
+    ]
+  },
+  "place.moon_surface": {
+    "sounds": [
+      {
+        "name": "abza:music/moon_surface",
+        "stream": true
+      }
+    ]
+  },
+  "place.moon_station": {
+    "sounds": [
+      {
+        "name": "abza:music/moon_station",
+        "stream": true
+      }
+    ]
+  },
+  "moment.horde": {
+    "sounds": [
+      {
+        "name": "abza:music/horde",
+        "stream": true
+      }
+    ]
+  },
+  "moment.dawn": {
+    "sounds": [
+      {
+        "name": "abza:music/dawn",
+        "stream": true
+      }
+    ]
+  },
+  "moment.boss": {
+    "sounds": [
+      {
+        "name": "abza:music/boss",
+        "stream": true
+      }
+    ]
+  },
+  "moment.boss_end": {
+    "sounds": [
+      {
+        "name": "abza:music/boss_end",
+        "stream": true
+      }
+    ]
+  },
+  "moment.final_boss": {
+    "sounds": [
+      {
+        "name": "abza:music/final_boss",
+        "stream": true
+      }
+    ]
+  },
+  "moment.final_boss_end": {
+    "sounds": [
+      {
+        "name": "abza:music/final_boss_end",
+        "stream": true
+      }
+    ]
+  },
+  "moment.death": {
+    "sounds": [
+      {
+        "name": "abza:music/death",
+        "stream": true
+      }
+    ]
+  },
   "block.front_door.open": {
     "subtitle": "subtitles.block.door.toggle",
     "sounds": [

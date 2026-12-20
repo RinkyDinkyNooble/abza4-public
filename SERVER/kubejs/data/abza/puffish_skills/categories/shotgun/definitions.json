@@ -1,0 +1,1570 @@
+{
+  "climb": {
+    "title": {
+      "translate": "abza_skills.title.climb"
+    },
+    "description": {
+      "translate": "abza_skills.line.climb",
+      "with": [
+        "2%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/climb_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_steady_small_locked.png",
+        "available": "abza:textures/skills/frame_steady_small_available.png",
+        "affordable": "abza:textures/skills/frame_steady_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_steady_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_steady_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_vertical_recoil",
+          "value": -0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "hip": {
+    "title": {
+      "translate": "abza_skills.title.hip"
+    },
+    "description": {
+      "translate": "abza_skills.line.hip",
+      "with": [
+        "1%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/hip_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_steady_small_locked.png",
+        "available": "abza:textures/skills/frame_steady_small_available.png",
+        "affordable": "abza:textures/skills/frame_steady_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_steady_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_steady_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_hip_fire_accuracy",
+          "value": 0.0101,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "recoil": {
+    "title": {
+      "translate": "abza_skills.title.recoil"
+    },
+    "description": {
+      "translate": "abza_skills.line.recoil",
+      "with": [
+        "2%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/recoil_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_steady_small_locked.png",
+        "available": "abza:textures/skills/frame_steady_small_available.png",
+        "affordable": "abza:textures/skills/frame_steady_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_steady_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_steady_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_recoil",
+          "value": -0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "hip_big": {
+    "title": {
+      "translate": "abza_skills.title.hip"
+    },
+    "description": {
+      "translate": "abza_skills.line.hip",
+      "with": [
+        "2%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/hip.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_steady_big_locked.png",
+        "available": "abza:textures/skills/frame_steady_big_available.png",
+        "affordable": "abza:textures/skills/frame_steady_big_affordable.png",
+        "unlocked": "abza:textures/skills/frame_steady_big_unlocked.png",
+        "excluded": "abza:textures/skills/frame_steady_big_excluded.png"
+      }
+    },
+    "size": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_hip_fire_accuracy",
+          "value": 0.02041,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "aimed": {
+    "title": {
+      "translate": "abza_skills.title.aimed"
+    },
+    "description": {
+      "translate": "abza_skills.line.aimed",
+      "with": [
+        "1%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/aimed_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_steady_small_locked.png",
+        "available": "abza:textures/skills/frame_steady_small_available.png",
+        "affordable": "abza:textures/skills/frame_steady_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_steady_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_steady_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_ads_accuracy",
+          "value": 0.0101,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "climb_big": {
+    "title": {
+      "translate": "abza_skills.title.climb"
+    },
+    "description": {
+      "translate": "abza_skills.line.climb",
+      "with": [
+        "4%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/climb.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_steady_big_locked.png",
+        "available": "abza:textures/skills/frame_steady_big_available.png",
+        "affordable": "abza:textures/skills/frame_steady_big_affordable.png",
+        "unlocked": "abza:textures/skills/frame_steady_big_unlocked.png",
+        "excluded": "abza:textures/skills/frame_steady_big_excluded.png"
+      }
+    },
+    "size": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_vertical_recoil",
+          "value": -0.04,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "side": {
+    "title": {
+      "translate": "abza_skills.title.side"
+    },
+    "description": {
+      "translate": "abza_skills.line.side",
+      "with": [
+        "2%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/side_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_steady_small_locked.png",
+        "available": "abza:textures/skills/frame_steady_small_available.png",
+        "affordable": "abza:textures/skills/frame_steady_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_steady_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_steady_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_horizontal_recoil",
+          "value": -0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "hip_kick": {
+    "title": {
+      "translate": "abza_skills.title.hip_kick"
+    },
+    "description": {
+      "translate": "abza_skills.line.hip_kick",
+      "with": [
+        "2%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/hip_kick_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_steady_small_locked.png",
+        "available": "abza:textures/skills/frame_steady_small_available.png",
+        "affordable": "abza:textures/skills/frame_steady_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_steady_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_steady_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_hip_fire_recoil",
+          "value": -0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "hip_kick_big": {
+    "title": {
+      "translate": "abza_skills.title.hip_kick"
+    },
+    "description": {
+      "translate": "abza_skills.line.hip_kick",
+      "with": [
+        "4%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/hip_kick.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_steady_big_locked.png",
+        "available": "abza:textures/skills/frame_steady_big_available.png",
+        "affordable": "abza:textures/skills/frame_steady_big_affordable.png",
+        "unlocked": "abza:textures/skills/frame_steady_big_unlocked.png",
+        "excluded": "abza:textures/skills/frame_steady_big_excluded.png"
+      }
+    },
+    "size": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_hip_fire_recoil",
+          "value": -0.04,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "aimed_big": {
+    "title": {
+      "translate": "abza_skills.title.aimed"
+    },
+    "description": {
+      "translate": "abza_skills.line.aimed",
+      "with": [
+        "2%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/aimed.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_steady_big_locked.png",
+        "available": "abza:textures/skills/frame_steady_big_available.png",
+        "affordable": "abza:textures/skills/frame_steady_big_affordable.png",
+        "unlocked": "abza:textures/skills/frame_steady_big_unlocked.png",
+        "excluded": "abza:textures/skills/frame_steady_big_excluded.png"
+      }
+    },
+    "size": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_ads_accuracy",
+          "value": 0.02041,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "side_big": {
+    "title": {
+      "translate": "abza_skills.title.side"
+    },
+    "description": {
+      "translate": "abza_skills.line.side",
+      "with": [
+        "4%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/side.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_steady_big_locked.png",
+        "available": "abza:textures/skills/frame_steady_big_available.png",
+        "affordable": "abza:textures/skills/frame_steady_big_affordable.png",
+        "unlocked": "abza:textures/skills/frame_steady_big_unlocked.png",
+        "excluded": "abza:textures/skills/frame_steady_big_excluded.png"
+      }
+    },
+    "size": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_horizontal_recoil",
+          "value": -0.04,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "draw": {
+    "title": {
+      "translate": "abza_skills.title.draw"
+    },
+    "description": {
+      "translate": "abza_skills.line.draw",
+      "with": [
+        "2%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/draw_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_quick_small_locked.png",
+        "available": "abza:textures/skills/frame_quick_small_available.png",
+        "affordable": "abza:textures/skills/frame_quick_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_quick_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_quick_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_draw_speed",
+          "value": 0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "sights": {
+    "title": {
+      "translate": "abza_skills.title.sights"
+    },
+    "description": {
+      "translate": "abza_skills.line.sights",
+      "with": [
+        "2%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/sights_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_quick_small_locked.png",
+        "available": "abza:textures/skills/frame_quick_small_available.png",
+        "affordable": "abza:textures/skills/frame_quick_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_quick_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_quick_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_ads_speed",
+          "value": 0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "reload": {
+    "title": {
+      "translate": "abza_skills.title.reload"
+    },
+    "description": {
+      "translate": "abza_skills.line.reload",
+      "with": [
+        "1%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/reload_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_quick_small_locked.png",
+        "available": "abza:textures/skills/frame_quick_small_available.png",
+        "affordable": "abza:textures/skills/frame_quick_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_quick_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_quick_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_reload_speed",
+          "value": 0.01,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "sights_big": {
+    "title": {
+      "translate": "abza_skills.title.sights"
+    },
+    "description": {
+      "translate": "abza_skills.line.sights",
+      "with": [
+        "4%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/sights.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_quick_big_locked.png",
+        "available": "abza:textures/skills/frame_quick_big_available.png",
+        "affordable": "abza:textures/skills/frame_quick_big_affordable.png",
+        "unlocked": "abza:textures/skills/frame_quick_big_unlocked.png",
+        "excluded": "abza:textures/skills/frame_quick_big_excluded.png"
+      }
+    },
+    "size": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_ads_speed",
+          "value": 0.04,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "walk_1": {
+    "title": {
+      "translate": "abza_skills.title.hands"
+    },
+    "description": {
+      "translate": "abza_skills.line.hands",
+      "with": [
+        "5%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/hands_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_quick_small_locked.png",
+        "available": "abza:textures/skills/frame_quick_small_available.png",
+        "affordable": "abza:textures/skills/frame_quick_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_quick_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_quick_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "abza_skill_shotgun_walk_1"
+        }
+      }
+    ]
+  },
+  "walk_2": {
+    "title": {
+      "translate": "abza_skills.title.hands"
+    },
+    "description": {
+      "translate": "abza_skills.line.hands",
+      "with": [
+        "5%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/hands_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_quick_small_locked.png",
+        "available": "abza:textures/skills/frame_quick_small_available.png",
+        "affordable": "abza:textures/skills/frame_quick_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_quick_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_quick_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "abza_skill_shotgun_walk_2"
+        }
+      }
+    ]
+  },
+  "draw_big": {
+    "title": {
+      "translate": "abza_skills.title.draw"
+    },
+    "description": {
+      "translate": "abza_skills.line.draw",
+      "with": [
+        "4%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/draw.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_quick_big_locked.png",
+        "available": "abza:textures/skills/frame_quick_big_available.png",
+        "affordable": "abza:textures/skills/frame_quick_big_affordable.png",
+        "unlocked": "abza:textures/skills/frame_quick_big_unlocked.png",
+        "excluded": "abza:textures/skills/frame_quick_big_excluded.png"
+      }
+    },
+    "size": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_draw_speed",
+          "value": 0.04,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "walk_3": {
+    "title": {
+      "translate": "abza_skills.title.stride"
+    },
+    "description": {
+      "translate": "abza_skills.line.stride",
+      "with": [
+        "1%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/stride_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_quick_small_locked.png",
+        "available": "abza:textures/skills/frame_quick_small_available.png",
+        "affordable": "abza:textures/skills/frame_quick_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_quick_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_quick_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "abza_skill_shotgun_walk_3"
+        }
+      }
+    ]
+  },
+  "walk_4": {
+    "title": {
+      "translate": "abza_skills.title.stride"
+    },
+    "description": {
+      "translate": "abza_skills.line.stride",
+      "with": [
+        "1%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/stride_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_quick_small_locked.png",
+        "available": "abza:textures/skills/frame_quick_small_available.png",
+        "affordable": "abza:textures/skills/frame_quick_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_quick_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_quick_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "abza_skill_shotgun_walk_4"
+        }
+      }
+    ]
+  },
+  "walk_5": {
+    "title": {
+      "translate": "abza_skills.title.stride"
+    },
+    "description": {
+      "translate": "abza_skills.line.stride",
+      "with": [
+        "1%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/stride_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_quick_small_locked.png",
+        "available": "abza:textures/skills/frame_quick_small_available.png",
+        "affordable": "abza:textures/skills/frame_quick_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_quick_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_quick_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "abza_skill_shotgun_walk_5"
+        }
+      }
+    ]
+  },
+  "walk_6": {
+    "title": {
+      "translate": "abza_skills.title.stride"
+    },
+    "description": {
+      "translate": "abza_skills.line.stride",
+      "with": [
+        "1%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/stride_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_quick_small_locked.png",
+        "available": "abza:textures/skills/frame_quick_small_available.png",
+        "affordable": "abza:textures/skills/frame_quick_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_quick_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_quick_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "abza_skill_shotgun_walk_6"
+        }
+      }
+    ]
+  },
+  "walk_7": {
+    "title": {
+      "translate": "abza_skills.title.hands"
+    },
+    "description": {
+      "translate": "abza_skills.line.hands",
+      "with": [
+        "5%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/hands_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_quick_small_locked.png",
+        "available": "abza:textures/skills/frame_quick_small_available.png",
+        "affordable": "abza:textures/skills/frame_quick_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_quick_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_quick_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "abza_skill_shotgun_walk_7"
+        }
+      }
+    ]
+  },
+  "walk_8": {
+    "title": {
+      "translate": "abza_skills.title.hands"
+    },
+    "description": {
+      "translate": "abza_skills.line.hands",
+      "with": [
+        "5%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/hands_small.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_quick_small_locked.png",
+        "available": "abza:textures/skills/frame_quick_small_available.png",
+        "affordable": "abza:textures/skills/frame_quick_small_affordable.png",
+        "unlocked": "abza:textures/skills/frame_quick_small_unlocked.png",
+        "excluded": "abza:textures/skills/frame_quick_small_excluded.png"
+      }
+    },
+    "size": 0.85,
+    "rewards": [
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "abza_skill_shotgun_walk_8"
+        }
+      }
+    ]
+  },
+  "walk_9": {
+    "title": {
+      "translate": "abza_skills.title.hands"
+    },
+    "description": {
+      "translate": "abza_skills.line.hands",
+      "with": [
+        "10%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/hands.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_quick_big_locked.png",
+        "available": "abza:textures/skills/frame_quick_big_available.png",
+        "affordable": "abza:textures/skills/frame_quick_big_affordable.png",
+        "unlocked": "abza:textures/skills/frame_quick_big_unlocked.png",
+        "excluded": "abza:textures/skills/frame_quick_big_excluded.png"
+      }
+    },
+    "size": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "abza_skill_shotgun_walk_9"
+        }
+      }
+    ]
+  },
+  "fork_1_up": {
+    "title": {
+      "translate": "abza_skills.title.shoulder"
+    },
+    "description": {
+      "text": "",
+      "extra": [
+        {
+          "translate": "abza_skills.line.aim_kick",
+          "with": [
+            "10%"
+          ]
+        },
+        "\n\n",
+        {
+          "translate": "abza_skills.choice",
+          "with": [
+            "10"
+          ]
+        }
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/fork_shoulder.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_fork_locked.png",
+        "available": "abza:textures/skills/frame_fork_available.png",
+        "affordable": "abza:textures/skills/frame_fork_affordable.png",
+        "unlocked": "abza:textures/skills/frame_fork_unlocked.png",
+        "excluded": "abza:textures/skills/frame_fork_excluded.png"
+      }
+    },
+    "size": 1.25,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_ads_recoil",
+          "value": -0.1,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "required_spent_points": 10
+  },
+  "fork_1_down": {
+    "title": {
+      "translate": "abza_skills.title.low_hold"
+    },
+    "description": {
+      "text": "",
+      "extra": [
+        {
+          "translate": "abza_skills.line.hip_kick",
+          "with": [
+            "10%"
+          ]
+        },
+        "\n\n",
+        {
+          "translate": "abza_skills.choice",
+          "with": [
+            "10"
+          ]
+        }
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/fork_low_hold.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_fork_locked.png",
+        "available": "abza:textures/skills/frame_fork_available.png",
+        "affordable": "abza:textures/skills/frame_fork_affordable.png",
+        "unlocked": "abza:textures/skills/frame_fork_unlocked.png",
+        "excluded": "abza:textures/skills/frame_fork_excluded.png"
+      }
+    },
+    "size": 1.25,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_hip_fire_recoil",
+          "value": -0.1,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "required_spent_points": 10
+  },
+  "fork_2_up": {
+    "title": {
+      "translate": "abza_skills.title.shove"
+    },
+    "description": {
+      "text": "",
+      "extra": [
+        {
+          "translate": "abza_skills.line.shove",
+          "with": [
+            "2"
+          ]
+        },
+        "\n\n",
+        {
+          "translate": "abza_skills.choice",
+          "with": [
+            "20"
+          ]
+        }
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/fork_shove.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_fork_locked.png",
+        "available": "abza:textures/skills/frame_fork_available.png",
+        "affordable": "abza:textures/skills/frame_fork_affordable.png",
+        "unlocked": "abza:textures/skills/frame_fork_unlocked.png",
+        "excluded": "abza:textures/skills/frame_fork_excluded.png"
+      }
+    },
+    "size": 1.25,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_knockback_base",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "required_spent_points": 20
+  },
+  "fork_2_down": {
+    "title": {
+      "translate": "abza_skills.title.quick_hands"
+    },
+    "description": {
+      "text": "",
+      "extra": [
+        {
+          "translate": "abza_skills.line.reload",
+          "with": [
+            "5%"
+          ]
+        },
+        "\n\n",
+        {
+          "translate": "abza_skills.choice",
+          "with": [
+            "20"
+          ]
+        }
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/fork_quick_hands.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_fork_locked.png",
+        "available": "abza:textures/skills/frame_fork_available.png",
+        "affordable": "abza:textures/skills/frame_fork_affordable.png",
+        "unlocked": "abza:textures/skills/frame_fork_unlocked.png",
+        "excluded": "abza:textures/skills/frame_fork_excluded.png"
+      }
+    },
+    "size": 1.25,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_reload_speed",
+          "value": 0.05,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "required_spent_points": 20
+  },
+  "fork_3_up": {
+    "title": {
+      "translate": "abza_skills.title.choke"
+    },
+    "description": {
+      "text": "",
+      "extra": [
+        {
+          "translate": "abza_skills.line.choke",
+          "with": [
+            "4%"
+          ]
+        },
+        "\n\n",
+        {
+          "translate": "abza_skills.choice",
+          "with": [
+            "30"
+          ]
+        }
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/fork_choke.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_fork_locked.png",
+        "available": "abza:textures/skills/frame_fork_available.png",
+        "affordable": "abza:textures/skills/frame_fork_affordable.png",
+        "unlocked": "abza:textures/skills/frame_fork_unlocked.png",
+        "excluded": "abza:textures/skills/frame_fork_excluded.png"
+      }
+    },
+    "size": 1.25,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_hip_fire_accuracy",
+          "value": 0.04167,
+          "operation": "multiply_total"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_ads_accuracy",
+          "value": 0.04167,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "required_spent_points": 30
+  },
+  "fork_3_down": {
+    "title": {
+      "translate": "abza_skills.title.on_the_move"
+    },
+    "description": {
+      "text": "",
+      "extra": [
+        {
+          "translate": "abza_skills.line.stride",
+          "with": [
+            "4%"
+          ]
+        },
+        "\n\n",
+        {
+          "translate": "abza_skills.choice",
+          "with": [
+            "30"
+          ]
+        }
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/fork_on_the_move.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_fork_locked.png",
+        "available": "abza:textures/skills/frame_fork_available.png",
+        "affordable": "abza:textures/skills/frame_fork_affordable.png",
+        "unlocked": "abza:textures/skills/frame_fork_unlocked.png",
+        "excluded": "abza:textures/skills/frame_fork_excluded.png"
+      }
+    },
+    "size": 1.25,
+    "rewards": [
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "abza_skill_shotgun_walk_10"
+        }
+      }
+    ],
+    "required_spent_points": 30
+  },
+  "recoil_big": {
+    "title": {
+      "translate": "abza_skills.title.recoil"
+    },
+    "description": {
+      "translate": "abza_skills.line.recoil",
+      "with": [
+        "4%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/recoil.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_steady_big_locked.png",
+        "available": "abza:textures/skills/frame_steady_big_available.png",
+        "affordable": "abza:textures/skills/frame_steady_big_affordable.png",
+        "unlocked": "abza:textures/skills/frame_steady_big_unlocked.png",
+        "excluded": "abza:textures/skills/frame_steady_big_excluded.png"
+      }
+    },
+    "size": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_recoil",
+          "value": -0.04,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "walk_11": {
+    "title": {
+      "translate": "abza_skills.title.stride"
+    },
+    "description": {
+      "translate": "abza_skills.line.stride",
+      "with": [
+        "2%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/stride.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_quick_big_locked.png",
+        "available": "abza:textures/skills/frame_quick_big_available.png",
+        "affordable": "abza:textures/skills/frame_quick_big_affordable.png",
+        "unlocked": "abza:textures/skills/frame_quick_big_unlocked.png",
+        "excluded": "abza:textures/skills/frame_quick_big_excluded.png"
+      }
+    },
+    "size": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:tag",
+        "data": {
+          "tag": "abza_skill_shotgun_walk_11"
+        }
+      }
+    ]
+  },
+  "fork_4_up": {
+    "title": {
+      "translate": "abza_skills.title.second_shot"
+    },
+    "description": {
+      "text": "",
+      "extra": [
+        {
+          "translate": "abza_skills.line.recoil",
+          "with": [
+            "10%"
+          ]
+        },
+        "\n\n",
+        {
+          "translate": "abza_skills.choice",
+          "with": [
+            "40"
+          ]
+        }
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/fork_second_shot.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_fork_locked.png",
+        "available": "abza:textures/skills/frame_fork_available.png",
+        "affordable": "abza:textures/skills/frame_fork_affordable.png",
+        "unlocked": "abza:textures/skills/frame_fork_unlocked.png",
+        "excluded": "abza:textures/skills/frame_fork_excluded.png"
+      }
+    },
+    "size": 1.25,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_recoil",
+          "value": -0.1,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "required_spent_points": 40
+  },
+  "fork_4_down": {
+    "title": {
+      "translate": "abza_skills.title.first_shot"
+    },
+    "description": {
+      "text": "",
+      "extra": [
+        {
+          "translate": "abza_skills.line.draw",
+          "with": [
+            "10%"
+          ]
+        },
+        "\n\n",
+        {
+          "translate": "abza_skills.choice",
+          "with": [
+            "40"
+          ]
+        }
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/fork_first_shot.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_fork_locked.png",
+        "available": "abza:textures/skills/frame_fork_available.png",
+        "affordable": "abza:textures/skills/frame_fork_affordable.png",
+        "unlocked": "abza:textures/skills/frame_fork_unlocked.png",
+        "excluded": "abza:textures/skills/frame_fork_excluded.png"
+      }
+    },
+    "size": 1.25,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_draw_speed",
+          "value": 0.1,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "required_spent_points": 40
+  },
+  "reload_big": {
+    "title": {
+      "translate": "abza_skills.title.reload"
+    },
+    "description": {
+      "translate": "abza_skills.line.reload",
+      "with": [
+        "2%"
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/reload.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_quick_big_locked.png",
+        "available": "abza:textures/skills/frame_quick_big_available.png",
+        "affordable": "abza:textures/skills/frame_quick_big_affordable.png",
+        "unlocked": "abza:textures/skills/frame_quick_big_unlocked.png",
+        "excluded": "abza:textures/skills/frame_quick_big_excluded.png"
+      }
+    },
+    "size": 1,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_reload_speed",
+          "value": 0.02,
+          "operation": "multiply_total"
+        }
+      }
+    ]
+  },
+  "end_steady": {
+    "title": {
+      "translate": "abza_skills.title.shotgun_steady"
+    },
+    "description": {
+      "text": "",
+      "extra": [
+        {
+          "translate": "abza_skills.line.shotgun_steady",
+          "with": [
+            "90%"
+          ]
+        },
+        "\n\n",
+        {
+          "translate": "abza_skills.choice",
+          "with": [
+            "50"
+          ]
+        },
+        " ",
+        {
+          "translate": "abza_skills.choice_reset"
+        }
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/shotgun_steady.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_ending_locked.png",
+        "available": "abza:textures/skills/frame_ending_available.png",
+        "affordable": "abza:textures/skills/frame_ending_affordable.png",
+        "unlocked": "abza:textures/skills/frame_ending_unlocked.png",
+        "excluded": "abza:textures/skills/frame_ending_excluded.png"
+      }
+    },
+    "size": 1.5,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_recoil",
+          "value": -0.9,
+          "operation": "multiply_total"
+        }
+      }
+    ],
+    "required_spent_points": 50
+  },
+  "end_quick": {
+    "title": {
+      "translate": "abza_skills.title.shotgun_quick"
+    },
+    "description": {
+      "text": "",
+      "extra": [
+        {
+          "translate": "abza_skills.line.shotgun_quick",
+          "with": [
+            "4"
+          ]
+        },
+        "\n\n",
+        {
+          "translate": "abza_skills.choice",
+          "with": [
+            "50"
+          ]
+        },
+        " ",
+        {
+          "translate": "abza_skills.choice_reset"
+        }
+      ]
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "abza:textures/skills/shotgun_quick.png"
+      }
+    },
+    "frame": {
+      "type": "texture",
+      "data": {
+        "locked": "abza:textures/skills/frame_ending_locked.png",
+        "available": "abza:textures/skills/frame_ending_available.png",
+        "affordable": "abza:textures/skills/frame_ending_affordable.png",
+        "unlocked": "abza:textures/skills/frame_ending_unlocked.png",
+        "excluded": "abza:textures/skills/frame_ending_excluded.png"
+      }
+    },
+    "size": 1.5,
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "tacz_attributes:shotgun_knockback_base",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      }
+    ],
+    "required_spent_points": 50
+  }
+}

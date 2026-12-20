@@ -1,0 +1,511 @@
+{
+  "s1_a": {
+    "x": -170,
+    "y": -40,
+    "definition": "recoil",
+    "root": true
+  },
+  "s1_b": {
+    "x": -138,
+    "y": -40,
+    "definition": "recoil"
+  },
+  "s1_z": {
+    "x": -106,
+    "y": -40,
+    "definition": "climb"
+  },
+  "s1_c": {
+    "x": -170,
+    "y": -72,
+    "definition": "aimed"
+  },
+  "s1_d": {
+    "x": -138,
+    "y": -72,
+    "definition": "aimed"
+  },
+  "s1_e": {
+    "x": -106,
+    "y": -72,
+    "definition": "hip"
+  },
+  "s1_f": {
+    "x": -170,
+    "y": -104,
+    "definition": "aimed"
+  },
+  "s1_g": {
+    "x": -138,
+    "y": -104,
+    "definition": "aimed_big"
+  },
+  "s1_h": {
+    "x": -106,
+    "y": -104,
+    "definition": "hip"
+  },
+  "s2_a": {
+    "x": 42,
+    "y": -40,
+    "definition": "climb"
+  },
+  "s2_b": {
+    "x": 74,
+    "y": -40,
+    "definition": "climb"
+  },
+  "s2_z": {
+    "x": 106,
+    "y": -40,
+    "definition": "recoil"
+  },
+  "s2_c": {
+    "x": 42,
+    "y": -72,
+    "definition": "side"
+  },
+  "s2_d": {
+    "x": 74,
+    "y": -72,
+    "definition": "side"
+  },
+  "s2_e": {
+    "x": 106,
+    "y": -72,
+    "definition": "recoil"
+  },
+  "s2_f": {
+    "x": 42,
+    "y": -104,
+    "definition": "side"
+  },
+  "s2_g": {
+    "x": 74,
+    "y": -104,
+    "definition": "side_big"
+  },
+  "s2_h": {
+    "x": 106,
+    "y": -104,
+    "definition": "hip_kick"
+  },
+  "s3_a": {
+    "x": 254,
+    "y": -40,
+    "definition": "recoil"
+  },
+  "s3_b": {
+    "x": 286,
+    "y": -40,
+    "definition": "aim_kick"
+  },
+  "s3_z": {
+    "x": 318,
+    "y": -40,
+    "definition": "aim_kick"
+  },
+  "s3_c": {
+    "x": 270,
+    "y": -72,
+    "definition": "aimed"
+  },
+  "s3_d": {
+    "x": 302,
+    "y": -72,
+    "definition": "hip"
+  },
+  "s3_e": {
+    "x": 254,
+    "y": -104,
+    "definition": "aimed"
+  },
+  "s3_f": {
+    "x": 286,
+    "y": -104,
+    "definition": "hip_big"
+  },
+  "s3_g": {
+    "x": 318,
+    "y": -104,
+    "definition": "hip"
+  },
+  "s4_a": {
+    "x": 466,
+    "y": -40,
+    "definition": "side"
+  },
+  "s4_b": {
+    "x": 498,
+    "y": -40,
+    "definition": "hip"
+  },
+  "s4_z": {
+    "x": 530,
+    "y": -40,
+    "definition": "hip"
+  },
+  "s4_c": {
+    "x": 466,
+    "y": -72,
+    "definition": "side"
+  },
+  "s4_d": {
+    "x": 498,
+    "y": -72,
+    "definition": "hip"
+  },
+  "s4_e": {
+    "x": 530,
+    "y": -72,
+    "definition": "hip"
+  },
+  "s4_f": {
+    "x": 466,
+    "y": -104,
+    "definition": "hip_kick"
+  },
+  "s4_g": {
+    "x": 498,
+    "y": -104,
+    "definition": "hip_kick_big"
+  },
+  "s4_h": {
+    "x": 530,
+    "y": -104,
+    "definition": "climb"
+  },
+  "s5_a": {
+    "x": 678,
+    "y": -40,
+    "definition": "climb"
+  },
+  "s5_b": {
+    "x": 710,
+    "y": -40,
+    "definition": "hip"
+  },
+  "s5_z": {
+    "x": 742,
+    "y": -40,
+    "definition": "hip"
+  },
+  "s5_c": {
+    "x": 678,
+    "y": -72,
+    "definition": "recoil"
+  },
+  "s5_d": {
+    "x": 710,
+    "y": -72,
+    "definition": "aimed"
+  },
+  "s5_e": {
+    "x": 742,
+    "y": -72,
+    "definition": "aimed"
+  },
+  "s5_f": {
+    "x": 678,
+    "y": -104,
+    "definition": "recoil"
+  },
+  "s5_g": {
+    "x": 710,
+    "y": -104,
+    "definition": "aimed_big"
+  },
+  "s5_h": {
+    "x": 742,
+    "y": -104,
+    "definition": "aimed"
+  },
+  "q1_a": {
+    "x": -170,
+    "y": 40,
+    "definition": "reload",
+    "root": true
+  },
+  "q1_b": {
+    "x": -138,
+    "y": 40,
+    "definition": "draw"
+  },
+  "q1_z": {
+    "x": -106,
+    "y": 40,
+    "definition": "draw"
+  },
+  "q1_c": {
+    "x": -170,
+    "y": 72,
+    "definition": "reload"
+  },
+  "q1_d": {
+    "x": -138,
+    "y": 72,
+    "definition": "draw"
+  },
+  "q1_e": {
+    "x": -106,
+    "y": 72,
+    "definition": "draw"
+  },
+  "q1_f": {
+    "x": -170,
+    "y": 104,
+    "definition": "sights"
+  },
+  "q1_g": {
+    "x": -138,
+    "y": 104,
+    "definition": "sights_big"
+  },
+  "q1_h": {
+    "x": -106,
+    "y": 104,
+    "definition": "sights"
+  },
+  "q2_a": {
+    "x": 42,
+    "y": 40,
+    "definition": "walk_1"
+  },
+  "q2_b": {
+    "x": 74,
+    "y": 40,
+    "definition": "walk_2"
+  },
+  "q2_z": {
+    "x": 106,
+    "y": 40,
+    "definition": "walk_3"
+  },
+  "q2_c": {
+    "x": 58,
+    "y": 72,
+    "definition": "reload"
+  },
+  "q2_d": {
+    "x": 90,
+    "y": 72,
+    "definition": "walk_4"
+  },
+  "q2_e": {
+    "x": 74,
+    "y": 104,
+    "definition": "reload_big"
+  },
+  "q2_f": {
+    "x": 122,
+    "y": 72,
+    "definition": "walk_5"
+  },
+  "q3_a": {
+    "x": 254,
+    "y": 40,
+    "definition": "sights"
+  },
+  "q3_b": {
+    "x": 286,
+    "y": 40,
+    "definition": "draw"
+  },
+  "q3_z": {
+    "x": 318,
+    "y": 40,
+    "definition": "draw"
+  },
+  "q3_c": {
+    "x": 254,
+    "y": 72,
+    "definition": "sights"
+  },
+  "q3_d": {
+    "x": 318,
+    "y": 72,
+    "definition": "reload"
+  },
+  "q3_e": {
+    "x": 254,
+    "y": 104,
+    "definition": "walk_6"
+  },
+  "q3_f": {
+    "x": 286,
+    "y": 104,
+    "definition": "walk_7"
+  },
+  "q3_g": {
+    "x": 318,
+    "y": 104,
+    "definition": "reload"
+  },
+  "q4_a": {
+    "x": 466,
+    "y": 40,
+    "definition": "walk_8"
+  },
+  "q4_b": {
+    "x": 498,
+    "y": 40,
+    "definition": "walk_9"
+  },
+  "q4_z": {
+    "x": 530,
+    "y": 40,
+    "definition": "reload"
+  },
+  "q4_c": {
+    "x": 482,
+    "y": 72,
+    "definition": "sights"
+  },
+  "q4_d": {
+    "x": 514,
+    "y": 72,
+    "definition": "reload"
+  },
+  "q4_e": {
+    "x": 498,
+    "y": 104,
+    "definition": "sights_big"
+  },
+  "q4_f": {
+    "x": 546,
+    "y": 72,
+    "definition": "reload"
+  },
+  "q5_a": {
+    "x": 678,
+    "y": 40,
+    "definition": "sights"
+  },
+  "q5_b": {
+    "x": 710,
+    "y": 40,
+    "definition": "sights"
+  },
+  "q5_z": {
+    "x": 742,
+    "y": 40,
+    "definition": "reload"
+  },
+  "q5_c": {
+    "x": 694,
+    "y": 72,
+    "definition": "draw"
+  },
+  "q5_d": {
+    "x": 726,
+    "y": 72,
+    "definition": "reload"
+  },
+  "q5_e": {
+    "x": 710,
+    "y": 104,
+    "definition": "draw_big"
+  },
+  "q5_f": {
+    "x": 758,
+    "y": 72,
+    "definition": "reload"
+  },
+  "gate_1": {
+    "x": -72,
+    "y": 0,
+    "definition": "aimed_big"
+  },
+  "fork_1_up": {
+    "x": -32,
+    "y": -24,
+    "definition": "fork_1_up"
+  },
+  "fork_1_down": {
+    "x": -32,
+    "y": 24,
+    "definition": "fork_1_down"
+  },
+  "open_2": {
+    "x": 8,
+    "y": 0,
+    "definition": "draw_big"
+  },
+  "gate_2": {
+    "x": 140,
+    "y": 0,
+    "definition": "recoil_big"
+  },
+  "fork_2_up": {
+    "x": 180,
+    "y": -24,
+    "definition": "fork_2_up"
+  },
+  "fork_2_down": {
+    "x": 180,
+    "y": 24,
+    "definition": "fork_2_down"
+  },
+  "open_3": {
+    "x": 220,
+    "y": 0,
+    "definition": "walk_10"
+  },
+  "gate_3": {
+    "x": 352,
+    "y": 0,
+    "definition": "aimed_big"
+  },
+  "fork_3_up": {
+    "x": 392,
+    "y": -24,
+    "definition": "fork_3_up"
+  },
+  "fork_3_down": {
+    "x": 392,
+    "y": 24,
+    "definition": "fork_3_down"
+  },
+  "open_4": {
+    "x": 432,
+    "y": 0,
+    "definition": "draw_big"
+  },
+  "gate_4": {
+    "x": 564,
+    "y": 0,
+    "definition": "aim_kick_big"
+  },
+  "fork_4_up": {
+    "x": 604,
+    "y": -24,
+    "definition": "fork_4_up"
+  },
+  "fork_4_down": {
+    "x": 604,
+    "y": 24,
+    "definition": "fork_4_down"
+  },
+  "open_5": {
+    "x": 644,
+    "y": 0,
+    "definition": "sights_big"
+  },
+  "gate_5": {
+    "x": 776,
+    "y": 0,
+    "definition": "climb_big"
+  },
+  "end_steady": {
+    "x": 826,
+    "y": -28,
+    "definition": "end_steady",
+    "root": true
+  },
+  "end_quick": {
+    "x": 826,
+    "y": 28,
+    "definition": "end_quick",
+    "root": true
+  }
+}

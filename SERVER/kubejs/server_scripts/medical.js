@@ -77,10 +77,9 @@ ServerEvents.tick(event => {
 // A vaccine injected (startup_scripts/medical.js): the region's affliction ends for good (a stage, kept through death)
 global.abzaVaccinate = (player, region) => {
     player.stages.add('abza_vaccine_t' + region)
-    var row = global.ABZA_MEDICAL.afflictions[String(region)]
     var effect = abzaAfflictionEffects()[String(region)]
     if (effect) player.removeEffect(effect)
-    player.tell(Text.green(`Immune to ${row.name}: natural healing works in ${row.region}.`))
+    player.tell(Text.translate('message.abza.vaccine', Text.translate('effect.abza.affliction_t' + region), String(region)).green())
     player.level.playSound(null, player.x, player.y, player.z, 'minecraft:entity.player.hurt_sweet_berry_bush', 'players', 1, 1)
 }
 
@@ -95,5 +94,6 @@ global.abzaBloodPack = player => {
     var restored = Math.min(lost, Math.max(death.minimum, Math.round(abzaEarnedHealth(player) * death.restore)))
     abzaSetLostHealth(player, lost - restored)
     abzaRebuildHealth(player)
-    player.tell(Text.green(`Blood pack: +${restored} max health restored` + (lost > restored ? ` (${lost - restored} still lost).` : '.')))
+    var kind = lost > restored ? 'blood_pack_left' : 'blood_pack'
+    player.tell(Text.translate('message.abza.' + kind, String(restored), String(lost - restored)).green())
 }

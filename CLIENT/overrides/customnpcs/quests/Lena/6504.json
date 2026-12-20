@@ -1,0 +1,78 @@
+{
+    "Id": 6504,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "Something from home",
+    "Text": "Lena wants to know if anything of Earth's can grow on Eden. Bring her a cherry sapling, eight calorite plates and sixteen structural glass.",
+    "CompleteText": "(She presses the soil down with two fingers.) There. One thing here that isn't it.
+
+If it takes, I'll tell you. If it doesn't, I'll tell you it did.",
+    "CompleterNpc": "Lena",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 4b
+            },
+            {
+                "Slot": 1b,
+                "id": "abza:health_vial_t6",
+                "Count": 2b
+            },
+            {
+                "Slot": 2b,
+                "id": "abza:amber_vial",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 1,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:cherry_sapling",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "ad_astra:calorite_plate",
+                "Count": 8b
+            },
+            {
+                "Slot": 2b,
+                "id": "mekanism:structural_glass",
+                "Count": 16b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

@@ -19,6 +19,10 @@ remove item mekanism:free_runners_armored
 remove item mekanism:module_jetpack_unit
 remove item mekanism:module_hydraulic_propulsion_unit
 
+# Scuba gear
+remove item mekanism:scuba_mask
+remove item mekanism:scuba_tank
+
 # MekaSuit and its modules
 remove item mekanism:mekasuit_helmet
 remove item mekanism:mekasuit_bodyarmor
@@ -57,9 +61,6 @@ remove item mekanism:module_vein_mining_unit
 # Shared module parts
 remove item mekanism:module_energy_unit
 remove item mekanism:module_base
-
-# Quartz ore processing
-remove recipe mekanism:processing/quartz/from_ore
 
 # Chunk loaders: no recipes
 remove recipe mekanism:upgrade/anchor

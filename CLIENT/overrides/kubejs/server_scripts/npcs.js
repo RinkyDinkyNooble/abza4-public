@@ -153,13 +153,28 @@ function abzaDealNpcLines(npc) {
     })
 }
 
-// Every NPC attacks its faction's enemies and defends its faction's members; its lines are dealt
+// A character's dialogs as ABZA_NPC_DIALOGS lists them now, set again on an NPC spawned with an older list; the
+// character is the one whose list holds the NPC's first dialog
+function abzaDealNpcDialogs(npc) {
+    var first = npc.getDialog(0)
+    if (!first) return
+    var character = Object.keys(ABZA_NPC_DIALOGS).filter(key => ABZA_NPC_DIALOGS[key].indexOf(first.getId()) >= 0)[0]
+    if (!character) return
+    var dialogs = $AbzaNpcApi.Instance().getDialogs()
+    ABZA_NPC_DIALOGS[character].forEach((id, slot) => {
+        var now = npc.getDialog(slot)
+        if ((!now || now.getId() != id) && dialogs.get(id)) npc.setDialog(slot, dialogs.get(id))
+    })
+}
+
+// Every NPC attacks its faction's enemies and defends its faction's members; its lines and dialogs are dealt
 ;['customnpcs:customnpc', 'customnpcs:customnpcalex'].forEach(type => EntityEvents.spawned(type, event => {
     var advanced = event.entity.advanced
     advanced.attackOtherFactions = true
     advanced.defendFaction = true
     var npc = $AbzaNpcApi.Instance().getIEntity(event.entity)
     if (npc.getStoreddata().has('abza_lines')) abzaDealNpcLines(npc)
+    abzaDealNpcDialogs(npc)
 }))
 
 // The options with a named character's filled in where they aren't given

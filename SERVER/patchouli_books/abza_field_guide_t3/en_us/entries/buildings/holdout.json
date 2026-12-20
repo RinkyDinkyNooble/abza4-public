@@ -1,0 +1,22 @@
+{
+  "name": "Corps' post",
+  "icon": "minecraft:chest",
+  "category": "patchouli:buildings",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t3_holdout.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x2 chunk building. Uncommon in Tier 3 towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)A trader, a grocer and a supplier, all Survivors.$(li)3 guards, all from the Free Air Corps."
+    }
+  ]
+}

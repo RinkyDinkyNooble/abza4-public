@@ -1,0 +1,29 @@
+{
+  "name": "Command tower",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:m1014\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "category": "patchouli:buildings",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t3_command_tower.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x3 chunk building. Common in Tier 3 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)11 Garrison soldiers, one of them their leader. They attack on sight.$(br2)One room needs a keycard."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:m1014\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},superbwarfare:common_blueprint_data_chip,trol_armor:rigmk_1_chestplate",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Attachments, explosives and munitions, and lots of ammo. A gun every time. Usually data chips and RIG Hazard armour, and sometimes a T-90A tank. The T-90A's battery is empty."
+    }
+  ]
+}

@@ -39,6 +39,7 @@ ServerEvents.loaded(event => {
     var p = global.ABZA_PREGEN
     p.flight = []
     p.offsets = null
+    p.level = null
     p.done = false
 })
 
@@ -96,6 +97,7 @@ ServerEvents.tick(event => {
         data.putInt('abza_pregen', p.offsets.length)
         data.putBoolean('abza_pregen_done', true)
         p.done = true
+        p.level = null
         console.info(`yacht_pregen.js: ${p.offsets.length} chunks round Prospero generated`)
     }
 })

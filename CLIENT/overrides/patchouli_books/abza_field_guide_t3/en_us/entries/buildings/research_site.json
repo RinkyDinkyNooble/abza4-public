@@ -1,0 +1,29 @@
+{
+  "name": "Everwell research site",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:mk14\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "category": "patchouli:buildings",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t3_research_site.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "4x4 chunk building. Uncommon in Tier 3 cities and towns."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)13 Garrison soldiers, one of them their leader. They attack on sight.$(br2)One room needs a keycard that isn't in this building. Another room is locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:mk14\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},abza:health_vial_t3,abza:amber_vial,dyairdrop:flaregun3,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:ancient_cpu,lrtactical:throwable{ThrowableId:\"lrtactical:c4\"},trol_armor:rigmk_1_chestplate",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Attachments, and lots of ammo, parts and ingots. A gun and data chips every time. Usually a health vial, and sometimes an amber vial, blood packs, a flare gun, RIG Hazard armour or C4 charges."
+    }
+  ]
+}

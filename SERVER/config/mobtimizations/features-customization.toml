@@ -15,14 +15,14 @@
 	mobWanderingDelay = 100
 	#If not near a player, the delay in ticks between wander pathfinds are multiplied by this amount
 	#Range: > -2147483648
-	mobWanderingReducedRateMultiplier = 6
+	mobWanderingReducedRateMultiplier = 1
 	#If not near a player, we only allow give the mob this much of a percent chance to search for a target
 	#Range: > -2147483648
 	mobEnemyTargetingReducedRatePercentChance = 10
 	#If a mob is at least this far away from a player, additional reduced rates are used for the tasks mentioned in playerProximityReducedRate in features.toml
 	#Range: > -2147483648
-	playerProximityReducedRateRangeCutoff = 12
+	playerProximityReducedRateRangeCutoff = 40
 	#How often in ticks we update our check on how close a mob is to a player
 	#Range: > -2147483648
-	playerProximityReducedRatePlayerScanRate = 40
+	playerProximityReducedRatePlayerScanRate = 0
 

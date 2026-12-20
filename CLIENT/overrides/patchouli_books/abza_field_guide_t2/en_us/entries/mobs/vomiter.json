@@ -1,0 +1,26 @@
+{
+  "name": "Vomiter",
+  "icon": "prionmod:vomiter_spawn_egg",
+  "category": "patchouli:mobs",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "prionmod:vomiter",
+      "scale": 0.698,
+      "offset": -0.3,
+      "name": "Vomiter",
+      "text": "A Tier 2 boss."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)In a $(l:buildings/hive_arena)Hive's arena$().$(li)Rarely in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)520 health, 12 armour.$(li)Can leave $(l:creatures/lure)Lures$() behind when it dies.$(li)Kind: Armoured.$(li)Takes twice the damage from rifles and sniper rifles.$(li)Takes 75% less damage from pistols, submachine guns, shotguns and melee.$(li)Heals if you stop attacking it."
+    }
+  ]
+}

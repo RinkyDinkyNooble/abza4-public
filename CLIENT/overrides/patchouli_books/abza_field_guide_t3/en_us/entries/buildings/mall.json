@@ -1,0 +1,29 @@
+{
+  "name": "Mall",
+  "icon": "superbwarfare:common_blueprint_data_chip",
+  "category": "patchouli:buildings",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/t3_mall.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "4x4 chunk building. Uncommon in Tier 3 cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)35 to 45 creatures.$(li)Up to 2 $(l:creatures/celestial_carrion)Celestial Carrions$().$(br2)One room is locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "superbwarfare:common_blueprint_data_chip,trol_armor:rigmk_1_chestplate",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Seeds, and lots of money. Sometimes data chips or RIG Hazard armour."
+    }
+  ]
+}

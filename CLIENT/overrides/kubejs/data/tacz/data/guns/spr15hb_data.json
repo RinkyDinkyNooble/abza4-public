@@ -1,5 +1,5 @@
 {
-  "ammo": "abza:cinder_rifle",
+  "ammo": "tacz:22wmr",
   "ammo_amount": 15,
   "extended_mag_ammo_amount": [
     20,
@@ -7,7 +7,7 @@
     30
   ],
   "bolt": "closed_bolt",
-  "rpm": 700,
+  "rpm": 450,
   "script": "tacz:xmag_reload_logic",
   "script_param": {
     "reload_feed": 1.17,
@@ -30,7 +30,7 @@
   "bullet": {
     "life": 0.8,
     "bullet_amount": 1,
-    "damage": 54,
+    "damage": 8.0,
     "tracer_count_interval": 0,
     "extra_damage": {
       "armor_ignore": 0.3,
@@ -38,15 +38,15 @@
       "damage_adjust": [
         {
           "distance": 40,
-          "damage": 54
+          "damage": 8.0
         },
         {
           "distance": 72,
-          "damage": 43
+          "damage": 6.5
         },
         {
           "distance": "infinite",
-          "damage": 38
+          "damage": 5.5
         }
       ]
     },
@@ -80,8 +80,7 @@
   },
   "crawl_recoil_multiplier": 0.55,
   "fire_mode": [
-    "semi",
-    "burst"
+    "semi"
   ],
   "burst_data": {
     "bpm": 750,
@@ -91,9 +90,9 @@
   },
   "fire_mode_adjust": {
     "semi": {
-      "damage": 1,
-      "rpm": -400,
-      "head_shot_multiplier": 0.25,
+      "damage": 0,
+      "rpm": 0,
+      "head_shot_multiplier": 0,
       "aim_inaccuracy": -0.05,
       "other_inaccuracy": -0.5
     }
