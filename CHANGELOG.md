@@ -1,5 +1,56 @@
 # Changelog
 
+## [10.0.0] CLIENT and SERVER
+
+**Start a new world:** worlds from 6.0.0 and before aren't supported. A server needs the 10.0.0 server pack.
+
+### New since 6.0.0
+
+**The Moon and the planets are built**
+- 73 new buildings: 13 on the Moon, 14 on Cinder, 15 on Eden, 15 on Umbra and 16 on Interloper. Each world has its own streets, its own style and its own loot.
+- The Moon has bases with sealed rooms that hold their own air.
+- Each planet's final boss waits in a place of its own that stands once in the world.
+- The Moon's station and a camp on each planet are safe. They have traders, guards for hire and work, and a radio call gives you their place when you land.
+- Bosses and camps no longer appear near you on the planets, and their creatures no longer drop finds. The cities hold the loot now, health vials included.
+- The keycard for the Badlands' core vaults is in the Moon's station.
+- The planets' crowds are 30% smaller.
+- Aircraft and drones fly only where there is air: on Earth and on Eden.
+
+**People**
+- More than 130 people in the holdouts, posts and camps have conversations of their own, and somebody else has something to say each time you come back.
+- 72 side jobs from them, in every tier.
+- Bram can tell you where the nearest museum is.
+
+**Finding your way**
+- Xaero's map gets a waypoint for the yacht, the museum, the camps and the other places that people, letters and radio calls tell you about.
+- A Field Guide for each of Tiers 4 to 8, sold in its own world. The guides for Tiers 1 to 3 say how common each building really is.
+- 25 new steps in the questbook: medicine from Tier 2 on, each planet's camp, the later machines, and tools it never mentioned, like the crowbar.
+- Each planet's final boss step says who can show you the way.
+- Five new loading tips about space.
+
+**Gear and tech**
+- What you find on the Moon and the planets goes through Mekanism into something you use: biometal from Eden, reactor fuel from Umbra's plutonium, plasma batteries for E-X I.
+- The Digital Miner takes a Brood Sac, which the Badlands' Hive Heart drops.
+- The planets' camps sell smoke and flash grenades, blood packs, building blocks and common metals.
+- 33 mob items without a use are gone. Trophies, samples and data chips say what they're worth.
+- 50 creatures from Tier 2 on changed kind, so other weapons work on them. What bursts is volatile, what never moves is a growth and what flies is a flyer.
+- With a gun in hand, the interact key opens the planets' containers.
+- With the shader on, you can see air drops and final bosses from far away.
+
+**Fixes**
+- An empty server no longer fills its memory and crashes while it makes the sea around the yacht.
+- Teddy's "Bags for the crew" no longer crashes the game.
+- Every armoury and vault behind a keycard has a button inside, so nobody gets locked in.
+- Eden's final boss keeps its full health.
+- A boss that ends up inside a wall goes back to its place.
+- Items you drop near eYe Trees stay on the ground.
+- The Hexenmeister stands up again with a quarter of its health.
+- Hitting a Thorn no longer kills you.
+
+**Mods**
+- New: Spore Performance Fix 1.0.0.
+- Updated: ABZA Shader 4.2.0 and Shaders Companion 4.2.0 (both beta), Modern Furniture Forked 1.1.0, Superb Warfare Performance Fix 1.2.0 and TFTH Performance Fix 1.1.0.
+
 ## [6.0.0] CLIENT and SERVER
 
 **Start a new world:** worlds from 4.3.0 and before aren't supported. A server needs the 6.0.0 server pack.
