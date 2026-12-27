@@ -34,7 +34,7 @@
 - The planets' camps sell smoke and flash grenades, blood packs, building blocks and common metals.
 - 33 mob items without a use are gone. Trophies, samples and data chips say what they're worth.
 - 50 creatures from Tier 2 on changed kind, so other weapons work on them. What bursts is volatile, what never moves is a growth and what flies is a flyer.
-- With a gun in hand, the interact key opens the planets' containers.
+- With a gun in hand, the interact key talks to people, boards vehicles and rockets, and opens the planets' containers.
 - With the shader on, you can see air drops and final bosses from far away.
 
 **Fixes**
