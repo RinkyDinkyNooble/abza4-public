@@ -1,0 +1,26 @@
+{
+  "name": "Gory Mass",
+  "icon": "phayriosisreborn:spawn_gory_mass",
+  "category": "patchouli:creatures",
+  "sortnum": 33,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:gory_mass",
+      "scale": 0.147,
+      "offset": -0.12,
+      "name": "Gory Mass",
+      "text": "A Tier 7 creature. 542 health, 10 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Umbra.$(li)Up to 2 at a time."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)If ten converted creatures are within 20 blocks of it, it eats them and grows into a $(l:creatures/gory_beast)Gory Beast$().$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

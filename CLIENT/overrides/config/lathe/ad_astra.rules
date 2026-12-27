@@ -1,0 +1,19 @@
+# ad_astra: the shapes the cities' buildings use
+slab vslab stairs vstairs corners quarters eighths elbows ad_astra:calorite_plating
+slab vslab stairs vstairs corners quarters eighths elbows ad_astra:conglomerate
+quarters elbows ad_astra:desh_plateblock
+slab ad_astra:desh_plating
+slab vslab stairs vstairs corners ad_astra:glowing_steel_pillar
+slab quarters eighths elbows ad_astra:iron_plateblock
+slab vslab stairs corners quarters eighths elbows ad_astra:iron_plating
+slab ad_astra:mars_sand
+slab vslab stairs quarters elbows ad_astra:moon_sand
+slab vslab quarters eighths elbows ad_astra:ostrum_plating
+slab vslab stairs vstairs corners quarters eighths elbows ad_astra:polished_conglomerate
+slab vslab stairs vstairs corners ad_astra:steel_panel
+slab vslab stairs vstairs corners quarters elbows ad_astra:steel_plateblock
+slab vslab stairs vstairs corners quarters eighths elbows ad_astra:steel_plating
+slab ad_astra:venus_sand
+slab corners quarters eighths elbows ad_astra:venus_sandstone
+slab vslab stairs vstairs corners quarters eighths elbows ad_astra:venus_sandstone_bricks
+slab stairs quarters elbows ad_astra:venus_stone_bricks

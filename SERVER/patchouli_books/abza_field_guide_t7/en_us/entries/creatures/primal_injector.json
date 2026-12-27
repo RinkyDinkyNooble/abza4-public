@@ -1,0 +1,26 @@
+{
+  "name": "Primal Injector",
+  "icon": "phayriosisreborn:spawn_primal_injector",
+  "category": "patchouli:creatures",
+  "sortnum": 49,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:primal_injector",
+      "scale": 0.312,
+      "offset": -0.07,
+      "name": "Primal Injector",
+      "text": "A Tier 7 creature. 904 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns anywhere on Umbra, mostly in caves."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Bursts when it dies, and $(l:creatures/phayrector)Phayrectors$() come out. Kill it from more than 5 blocks away.$(li)Kind: Flyer.$(li)Takes 50% more damage from shotguns and machine guns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

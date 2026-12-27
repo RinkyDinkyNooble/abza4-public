@@ -1,0 +1,74 @@
+{
+    "Id": 149010,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "No use at all",
+    "Text": "The trader at the Moon's station wants a thing with no use at all: a dead bush from the Badlands. Shears take one whole.",
+    "CompleteText": "(They turn it all the way round.) What's it for? Nothing. What does it do? It doesn't. (They put it under the counter, where they can see it.) That's the best thing in the shop, and it's not for sale.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_100",
+                "Count": 1b
+            },
+            {
+                "Slot": 3b,
+                "id": "tacz:ammo",
+                "Count": 48b,
+                "tag": {
+                    "AmmoId": "tacz:308"
+                }
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 3,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:dead_bush",
+                "Count": 1b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

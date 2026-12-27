@@ -1,0 +1,64 @@
+{
+    "Id": 179000,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "One blanket short",
+    "Text": "Whoever makes the beds at Umbra's camp wants three white wool, for a blanket for whoever's out latest. Umbra's hanging homes hold plenty.",
+    "CompleteText": "Oh, that's better than we had on the good beds. (They've a needle ready. They hold the wool up against the door, to see the size.) It needn't be long. I don't know that it's tall. Here, I'd kept this back for you.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "lrtactical:consumable",
+                "Count": 1b,
+                "tag": {
+                    "ConsumableId": "abza:umbral_stimulants"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 2b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 1,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:white_wool",
+                "Count": 3b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

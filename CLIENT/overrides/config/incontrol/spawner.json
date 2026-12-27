@@ -34,8 +34,8 @@
       "maxverticaldist": 16,
       "minheight": -56,
       "maxheight": 319,
-      "maxlocal": 18,
-      "maxhostile": 240,
+      "maxlocal": 12,
+      "maxhostile": 460,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -61,8 +61,8 @@
       "maxverticaldist": 16,
       "minheight": -56,
       "maxheight": 319,
-      "maxlocal": 16,
-      "maxhostile": 240,
+      "maxlocal": 11,
+      "maxhostile": 460,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -88,8 +88,8 @@
       "maxverticaldist": 16,
       "minheight": -56,
       "maxheight": 319,
-      "maxlocal": 9,
-      "maxhostile": 240,
+      "maxlocal": 6,
+      "maxhostile": 460,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -100,60 +100,6 @@
   },
   {
     "mob": "spore:inf_wanderer",
-    "persecond": 1.0,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 5,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:interloper",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 6,
-      "maxhostile": 240,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0,
-        "biome": "abza:burning_gardens"
-      }
-    }
-  },
-  {
-    "mob": "spore:inf_witch",
-    "persecond": 1.0,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 5,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:interloper",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 6,
-      "maxhostile": 240,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0,
-        "biome": "abza:burning_gardens"
-      }
-    }
-  },
-  {
-    "mob": "spore:inf_player",
     "persecond": 0.8,
     "attempts": 20,
     "addscoreboardtags": "abza_swarm",
@@ -170,7 +116,61 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 4,
-      "maxhostile": 240,
+      "maxhostile": 460,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0,
+        "biome": "abza:burning_gardens"
+      }
+    }
+  },
+  {
+    "mob": "spore:inf_witch",
+    "persecond": 0.8,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 2,
+      "maximum": 4,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:interloper",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 4,
+      "maxhostile": 460,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0,
+        "biome": "abza:burning_gardens"
+      }
+    }
+  },
+  {
+    "mob": "spore:inf_player",
+    "persecond": 0.6,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 2,
+      "maximum": 3,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:interloper",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 3,
+      "maxhostile": 460,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -197,7 +197,7 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 2,
-      "maxhostile": 240,
+      "maxhostile": 460,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -223,8 +223,8 @@
       "maxverticaldist": 16,
       "minheight": -56,
       "maxheight": 319,
-      "maxlocal": 14,
-      "maxhostile": 180,
+      "maxlocal": 10,
+      "maxhostile": 320,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -249,8 +249,8 @@
       "maxverticaldist": 16,
       "minheight": -56,
       "maxheight": 319,
-      "maxlocal": 14,
-      "maxhostile": 180,
+      "maxlocal": 10,
+      "maxhostile": 320,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -275,8 +275,8 @@
       "maxverticaldist": 16,
       "minheight": -56,
       "maxheight": 319,
-      "maxlocal": 10,
-      "maxhostile": 180,
+      "maxlocal": 7,
+      "maxhostile": 320,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -286,12 +286,12 @@
   },
   {
     "mob": "the_eyes_are_back:flying_eye_squid",
-    "persecond": 1.0,
+    "persecond": 0.8,
     "attempts": 20,
     "addscoreboardtags": "abza_swarm",
     "amount": {
       "minimum": 2,
-      "maximum": 5,
+      "maximum": 4,
       "groupdistance": 6
     },
     "conditions": {
@@ -301,8 +301,8 @@
       "maxverticaldist": 16,
       "minheight": -56,
       "maxheight": 319,
-      "maxlocal": 6,
-      "maxhostile": 180,
+      "maxlocal": 4,
+      "maxhostile": 320,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -312,12 +312,12 @@
   },
   {
     "mob": "the_eyes_are_back:crawling_eye_human",
-    "persecond": 0.4,
+    "persecond": 0.25,
     "attempts": 20,
     "addscoreboardtags": "abza_swarm",
     "amount": {
-      "minimum": 2,
-      "maximum": 2,
+      "minimum": 1,
+      "maximum": 1,
       "groupdistance": 6
     },
     "conditions": {
@@ -327,8 +327,8 @@
       "maxverticaldist": 16,
       "minheight": -56,
       "maxheight": 319,
-      "maxlocal": 2,
-      "maxhostile": 180,
+      "maxlocal": 1,
+      "maxhostile": 320,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -338,6 +338,268 @@
   },
   {
     "mob": "the_flesh_that_hates:flesh_human",
+    "persecond": 0.6,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 2,
+      "maximum": 3,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:eden",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 3,
+      "maxhostile": 112,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0
+      }
+    }
+  },
+  {
+    "mob": "the_flesh_that_hates:flesh_villager",
+    "persecond": 0.4,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 2,
+      "maximum": 2,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:eden",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 2,
+      "maxhostile": 112,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0
+      }
+    }
+  },
+  {
+    "mob": "the_flesh_that_hates:plaquecontaminator",
+    "persecond": 0.4,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 2,
+      "maximum": 2,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:eden",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 2,
+      "maxhostile": 112,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0
+      }
+    }
+  },
+  {
+    "mob": "the_flesh_that_hates:flesh_sheep",
+    "persecond": 0.25,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 1,
+      "maximum": 1,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:eden",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 1,
+      "maxhostile": 112,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0
+      }
+    }
+  },
+  {
+    "mob": "the_flesh_that_hates:flesh_pig",
+    "persecond": 0.25,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 1,
+      "maximum": 1,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:eden",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 1,
+      "maxhostile": 112,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0
+      }
+    }
+  },
+  {
+    "mob": "the_flesh_that_hates:flesh_cow",
+    "persecond": 0.25,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 1,
+      "maximum": 1,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:eden",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 1,
+      "maxhostile": 112,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0
+      }
+    }
+  },
+  {
+    "mob": "the_flesh_that_hates:flesh_pillager",
+    "persecond": 0.25,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 1,
+      "maximum": 1,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:eden",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 1,
+      "maxhostile": 112,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0
+      }
+    }
+  },
+  {
+    "mob": "the_flesh_that_hates:flesh_vindicator",
+    "persecond": 0.25,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 1,
+      "maximum": 1,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:eden",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 1,
+      "maxhostile": 112,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0
+      }
+    }
+  },
+  {
+    "mob": "the_flesh_that_hates:plaquecreatureone",
+    "persecond": 0.25,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 1,
+      "maximum": 1,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:eden",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 1,
+      "maxhostile": 112,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0
+      }
+    }
+  },
+  {
+    "mob": "the_flesh_that_hates:flesh_human",
+    "persecond": 1.0,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 2,
+      "maximum": 5,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:eden",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 6,
+      "maxhostile": 112,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0,
+        "mintime": 13000,
+        "maxtime": 23000
+      }
+    }
+  },
+  {
+    "mob": "the_flesh_that_hates:flesh_villager",
     "persecond": 0.8,
     "attempts": 20,
     "addscoreboardtags": "abza_swarm",
@@ -354,48 +616,24 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 4,
-      "maxhostile": 160,
+      "maxhostile": 112,
       "validspawn": true,
       "norestrictions": true,
       "and": {
-        "maxlight": 0
-      }
-    }
-  },
-  {
-    "mob": "the_flesh_that_hates:flesh_villager",
-    "persecond": 0.6,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 3,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:eden",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 3,
-      "maxhostile": 160,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0
+        "maxlight": 0,
+        "mintime": 13000,
+        "maxtime": 23000
       }
     }
   },
   {
     "mob": "the_flesh_that_hates:plaquecontaminator",
-    "persecond": 0.6,
+    "persecond": 0.8,
     "attempts": 20,
     "addscoreboardtags": "abza_swarm",
     "amount": {
       "minimum": 2,
-      "maximum": 3,
+      "maximum": 4,
       "groupdistance": 6
     },
     "conditions": {
@@ -405,12 +643,14 @@
       "maxverticaldist": 16,
       "minheight": -56,
       "maxheight": 319,
-      "maxlocal": 3,
-      "maxhostile": 160,
+      "maxlocal": 4,
+      "maxhostile": 112,
       "validspawn": true,
       "norestrictions": true,
       "and": {
-        "maxlight": 0
+        "maxlight": 0,
+        "mintime": 13000,
+        "maxtime": 23000
       }
     }
   },
@@ -432,11 +672,13 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 2,
-      "maxhostile": 160,
+      "maxhostile": 112,
       "validspawn": true,
       "norestrictions": true,
       "and": {
-        "maxlight": 0
+        "maxlight": 0,
+        "mintime": 13000,
+        "maxtime": 23000
       }
     }
   },
@@ -458,11 +700,13 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 2,
-      "maxhostile": 160,
+      "maxhostile": 112,
       "validspawn": true,
       "norestrictions": true,
       "and": {
-        "maxlight": 0
+        "maxlight": 0,
+        "mintime": 13000,
+        "maxtime": 23000
       }
     }
   },
@@ -484,11 +728,13 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 2,
-      "maxhostile": 160,
+      "maxhostile": 112,
       "validspawn": true,
       "norestrictions": true,
       "and": {
-        "maxlight": 0
+        "maxlight": 0,
+        "mintime": 13000,
+        "maxtime": 23000
       }
     }
   },
@@ -510,11 +756,13 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 2,
-      "maxhostile": 160,
+      "maxhostile": 112,
       "validspawn": true,
       "norestrictions": true,
       "and": {
-        "maxlight": 0
+        "maxlight": 0,
+        "mintime": 13000,
+        "maxtime": 23000
       }
     }
   },
@@ -536,11 +784,13 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 2,
-      "maxhostile": 160,
+      "maxhostile": 112,
       "validspawn": true,
       "norestrictions": true,
       "and": {
-        "maxlight": 0
+        "maxlight": 0,
+        "mintime": 13000,
+        "maxtime": 23000
       }
     }
   },
@@ -562,257 +812,7 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 2,
-      "maxhostile": 160,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0
-      }
-    }
-  },
-  {
-    "mob": "the_flesh_that_hates:flesh_human",
-    "persecond": 1.0,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 5,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:eden",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 9,
-      "maxhostile": 160,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0,
-        "mintime": 13000,
-        "maxtime": 23000
-      }
-    }
-  },
-  {
-    "mob": "the_flesh_that_hates:flesh_villager",
-    "persecond": 1.0,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 5,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:eden",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 6,
-      "maxhostile": 160,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0,
-        "mintime": 13000,
-        "maxtime": 23000
-      }
-    }
-  },
-  {
-    "mob": "the_flesh_that_hates:plaquecontaminator",
-    "persecond": 1.0,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 5,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:eden",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 5,
-      "maxhostile": 160,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0,
-        "mintime": 13000,
-        "maxtime": 23000
-      }
-    }
-  },
-  {
-    "mob": "the_flesh_that_hates:flesh_sheep",
-    "persecond": 0.6,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 3,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:eden",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 3,
-      "maxhostile": 160,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0,
-        "mintime": 13000,
-        "maxtime": 23000
-      }
-    }
-  },
-  {
-    "mob": "the_flesh_that_hates:flesh_pig",
-    "persecond": 0.6,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 3,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:eden",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 3,
-      "maxhostile": 160,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0,
-        "mintime": 13000,
-        "maxtime": 23000
-      }
-    }
-  },
-  {
-    "mob": "the_flesh_that_hates:flesh_cow",
-    "persecond": 0.6,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 3,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:eden",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 3,
-      "maxhostile": 160,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0,
-        "mintime": 13000,
-        "maxtime": 23000
-      }
-    }
-  },
-  {
-    "mob": "the_flesh_that_hates:flesh_pillager",
-    "persecond": 0.6,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 3,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:eden",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 3,
-      "maxhostile": 160,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0,
-        "mintime": 13000,
-        "maxtime": 23000
-      }
-    }
-  },
-  {
-    "mob": "the_flesh_that_hates:flesh_vindicator",
-    "persecond": 0.6,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 3,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:eden",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 3,
-      "maxhostile": 160,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0,
-        "mintime": 13000,
-        "maxtime": 23000
-      }
-    }
-  },
-  {
-    "mob": "the_flesh_that_hates:plaquecreatureone",
-    "persecond": 0.6,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 3,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:eden",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 3,
-      "maxhostile": 160,
+      "maxhostile": 112,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -839,8 +839,8 @@
       "maxverticaldist": 16,
       "minheight": -56,
       "maxheight": 319,
-      "maxlocal": 8,
-      "maxhostile": 180,
+      "maxlocal": 6,
+      "maxhostile": 420,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -850,12 +850,12 @@
   },
   {
     "mob": "phayriosisreborn:converted_human",
-    "persecond": 1.0,
+    "persecond": 0.8,
     "attempts": 20,
     "addscoreboardtags": "abza_swarm",
     "amount": {
       "minimum": 2,
-      "maximum": 5,
+      "maximum": 4,
       "groupdistance": 6
     },
     "conditions": {
@@ -865,8 +865,8 @@
       "maxverticaldist": 16,
       "minheight": -56,
       "maxheight": 319,
-      "maxlocal": 5,
-      "maxhostile": 180,
+      "maxlocal": 4,
+      "maxhostile": 420,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -876,136 +876,6 @@
   },
   {
     "mob": "phayriosisreborn:converted_villager",
-    "persecond": 0.6,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 3,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:umbra",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 3,
-      "maxhostile": 180,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0
-      }
-    }
-  },
-  {
-    "mob": "phayriosisreborn:converted_husk",
-    "persecond": 0.6,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 3,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:umbra",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 3,
-      "maxhostile": 180,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0
-      }
-    }
-  },
-  {
-    "mob": "phayriosisreborn:converted_spider",
-    "persecond": 0.6,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 3,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:umbra",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 3,
-      "maxhostile": 180,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0
-      }
-    }
-  },
-  {
-    "mob": "phayriosisreborn:converted_vindicator",
-    "persecond": 0.6,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 3,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:umbra",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 3,
-      "maxhostile": 180,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0
-      }
-    }
-  },
-  {
-    "mob": "phayriosisreborn:converted_pillager",
-    "persecond": 0.6,
-    "attempts": 20,
-    "addscoreboardtags": "abza_swarm",
-    "amount": {
-      "minimum": 2,
-      "maximum": 3,
-      "groupdistance": 6
-    },
-    "conditions": {
-      "dimension": "abza:umbra",
-      "mindist": 24,
-      "maxdist": 44,
-      "maxverticaldist": 16,
-      "minheight": -56,
-      "maxheight": 319,
-      "maxlocal": 3,
-      "maxhostile": 180,
-      "validspawn": true,
-      "norestrictions": true,
-      "and": {
-        "maxlight": 0
-      }
-    }
-  },
-  {
-    "mob": "phayriosisreborn:converted_witch",
     "persecond": 0.4,
     "attempts": 20,
     "addscoreboardtags": "abza_swarm",
@@ -1022,7 +892,7 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 2,
-      "maxhostile": 180,
+      "maxhostile": 420,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -1031,13 +901,13 @@
     }
   },
   {
-    "mob": "phayriosisreborn:patroller",
-    "persecond": 0.6,
+    "mob": "phayriosisreborn:converted_husk",
+    "persecond": 0.4,
     "attempts": 20,
     "addscoreboardtags": "abza_swarm",
     "amount": {
       "minimum": 2,
-      "maximum": 3,
+      "maximum": 2,
       "groupdistance": 6
     },
     "conditions": {
@@ -1047,8 +917,138 @@
       "maxverticaldist": 16,
       "minheight": -56,
       "maxheight": 319,
-      "maxlocal": 3,
-      "maxhostile": 180,
+      "maxlocal": 2,
+      "maxhostile": 420,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0
+      }
+    }
+  },
+  {
+    "mob": "phayriosisreborn:converted_spider",
+    "persecond": 0.4,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 2,
+      "maximum": 2,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:umbra",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 2,
+      "maxhostile": 420,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0
+      }
+    }
+  },
+  {
+    "mob": "phayriosisreborn:converted_vindicator",
+    "persecond": 0.4,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 2,
+      "maximum": 2,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:umbra",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 2,
+      "maxhostile": 420,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0
+      }
+    }
+  },
+  {
+    "mob": "phayriosisreborn:converted_pillager",
+    "persecond": 0.4,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 2,
+      "maximum": 2,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:umbra",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 2,
+      "maxhostile": 420,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0
+      }
+    }
+  },
+  {
+    "mob": "phayriosisreborn:converted_witch",
+    "persecond": 0.25,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 1,
+      "maximum": 1,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:umbra",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 1,
+      "maxhostile": 420,
+      "validspawn": true,
+      "norestrictions": true,
+      "and": {
+        "maxlight": 0
+      }
+    }
+  },
+  {
+    "mob": "phayriosisreborn:patroller",
+    "persecond": 0.4,
+    "attempts": 20,
+    "addscoreboardtags": "abza_swarm",
+    "amount": {
+      "minimum": 2,
+      "maximum": 2,
+      "groupdistance": 6
+    },
+    "conditions": {
+      "dimension": "abza:umbra",
+      "mindist": 24,
+      "maxdist": 44,
+      "maxverticaldist": 16,
+      "minheight": -56,
+      "maxheight": 319,
+      "maxlocal": 2,
+      "maxhostile": 420,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -1074,7 +1074,7 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 2,
-      "maxhostile": 180,
+      "maxhostile": 420,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -1100,7 +1100,7 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 2,
-      "maxhostile": 180,
+      "maxhostile": 420,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -1126,7 +1126,7 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 2,
-      "maxhostile": 180,
+      "maxhostile": 420,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -1152,7 +1152,7 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 1,
-      "maxhostile": 180,
+      "maxhostile": 420,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -1178,7 +1178,7 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 1,
-      "maxhostile": 180,
+      "maxhostile": 420,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -1204,7 +1204,7 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 1,
-      "maxhostile": 180,
+      "maxhostile": 420,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -1230,7 +1230,7 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 1,
-      "maxhostile": 180,
+      "maxhostile": 420,
       "validspawn": true,
       "norestrictions": true,
       "and": {
@@ -1256,7 +1256,7 @@
       "minheight": -56,
       "maxheight": 319,
       "maxlocal": 1,
-      "maxhostile": 180,
+      "maxhostile": 420,
       "validspawn": true,
       "norestrictions": true,
       "and": {

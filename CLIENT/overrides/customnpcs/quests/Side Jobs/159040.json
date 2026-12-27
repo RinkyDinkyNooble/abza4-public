@@ -1,0 +1,69 @@
+{
+    "Id": 159040,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "The sheet in the lock",
+    "Text": "Four ostrum plates for the one with the spanner at Cinder's camp. The airlock of the mess has a sheet in it where a panel ought to be.",
+    "CompleteText": "(They turn each one over, looking for what's wrong with it.) They'll do. It was the panel or a chair, you know, on that pad. I was the one they asked. And I said the chair. So don't you tell the cook.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "lrtactical:consumable",
+                "Count": 1b,
+                "tag": {
+                    "ConsumableId": "abza:nerve_suture_kit"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 3,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "ad_astra:ostrum_plate",
+                "Count": 4b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

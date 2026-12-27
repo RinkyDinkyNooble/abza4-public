@@ -1,0 +1,26 @@
+{
+  "name": "Primal Spitter",
+  "icon": "phayriosisreborn:spawn_primal_spitter",
+  "category": "patchouli:creatures",
+  "sortnum": 50,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:primal_spitter",
+      "scale": 0.186,
+      "offset": -0.47,
+      "name": "Primal Spitter",
+      "text": "A Tier 7 creature. 904 health, 10 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Umbra.$(li)One at a time.$(li)You find it in every $(l:buildings/trunk)trunk$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Flyer.$(li)Takes 50% more damage from shotguns and machine guns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

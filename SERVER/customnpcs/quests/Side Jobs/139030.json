@@ -1,0 +1,71 @@
+{
+    "Id": 139030,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "Seen to be fed",
+    "Text": "The airfield's grocer waters six potted trees that never grow, and wants six bone meal, to feed them in front of everybody.",
+    "CompleteText": "(They go from pot to pot with a spoon, all six, and the forks go down to watch.) There. Did you see the big one, by the door? That soldier hasn't sat down to a breakfast in a week. Here, these were at the back of the cold box. Eat them in the sun. It's the whole point of them.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "farmersdelight:melon_popsicle",
+                "Count": 4b
+            },
+            {
+                "Slot": 1b,
+                "id": "farmersdelight:sweet_berry_cheesecake",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_100",
+                "Count": 1b
+            },
+            {
+                "Slot": 3b,
+                "id": "saros__money_mod:euro_50",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 1,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": 2,
+        "OptionFaction2Points": 25,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:bone_meal",
+                "Count": 6b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

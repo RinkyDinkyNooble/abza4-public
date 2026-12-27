@@ -1,0 +1,26 @@
+{
+  "name": "eYe Person",
+  "icon": "the_eyes_are_back:eye_humanoid_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:eye_humanoid",
+      "scale": 0.699,
+      "offset": 0.08,
+      "name": "eYe Person",
+      "text": "A Tier 5 creature. 177 health, 4 armour. Hits hard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Cinder.$(li)Up to 10 at a time.$(li)Rises where a player with Eye Sickness dies, about 1 time in 5.$(li)You find it in every $(l:buildings/healing)healing house$(), every $(l:buildings/offering)offering house$() and every $(l:buildings/temple)temple$(), and sometimes in an $(l:buildings/probe_wreck)Everwell probe wreck$() or a $(l:buildings/shrine)shrine$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+    "Id": 179020,
+    "ModRev": 18,
+    "Type": 4,
+    "Title": "Not a whiff",
+    "Text": "Kill eight Converted Humans on Umbra, then go back to the guard at the camp who says that nothing smells in this cold.",
+    "CompleteText": "Nobody behind you. Not one. (They lean in to make sure, and lean out again.) Right. I'll say this once. They could. They'd have to be dead not to. Take these, and stand over there.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "tacz:ammo",
+                "Count": 30b,
+                "tag": {
+                    "AmmoId": "abza:umbra_shell"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 3b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 2,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestDialogs": [
+        {
+            "Slot": "phayriosisreborn:converted_human",
+            "Value": 8
+        }
+    ]
+}

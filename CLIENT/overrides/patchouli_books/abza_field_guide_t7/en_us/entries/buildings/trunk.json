@@ -1,0 +1,29 @@
+{
+  "name": "Trunk",
+  "icon": "abza:health_vial_t7",
+  "category": "patchouli:buildings",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/umbra_trunk.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x3 chunk building. Rare in Umbra's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)13 creatures."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t7,abza:amber_vial,superbwarfare:virtual_blueprint_data_chip,phayriosisreborn:bundle_of_veins",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of medicine and food. Usually a health vial, and sometimes an amber vial, specimens or data chips."
+    }
+  ]
+}

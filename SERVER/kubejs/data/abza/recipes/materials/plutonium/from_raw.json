@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:oxidizing",
+  "input": {
+    "ingredient": {
+      "item": "phayriosisreborn:raw_plutonium"
+    }
+  },
+  "output": {
+    "gas": "mekanism:plutonium",
+    "amount": 250
+  }
+}

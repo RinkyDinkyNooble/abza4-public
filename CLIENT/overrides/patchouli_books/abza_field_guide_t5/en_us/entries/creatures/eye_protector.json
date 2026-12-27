@@ -1,0 +1,26 @@
+{
+  "name": "eYe Protector",
+  "icon": "the_eyes_are_back:eye_protector_spawn_egg",
+  "category": "patchouli:minibosses",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:eye_protector",
+      "scale": 0.415,
+      "offset": 0.23,
+      "name": "eYe Protector",
+      "text": "A Tier 5 mini-boss. 400 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Hurting an $(l:creatures/eye_tree_stage_3)eYe Tree$() can turn every $(l:creatures/eye_humanoid)eYe Person$() within 40 blocks into one.$(li)You find it in every $(l:buildings/healing)healing house$(), every $(l:buildings/works)heat works$() and every $(l:buildings/temple)temple$(), and sometimes in a $(l:buildings/watch)watch tower$() or a $(l:buildings/weavers)weavers' house$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Armoured.$(li)Takes 75% more damage from rifles and sniper rifles.$(li)Takes 60% less damage from pistols, submachine guns, shotguns and melee."
+    }
+  ]
+}

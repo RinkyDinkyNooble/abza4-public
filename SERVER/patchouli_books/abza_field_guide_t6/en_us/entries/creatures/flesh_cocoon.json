@@ -1,0 +1,26 @@
+{
+  "name": "Flesh Cocoon",
+  "icon": "the_flesh_that_hates:flesh_cocoon_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_flesh_that_hates:flesh_cocoon",
+      "scale": 1.059,
+      "offset": -0.14,
+      "name": "Flesh Cocoon",
+      "text": "A Tier 6 creature. 160 health, no armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/flesh_justice)Flesh Justice$() puts dead creatures into them."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Opens after 10 seconds, and the creature inside is alive again. Kill it before that.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives.$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

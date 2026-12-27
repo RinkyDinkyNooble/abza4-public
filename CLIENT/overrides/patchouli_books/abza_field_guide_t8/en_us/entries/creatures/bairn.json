@@ -1,0 +1,26 @@
+{
+  "name": "Bairn",
+  "icon": "spore:bairn_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:bairn",
+      "scale": 0.711,
+      "offset": 0.07,
+      "name": "Bairn",
+      "text": "A Tier 8 creature. 614 health, 1 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Some $(l:creatures/howler)Howlers$() call up four to six at a time."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Eats the food out of any chest it can see.$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

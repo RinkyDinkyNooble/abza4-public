@@ -1,0 +1,30 @@
+{
+  "name": "Womb",
+  "icon": "spore:reconstructor_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 44,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:reconstructor",
+      "scale": 0.236,
+      "offset": 0.21,
+      "name": "Womb",
+      "text": "A Tier 8 creature. 1126 health, 6 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:mobs/proto)Proto Hivemind$() can grow one when you kill a creature within 300 blocks of it. Plain infected don't count.$(li)Chat says \"Prepare...\" when it does."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move. Turns into a boss within 50 minutes, sooner if it eats other creatures.$(li)Which boss it is depends on how high up the kill was that brought it.$(li)Kill it while it's small. Once it's three times its first size, killing it lets the boss out at half health."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives.$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

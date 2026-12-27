@@ -1,7 +1,9 @@
 // Commands for buildings' command blocks (operators only). Each acts at its command block, in that block's dimension,
 // and replaces it; a failed command logs why.
 //
-//   /placeBlock <block[state]{nbt}>             the block, as /setblock places it
+//   /placeBlock <block[state]{nbt}> [share]     the block, as /setblock places it; with a share, only in that share of
+//                                               the building's copies, one roll a chunk: blocks of the same share in
+//                                               one chunk stand in the same copies
 //   /placeKeypad <block[state]{nbt}> <lock> [share]
 //                                               a keypad block with the lock's code (a door's upper half too); with a
 //                                               share, only in that share of the building's copies, the same ones
@@ -19,6 +21,13 @@
 //                                               and drops where it dies; Sealed ({Sealed:1b}) leaves out the mobs
 //                                               of ABZA_SEALED_NEVER; a vehicle starts with 1 to 10% of its battery,
 //                                               or the Energy its NBT names
+//   /spawnSleeper <entity>[nbt] [above <rows>]  a mob asleep in the middle of the block: it stands still and silent, loaded
+//                                               again too, until it is hurt or somebody comes within 6 blocks of it; with
+//                                               above, until it is hurt or a player opens a container within 64 blocks that
+//                                               lies at least so many rows over it. It goes for whoever woke it, and all
+//                                               that sleep within 24 blocks of it wake with it
+//   /knock                                      somebody knocks on the nearest door, at most 3 blocks off, from here: now and
+//                                               then while a player is near, until that door has once been opened
 //   /spawnNPC <tab> <name> [options]            a CustomNPCs clone standing in the block, set up by its options
 //                                               (npcs.js), its death permanent unless they give it a respawn
 //   /growPlants [times]                         bone meal on the block under it, as a player's, times over (1 to
@@ -65,6 +74,10 @@ const ABZA_WATER_MOBS = ['infectious:zombie_diver', 'infectious:deep_sea_diver_z
 // Never picked for a class in a building: nest pests, which die a minute after they appear
 const ABZA_NEST_PESTS = ['entomophobia:centipede_pest', 'entomophobia:cockroach_pest', 'entomophobia:grub_pest',
     'entomophobia:spider_pest']
+// Never picked for a class: incubators, which clear what stands round them and start a spread of flesh
+const ABZA_INCUBATORS = ['the_flesh_that_hates:plaqueincubatorstart', 'the_flesh_that_hates:plaqueincubatorone']
+// Never picked for a class: Phayriosis' growths, minds, bombs, worms, webs and the Kingdom
+const ABZA_PHAYRIOSIS_NEVER = /^phayriosisreborn:(bulb|dome|nucleus|dreadmind|bomb|ensnaring|carrier|infestation_root|converted_spider|immaculate_kingdom|(hive|nest|next|dread)(beacon|network|warden).*|worm_.*|reinforcement_.*|scent_.*|.*engulfer|.*erupter)$/
 
 // Where a command ran, for the log
 function abzaCommandWhere(source) {
@@ -126,6 +139,21 @@ function abzaLockHere(level, name, pos, share) {
     return abzaSeededNumber(level, key, 1000) < share * 1000
 }
 
+// /placeBlock: the block; with a share, nothing in the copies without it
+function abzaPlaceShared(source, input, share) {
+    var level = source.level
+    var pos = BlockPos.containing(source.position)
+    if (share != null) {
+        if (!(share > 0 && share <= 1)) return abzaCommandFail(source, `share ${share} isn't above 0 and at most 1`)
+        if (!abzaLockHere(level, 'block', pos, share)) {
+            level.removeBlock(pos, false)
+            return 1
+        }
+    }
+    if (abzaPlaceBlock(level, pos, input)) return 1
+    return abzaCommandFail(source, `couldn't place ${input.getState().getBlock().id}`)
+}
+
 // /placeKeypad and /placeKeycardReader: the block, then the lock's data in it; nothing in a copy without the lock
 function abzaPlaceLock(source, input, name, keycard, share, disabled, at) {
     var lock = ABZA_LOCKS[name]
@@ -156,8 +184,13 @@ function abzaPlaceLock(source, input, name, keycard, share, disabled, at) {
     return 1
 }
 
-// The region a block is in (0: none), from its biome's tags
+// The planets that are one region each, whatever biome a block of theirs has
+const ABZA_PLANET_REGIONS = { 'abza:cinder': 5, 'abza:eden': 6, 'abza:umbra': 7, 'abza:interloper': 8 }
+
+// The region a block is in (0: none): its planet's, or by its biome's tags
 function abzaBlockRegion(level, pos) {
+    var planet = ABZA_PLANET_REGIONS[String(level.getDimension())]
+    if (planet) return planet
     var tags = level.getBiome(pos).tags().iterator()
     while (tags.hasNext()) {
         var region = global.ABZA_MEDICAL.regions[String(tags.next().location())]
@@ -181,8 +214,9 @@ function abzaChargeVehicle(vehicle) {
     vehicle.setEnergy(Math.round(vehicle.getMaxEnergy() * share))
 }
 
-// Spawns a mob in the middle of a block; the mob, or null when it can't be made or is refused
-function abzaSpawnOne(level, pos, id, nbt) {
+// Spawns a mob in the middle of a block; the mob, or null when it can't be made or is refused. first: what is done to it just
+// before it joins the world
+function abzaSpawnOne(level, pos, id, nbt, first) {
     var entity = $AbzaSpawnEntityType.byString(id).get().create(level)
     if (!entity) {
         console.error(`building_commands.js: ${id} can't be spawned`)
@@ -196,7 +230,9 @@ function abzaSpawnOne(level, pos, id, nbt) {
     if (nbt) entity.mergeNbt(nbt)
     if (mob && !(nbt && nbt.contains('PersistenceRequired'))) entity.setPersistenceRequired()
     if (id.startsWith('entomophobia:')) entity.getPersistentData().putBoolean('abza_placed', true)
+    if (mob && global.ABZA_MOBS[id] && global.ABZA_MOBS[id][1] == 'boss') entity.getPersistentData().putLong('abza_home', pos.asLong())
     if (entity instanceof $AbzaVehicle && !(nbt && nbt.contains('Energy'))) abzaChargeVehicle(entity)
+    if (first) first(entity)
     level.addFreshEntityWithPassengers(entity)
     if (!entity.isAddedToWorld()) {
         console.warn(`building_commands.js: ${id} was refused (mob locking or a cap) at ${level.getDimension()} ` +
@@ -215,7 +251,8 @@ function abzaSpawnEntities(source, id, count, nbt) {
     var ids = [id]
     if (mobClass) {
         ids = Object.keys(global.ABZA_MOBS).filter(mobId => global.ABZA_MOBS[mobId][0] == region && global.ABZA_MOBS[mobId][1] == mobClass &&
-            ABZA_WATER_MOBS.indexOf(mobId) < 0 && ABZA_NEST_PESTS.indexOf(mobId) < 0)
+            ABZA_WATER_MOBS.indexOf(mobId) < 0 && ABZA_NEST_PESTS.indexOf(mobId) < 0 && ABZA_INCUBATORS.indexOf(mobId) < 0 &&
+            !ABZA_PHAYRIOSIS_NEVER.test(mobId))
         if (ids.length == 0) return abzaCommandFail(source, `no ${mobClass} mobs in region ${region}`)
     } else if (!$AbzaSpawnEntityType.byString(id).isPresent()) {
         return abzaCommandFail(source, `no entity ${id}`)
@@ -268,6 +305,54 @@ EntityEvents.spawned(event => {
     nests.forEach(goal => mob.goalSelector.removeGoal(goal))
 })
 
+// A placed boss held in a wall: its body in a block's shape, not a step taken for this many seconds (still: a step, in blocks), a
+// player its target and its place farther than home blocks: it is set back where it was placed
+const ABZA_HELD = { seconds: 5, still: 0.5, home: 3, inside: 0.1 }
+if (global.ABZA_PLACED_BOSSES === undefined) global.ABZA_PLACED_BOSSES = {}
+ServerEvents.loaded(event => { global.ABZA_PLACED_BOSSES = {} })
+
+// Whether a mob's body, moved by so much, lies in the shape of a block
+function abzaInBlocks(mob, x, y, z) {
+    return mob.level.getBlockCollisions(mob, mob.getBoundingBox().move(x, y, z).deflate(ABZA_HELD.inside)).iterator().hasNext()
+}
+
+EntityEvents.spawned(event => {
+    var mob = event.entity
+    if (!mob.getPersistentData().contains('abza_home')) return
+    global.ABZA_PLACED_BOSSES[String(mob.getStringUuid())] = { mob: mob, x: mob.getX(), y: mob.getY(), z: mob.getZ(), seconds: 0 }
+})
+
+ServerEvents.tick(event => {
+    if (event.server.getTickCount() % 20 != 0) return
+    Object.keys(global.ABZA_PLACED_BOSSES).forEach(uuid => {
+        var kept = global.ABZA_PLACED_BOSSES[uuid], mob = kept.mob
+        if (mob.isRemoved() || !mob.isAlive()) {
+            delete global.ABZA_PLACED_BOSSES[uuid]
+            return
+        }
+        var target = mob.getTarget()
+        var still = Math.abs(mob.getX() - kept.x) + Math.abs(mob.getY() - kept.y) + Math.abs(mob.getZ() - kept.z) < ABZA_HELD.still
+        if (!still) {
+            kept.x = mob.getX()
+            kept.y = mob.getY()
+            kept.z = mob.getZ()
+        }
+        if (!still || !target || !target.isPlayer() || !abzaInBlocks(mob, 0, 0, 0)) {
+            kept.seconds = 0
+            return
+        }
+        if (++kept.seconds < ABZA_HELD.seconds) return
+        kept.seconds = 0
+        var home = BlockPos.of(mob.getPersistentData().getLong('abza_home'))
+        var dx = home.getX() + 0.5 - mob.getX(), dy = home.getY() - mob.getY(), dz = home.getZ() + 0.5 - mob.getZ()
+        if (dx * dx + dy * dy + dz * dz < ABZA_HELD.home * ABZA_HELD.home) return
+        if (!mob.level.isLoaded(home) || abzaInBlocks(mob, dx, dy, dz)) return
+        mob.getNavigation().stop()
+        mob.setPosition(home.getX() + 0.5, home.getY(), home.getZ() + 0.5)
+        console.info(`building_commands.js: ${mob.type} stood in a wall and is back at ${home.toShortString()}`)
+    })
+})
+
 // A mob carrying a lock's keycard or note (/spawnEntity's Drop) drops it where it dies
 EntityEvents.death(event => {
     var data = event.entity.getPersistentData()
@@ -275,6 +360,178 @@ EntityEvents.death(event => {
     var mob = event.entity
     abzaDropKept(event.level, mob.getX(), mob.getY() + 0.5, mob.getZ(), $AbzaDropStack.of(data.getCompound('abza_drop')))
     data.remove('abza_drop')
+})
+
+// How a sleeper is woken: by somebody this near, or by a container opened this near; those that wake with it; how often who is
+// near is asked, in ticks; and how far one that woke follows, in blocks
+const ABZA_SLEEP = { near: 6, container: 64, together: 24, every: 10, follow: 64 }
+const $AbzaSleepAttributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
+const $AbzaSleepParser = Java.loadClass('net.minecraft.nbt.TagParser')
+const $AbzaKnockSounds = Java.loadClass('net.minecraft.sounds.SoundEvents')
+const $AbzaKnockSource = Java.loadClass('net.minecraft.sounds.SoundSource')
+
+// The sleepers loaded now, by their UUID, kept over a /reload; none of another world's
+function abzaSleepers(server) {
+    if (!global.ABZA_SLEEPERS || global.ABZA_SLEEPERS.server != server) global.ABZA_SLEEPERS = { server: server, all: {}, clicks: {} }
+    return global.ABZA_SLEEPERS
+}
+
+// /spawnSleeper: the words after it, "<entity>[nbt] [above <rows>]". Its sleep is kept in its own data: the rows over it a
+// container must lie, or -1
+function abzaSpawnSleeper(source, words) {
+    var read = /^([a-z0-9_.:\/-]+)(\{.*\})?(?: above (\d+))?$/.exec(words.trim())
+    if (!read) return abzaCommandFail(source, `not an entity, its data and "above <rows>": ${words}`)
+    var id = read[1].indexOf(':') < 0 ? 'minecraft:' + read[1] : read[1]
+    if (!$AbzaSpawnEntityType.byString(id).isPresent()) return abzaCommandFail(source, `no entity ${id}`)
+    var pos = BlockPos.containing(source.position), rows = read[3] ? Number(read[3]) : -1
+    source.level.removeBlock(pos, false)
+    return abzaSpawnOne(source.level, pos, id, read[2] ? $AbzaSleepParser.parseTag(read[2]) : null, mob => {
+        mob.setNoAi(true)
+        mob.setSilent(true)
+        mob.setPersistenceRequired()
+        mob.getPersistentData().putInt('abza_sleep', rows)
+    }) ? 1 : 0
+}
+
+// One wakes, and all that sleep near it, and near those: they go for the player who woke them
+function abzaSleepWake(first, player) {
+    var asleep = abzaSleepers(first.level.getServer()).all
+    var next = [first]
+    while (next.length > 0) {
+        var mob = next.pop(), uuid = String(mob.getStringUuid())
+        if (!asleep[uuid]) continue
+        delete asleep[uuid]
+        mob.getPersistentData().remove('abza_sleep')
+        mob.setNoAi(false)
+        mob.setSilent(false)
+        var follow = mob.getAttribute($AbzaSleepAttributes.FOLLOW_RANGE)
+        if (follow && follow.getBaseValue() < ABZA_SLEEP.follow) follow.setBaseValue(ABZA_SLEEP.follow)
+        if (player && player.isAlive()) mob.setTarget(player)
+        Object.keys(asleep).forEach(other => {
+            var one = asleep[other]
+            if (one.level == mob.level && one.distanceToEntity(mob) <= ABZA_SLEEP.together) next.push(one)
+        })
+    }
+}
+
+// A sleeper that appears, new or loaded again
+EntityEvents.spawned(event => {
+    var mob = event.entity
+    if (!mob.setNoAi || !mob.getPersistentData().contains('abza_sleep')) return
+    abzaSleepers(event.server).all[String(mob.getStringUuid())] = mob
+})
+
+// Who comes near one; one that starves by itself is kept fed
+ServerEvents.tick(event => {
+    if (event.server.getTickCount() % ABZA_SLEEP.every != 0) return
+    var asleep = abzaSleepers(event.server).all
+    Object.keys(asleep).forEach(uuid => {
+        var mob = asleep[uuid]
+        if (!mob) return
+        if (mob.isRemoved() || !mob.isAlive()) {
+            delete asleep[uuid]
+            return
+        }
+        if (mob.setHunger) mob.setHunger(0)
+        if (mob.getPersistentData().getInt('abza_sleep') >= 0) return
+        var round = mob.getBoundingBox().inflate(ABZA_SLEEP.near), near = null
+        mob.level.getPlayers().forEach(player => {
+            if (!near && player.isAlive() && !player.isSpectator() && !player.isCreative() && round.intersects(player.getBoundingBox())) near = player
+        })
+        if (near) abzaSleepWake(mob, near)
+    })
+})
+
+// One is hurt
+EntityEvents.hurt(event => {
+    var mob = event.entity
+    if (!mob.getPersistentData().contains('abza_sleep')) return
+    var by = event.source.actual
+    abzaSleepWake(mob, by && by.isPlayer() ? by : null)
+})
+
+// A container is opened: the block with data a player clicked in the same tick
+BlockEvents.rightClicked(event => {
+    if (!event.server || Object.keys(abzaSleepers(event.server).all).length == 0 || !event.block.entity) return
+    abzaSleepers(event.server).clicks[String(event.player.getStringUuid())] = { tick: event.server.getTickCount(), pos: event.block.pos }
+})
+
+PlayerEvents.inventoryOpened(event => {
+    var player = event.player, sleepers = abzaSleepers(event.server)
+    var click = sleepers.clicks[String(player.getStringUuid())]
+    if (!click || player.isSpectator()) return
+    delete sleepers.clicks[String(player.getStringUuid())]
+    if (event.server.getTickCount() - click.tick > 1) return
+    var x = click.pos.getX() + 0.5, y = click.pos.getY(), z = click.pos.getZ() + 0.5
+    Object.keys(sleepers.all).forEach(uuid => {
+        var mob = sleepers.all[uuid]
+        if (!mob || mob.isRemoved() || mob.level != player.level) return
+        var rows = mob.getPersistentData().getInt('abza_sleep')
+        var dx = x - mob.getX(), dy = y - mob.getY(), dz = z - mob.getZ()
+        if (rows >= 0 && dy >= rows && dx * dx + dy * dy + dz * dz <= ABZA_SLEEP.container * ABZA_SLEEP.container) abzaSleepWake(mob, player)
+    })
+})
+
+// Knocks: how near a door is looked for and a player hears them, the pause between two times in ticks, how many and how far apart
+// they come, and how often it is one alone
+const ABZA_KNOCK = { door: 3, near: 14, pause: [400, 1200], knocks: 3, apart: 12, single: 0.2, volume: 0.22, pitch: 0.5 }
+
+// Whether the door at a cell stands open, or null where none stands
+function abzaKnockOpen(level, pos) {
+    var open = /[\[,]open=(true|false)/.exec(String(level.getBlockState(pos)))
+    return open ? open[1] == 'true' : null
+}
+
+// /knock: kept in the world's data as "dimension x y z, then its door's x y z"
+function abzaKnockHere(source) {
+    var level = source.level, pos = BlockPos.containing(source.position), far = ABZA_KNOCK.door, door = null, least = 99
+    for (var dx = -far; dx <= far; dx++) for (var dy = -1; dy <= 1; dy++) for (var dz = -far; dz <= far; dz++) {
+        var way = Math.abs(dx) + Math.abs(dy) + Math.abs(dz), at = pos.offset(dx, dy, dz)
+        if (way < least && abzaKnockOpen(level, at) !== null) {
+            least = way
+            door = at
+        }
+    }
+    if (!door) return abzaCommandFail(source, `no door within ${far} blocks to knock on`)
+    level.removeBlock(pos, false)
+    var data = level.getServer().persistentData, all = String(data.getString('abza_knocks'))
+    var one = [level.getDimension(), pos.getX(), pos.getY(), pos.getZ(), door.getX(), door.getY(), door.getZ()].join(' ')
+    if (all.split(';').indexOf(one) < 0) data.putString('abza_knocks', all ? `${all};${one}` : one)
+    return 1
+}
+
+// Every fifth of a second: a door that stands open, or is gone, ends its knocks; the others come when their pause is over
+if (global.ABZA_KNOCKS === undefined) global.ABZA_KNOCKS = {}
+ServerEvents.loaded(event => { global.ABZA_KNOCKS = {} })
+
+ServerEvents.tick(event => {
+    var server = event.server, now = server.getTickCount(), knock = ABZA_KNOCK
+    if (now % 4 != 0) return
+    var all = String(server.persistentData.getString('abza_knocks'))
+    if (!all) return
+    var left = all.split(';').filter(one => {
+        var c = one.split(' '), level = server.getLevel(c[0]), n = c.slice(1).map(Number)
+        if (!level || !level.isLoaded(new BlockPos(n[0], n[1], n[2])) || !level.isLoaded(new BlockPos(n[3], n[4], n[5]))) return true
+        if (abzaKnockOpen(level, new BlockPos(n[3], n[4], n[5])) !== false) return false
+        var near = false
+        level.getPlayers().forEach(player => { if (!player.isSpectator() && player.getDistanceSq(n[0] + 0.5, n[1], n[2] + 0.5) <= knock.near * knock.near) near = true })
+        if (!near) return true
+        var due = global.ABZA_KNOCKS[one]
+        if (due === undefined || due > now) {
+            if (due === undefined) global.ABZA_KNOCKS[one] = now + 100
+            return true
+        }
+        global.ABZA_KNOCKS[one] = now + knock.pause[0] + Math.floor(Math.random() * (knock.pause[1] - knock.pause[0]))
+        var many = Math.random() < knock.single ? 1 : knock.knocks
+        for (var i = 0; i < many; i++) {
+            server.scheduleInTicks(1 + i * knock.apart, () => {
+                if (String(server.persistentData.getString('abza_knocks')).split(';').indexOf(one) < 0) return
+                level.playSound(null, n[0] + 0.5, n[1] + 0.5, n[2] + 0.5, $AbzaKnockSounds.ZOMBIE_ATTACK_IRON_DOOR, $AbzaKnockSource.BLOCKS, knock.volume, knock.pitch)
+            })
+        }
+        return true
+    }).join(';')
+    if (left != all) server.persistentData.putString('abza_knocks', left)
 })
 
 // /growPlants: bone meal on the block under the command block, until it takes no more
@@ -411,11 +668,9 @@ ServerEvents.commandRegistry(event => {
 
     event.register(Commands.literal('placeBlock').requires(operator)
         .then(Commands.argument('block', Arguments.BLOCK_STATE.create(event))
-            .executes(ctx => {
-                var input = block(ctx)
-                if (abzaPlaceBlock(ctx.source.level, BlockPos.containing(ctx.source.position), input)) return 1
-                return abzaCommandFail(ctx.source, `couldn't place ${input.getState().getBlock().id}`)
-            })))
+            .executes(ctx => abzaPlaceShared(ctx.source, block(ctx), null))
+            .then(Commands.argument('share', Arguments.WORD.create(event))
+                .executes(ctx => abzaPlaceShared(ctx.source, block(ctx), parseFloat(String(Arguments.WORD.getResult(ctx, 'share'))))))))
 
     ;[['placeKeypad', false], ['placeKeycardReader', true]].forEach(entry => {
         event.register(Commands.literal(entry[0]).requires(operator)
@@ -448,6 +703,12 @@ ServerEvents.commandRegistry(event => {
                 .then(Commands.argument('nbt', Arguments.NBT_COMPOUND.create(event))
                     .executes(ctx => abzaSpawnEntities(ctx.source, entity(ctx), count(ctx),
                         Arguments.NBT_COMPOUND.getResult(ctx, 'nbt')))))))
+
+    event.register(Commands.literal('spawnSleeper').requires(operator)
+        .then(Commands.argument('words', Arguments.GREEDY_STRING.create(event))
+            .executes(ctx => abzaSpawnSleeper(ctx.source, String(Arguments.GREEDY_STRING.getResult(ctx, 'words'))))))
+
+    event.register(Commands.literal('knock').requires(operator).executes(ctx => abzaKnockHere(ctx.source)))
 
     var times = ctx => Math.min(16, Math.max(1, Arguments.INTEGER.getResult(ctx, 'times')))
     event.register(Commands.literal('growPlants').requires(operator)

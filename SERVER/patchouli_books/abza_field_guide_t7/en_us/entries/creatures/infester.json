@@ -1,0 +1,26 @@
+{
+  "name": "Infester",
+  "icon": "phayriosisreborn:spawn_infester",
+  "category": "patchouli:creatures",
+  "sortnum": 39,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:infester",
+      "scale": 0.81,
+      "offset": -0.02,
+      "name": "Infester",
+      "text": "A Tier 7 creature. 452 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Umbra.$(li)Up to 2 at a time."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Bursts when it dies, and $(l:creatures/phayrector)Phayrectors$() come out. Kill it from more than 5 blocks away.$(li)Kind: Volatile.$(li)Takes 50% more damage from pistols and rifles.$(li)Takes 40% less damage from shotguns and melee."
+    }
+  ]
+}

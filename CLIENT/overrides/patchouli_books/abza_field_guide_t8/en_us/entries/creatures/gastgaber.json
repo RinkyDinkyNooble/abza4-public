@@ -1,0 +1,26 @@
+{
+  "name": "Gastgeber",
+  "icon": "spore:gastgaber_spawnegg",
+  "category": "patchouli:minibosses",
+  "sortnum": 49,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:gastgaber",
+      "scale": 0.638,
+      "offset": 0.07,
+      "name": "Gastgeber",
+      "text": "A Tier 8 mini-boss. 3325 health, 6 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/scamper)Scamper$() near a $(l:mobs/proto)Proto Hivemind$() can turn into one after 10 minutes."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Roots itself and infects the ground around it. While it's rooted it weakens you within 16 blocks.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives.$(li)Takes 60% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

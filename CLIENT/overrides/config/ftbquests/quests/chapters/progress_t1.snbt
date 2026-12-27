@@ -137,7 +137,7 @@
 				}
 			]
 			title: "Come Aboard"
-			x: 4.31d
+			x: 4.0d
 			y: -5.25d
 		}
 		{
@@ -160,7 +160,7 @@
 				}
 			]
 			title: "Scavenge"
-			x: 8.62d
+			x: 8.0d
 			y: -5.25d
 		}
 		{
@@ -194,7 +194,7 @@
 				}
 			]
 			title: "First Blood"
-			x: 12.92d
+			x: 12.0d
 			y: -5.25d
 		}
 		{
@@ -226,7 +226,7 @@
 				}
 			]
 			title: "Patch Up"
-			x: 17.23d
+			x: 16.0d
 			y: -5.25d
 		}
 		{
@@ -244,7 +244,35 @@
 				}
 			]
 			title: "The Hearth"
-			x: 21.54d
+			x: 20.0d
+			y: -5.25d
+		}
+		{
+			description: [
+				"They hurt whatever touches them, &cyou too&r. Put them where a horde has to walk."
+			]
+			icon: "infectious:barbed_wire"
+			id: "2B861C1AC3F2FFC0"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: "infectious:barbed_wire"
+					id: "68CE5E0E15718831"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "or(item(infectious:barbed_wire)item(infectious:bear_trap_open)item(infectious:wooden_barricades))"
+						}
+					}
+					title: "Barbed wire, a bear trap or barricades"
+					type: "item"
+				}
+			]
+			title: "Barbed Wire and Traps"
+			x: 24.0d
 			y: -5.25d
 		}
 		{
@@ -267,7 +295,7 @@
 				}
 			]
 			title: "Hold the Night"
-			x: 25.85d
+			x: 28.0d
 			y: -5.25d
 		}
 		{
@@ -293,7 +321,7 @@
 				}
 			]
 			title: "Dollars"
-			x: 30.15d
+			x: 32.0d
 			y: -5.25d
 		}
 		{
@@ -313,7 +341,7 @@
 				}
 			]
 			title: "First Trade"
-			x: 34.46d
+			x: 36.0d
 			y: -5.25d
 		}
 		{
@@ -414,7 +442,7 @@
 				}
 			]
 			title: "The Crew's Orders"
-			x: 38.77d
+			x: 40.0d
 			y: -5.25d
 		}
 		{
@@ -440,7 +468,7 @@
 				}
 			]
 			title: "Locked Doors"
-			x: 43.08d
+			x: 44.0d
 			y: -5.25d
 		}
 		{
@@ -462,12 +490,14 @@
 				}
 			]
 			title: "Air Drops"
-			x: 47.38d
+			x: 48.0d
 			y: -5.25d
 		}
 		{
 			description: [
 				"The Plains' boss building. The &cAncient Zombie&r waits inside: &e+5 max health&r for everyone who deals a tenth of its health."
+				""
+				"&eBram&r, on Prospero, knows where the nearest one is."
 				""
 				"&cFinal bosses take 10% from plain bullets.&r Use &earmour-piercing rounds&r, &eexplosives&r or &evehicle weapons&r. Bosses &cheal&r when left alone."
 			]
@@ -486,7 +516,7 @@
 				}
 			]
 			title: "The Museum"
-			x: 51.69d
+			x: 52.0d
 			y: -5.25d
 		}
 		{
@@ -858,7 +888,7 @@
 				}
 			]
 			title: "A Backpack"
-			x: 4.31d
+			x: 3.73d
 			y: 5.25d
 		}
 		{
@@ -883,7 +913,7 @@
 				}
 			]
 			title: "Backpack Upgrades"
-			x: 8.62d
+			x: 7.47d
 			y: 5.25d
 		}
 		{
@@ -1027,7 +1057,7 @@
 				}
 			]
 			title: "Tier 1 Guns"
-			x: 12.92d
+			x: 11.2d
 			y: 5.25d
 		}
 		{
@@ -1065,7 +1095,7 @@
 				}
 			]
 			title: "Gun Skills"
-			x: 17.23d
+			x: 14.93d
 			y: 5.25d
 		}
 		{
@@ -1104,7 +1134,27 @@
 				}
 			]
 			title: "Ammo Can"
-			x: 21.54d
+			x: 18.67d
+			y: 5.25d
+		}
+		{
+			description: [
+				"The &eCrusher&r turns rounds you don't use into scrap. Scrap and one round of the kind you want make more of it."
+			]
+			icon: "abza:ammo_scrap"
+			id: "24535F4C17814B0B"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7043E293AB65B53E"
+					item: "abza:ammo_scrap"
+					type: "item"
+				}
+			]
+			title: "Ammo Scrap"
+			x: 22.4d
 			y: 5.25d
 		}
 		{
@@ -1241,7 +1291,7 @@
 				}
 			]
 			title: "Gun Attachments"
-			x: 25.85d
+			x: 26.13d
 			y: 5.25d
 		}
 		{
@@ -1261,7 +1311,7 @@
 				}
 			]
 			title: "Parachute"
-			x: 30.15d
+			x: 29.87d
 			y: 5.25d
 		}
 		{
@@ -1288,7 +1338,7 @@
 				}
 			]
 			title: "Drone"
-			x: 34.46d
+			x: 33.6d
 			y: 5.25d
 		}
 		{
@@ -1310,7 +1360,7 @@
 				}
 			]
 			title: "Artillery Indicator"
-			x: 38.77d
+			x: 37.33d
 			y: 5.25d
 		}
 		{
@@ -1338,7 +1388,7 @@
 				}
 			]
 			title: "Mortar Shells"
-			x: 43.08d
+			x: 41.07d
 			y: 5.25d
 		}
 		{
@@ -1373,7 +1423,34 @@
 				}
 			]
 			title: "A Tier 1 Vehicle"
-			x: 47.38d
+			x: 44.8d
+			y: 5.25d
+		}
+		{
+			description: [
+				"The &eCrowbar&r opens a vehicle's crate. &aSneak and right-click&r a vehicle with it to pack it up again."
+				""
+				"The &eRepair Tool&r fixes vehicles, and takes &esalvage&r out of wrecks."
+			]
+			icon: "superbwarfare:crowbar"
+			id: "301F3832C059E76B"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "650590DABC2FBC11"
+					item: "superbwarfare:crowbar"
+					type: "item"
+				}
+				{
+					id: "65649B6BFB614EEE"
+					item: "superbwarfare:repair_tool"
+					type: "item"
+				}
+			]
+			title: "Crowbar and Repair Tool"
+			x: 48.53d
 			y: 5.25d
 		}
 		{
@@ -1413,7 +1490,7 @@
 				}
 			]
 			title: "Cold Gear"
-			x: 51.69d
+			x: 52.27d
 			y: 5.25d
 		}
 		{

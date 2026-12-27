@@ -1,0 +1,26 @@
+{
+  "name": "Immaculate Blightlord",
+  "icon": "phayriosisreborn:spawnimmaculateblightlord",
+  "category": "patchouli:minibosses",
+  "sortnum": 59,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:immaculate_blightlord",
+      "scale": 0.266,
+      "offset": -1.3,
+      "name": "Immaculate Blightlord",
+      "text": "A Tier 7 mini-boss. 1222 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Hatches from an egg that can grow out of a dead $(l:creatures/phayrector)Phayrector$()'s mound.$(li)A $(l:creatures/nestbeacon_stage_3)Dreadbeacon$() calls them up.$(li)Can drop on you above y 100 if your Threat is over 50 and a Nestmind, a Hivemind or a $(l:mobs/dreadmind)Dreadmind$() is alive."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Every 15 seconds it calls three $(l:creatures/seeder)Seeders$().$(li)Kind: Flyer.$(li)Takes 75% more damage from shotguns and machine guns.$(li)Takes 60% less damage from sniper rifles and explosives."
+    }
+  ]
+}

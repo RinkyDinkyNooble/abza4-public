@@ -10,6 +10,12 @@
 //   yaw      the direction it faces, in degrees
 //   dialogs  a character of ABZA_NPC_DIALOGS (its dialogs by slot)
 //   lines    a pool of ABZA_NPC_LINES (8 of each kind picked at random, again each time it loads)
+//   people   a group of ABZA_NPC_GROUPS (npc_people.js), or one person's name: it is given that person, with their talk in
+//            place of `dialogs` (npc_talk.js) and their own line before its pool's. Of several, one who suits it and doesn't
+//            stand near already, the least given in this world so far; with nobody left it keeps `dialogs`. Without the
+//            option, it is given one of its place's people, or of the group its dialogs or lines lead to (ABZA_NPC_GIVEN);
+//            a named character is never given anybody
+//   place    the place it belongs to (ABZA_TALK_PLACES); without it, by where it stands, its lines or its market
 //   kit      a weapon kit of ABZA_NPC_KITS (its weapon, shots, health and tactics; npc_kits.js)
 //   tier     the tier its kit's numbers come from (1 to 8; without it, the region it stands in)
 //   size     its model's size (CustomNPCs' 5 is a grown adult); without it, a size at random from its kit's range or
@@ -22,12 +28,17 @@
 const $AbzaNpcApi = Java.loadClass('noppes.npcs.api.NpcAPI')
 const $AbzaNpcCloneStore = Java.loadClass('noppes.npcs.controllers.ServerCloneController')
 const $AbzaNpcSpawner = Java.loadClass('noppes.npcs.packets.server.SPacketToolMobSpawner')
+const $AbzaNpcEntity = Java.loadClass('noppes.npcs.entity.EntityNPCInterface')
+const $AbzaNpcBox = Java.loadClass('net.minecraft.world.phys.AABB')
 
 const ABZA_NPC_OPTIONS = ['skin', 'name', 'title', 'respawn', 'wander', 'market', 'faction', 'yaw', 'dialogs', 'lines',
-    'kit', 'tier', 'size', 'pose', 'cast', 'hire']
+    'kit', 'tier', 'size', 'pose', 'cast', 'hire', 'people', 'place']
 // The sizes of NPCs without a size or a kit's range: least, most
 const ABZA_NPC_SIZES = [4.8, 5.3]
 const ABZA_NPC_LINE_TYPES = { interact: 0, attack: 1, world: 2, killed: 3, kill: 4 }
+const ABZA_NPC_DIALOG_SLOTS = 12
+// The blocks between two NPCs given the same person, at least
+const ABZA_PEOPLE_APART = 64
 const ABZA_NPC_TRADER = 1
 const ABZA_NPC_RESPAWNS = 0
 const ABZA_NPC_STAYS_DEAD = 3
@@ -37,6 +48,8 @@ const ABZA_NPC_DOOR_OPEN = 1
 const ABZA_NPC_HEAD_TURNS = 3
 const ABZA_NPC_CALM_AGGRO = 16
 const ABZA_NPC_NO_JOB = 0
+// The dialogs of whoever trades and repairs
+const ABZA_NPC_MENDS = 'quartermaster'
 
 // A random entry of a list
 function abzaNpcPick(list) {
@@ -84,6 +97,17 @@ function abzaNpcProblem(tab, name, options) {
         var missing = ABZA_NPC_DIALOGS[character].filter(id => !$AbzaNpcApi.Instance().getDialogs().get(id))
         if (missing.length > 0) return `no dialog ${missing.join(', ')}: run /noppes dialog reload`
     }
+    if (options.contains('people')) {
+        var people = String(options.getString('people'))
+        if (options.contains('cast')) return 'a named character is given nobody'
+        if (!ABZA_NPC_GROUPS[people] && !ABZA_NPC_PEOPLE[people]) return `no NPC people ${people}`
+        if (options.contains('hire') && !(ABZA_NPC_PEOPLE[people] && ABZA_NPC_PEOPLE[people].suits &&
+            ABZA_NPC_PEOPLE[people].suits.indexOf('hire') >= 0)) return `${people} is no guard for hire`
+        if (ABZA_NPC_PEOPLE[people] && !abzaPersonReady(people)) return `${people}'s dialogs aren't there: run /noppes dialog reload`
+    }
+    if (options.contains('place') && !ABZA_TALK_PLACES[String(options.getString('place'))]) {
+        return `no place ${options.getString('place')}`
+    }
     if (options.contains('lines') && !ABZA_NPC_LINES[String(options.getString('lines'))]) {
         return `no NPC lines ${options.getString('lines')}`
     }
@@ -106,8 +130,8 @@ function abzaNpcProblem(tab, name, options) {
 
 // Dialogue reads flags: hidden dialogs (ABZA_DIALOG_FLAGS, npc_story.js) marked read for a player from their stages.
 // reached_t<n>: they've stood in tier n's region or a later one (the Moon 4; Interloper counts only after Umbra);
-// interloper: they've stood on Interloper; final_t<n>, vaccine_t<n> and finale: those stages. Regions stood in are kept
-// as stages (abza_reached_t<n>). medical.js's loop calls this every second with the player's region.
+// interloper: they've stood on Interloper; every other: the stage abza_<flag>. Regions stood in are kept as stages
+// (abza_reached_t<n>). medical.js's loop calls this every second with the player's region.
 const abzaDialogFlagsSet = {}
 
 function abzaUpdateDialogFlags(player, region) {
@@ -122,7 +146,7 @@ function abzaUpdateDialogFlags(player, region) {
     for (var r = 1; r <= reached; r++) on[`reached_t${r}`] = true
     on.interloper = stages.has('abza_reached_t8')
     Object.keys(ABZA_DIALOG_FLAGS).forEach(flag => {
-        if (/^(final|vaccine)_t\d$|^finale$/.test(flag)) on[flag] = stages.has(`abza_${flag}`)
+        if (!/^reached_t\d$|^interloper$/.test(flag)) on[flag] = stages.has(`abza_${flag}`)
     })
     var name = player.getName().getString()
     var set = abzaDialogFlagsSet[name] || (abzaDialogFlagsSet[name] = {})
@@ -139,18 +163,21 @@ PlayerEvents.loggedIn(event => {
 })
 
 // An NPC's lines: 8 of each kind at random from its pool (its stored "abza_lines"), so it says new things each time
-// it loads (CustomNPCs holds 8 a kind)
+// it loads (CustomNPCs holds 8 a kind); the first world line of an NPC given a person is that person's own. At a place with
+// lines of its own to say (npc_talk.js) it has no world lines here
 function abzaDealNpcLines(npc) {
     var pool = ABZA_NPC_LINES[String(npc.getStoreddata().get('abza_lines'))]
-    if (!pool) return
+    var person = abzaPersonOf(npc)
     var advanced = npc.getAdvanced()
-    Object.keys(pool).forEach(kind => {
-        var lines = pool[kind].slice()
+    var voiced = !!ABZA_TALK_ALOUD[abzaTalkPlace(npc).split('@')[0]]
+    if (pool) Object.keys(pool).forEach(kind => {
+        var lines = voiced && kind == 'world' ? [] : pool[kind].slice()
         for (var slot = 0; slot < 8; slot++) {
             var text = lines.length ? lines.splice(Math.floor(Math.random() * lines.length), 1)[0] : ''
             advanced.setLine(ABZA_NPC_LINE_TYPES[kind], slot, text, '')
         }
     })
+    if (person && person.says && !voiced) advanced.setLine(ABZA_NPC_LINE_TYPES.world, 0, person.says[0], '')
 }
 
 // A character's dialogs as ABZA_NPC_DIALOGS lists them now, set again on an NPC spawned with an older list; the
@@ -167,6 +194,105 @@ function abzaDealNpcDialogs(npc) {
     })
 }
 
+// The person an NPC was given (its stored "abza_person"), or undefined
+function abzaPersonOf(npc) {
+    var data = npc.getStoreddata()
+    return data.has('abza_person') ? ABZA_NPC_PEOPLE[String(data.get('abza_person'))] : undefined
+}
+
+// Whether the pack has a person's talk: npc_talk.js's, or all of their dialogs
+function abzaPersonReady(name) {
+    var person = ABZA_NPC_PEOPLE[name]
+    if (!person || person.open) return !!person
+    var dialogs = $AbzaNpcApi.Instance().getDialogs()
+    return person.dialogs.every(id => !!dialogs.get(id))
+}
+
+// The group, or the one person, an NPC's options name or lead to; null for none
+function abzaPeopleGroup(options) {
+    if (options.contains('people')) return String(options.getString('people'))
+    if (options.contains('hire') || options.contains('cast')) return null
+    var by = options.contains('dialogs') ? 'dialogs' : 'lines'
+    return (options.contains(by) && ABZA_NPC_GIVEN[by][String(options.getString(by))]) || null
+}
+
+// The people given to NPCs near a spot, by name
+function abzaPeopleNear(level, x, y, z) {
+    var near = {}
+    var r = ABZA_PEOPLE_APART
+    level.getEntitiesOfClass($AbzaNpcEntity, new $AbzaNpcBox(x - r, y - r, z - r, x + r, y + r, z + r)).forEach(entity => {
+        var data = $AbzaNpcApi.Instance().getIEntity(entity).getStoreddata()
+        if (data.has('abza_person')) near[String(data.get('abza_person'))] = true
+    })
+    return near
+}
+
+// How many of a person's marks (title, skin, faction) an NPC's options carry; -1 when one of them is another
+function abzaPersonMarks(person, options) {
+    var marks = 0
+    var other = ['title', 'skin', 'faction'].some(mark => {
+        if (person[mark] === undefined) return false
+        marks++
+        return mark == 'faction' ? options.getInt(mark) != person[mark] : String(options.getString(mark)) != person[mark]
+    })
+    return other ? -1 : marks
+}
+
+// The name of the person an NPC with these options is given at a spot, or null: of its place's people and its group's, those
+// who suit it and don't stand near, at a place that stands once its own before the group's; then the least given in this
+// world so far (the server's abza_people), then the group's first, then those with the most marks of its own, then, for
+// anyone but a trader of a place that isn't alone, those who suit the fewest others; then one at random
+function abzaPickPerson(level, x, y, z, options, place) {
+    if (!options || options.contains('cast')) return null
+    var group = abzaPeopleGroup(options)
+    if (group && ABZA_NPC_PEOPLE[group]) return group
+    var kind = options.contains('hire') ? 'hire' : options.contains('market') ? 'shop' : options.contains('kit') ? 'guard' : 'talk'
+    var once = !!place && !!ABZA_TALK_PLACES[place].once
+    var given = level.getServer().persistentData.getCompound('abza_people')
+    var near = abzaPeopleNear(level, x, y, z)
+    var able = name => {
+        var person = ABZA_NPC_PEOPLE[name]
+        return !!person && person.suits.indexOf(kind) >= 0 && (person.shared || !near[name]) &&
+            !((person.once || (once && person.places)) && given.getInt(name) > 0) && abzaPersonMarks(person, options) >= 0 && abzaPersonReady(name)
+    }
+    var own = place && !options.contains('people') ? Object.keys(ABZA_NPC_PEOPLE).filter(name =>
+        ABZA_NPC_PEOPLE[name].places && ABZA_NPC_PEOPLE[name].places.indexOf(place) >= 0 && able(name)) : []
+    var people = once && own.length > 0 ? own : own.concat((ABZA_NPC_GROUPS[group] || []).filter(able))
+    if (people.length == 0) return null
+    var narrow = (list, weigh) => {
+        var least = list.reduce((low, name) => Math.min(low, weigh(name)), Infinity)
+        return list.filter(name => weigh(name) == least)
+    }
+    people = narrow(people, name => given.getInt(name))
+    var first = people.filter(name => ABZA_NPC_PEOPLE[name].first)
+    if (first.length > 0) return abzaNpcPick(first)
+    people = narrow(people, name => -abzaPersonMarks(ABZA_NPC_PEOPLE[name], options))
+    if (once || kind != 'shop') people = narrow(people, name => ABZA_NPC_PEOPLE[name].suits.length)
+    return abzaNpcPick(people)
+}
+
+// Gives an NPC a person, and counts them in this world
+function abzaGivePerson(server, npc, name) {
+    var given = server.persistentData.getCompound('abza_people')
+    given.putInt(name, given.getInt(name) + 1)
+    server.persistentData.put('abza_people', given)
+    npc.getStoreddata().put('abza_person', name)
+    abzaDealPersonDialogs(npc)
+}
+
+// The dialogs of the person an NPC was given, as ABZA_NPC_PEOPLE lists them now; none for one whose talk is npc_talk.js's,
+// but for a guard for hire's terms
+function abzaDealPersonDialogs(npc) {
+    var person = abzaPersonOf(npc)
+    if (person.open && npc.getStoreddata().has('abza_terms')) return
+    var ids = person.dialogs || []
+    var dialogs = $AbzaNpcApi.Instance().getDialogs()
+    ids.forEach((id, slot) => {
+        if (dialogs.get(id)) npc.setDialog(slot, dialogs.get(id))
+    })
+    for (var slot = ids.length; slot < ABZA_NPC_DIALOG_SLOTS; slot++) npc.setDialog(slot, null)
+}
+
 // Every NPC attacks its faction's enemies and defends its faction's members; its lines and dialogs are dealt
 ;['customnpcs:customnpc', 'customnpcs:customnpcalex'].forEach(type => EntityEvents.spawned(type, event => {
     var advanced = event.entity.advanced
@@ -174,7 +300,9 @@ function abzaDealNpcDialogs(npc) {
     advanced.defendFaction = true
     var npc = $AbzaNpcApi.Instance().getIEntity(event.entity)
     if (npc.getStoreddata().has('abza_lines')) abzaDealNpcLines(npc)
-    abzaDealNpcDialogs(npc)
+    if (abzaPersonOf(npc)) abzaDealPersonDialogs(npc)
+    else abzaDealNpcDialogs(npc)
+    abzaTalkArrived(npc)
 }))
 
 // The options with a named character's filled in where they aren't given
@@ -248,14 +376,21 @@ function abzaSpawnNpcAt(level, x, y, z, tab, name, options) {
         }
     }
     if (option('faction')) npc.setFaction(options.getInt('faction'))
+    var data = npc.getStoreddata()
+    var place = options ? abzaTalkPlaceFor(level, x, y, z, options) : null
+    if (place) data.put('abza_place', abzaTalkInstance(place, x, z))
+    if (gender) data.put('abza_gender', gender)
+    if (option('cast')) data.put('abza_cast', String(options.getString('cast')))
     if (option('dialogs')) {
-        var dialogs = $AbzaNpcApi.Instance().getDialogs()
-        ABZA_NPC_DIALOGS[String(options.getString('dialogs'))].forEach((id, slot) => npc.setDialog(slot, dialogs.get(id)))
+        var dialogs = $AbzaNpcApi.Instance().getDialogs(), set = String(options.getString('dialogs'))
+        ABZA_NPC_DIALOGS[set].forEach((id, slot) => npc.setDialog(slot, dialogs.get(id)))
+        if (set == ABZA_NPC_MENDS) data.put('abza_mends', 1)
+        if (option('hire')) data.put('abza_terms', 1)
     }
-    if (option('lines')) {
-        npc.getStoreddata().put('abza_lines', String(options.getString('lines')))
-        abzaDealNpcLines(npc)
-    }
+    var person = abzaPickPerson(level, x, y, z, options, place)
+    if (person) abzaGivePerson(level.getServer(), npc, person)
+    if (option('lines')) data.put('abza_lines', String(options.getString('lines')))
+    abzaDealNpcLines(npc)
     if (option('kit')) {
         npc.getStoreddata().put('abza_kit', String(options.getString('kit')))
         npc.getStoreddata().put('abza_tier', option('tier') ? options.getInt('tier') : abzaSpotTier(level, entity.blockPosition()))
@@ -270,5 +405,6 @@ function abzaSpawnNpcAt(level, x, y, z, tab, name, options) {
     if (option('yaw')) npc.setRotation(options.getFloat('yaw'))
     npc.getMCEntity().setPersistenceRequired()
     npc.updateClient()
+    abzaTalkArrived(npc)
     return npc
 }

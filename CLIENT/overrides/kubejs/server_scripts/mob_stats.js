@@ -1,4 +1,4 @@
-// Mob stats on spawn, runners, boss bars, bosses healing when left alone, final boss rewards, max health from rewards
+// Mob stats on spawn, how long some stay, runners, boss bars, bosses healing when left alone, final boss rewards, max health from rewards
 // and vials less what deaths took, and the /abza command. The numbers are in mob_stats_table.js,
 // horde_table.js (runners), boss_regen_table.js and startup_scripts/medical_table.js.
 const $AbzaAttributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
@@ -19,7 +19,9 @@ const ABZA_BAR_RANGE = 64
 const ABZA_BAR_LIMIT = 2
 const ABZA_CREDIT_SHARE = 0.1
 
-// Mobs whose mod raises their attack as it advances: their attack is set back to the mod's base on every join
+// Mobs whose mod sets their attack every tick, raised as it advances: brought back to the mod's base by a modifier, set on
+// every join
+const ABZA_HELD_ATTACK = $AbzaUUID.fromString('6f3a2c1e-8b4d-4e7a-9c25-1d0e5b7a3f44')
 const ABZA_BASE_ATTACK = {
     'the_flesh_that_hates:flesh_community': 8
 }
@@ -29,6 +31,9 @@ const ABZA_BASE_ATTACK = {
 const ABZA_GROWN_HEALTH = {
     'spore:mound': entity => Math.max(1, entity.getAge())
 }
+
+// Creatures another one sets down that never leave by themselves: the seconds each stays
+const ABZA_SHORT_LIVED = { 'phayriosisreborn:ensnaring': 8 }
 
 global.ABZA_BARS = global.ABZA_BARS || {}
 global.ABZA_HEALERS = global.ABZA_HEALERS || {}
@@ -40,6 +45,14 @@ function abzaMobKey(entity) {
 function abzaSetBase(entity, attribute, value) {
     var instance = entity.getAttribute(attribute)
     if (instance) instance.setBaseValue(value)
+}
+
+function abzaHoldAttack(entity, value) {
+    var instance = entity.getAttribute($AbzaAttributes.ATTACK_DAMAGE)
+    if (!instance || instance.getBaseValue() <= 0) return
+    if (instance.getModifier(ABZA_HELD_ATTACK)) instance.removePermanentModifier(ABZA_HELD_ATTACK)
+    instance.addPermanentModifier(new $AbzaModifier(ABZA_HELD_ATTACK, 'abza_held_attack', value / instance.getBaseValue() - 1,
+        $AbzaOperation.MULTIPLY_TOTAL))
 }
 
 // Runners: a common slow walker made faster and frailer, rolled once a mob at the share given (its region's on its
@@ -86,7 +99,7 @@ EntityEvents.spawned(event => {
     abzaSetBase(entity, $AbzaAttributes.ARMOR, row[3])
     abzaSetBase(entity, $AbzaAttributes.ARMOR_TOUGHNESS, ABZA_TOUGHNESS)
     var attack = ABZA_BASE_ATTACK[abzaMobKey(entity)]
-    if (attack) abzaSetBase(entity, $AbzaAttributes.ATTACK_DAMAGE, attack)
+    if (attack) abzaHoldAttack(entity, attack)
     if (!data.getBoolean('abza_stats')) {
         var share = global.ABZA_RUNNERS ? global.ABZA_RUNNERS.share[String(row[0])] : 0
         if (share) global.abzaRunner(entity, share)
@@ -98,6 +111,8 @@ EntityEvents.spawned(event => {
     if (global.ABZA_BOSS_BARS.indexOf(abzaMobKey(entity)) >= 0) abzaTrackBoss(entity, row)
     var rule = (global.ABZA_REGEN || {})[abzaMobKey(entity)]
     if (rule) abzaTrackHealer(entity, rule)
+    var stays = ABZA_SHORT_LIVED[abzaMobKey(entity)]
+    if (stays) event.server.scheduleInTicks(stays * 20, () => { if (!entity.isRemoved()) entity.discard() })
 })
 
 // Boss bars for bosses and final bosses that have none of their own

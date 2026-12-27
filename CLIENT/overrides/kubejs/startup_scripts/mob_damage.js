@@ -109,8 +109,12 @@ function abzaWoundArmour(mob, row) {
     armour.setBaseValue(wound[1] > 0 ? Math.min(value, wound[1]) : value)
 }
 
-// Damage types with a factor of their own, in place of the factor of the mob that deals them: the myiatic creeper's blast
-const ABZA_TYPE_FACTORS = { 'entomophobia:myiatic_explode': 1 }
+// Damage types with a factor of their own, in place of the factor of the mob that deals them: the myiatic creeper's
+// blast, and what a mob returns of the hit it takes
+const ABZA_TYPE_FACTORS = { 'entomophobia:myiatic_explode': 1, 'minecraft:thorns': 1 }
+
+// Mobs that return the same number for every hit: at their own factor
+const ABZA_FIXED_RETURNS = ['spore:slasher']
 
 // The same for explosions, by the mob that makes them ('shot': by what it throws)
 const ABZA_BLAST_FACTORS = {
@@ -122,9 +126,11 @@ const ABZA_BLAST_FACTORS = {
 const ABZA_GRIEFER_RADIOACTIVE = 2
 
 function abzaOwnFactor(source, direct, attacker) {
-    var own = ABZA_TYPE_FACTORS[abzaDamageType(source)]
-    if (own !== undefined || !source.is($AbzaDamageTypeTags.IS_EXPLOSION)) return own
+    var type = abzaDamageType(source)
+    var own = ABZA_TYPE_FACTORS[type]
     var id = String($AbzaEntityType.getKey(attacker.getType()))
+    if (type == 'minecraft:thorns' && ABZA_FIXED_RETURNS.indexOf(id) >= 0) return undefined
+    if (own !== undefined || !source.is($AbzaDamageTypeTags.IS_EXPLOSION)) return own
     if (direct != attacker) id += ' shot'
     else if (id == 'spore:griefer' && attacker.getTypeVariant() == ABZA_GRIEFER_RADIOACTIVE) id += ' radioactive'
     return ABZA_BLAST_FACTORS[id]

@@ -1,0 +1,64 @@
+{
+    "Id": 169040,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "No swimming",
+    "Text": "Bring four slices of melon to the soldier on leave at Eden's camp. The old jars in Eden's cities still hold some.",
+    "CompleteText": "(They don't eat it.) Right. You see the one with the lamp? They've never had a day off. It was their turn for leave, not mine, and they gave it up. (They're on their feet already.) Mind the crate. Take these, I'm not using them.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "tacz:ammo",
+                "Count": 60b,
+                "tag": {
+                    "AmmoId": "abza:eden_rifle"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 2,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:melon_slice",
+                "Count": 4b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

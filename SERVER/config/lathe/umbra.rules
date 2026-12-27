@@ -1,0 +1,5 @@
+# Umbra's blocks: every shape of the shell, the field and the lining, three of the deep blue
+slab vslab vstairs abza:umbral_deep all=abza:block/umbra/deep
+slab vslab stairs vstairs corners quarters eighths elbows abza:umbral_field all=abza:block/umbra/field
+slab vslab stairs vstairs corners quarters eighths elbows abza:umbral_lining all=abza:block/umbra/lining
+slab vslab stairs vstairs corners quarters eighths elbows abza:umbral_shell all=abza:block/umbra/shell

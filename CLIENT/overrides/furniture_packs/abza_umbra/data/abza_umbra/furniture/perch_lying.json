@@ -1,0 +1,14 @@
+{
+  "name": "Lying Umbral Perch",
+  "facing": true,
+  "light": 7,
+  "hardness": 50,
+  "resistance": 1200,
+  "tools": [],
+  "recipe": false,
+  "drops": false,
+  "mounts": [
+    "wall"
+  ],
+  "hitbox_limit": 6
+}

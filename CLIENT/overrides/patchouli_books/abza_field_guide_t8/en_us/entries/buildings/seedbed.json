@@ -1,0 +1,29 @@
+{
+  "name": "Terraced houses",
+  "icon": "abza:health_vial_t8",
+  "category": "patchouli:buildings",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/interloper_seedbed.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "4x2 chunk building. Uncommon in Interloper's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)6 creatures.$(li)A $(l:creatures/wendigo)Wendigo$(), asleep."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t8,abza:amber_vial,spore:fang",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of biomass. Usually specimens, and sometimes a health vial or an amber vial."
+    }
+  ]
+}

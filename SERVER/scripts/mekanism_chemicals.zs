@@ -14,3 +14,4 @@ GasBuilder.builder(<resource:mekanism:liquid/liquid>).tint(0xB7C24A).build("dige
 GasBuilder.builder(<resource:mekanism:liquid/liquid>).tint(0x5E8C6A).build("dravarium_oxide");
 GasBuilder.builder(<resource:mekanism:liquid/liquid>).tint(0x8FE0A8).build("dravarium_hexafluoride");
 GasBuilder.builder(<resource:mekanism:liquid/liquid>).tint(0x3FD07A).build("enriched_dravarium");
+GasBuilder.builder(<resource:mekanism:liquid/liquid>).tint(0x4FB8FF).build("plasma");

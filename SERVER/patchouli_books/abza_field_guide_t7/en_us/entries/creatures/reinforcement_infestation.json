@@ -1,0 +1,26 @@
+{
+  "name": "Infestation Reinforcement",
+  "icon": "phayriosisreborn:spawn_reinforcement_infestation",
+  "category": "patchouli:creatures",
+  "sortnum": 37,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:reinforcement_infestation",
+      "scale": 0.152,
+      "offset": 2.46,
+      "name": "Infestation Reinforcement",
+      "text": "A Tier 7 creature. 723 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Falls from the sky around you while an $(l:mobs/immaculate_kingdom)Immaculate Kingdom$() hunts you."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Bursts a few seconds after it lands, up to 7 blocks away. $(l:creatures/phayrector)Phayrectors$() come out.$(li)Kind: Volatile.$(li)Takes 50% more damage from pistols and rifles.$(li)Takes 40% less damage from shotguns and melee."
+    }
+  ]
+}

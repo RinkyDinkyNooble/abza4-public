@@ -1,0 +1,29 @@
+{
+  "name": "Broken ball",
+  "icon": "abza:health_vial_t7",
+  "category": "patchouli:buildings",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/umbra_broken.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x3 chunk building. Rare in Umbra's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)8 creatures.$(li)A $(l:mobs/gory_titan)Gory Titan$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t7,abza:amber_vial,superbwarfare:superb_blueprint_data_chip,phayriosisreborn:primordial_carapace_fragment,phayriosisreborn:perennial_membrane",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of medicine and crimsonscale. Usually primordial carapace fragments, specimens and a health vial, and sometimes an amber vial or data chips."
+    }
+  ]
+}

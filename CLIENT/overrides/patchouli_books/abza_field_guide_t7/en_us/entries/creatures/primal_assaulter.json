@@ -1,0 +1,26 @@
+{
+  "name": "Primal Assaulter",
+  "icon": "phayriosisreborn:spawn_primal_assaulter",
+  "category": "patchouli:creatures",
+  "sortnum": 46,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:primal_assaulter",
+      "scale": 0.17,
+      "offset": -0.24,
+      "name": "Primal Assaulter",
+      "text": "A Tier 7 creature. 960 health, 10 armour. Hits hard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Umbra.$(li)One at a time."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Flyer.$(li)Takes 50% more damage from shotguns and machine guns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

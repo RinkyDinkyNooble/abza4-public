@@ -1,0 +1,30 @@
+{
+  "name": "Immaculate Multiplier",
+  "icon": "phayriosisreborn:spawn_immaculate_multiplier",
+  "category": "patchouli:minibosses",
+  "sortnum": 61,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:immaculate_multiplier",
+      "scale": 0.258,
+      "offset": -1.6,
+      "name": "Immaculate Multiplier",
+      "text": "A Tier 7 mini-boss. 1630 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Hatches from an egg that can grow out of a dead $(l:creatures/phayrector)Phayrector$()'s mound.$(li)A $(l:creatures/nestbeacon_stage_3)Dreadbeacon$() calls them up.$(li)The $(l:mobs/dreadmind)Dreadmind$() can call one up in its fight."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Throws a $(l:creatures/phayrector)Phayrector$() at you every 5 seconds, and calls a $(l:creatures/primal_injector)Primal Injector$() every 30.$(li)Bursts when it dies. Kill it from more than 7 blocks away.$(li)Kind: Flyer.$(li)Takes 75% more damage from shotguns and machine guns."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 60% less damage from sniper rifles and explosives."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Nucleus",
+  "icon": "phayriosisreborn:spawn_nucleus",
+  "category": "patchouli:creatures",
+  "sortnum": 43,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:nucleus",
+      "scale": 0.45,
+      "offset": 0.42,
+      "name": "Nucleus",
+      "text": "A Tier 7 creature. 960 health, 10 armour. Hits hard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/hivebeacon)Nestbeacon$() can turn into one."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move. Infects the ground around it.$(li)Left alone, it plants a Nestmind. That can turn into a Hivemind, and a Hivemind into a $(l:mobs/dreadmind)Dreadmind$().$(li)Bursts when it dies. Kill it from more than 10 blocks away.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

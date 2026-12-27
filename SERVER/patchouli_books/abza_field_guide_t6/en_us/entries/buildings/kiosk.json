@@ -1,0 +1,17 @@
+{
+  "name": "Kiosk",
+  "icon": "minecraft:campfire",
+  "category": "patchouli:buildings",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/eden_kiosk.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Uncommon on Eden, outside its cities."
+    }
+  ]
+}

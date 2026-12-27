@@ -1,0 +1,26 @@
+{
+  "name": "Brute",
+  "icon": "spore:brute_spawnegg",
+  "category": "patchouli:minibosses",
+  "sortnum": 48,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:brute",
+      "scale": 0.551,
+      "offset": -0.03,
+      "name": "Brute",
+      "text": "A Tier 8 mini-boss. 3325 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/inf_pillager)Infected Pillager$() that has killed someone can turn into one after 5 minutes.$(li)A $(l:creatures/vigil)Vigil$() or a $(l:creatures/vanguard)Vanguard$() can bring one."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Tears up blocks and throws them at you from 14 blocks or more.$(li)Kind: Armoured.$(li)Takes 75% more damage from rifles and sniper rifles.$(li)Takes 60% less damage from pistols, submachine guns, shotguns and melee."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Flesh Mound",
+  "icon": "spore:mound_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:mound",
+      "scale": 0.645,
+      "offset": -0.13,
+      "name": "Flesh Mound",
+      "text": "A Tier 8 creature. 751 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/scamper)Scamper$() turns into two or three after 10 minutes.$(li)A $(l:mobs/proto)Proto Hivemind$() or a $(l:creatures/hivetumor)Hivetumor$() grows them around whoever it fights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move or attack. Hitting it leaves a cloud of Mycelium Infection around it.$(li)Grows for up to 45 minutes, to four times its health. A grown one can start a $(l:mobs/proto)Proto Hivemind$().$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

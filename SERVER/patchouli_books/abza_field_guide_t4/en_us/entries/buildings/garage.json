@@ -1,0 +1,29 @@
+{
+  "name": "Rover garage",
+  "icon": "superbwarfare:rare_blueprint_data_chip",
+  "category": "patchouli:buildings",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/moon_garage.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x2 chunk building. Common in the Moon's bases."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)One of the Station Crew."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "superbwarfare:rare_blueprint_data_chip",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Sometimes data chips."
+    }
+  ]
+}

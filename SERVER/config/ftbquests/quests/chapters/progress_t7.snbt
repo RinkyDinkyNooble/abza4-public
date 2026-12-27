@@ -20,9 +20,9 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 32.67d
-			x: 14.0d
-			y: -2.62d
+			width: 40.83d
+			x: 17.5d
+			y: -5.25d
 		}
 		{
 			alpha: 150
@@ -31,14 +31,25 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 32.67d
-			x: 14.0d
-			y: 2.62d
+			width: 40.83d
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			alpha: 150
 			color: 5531903
-			height: 6.12d
+			height: 0.14d
+			image: "abza:textures/quests/track.png"
+			order: -1
+			rotation: 0.0d
+			width: 40.83d
+			x: 17.5d
+			y: 5.25d
+		}
+		{
+			alpha: 150
+			color: 5531903
+			height: 12.25d
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
@@ -49,12 +60,12 @@
 		{
 			alpha: 150
 			color: 5531903
-			height: 6.12d
+			height: 12.25d
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 28.0d
+			x: 35.0d
 			y: 0.0d
 		}
 		{
@@ -62,8 +73,8 @@
 			image: "abza:textures/quests/ores_t7.png"
 			rotation: 0.0d
 			width: 7.0d
-			x: 14.0d
-			y: 8.18d
+			x: 17.5d
+			y: 10.8d
 		}
 	]
 	order_index: 6
@@ -104,6 +115,100 @@
 			title: "Umbra"
 			x: 0.0d
 			y: 0.0d
+		}
+		{
+			description: [
+				"Umbra's creatures drop &eConverted Flesh&r, which makes its &eCrimson Serum&r with crimsonscale."
+			]
+			icon: {
+				id: "lrtactical:consumable"
+				Count: 1b
+				tag: {
+					ConsumableId: "abza:umbral_stimulants"
+				}
+			}
+			id: "47EB69698AB79665"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0016431BF634CDA9"
+					item: "abza:crimson_serum"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "lrtactical:consumable"
+						Count: 1b
+						tag: {
+							ConsumableId: "abza:umbral_stimulants"
+						}
+					}
+					id: "574DA10666FC3CA9"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(lrtactical:consumable)nbt(fuzzy:{ConsumableId:\"abza:umbral_stimulants\"})"
+						}
+					}
+					title: "Umbral Stimulants"
+					type: "item"
+				}
+			]
+			title: "Umbral Stimulants"
+			x: 8.75d
+			y: -5.25d
+		}
+		{
+			description: [
+				"Killing Umbra's parasites raises your &cThreat&r, and it fades slowly. Over &c20&r, &cPrimal Hunters&r come for you."
+				""
+				"Hold the &eMind Hourglass&r to read it. An offering on a &eStone Sacrifice&r lowers it: rotten flesh, or better, cooked meat."
+				""
+				"&aRight-click&r with the hourglass and a Dreadmind near you &eglows through walls&r."
+			]
+			icon: "phayriosisreborn:mind_hourglass"
+			id: "7F0041C59D397363"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "442D7B47F3F824F1"
+					item: "phayriosisreborn:mind_hourglass"
+					type: "item"
+				}
+				{
+					id: "323C951020CBA2B6"
+					item: "phayriosisreborn:stone_sacrifice"
+					type: "item"
+				}
+			]
+			title: "Threat"
+			x: 17.5d
+			y: -5.25d
+		}
+		{
+			description: [
+				"A redstone signal sets it off. It kills the infection within 19 blocks, &conce&r."
+			]
+			icon: "phayriosisreborn:primordial_reactor"
+			id: "1F7DAE7225ACE93A"
+			optional: true
+			shape: "gear"
+			size: 0.75d
+			tasks: [
+				{
+					id: "552757CE4597006B"
+					item: "phayriosisreborn:primordial_reactor"
+					type: "item"
+				}
+			]
+			title: "Primordial Reactor"
+			x: 26.25d
+			y: -5.25d
 		}
 		{
 			description: [
@@ -152,7 +257,25 @@
 			]
 			title: "Umbra's Ores"
 			x: 3.5d
-			y: -2.62d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Umbra has no uranium. Its &eplutonium&r runs the reactor instead."
+			]
+			icon: "mekanism:reprocessed_fissile_fragment"
+			id: "651DB1CD77626235"
+			shape: "circle"
+			tasks: [
+				{
+					id: "2A2A14EC89DC87B6"
+					item: "mekanism:reprocessed_fissile_fragment"
+					type: "item"
+				}
+			]
+			title: "Plutonium Fuel"
+			x: 7.0d
+			y: 0.0d
 		}
 		{
 			description: [
@@ -169,8 +292,8 @@
 				}
 			]
 			title: "Dravarium Crystal"
-			x: 7.0d
-			y: -2.62d
+			x: 10.5d
+			y: 0.0d
 		}
 		{
 			description: [
@@ -187,8 +310,26 @@
 				}
 			]
 			title: "Dravarium-495 Ingot"
-			x: 10.5d
-			y: -2.62d
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"&eE-X I&r and the &eWave-Force Tower&r run on it."
+			]
+			icon: "phayriosisreborn:plasma_battery"
+			id: "6E2E550E0173E4B8"
+			shape: "circle"
+			tasks: [
+				{
+					id: "73B31321846B14F4"
+					item: "phayriosisreborn:plasma_battery"
+					type: "item"
+				}
+			]
+			title: "Plasma Battery"
+			x: 17.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -208,8 +349,8 @@
 				}
 			]
 			title: "Fusion Reactor"
-			x: 14.0d
-			y: -2.62d
+			x: 21.0d
+			y: 0.0d
 		}
 		{
 			description: [
@@ -228,8 +369,8 @@
 				}
 			]
 			title: "Fusion Fuel"
-			x: 17.5d
-			y: -2.62d
+			x: 24.5d
+			y: 0.0d
 		}
 		{
 			description: [
@@ -256,13 +397,10 @@
 				}
 			]
 			title: "Ignition"
-			x: 21.0d
-			y: -2.62d
+			x: 28.0d
+			y: 0.0d
 		}
 		{
-			dependencies: [
-				"3880F3DF18D02202"
-			]
 			description: [
 				"Umbra's guns need some, and Interloper's."
 			]
@@ -277,8 +415,30 @@
 				}
 			]
 			title: "Tier 7 Material Pack"
-			x: 24.5d
-			y: -2.62d
+			x: 31.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"A &eradio call&r gives you its place when you first land."
+				""
+				"The camp sells &eTier 7 guns&r, their rounds, medicine and food, and repairs gear. A trader there sells the &eTier 7 Field Guide&r."
+			]
+			icon: "minecraft:campfire"
+			id: "1EA48DFD79CC7C24"
+			shape: "circle"
+			tasks: [
+				{
+					icon: "minecraft:campfire"
+					id: "24DAF5E46A809DE5"
+					stage: "abza_q_met_lena_t7"
+					title: "Talk to Lena"
+					type: "gamestage"
+				}
+			]
+			title: "Umbra's Camp"
+			x: 5.0d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -311,12 +471,14 @@
 				}
 			]
 			title: "A Tier 7 Vehicle"
-			x: 4.67d
-			y: 2.62d
+			x: 10.0d
+			y: 5.25d
 		}
 		{
 			description: [
 				"Umbra's final boss: &e+35 max health&r for everyone who deals a tenth of its health."
+				""
+				"&eLena&r, at the camp, tells you where it is once you bring the first specimens she asks for."
 			]
 			icon: "phayriosisreborn:spawn_dreadmind"
 			id: "313ED5F0063127BE"
@@ -333,8 +495,8 @@
 				}
 			]
 			title: "The Dreadmind"
-			x: 9.33d
-			y: 2.62d
+			x: 15.0d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -371,8 +533,8 @@
 				}
 			]
 			title: "E-X I"
-			x: 14.0d
-			y: 2.62d
+			x: 20.0d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -511,8 +673,8 @@
 				}
 			]
 			title: "Tier 7 Guns"
-			x: 18.67d
-			y: 2.62d
+			x: 25.0d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -540,8 +702,8 @@
 				}
 			]
 			title: "Work on Umbra"
-			x: 23.33d
-			y: 2.62d
+			x: 30.0d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -559,7 +721,7 @@
 				}
 			]
 			title: "Umbral Blight Vaccine"
-			x: 28.0d
+			x: 35.0d
 			y: 0.0d
 		}
 	]

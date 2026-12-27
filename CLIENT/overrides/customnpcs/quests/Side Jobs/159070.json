@@ -1,0 +1,63 @@
+{
+    "Id": 159070,
+    "ModRev": 18,
+    "Type": 1,
+    "Title": "Not once",
+    "Text": "The one by the pot at Cinder's camp has never made the gate guard laugh. Try one of their jokes on the guard, then go back and say how it went.",
+    "CompleteText": "Nothing? Not a thing? What did they say? (You tell them. Their own shoulders have started.) That's better than mine! That's so much better than mine. Here, have this, before I hurt myself.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "lrtactical:consumable",
+                "Count": 1b,
+                "tag": {
+                    "ConsumableId": "abza:nerve_suture_kit"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_100",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 1,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestDialogs": [
+        {
+            "Slot": 0,
+            "Integer": 159077
+        }
+    ]
+}

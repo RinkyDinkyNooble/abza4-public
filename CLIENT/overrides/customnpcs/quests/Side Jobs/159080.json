@@ -1,0 +1,71 @@
+{
+    "Id": 159080,
+    "ModRev": 18,
+    "Type": 4,
+    "Title": "It doesn't go up",
+    "Text": "Kill three Flying Eye Squids for the gunner at Cinder's camp. They hang in the dark over the ash, and the gun on the wall can't point up.",
+    "CompleteText": "(They look up. It takes them three goes.) There's a green one. There's a whole green one! Has that been there all the time? Did nobody think to say?",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "tacz:ammo",
+                "Count": 30b,
+                "tag": {
+                    "AmmoId": "abza:cinder_heavy"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "tacz:ammo",
+                "Count": 30b,
+                "tag": {
+                    "AmmoId": "abza:cinder_shell"
+                }
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 1b
+            },
+            {
+                "Slot": 3b,
+                "id": "saros__money_mod:euro_100",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 2,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestDialogs": [
+        {
+            "Slot": "the_eyes_are_back:flying_eye_squid",
+            "Value": 3
+        }
+    ]
+}

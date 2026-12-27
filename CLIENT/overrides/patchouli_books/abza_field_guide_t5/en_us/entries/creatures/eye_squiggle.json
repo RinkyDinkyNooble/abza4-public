@@ -1,0 +1,26 @@
+{
+  "name": "eYe Squiggle",
+  "icon": "the_eyes_are_back:eye_squiggle_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:eye_squiggle",
+      "scale": 0.193,
+      "offset": -0.0,
+      "name": "eYe Squiggle",
+      "text": "A Tier 5 creature. 103 health, no armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)The $(l:mobs/destroyer)eYe Destroyer$() sends one out about every 30 seconds."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Flies at you and explodes when it touches you, or after 25 seconds.$(li)The blast can wither you for 15 seconds, up to 6 blocks away.$(li)Kind: Volatile.$(li)Takes 50% more damage from pistols and rifles.$(li)Takes 40% less damage from shotguns and melee."
+    }
+  ]
+}

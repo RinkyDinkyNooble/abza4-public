@@ -1,0 +1,29 @@
+{
+  "name": "Small house",
+  "icon": "spore:altered_spleen",
+  "category": "patchouli:buildings",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/interloper_seventh.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Uncommon in Interloper's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)A $(l:creatures/gorgon)Gorgon$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "spore:altered_spleen",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Sometimes specimens."
+    }
+  ]
+}

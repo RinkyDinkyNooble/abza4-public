@@ -88,6 +88,9 @@
 	    ["abza:ochre_highlands", 24, 37, "C"],
 	    ["abza:frozen_wastes", -33, -31, "C"],
 	    ["abza:the_bloom", -32, -30, "C"],
+	    ["phayriosisreborn:primordial_hellscape", -32, -30, "C"],
+	    ["phayriosisreborn:blooming_grove", -32, -30, "C"],
+	    ["phayriosisreborn:rotting_forest", -32, -30, "C"],
 	    ["abza:burning_gardens", 50, 80, "C"],
 	    ["abza:frozen_husks", -32, -3, "C"],
 	    ["ad_astra:orbit", -17, -17, "C"]

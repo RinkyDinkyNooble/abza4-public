@@ -24,6 +24,16 @@
         {
             "OptionSlot": 0,
             "Option": {
+                "OptionType": 4,
+                "Title": "I'll look for them.",
+                "Dialog": -1,
+                "DialogCommand": "abza place @dp interloper_lab",
+                "DialogColor": 14737632
+            }
+        },
+        {
+            "OptionSlot": 1,
+            "Option": {
                 "OptionType": 1,
                 "Title": "Something else.",
                 "Dialog": 8510,
@@ -32,7 +42,7 @@
             }
         },
         {
-            "OptionSlot": 1,
+            "OptionSlot": 2,
             "Option": {
                 "OptionType": 0,
                 "Title": "[Leave.]",

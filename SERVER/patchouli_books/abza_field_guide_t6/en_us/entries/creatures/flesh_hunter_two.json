@@ -1,0 +1,30 @@
+{
+  "name": "Flesh Hunter Two",
+  "icon": "the_flesh_that_hates:flesh_hunter_two_spawn_egg",
+  "category": "patchouli:minibosses",
+  "sortnum": 19,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_flesh_that_hates:flesh_hunter_two",
+      "scale": 0.83,
+      "offset": 0.08,
+      "name": "Flesh Hunter Two",
+      "text": "A Tier 6 mini-boss. 944 health, 4 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A grown $(l:creatures/plaqueincubatorone)Flesh Incubator$() sends them out.$(li)A creature that has killed something can merge with two others into a Flesh Hunter Two.$(li)You find it in every $(l:buildings/columns)columned hall$() and every $(l:buildings/rivals)tower house$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Turns invisible when it has seen nobody for 30 seconds, and stays that way until it hits you. Listen for its steps.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 60% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

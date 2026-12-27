@@ -211,15 +211,11 @@ global.ABZA_DROPS = {
             "the_flesh_that_hates:intestines",
             "the_flesh_that_hates:liver",
             "the_flesh_that_hates:lungs",
-            "the_flesh_that_hates:ribs",
-            "the_flesh_that_hates:spine",
             "the_flesh_that_hates:spinal_cord",
-            "the_flesh_that_hates:tendons",
             "the_flesh_that_hates:rotten_eye",
             "the_flesh_that_hates:rotten_jaw",
             "the_flesh_that_hates:damned_flesh_eye",
             "the_flesh_that_hates:nervous_system",
-            "the_flesh_that_hates:infected_bone",
             "the_flesh_that_hates:mutant_hand"
         ]
     },
@@ -259,26 +255,20 @@ global.ABZA_DROPS = {
         "unique": [
             [
                 "phayriosisreborn:mindshell_fragment",
-                2,
-                4,
+                1,
+                1,
                 1.0
             ]
         ],
         "specimens": [
-            "phayriosisreborn:acidic_sac",
             "phayriosisreborn:bundle_of_veins",
             "phayriosisreborn:converted_heart",
             "phayriosisreborn:crimson_bone",
             "phayriosisreborn:elastic_tendon",
             "phayriosisreborn:eye_piece",
-            "phayriosisreborn:gory_ooze",
-            "phayriosisreborn:infectious_honey",
             "phayriosisreborn:overgrown_molar",
             "phayriosisreborn:perennial_membrane",
-            "phayriosisreborn:pestilent_marrow",
-            "phayriosisreborn:sensitive_antenna",
-            "phayriosisreborn:spewer_cap",
-            "phayriosisreborn:thornweed_stalk"
+            "phayriosisreborn:pestilent_marrow"
         ]
     },
     "8": {
@@ -329,29 +319,14 @@ global.ABZA_DROPS = {
             ]
         ],
         "specimens": [
-            "spore:acidic_gland",
             "spore:altered_spleen",
-            "spore:alveolic_sack",
             "spore:claw_fragment",
             "spore:corrosive_sack",
-            "spore:decayed_limbs",
             "spore:fang",
-            "spore:fins",
             "spore:hyperbolized_liver",
             "spore:innards",
-            "spore:ligaments",
             "spore:organoid_membrane",
-            "spore:shield_fragment",
-            "spore:sickle_fragment",
-            "spore:spike",
-            "spore:spine_fragment",
-            "spore:tendons",
-            "spore:vigil_eye",
-            "spore:wing_membrane",
-            "spore:reforged_biomass_a",
-            "spore:reforged_biomass_t",
-            "spore:reforged_biomass_w",
-            "spore:decayed_torso"
+            "spore:vigil_eye"
         ]
     }
 }

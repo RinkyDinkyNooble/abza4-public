@@ -1,0 +1,27 @@
+{
+  "name": "Shut Umbral Light Screen",
+  "sound": "amethyst_block",
+  "light": 9,
+  "hitbox": [
+    [
+      0,
+      0,
+      7,
+      16,
+      16,
+      9
+    ]
+  ],
+  "hardness": 50,
+  "resistance": 1200,
+  "tools": [],
+  "recipe": false,
+  "drops": false,
+  "joins": {
+    "kind": "row",
+    "ends": {
+      "left": "abza_umbra:block/screen_shut_east",
+      "right": "abza_umbra:block/screen_shut_west"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Gargoyle",
+  "icon": "spore:garg_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:gargoyle",
+      "scale": 0.658,
+      "offset": 0.22,
+      "name": "Gargoyle",
+      "text": "A Tier 8 creature. 1314 health, 6 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/inf_player)Infected Adventurer$() that has killed someone can turn into one after 5 minutes.$(li)A $(l:creatures/vigil)Vigil$() can bring one."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Flies 10 blocks above you, then drops on you. Get out from under it.$(li)Kind: Flyer.$(li)Takes 50% more damage from shotguns and machine guns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

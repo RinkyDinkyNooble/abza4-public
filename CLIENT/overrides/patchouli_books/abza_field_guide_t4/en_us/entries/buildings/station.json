@@ -1,0 +1,33 @@
+{
+  "name": "Moon station",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:timeless50\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "category": "patchouli:buildings",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/moon_station.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "6x4 chunk lot. One in each world. A beacon tells you where."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)Paz, a trader, 3 crew members and a guard for hire, all Station Crew.$(li)9 $(l:people/garrison)Garrison soldiers$(), one of them their leader. They attack on sight.$(br2)One room is locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:timeless50\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},abza:health_vial_t3,abza:amber_vial,sophisticatedbackpacks:backpack,tacz:ammo_box{Level:1},grapplemod:grapplinghook,superbwarfare:drone,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:rare_blueprint_data_chip,ad_astra:space_boots",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of money, food and ingots. A health vial every time. One prize every time: a backpack, an ammo box, a grappling hook or a drone."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Usually an amber vial, space suit pieces and data chips, and sometimes blood packs or a gun."
+    }
+  ]
+}

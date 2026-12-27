@@ -1,0 +1,63 @@
+{
+    "Id": 169010,
+    "ModRev": 18,
+    "Type": 4,
+    "Title": "The ones that call",
+    "Text": "Kill three Flesh Howlers for the cook at Eden's camp, who can't sleep for the calling. One often stands at the foot of a city's tall needle.",
+    "CompleteText": "Three. I heard each of them stop. (They've put the pencil down.) The last one stopped halfway through. It's silly. I keep waiting for the end of it. Here, eat something.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "farmersdelight:steak_and_potatoes",
+                "Count": 4b
+            },
+            {
+                "Slot": 1b,
+                "id": "lrtactical:consumable",
+                "Count": 1b,
+                "tag": {
+                    "ConsumableId": "abza:flesh_graft"
+                }
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 2b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 1,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestDialogs": [
+        {
+            "Slot": "the_flesh_that_hates:flesh_howler",
+            "Value": 3
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Seeder",
+  "icon": "phayriosisreborn:spawn_seeder",
+  "category": "patchouli:creatures",
+  "sortnum": 53,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:seeder",
+      "scale": 0.261,
+      "offset": -0.12,
+      "name": "Seeder",
+      "text": "A Tier 7 creature. 361 health, 10 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/immaculate_blightlord)Immaculate Blightlord$() calls up three at a time."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Bursts when it hits you or dies, up to 4 blocks away. $(l:creatures/phayrector)Phayrectors$() come out.$(li)Kind: Volatile.$(li)Takes 50% more damage from pistols and rifles.$(li)Takes 40% less damage from shotguns and melee."
+    }
+  ]
+}

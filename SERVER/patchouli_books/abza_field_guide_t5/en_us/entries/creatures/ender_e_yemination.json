@@ -1,0 +1,30 @@
+{
+  "name": "Ender eYemination",
+  "icon": "the_eyes_are_back:endere_yemination_spawn",
+  "category": "patchouli:minibosses",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:ender_e_yemination",
+      "scale": 0.713,
+      "offset": 0.13,
+      "name": "Ender eYemination",
+      "text": "A Tier 5 mini-boss. 347 health, 8 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)The meteors of an $(l:creatures/eye_colony_stage_3)eYe Satellite$() sometimes bring one.$(li)You find it in every $(l:buildings/lens)lens house$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Every 12 seconds it pulls most creatures within 21 blocks to itself.$(li)Near it they're faster and take 20% less damage.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 60% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

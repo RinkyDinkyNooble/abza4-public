@@ -1,0 +1,23 @@
+{
+  "name": "Lit Umbral Console",
+  "light": 11,
+  "hardness": 50,
+  "resistance": 1200,
+  "tools": [],
+  "recipe": false,
+  "drops": false,
+  "mounts": {
+    "floor": {},
+    "wall": {
+      "model": "abza_umbra:block/console_switch_wall"
+    }
+  },
+  "joins": {
+    "kind": "row",
+    "ends": {
+      "left": "abza_umbra:block/console_switch_east",
+      "right": "abza_umbra:block/console_switch_west"
+    }
+  },
+  "hitbox_limit": 6
+}

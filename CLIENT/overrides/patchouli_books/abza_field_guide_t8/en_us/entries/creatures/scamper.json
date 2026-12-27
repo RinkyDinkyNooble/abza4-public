@@ -1,0 +1,26 @@
+{
+  "name": "Scamper",
+  "icon": "spore:scamper_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 34,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:scamper",
+      "scale": 0.795,
+      "offset": 0.12,
+      "name": "Scamper",
+      "text": "A Tier 8 creature. 939 health, 3 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)One in ten of the infected that have killed someone turns into this instead of something stronger."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kill it before it turns into $(l:creatures/mound)Flesh Mounds$()."
+    }
+  ]
+}

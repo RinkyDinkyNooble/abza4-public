@@ -1,0 +1,22 @@
+{
+  "name": "Solar lot",
+  "icon": "mekanismgenerators:advanced_solar_generator",
+  "category": "patchouli:buildings",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/moon_solar.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Common in the Moon's bases."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Notable loot",
+      "text": "Parts."
+    }
+  ]
+}

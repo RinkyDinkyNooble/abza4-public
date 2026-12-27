@@ -1,0 +1,30 @@
+{
+  "name": "Flesh Servant",
+  "icon": "the_flesh_that_hates:flesh_servant_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_flesh_that_hates:flesh_servant",
+      "scale": 0.348,
+      "offset": -0.32,
+      "name": "Flesh Servant",
+      "text": "A Tier 6 creature. 499 health, 3 armour. Hits hard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Grows out of the flesh around a $(l:creatures/plaqueincubatorstart)Flesh Incubator$().$(li)You find it in the $(l:buildings/colossus)colossus$(), every $(l:buildings/council)council house$() and every $(l:buildings/granary)granary$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move, and reaches about 3 blocks.$(li)Its hit can freeze you for 2 seconds. You can't move, and your weapons do no damage.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Slasher",
+  "icon": "spore:slasher_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 36,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:slasher",
+      "scale": 0.395,
+      "offset": 0.18,
+      "name": "Slasher",
+      "text": "A Tier 8 creature. 1314 health, 2 armour. Hits hard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/inf_villager)Infected Villager$() that has killed someone can turn into one after 5 minutes.$(li)A $(l:creatures/vigil)Vigil$() or a $(l:creatures/verva)Verwahrung$() can bring one.$(li)You find it in every $(l:buildings/same)archive$(), every $(l:buildings/kept)gate house$(), every $(l:buildings/mirror)temple$() and every $(l:buildings/lying)tower$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Some pull you in from 5 blocks away. Others can knock what you hold out of your hands."
+    }
+  ]
+}

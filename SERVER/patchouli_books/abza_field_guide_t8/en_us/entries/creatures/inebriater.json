@@ -1,0 +1,26 @@
+{
+  "name": "Inebriater",
+  "icon": "spore:inebriater_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:inebriater",
+      "scale": 0.747,
+      "offset": 0.13,
+      "name": "Inebriater",
+      "text": "A Tier 8 creature. 1126 health, 3 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Never spawns on its own.$(li)You find it in the $(l:buildings/lab)forward lab$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Follows another creature, heals it and makes it tougher. Shoot it first."
+    }
+  ]
+}

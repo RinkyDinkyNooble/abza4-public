@@ -1,0 +1,29 @@
+{
+  "name": "Temple",
+  "icon": "abza:health_vial_t5",
+  "category": "patchouli:buildings",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/cinder_temple.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x4 chunk building. Rare in Cinder's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)1 to 3 $(l:creatures/eye_humanoid)eYe People$().$(li)An $(l:creatures/eye_protector)eYe Protector$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t5,abza:amber_vial",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of ingots, amethyst and eYe Lenses. Usually a health vial, and sometimes an amber vial."
+    }
+  ]
+}

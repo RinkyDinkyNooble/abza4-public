@@ -1,0 +1,1 @@
+{"ambientocclusion":false,"textures":{"void":"abza_umbra:block/void","particle":"abza_umbra:block/void"},"elements":[{"from":[8,0,0.4],"to":[16,0.91,8],"faces":{"north":{"texture":"#void"},"up":{"texture":"#void"}}}]}

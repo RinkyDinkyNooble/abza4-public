@@ -1,0 +1,30 @@
+{
+  "name": "Hollenhund",
+  "icon": "spore:hollen_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:hollen",
+      "scale": 0.333,
+      "offset": -0.35,
+      "name": "Hollenhund",
+      "text": "A Tier 8 creature. 2304 health, 7 armour. Hits hard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/jagd)Jagdhund$() that has killed seven times turns into one after 10 minutes.$(li)A $(l:creatures/vigil)Vigil$() or a $(l:creatures/verva)Verwahrung$() can bring one."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Goes underground and comes up next to you. Bullets can't hurt it down there.$(li)One hit in four pushes you down into the ground.$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 40% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

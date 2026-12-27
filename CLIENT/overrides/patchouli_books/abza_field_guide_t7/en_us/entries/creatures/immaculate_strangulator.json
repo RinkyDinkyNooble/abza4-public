@@ -1,0 +1,26 @@
+{
+  "name": "Immaculate Strangulator",
+  "icon": "phayriosisreborn:spawn_immaculate_strangulator",
+  "category": "patchouli:minibosses",
+  "sortnum": 63,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:immaculate_strangulator",
+      "scale": 0.374,
+      "offset": 0.5,
+      "name": "Immaculate Strangulator",
+      "text": "A Tier 7 mini-boss. 1426 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Hatches from an egg that can grow out of a dead $(l:creatures/phayrector)Phayrector$()'s mound.$(li)A $(l:creatures/nestbeacon_stage_3)Dreadbeacon$() calls them up."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Armoured.$(li)Takes 75% more damage from rifles and sniper rifles.$(li)Takes 60% less damage from pistols, submachine guns, shotguns and melee."
+    }
+  ]
+}

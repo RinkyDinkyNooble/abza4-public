@@ -1,0 +1,14 @@
+{
+ "loader": "forge:obj",
+ "model": "abza:models/block/small_city/umbra/12.obj",
+ "flip_v": true,
+ "automatic_culling": false,
+ "shade_quads": true,
+ "emissive_ambient": true,
+ "ambientocclusion": false,
+ "render_type": "minecraft:solid",
+ "textures": {
+  "city": "abza:block/small_city/umbra",
+  "particle": "#city"
+ }
+}

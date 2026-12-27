@@ -1,0 +1,66 @@
+{
+    "Id": 119070,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "Six figures",
+    "Text": "The one who folds the towels aboard Prospero wants the owner's number off every one of them. Bring a pair of shears. Two iron ingots make some.",
+    "CompleteText": "(The first stitch is out already.) There he goes. Six figures, and it all comes away in the one thread, would you believe. (They hold it up by the corners.) Look at that. It's a towel. You'll have something to eat before you go.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_20",
+                "Count": 2b
+            },
+            {
+                "Slot": 1b,
+                "id": "minecraft:bread",
+                "Count": 4b
+            },
+            {
+                "Slot": 2b,
+                "id": "minecraft:honey_bottle",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 0,
+        "OptionFaction1Points": 25,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:shears",
+                "Count": 1b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

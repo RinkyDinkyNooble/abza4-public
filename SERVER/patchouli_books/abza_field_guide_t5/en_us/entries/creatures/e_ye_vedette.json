@@ -1,0 +1,26 @@
+{
+  "name": "eYe Vedette",
+  "icon": "the_eyes_are_back:e_ye_vedette_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:e_ye_vedette",
+      "scale": 0.392,
+      "offset": 0.72,
+      "name": "eYe Vedette",
+      "text": "A Tier 5 creature. 162 health, 3 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/eye_tree_stage_3)eYe Tree$() sometimes calls one up near it.$(li)A line in chat tells you when it does."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move or attack.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives.$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

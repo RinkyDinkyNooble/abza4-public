@@ -1,0 +1,26 @@
+{
+  "name": "Inquisitor",
+  "icon": "spore:inquisitor_spawnegg",
+  "category": "patchouli:minibosses",
+  "sortnum": 52,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:inquisitor",
+      "scale": 0.889,
+      "offset": 0.02,
+      "name": "Inquisitor",
+      "text": "A Tier 8 mini-boss. 2850 health, 7 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/knight)Knight$() that has killed seven times turns into one after 10 minutes.$(li)A $(l:creatures/vigil)Vigil$() or a $(l:creatures/verva)Verwahrung$() can bring one."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Gets more armour as its health falls.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives.$(li)Takes 60% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

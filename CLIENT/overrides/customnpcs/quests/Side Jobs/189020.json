@@ -1,0 +1,68 @@
+{
+    "Id": 189020,
+    "ModRev": 18,
+    "Type": 1,
+    "Title": "Till it got light",
+    "Text": "The guard for hire at Interloper's camp thinks that the radio was switched off, the night the lab called. Ask the one who mends the lamps.",
+    "CompleteText": "(They listen to all of it.) Till it got light. (They bend down and undo a boot. Then the other one.) Right. Here. That's what I'd packed.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "lrtactical:consumable",
+                "Count": 1b,
+                "tag": {
+                    "ConsumableId": "abza:regenerative_gel"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "minecraft:bread",
+                "Count": 8b
+            },
+            {
+                "Slot": 2b,
+                "id": "minecraft:lantern",
+                "Count": 1b
+            },
+            {
+                "Slot": 3b,
+                "id": "abza:amber_vial",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 2,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": 3,
+        "OptionFaction2Points": 25,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestDialogs": [
+        {
+            "Slot": 0,
+            "Integer": 189027
+        }
+    ]
+}

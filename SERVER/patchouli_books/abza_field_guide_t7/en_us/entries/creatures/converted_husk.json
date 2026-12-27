@@ -1,0 +1,26 @@
+{
+  "name": "Converted Husk",
+  "icon": "phayriosisreborn:spawn_converted_husk",
+  "category": "patchouli:creatures",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:converted_husk",
+      "scale": 0.501,
+      "offset": 0.49,
+      "name": "Converted Husk",
+      "text": "A Tier 7 creature. 452 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Umbra.$(li)Up to 2 at a time.$(li)You find it in the $(l:buildings/slip)slip$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)When it dies, a $(l:creatures/converted_skeleton)Converted Skeleton$() gets up.$(li)Kind: Runner.$(li)Takes 50% more damage from submachine guns and shotguns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Company tower",
+  "icon": "abza:health_vial_t3",
+  "category": "patchouli:buildings",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/moon_company_tower.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x2 chunk building. Common in the Moon's bases."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)8 $(l:people/garrison)Garrison soldiers$(), one of them their leader. They attack on sight.$(br2)One room is locked by a code."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t3,abza:amber_vial,superbwarfare:rare_blueprint_data_chip",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of money. Usually data chips, and sometimes a health vial or an amber vial."
+    }
+  ]
+}

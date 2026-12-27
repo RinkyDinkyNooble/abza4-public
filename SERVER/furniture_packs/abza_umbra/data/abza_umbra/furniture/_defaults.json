@@ -1,0 +1,11 @@
+{
+  "sound": "netherite_block",
+  "hardness": 3,
+  "resistance": 12,
+  "tools": [
+    "pickaxe"
+  ],
+  "recipe": {
+    "cut_from": "abza_umbra:umbral_plate"
+  }
+}

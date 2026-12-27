@@ -1,0 +1,21 @@
+{
+  "name": "Infected Adventurer",
+  "icon": "spore:inf_player_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 14,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:inf_player",
+      "scale": 0.847,
+      "offset": 0.06,
+      "name": "Infected Adventurer",
+      "text": "A Tier 8 creature. 788 health, 2 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you in the Burning Gardens.$(li)Up to 3 at a time.$(li)If you die with Mycelium Infection, one rises with copies of your gear."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Phayrector",
+  "icon": "phayriosisreborn:spawn_phayrector",
+  "category": "patchouli:creatures",
+  "sortnum": 45,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:phayrector",
+      "scale": 0.339,
+      "offset": 0.13,
+      "name": "Phayrector",
+      "text": "A Tier 7 creature. 294 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Umbra.$(li)Up to 6 at a time.$(li)Comes out of many bigger creatures when they die.$(li)Hatches out of the mound a dead one leaves."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Leaves a mound when it dies. Break the mound: it can hatch another one, or turn into an egg that holds a mini-boss or a boss.$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

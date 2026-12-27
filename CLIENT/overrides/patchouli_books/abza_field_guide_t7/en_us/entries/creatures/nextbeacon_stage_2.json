@@ -1,0 +1,26 @@
+{
+  "name": "Hivebeacon",
+  "icon": "phayriosisreborn:spawn_nestbeacon_stage_2",
+  "category": "patchouli:creatures",
+  "sortnum": 34,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:nextbeacon_stage_2",
+      "scale": 0.733,
+      "offset": 0.29,
+      "name": "Hivebeacon",
+      "text": "A Tier 7 creature. 832 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/hivebeacon)Nestbeacon$() grows into one if it's left alone."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move. Every 5 seconds it calls a $(l:creatures/patroller)Patroller$(), a $(l:creatures/gory_mass)Gory Mass$(), a $(l:creatures/carrier)Carrier$() or an $(l:creatures/infester)Infester$().$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives.$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

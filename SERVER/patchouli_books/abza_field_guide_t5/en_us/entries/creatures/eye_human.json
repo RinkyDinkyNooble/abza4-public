@@ -1,0 +1,30 @@
+{
+  "name": "eYe Humanoid",
+  "icon": "the_eyes_are_back:eye_humanoid_spawn",
+  "category": "patchouli:creatures",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:eye_human",
+      "scale": 0.733,
+      "offset": 0.11,
+      "name": "eYe Humanoid",
+      "text": "A Tier 5 creature. 147 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)The meteors of an $(l:creatures/eye_colony_stage_3)eYe Satellite$() bring some.$(li)You find it in all $(l:buildings/homes)homes$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)When it dies, it gets up as an $(l:creatures/enraged_eye_human)Enraged eYe Humanoid$().$(li)Two that touch turn into a $(l:creatures/crawling_eye_human)Crawling eYe Humanoid$().$(li)Kind: Runner.$(li)Takes 50% more damage from submachine guns and shotguns."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

@@ -1,20 +1,49 @@
 # Minecraft: the shapes the cities' buildings use
+slab vslab stairs vstairs corners quarters eighths elbows minecraft:basalt
+vslab quarters elbows minecraft:birch_planks
 slab vslab stairs vstairs minecraft:black_concrete
 slab vslab minecraft:black_stained_glass
+vslab minecraft:black_wool
+vslab vstairs corners quarters eighths elbows minecraft:blackstone
+slab vslab stairs vstairs corners quarters eighths elbows minecraft:bone_block
+slab vslab corners quarters elbows minecraft:brown_concrete
 quarters elbows minecraft:brown_stained_glass
+slab vslab stairs vstairs corners quarters eighths elbows minecraft:brown_terracotta
+slab vslab minecraft:brown_wool
+vslab eighths minecraft:cyan_stained_glass
 slab minecraft:cyan_terracotta
+vslab minecraft:dark_oak_planks
 slab vslab stairs vstairs minecraft:gray_concrete
+vslab minecraft:gray_wool
+slab vslab minecraft:green_terracotta
+slab vslab minecraft:green_wool
 slab vslab vstairs quarters eighths elbows minecraft:ice
-slab stairs minecraft:light_blue_concrete
+quarters elbows minecraft:jungle_log
+slab stairs quarters elbows minecraft:light_blue_concrete
 slab vslab stairs vstairs minecraft:light_gray_concrete
+slab minecraft:light_gray_terracotta
+slab vslab vstairs quarters elbows minecraft:light_gray_wool
 stairs minecraft:lime_concrete
 quarters elbows minecraft:lime_stained_glass
 slab stairs corners minecraft:obsidian
-stairs minecraft:orange_concrete
+slab stairs minecraft:orange_concrete
+slab vslab vstairs corners quarters elbows minecraft:orange_terracotta
 vslab minecraft:orange_wool
+slab vslab stairs vstairs corners quarters eighths elbows minecraft:polished_basalt
+quarters elbows minecraft:polished_blackstone
 stairs minecraft:purple_concrete
 stairs minecraft:red_concrete
+slab vslab quarters elbows minecraft:red_wool
+slab vslab stairs vstairs corners quarters eighths elbows minecraft:smooth_basalt
+vslab vstairs corners quarters eighths elbows minecraft:smooth_quartz
+stairs quarters elbows minecraft:smooth_stone
 slab vslab stairs minecraft:snow_block
+vslab minecraft:spruce_planks
+slab stairs quarters elbows minecraft:stripped_spruce_log
+slab vslab stairs vstairs corners quarters eighths elbows minecraft:terracotta
+vslab vstairs corners quarters eighths elbows minecraft:waxed_oxidized_cut_copper
 slab vslab stairs vstairs corners minecraft:white_concrete
-slab vslab minecraft:white_wool
+slab vslab stairs vstairs corners quarters eighths elbows minecraft:white_terracotta
+slab vslab stairs quarters eighths elbows minecraft:white_wool
 slab vslab stairs quarters eighths elbows minecraft:yellow_concrete
+slab vslab stairs corners quarters eighths elbows minecraft:yellow_terracotta

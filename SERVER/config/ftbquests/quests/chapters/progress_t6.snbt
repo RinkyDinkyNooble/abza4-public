@@ -20,8 +20,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 40.83d
-			x: 17.5d
+			width: 49.0d
+			x: 21.0d
 			y: -2.62d
 		}
 		{
@@ -31,8 +31,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 40.83d
-			x: 17.5d
+			width: 49.0d
+			x: 21.0d
 			y: 2.62d
 		}
 		{
@@ -54,7 +54,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 35.0d
+			x: 42.0d
 			y: 0.0d
 		}
 		{
@@ -62,7 +62,7 @@
 			image: "abza:textures/quests/ores_t6.png"
 			rotation: 0.0d
 			width: 3.85d
-			x: 17.5d
+			x: 21.0d
 			y: 8.18d
 		}
 	]
@@ -135,6 +135,24 @@
 		}
 		{
 			description: [
+				"Eden's &eflesh&r makes it too, not only the ore."
+			]
+			icon: "phayriosisreborn:biometal_ingot"
+			id: "6247A002E6C8EC25"
+			shape: "circle"
+			tasks: [
+				{
+					id: "7C9764CA3B52ACE5"
+					item: "phayriosisreborn:biometal_ingot"
+					type: "item"
+				}
+			]
+			title: "Biometal Ingot"
+			x: 14.0d
+			y: -2.62d
+		}
+		{
+			description: [
 				"Made from stomachs in the &ePressurized Reaction Chamber&r. &eCalorite&r dissolves in nothing else."
 			]
 			icon: "the_flesh_that_hates:stomach"
@@ -148,7 +166,7 @@
 				}
 			]
 			title: "Digestive Acid"
-			x: 14.0d
+			x: 21.0d
 			y: -2.62d
 		}
 		{
@@ -166,10 +184,13 @@
 				}
 			]
 			title: "Calorite Crystal"
-			x: 21.0d
+			x: 28.0d
 			y: -2.62d
 		}
 		{
+			dependencies: [
+				"6247A002E6C8EC25"
+			]
 			description: [
 				"Every Tier 6 gun needs some."
 			]
@@ -184,8 +205,30 @@
 				}
 			]
 			title: "Tier 6 Material Pack"
-			x: 28.0d
+			x: 35.0d
 			y: -2.62d
+		}
+		{
+			description: [
+				"A &eradio call&r gives you its place when you first land."
+				""
+				"The camp sells &eTier 6 guns&r, their rounds, medicine and food, and repairs gear. A trader there sells the &eTier 6 Field Guide&r."
+			]
+			icon: "minecraft:campfire"
+			id: "20B156157B3E92A1"
+			shape: "circle"
+			tasks: [
+				{
+					icon: "minecraft:campfire"
+					id: "136239B2A6C86F58"
+					stage: "abza_q_met_lena_t6"
+					title: "Talk to Lena"
+					type: "gamestage"
+				}
+			]
+			title: "Eden's Camp"
+			x: 3.5d
+			y: 2.62d
 		}
 		{
 			icon: "sophisticatedbackpacks:netherite_backpack"
@@ -207,7 +250,7 @@
 				}
 			]
 			title: "Tier 6 Backpack"
-			x: 3.5d
+			x: 7.0d
 			y: 2.62d
 		}
 		{
@@ -226,7 +269,52 @@
 				}
 			]
 			title: "Tier 6 Backpack Upgrades"
-			x: 7.0d
+			x: 10.5d
+			y: 2.62d
+		}
+		{
+			description: [
+				"Eden's creatures drop &ePieces of Flesh&r, which make its &eFlesh Culture&r. &eBlood Packs&r are made from it too."
+			]
+			icon: {
+				id: "lrtactical:consumable"
+				Count: 1b
+				tag: {
+					ConsumableId: "abza:flesh_graft"
+				}
+			}
+			id: "26700A2BEA8FF582"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4FD9B7C5D1E7E29A"
+					item: "abza:flesh_culture"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "lrtactical:consumable"
+						Count: 1b
+						tag: {
+							ConsumableId: "abza:flesh_graft"
+						}
+					}
+					id: "698C351A7B9496D0"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(lrtactical:consumable)nbt(fuzzy:{ConsumableId:\"abza:flesh_graft\"})"
+						}
+					}
+					title: "Flesh Graft"
+					type: "item"
+				}
+			]
+			title: "Flesh Graft"
+			x: 14.0d
 			y: 2.62d
 		}
 		{
@@ -366,7 +454,7 @@
 				}
 			]
 			title: "Tier 6 Guns"
-			x: 10.5d
+			x: 17.5d
 			y: 2.62d
 		}
 		{
@@ -400,12 +488,14 @@
 				}
 			]
 			title: "A Tier 6 Vehicle"
-			x: 14.0d
+			x: 21.0d
 			y: 2.62d
 		}
 		{
 			description: [
 				"Eden's final boss: &e+30 max health&r for everyone who deals a tenth of its health."
+				""
+				"&eLena&r, at the camp, tells you where it is once you bring the first specimens she asks for."
 			]
 			icon: "the_flesh_that_hates:flesh_community_spawn_egg"
 			id: "23B07F627C7E55E1"
@@ -422,7 +512,7 @@
 				}
 			]
 			title: "The Flesh Community"
-			x: 17.5d
+			x: 24.5d
 			y: 2.62d
 		}
 		{
@@ -460,7 +550,7 @@
 				}
 			]
 			title: "Jet Suit"
-			x: 21.0d
+			x: 28.0d
 			y: 2.62d
 		}
 		{
@@ -479,7 +569,7 @@
 				}
 			]
 			title: "Level 4 Rocket"
-			x: 24.5d
+			x: 31.5d
 			y: 2.62d
 		}
 		{
@@ -497,7 +587,7 @@
 				}
 			]
 			title: "Sodium Fuel"
-			x: 28.0d
+			x: 35.0d
 			y: 2.62d
 		}
 		{
@@ -533,7 +623,7 @@
 				}
 			]
 			title: "Work on Eden"
-			x: 31.5d
+			x: 38.5d
 			y: 2.62d
 		}
 		{
@@ -552,7 +642,7 @@
 				}
 			]
 			title: "Flesh Hunger Vaccine"
-			x: 35.0d
+			x: 42.0d
 			y: 0.0d
 		}
 	]

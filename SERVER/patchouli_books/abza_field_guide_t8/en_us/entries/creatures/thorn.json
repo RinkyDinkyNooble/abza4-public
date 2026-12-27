@@ -1,0 +1,26 @@
+{
+  "name": "Verdathorn",
+  "icon": "spore:thorn_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 40,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:thorn",
+      "scale": 0.698,
+      "offset": 0.19,
+      "name": "Verdathorn",
+      "text": "A Tier 8 creature. 1502 health, 10 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/inf_husk)Infected Husk$() that has killed someone can turn into one after 5 minutes.$(li)A $(l:creatures/vigil)Vigil$() can bring one.$(li)Sometimes in $(l:buildings/stack)homes$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Melee hits on it hurt you back. Shoot it instead."
+    }
+  ]
+}

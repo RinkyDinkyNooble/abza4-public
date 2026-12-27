@@ -1,0 +1,64 @@
+{
+    "Id": 129000,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "For the sledge",
+    "Text": "A guard at Lena's gate wants a bowl of beef stew, to leave out at night on the sledge in the yard. The north's grocers sell it.",
+    "CompleteText": "(There's a lid ready for it.) I put it out when it goes blue, and I fetch the bowl in before anybody's up. For the sledge. (They aren't even trying.) Have these, it doesn't shoot.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "tacz:ammo",
+                "Count": 60b,
+                "tag": {
+                    "AmmoId": "tacz:556x45"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_20",
+                "Count": 2b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 1,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "farmersdelight:beef_stew",
+                "Count": 1b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

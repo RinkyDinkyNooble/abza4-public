@@ -1,0 +1,66 @@
+{
+    "Id": 189010,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "Very nice",
+    "Text": "The cook at Interloper's camp wants three onions from Earth, for the one who mends the lamps. Kitchens have them, and so do farms.",
+    "CompleteText": "(They go in the pan. Down the far end, the mending's stopped.) Look at that. That isn't 'very nice'. That's a face. (They turn the gas down.) Here, take this, before I say something stupid.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "farmersdelight:steak_and_potatoes",
+                "Count": 4b
+            },
+            {
+                "Slot": 1b,
+                "id": "abza:health_vial_t8",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 1,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "farmersdelight:onion",
+                "Count": 3b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

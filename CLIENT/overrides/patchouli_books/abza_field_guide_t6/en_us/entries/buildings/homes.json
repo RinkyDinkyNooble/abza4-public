@@ -1,0 +1,29 @@
+{
+  "name": "Homes",
+  "icon": "the_flesh_that_hates:intestines",
+  "category": "patchouli:buildings",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/eden_homes.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x2 chunk building. Common in Eden's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)1 to 2 $(l:creatures/flesh_human)Flesh Humans$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "the_flesh_that_hates:intestines",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of food. Sometimes specimens."
+    }
+  ]
+}

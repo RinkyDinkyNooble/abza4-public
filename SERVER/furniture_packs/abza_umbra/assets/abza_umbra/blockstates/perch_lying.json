@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"abza_umbra:block/perch","x":90},"facing=east":{"model":"abza_umbra:block/perch","x":90,"y":90},"facing=south":{"model":"abza_umbra:block/perch","x":90,"y":180},"facing=west":{"model":"abza_umbra:block/perch","x":90,"y":270}}}

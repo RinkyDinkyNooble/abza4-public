@@ -1,0 +1,29 @@
+{
+  "name": "Row houses",
+  "icon": "abza:health_vial_t8",
+  "category": "patchouli:buildings",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/interloper_wheel.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x1 chunk building. Uncommon in Interloper's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)4 creatures.$(li)An $(l:creatures/umarmed)Umarmer$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t8,abza:amber_vial,spore:corrosive_sack",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of food. Sometimes specimens, a health vial or an amber vial."
+    }
+  ]
+}

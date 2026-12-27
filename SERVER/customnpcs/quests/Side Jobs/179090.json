@@ -1,0 +1,60 @@
+{
+    "Id": 179090,
+    "ModRev": 18,
+    "Type": 3,
+    "Title": "From the top",
+    "Text": "Fly up one of the needles in Umbra's cities, near the top, and look down. Then tell the one for hire at the camp's long table what's there.",
+    "CompleteText": "Lines? All down the wide streets, blue on the one side and amber on the other? (They've put the mug down.) But they flew. What does a person who flies want with a lit street? (They look up.) Oh. They couldn't tell, either.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "tacz:ammo",
+                "Count": 30b,
+                "tag": {
+                    "AmmoId": "abza:umbra_heavy"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 2b
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 2,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestLocation": "High up on a needle: ",
+    "QuestLocation2": "",
+    "QuestLocation3": ""
+}

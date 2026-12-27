@@ -1,0 +1,20 @@
+{
+  "type": "mekanism:reaction",
+  "duration": 100,
+  "itemInput": {
+    "ingredient": {
+      "tag": "forge:plates/steel"
+    }
+  },
+  "fluidInput": {
+    "amount": 100,
+    "fluid": "ad_astra:cryo_fuel"
+  },
+  "gasInput": {
+    "amount": 100,
+    "gas": "mekanism:oxygen"
+  },
+  "itemOutput": {
+    "item": "spore:ice_canister"
+  }
+}

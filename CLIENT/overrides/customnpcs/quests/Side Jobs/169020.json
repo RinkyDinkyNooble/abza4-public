@@ -1,0 +1,55 @@
+{
+    "Id": 169020,
+    "ModRev": 18,
+    "Type": 3,
+    "Title": "What it's like",
+    "Text": "Stand out in the rain on Eden, away from the camp, then go back wet to the pump hand from the Moon, who has never been out in it.",
+    "CompleteText": "(They take hold of your sleeve, and wring it out into their hand.) It's warm. Why did nobody say it was warm? I've been getting ready for it to be cold.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "lrtactical:consumable",
+                "Count": 2b,
+                "tag": {
+                    "ConsumableId": "abza:lunar_surgical_kit"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 2b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 3,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestLocation": "Stand out in Eden's rain: ",
+    "QuestLocation2": "",
+    "QuestLocation3": ""
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Flesh Brute One",
+  "icon": "the_flesh_that_hates:bruteplaquecreatureone_spawn_egg",
+  "category": "patchouli:minibosses",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_flesh_that_hates:bruteplaquecreatureone",
+      "scale": 0.832,
+      "offset": 0.1,
+      "name": "Flesh Brute One",
+      "text": "A Tier 6 mini-boss. 944 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/plaqueincubatorstart)Flesh Incubator$() sends them out, and a $(l:creatures/flesh_howler)Flesh Howler$() calls them up.$(li)You find it in the $(l:buildings/colossus)colossus$() and every $(l:buildings/council)council house$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Creatures within 10 blocks of it take 30% less damage. It takes that damage itself.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives.$(li)Takes 60% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

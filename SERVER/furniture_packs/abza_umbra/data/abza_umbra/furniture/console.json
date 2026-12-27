@@ -1,0 +1,18 @@
+{
+  "name": "Umbral Console",
+  "light": 9,
+  "mounts": {
+    "floor": {},
+    "wall": {
+      "model": "abza_umbra:block/console_wall"
+    }
+  },
+  "joins": {
+    "kind": "row",
+    "ends": {
+      "left": "abza_umbra:block/console_east",
+      "right": "abza_umbra:block/console_west"
+    }
+  },
+  "hitbox_limit": 5
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Infected Human",
+  "icon": "spore:infected_human_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:inf_human",
+      "scale": 0.909,
+      "offset": -0.01,
+      "name": "Infected Human",
+      "text": "A Tier 8 creature. 614 health, 1 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you in the Burning Gardens.$(li)Up to 12 at a time."
+    }
+  ]
+}

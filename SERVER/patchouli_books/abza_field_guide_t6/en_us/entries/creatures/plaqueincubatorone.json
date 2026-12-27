@@ -1,0 +1,34 @@
+{
+  "name": "Flesh Incubator Biogenesis Phase",
+  "icon": "the_flesh_that_hates:plaqueincubatorone_spawn_egg",
+  "category": "patchouli:minibosses",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_flesh_that_hates:plaqueincubatorone",
+      "scale": 0.751,
+      "offset": 0.25,
+      "name": "Flesh Incubator Biogenesis Phase",
+      "text": "A Tier 6 mini-boss. 1152 health, 10 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/plaqueincubatorstart)Flesh Incubator Embryo Phase$() grows into one after about 8 minutes."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move or attack. Every 70 seconds it sends out 3 strong creatures, up to 14 at a time. One can be a $(l:mobs/plaquethreelegcreature)Flesh Hysterizer$().$(li)Hurting it turns every creature within 64 blocks on you."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Under three quarters of its health it calls up to 6 more and makes your view sway. Stay more than 24 blocks away and it does neither.$(li)Flesh spreads from it until you kill it.$(li)Kind: Growth.$(li)Takes 75% more damage from machine guns and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 60% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

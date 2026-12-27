@@ -1,0 +1,26 @@
+{
+  "name": "Converted Sniffer",
+  "icon": "phayriosisreborn:spawn_converted_sniffer",
+  "category": "patchouli:creatures",
+  "sortnum": 23,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:converted_sniffer",
+      "scale": 0.232,
+      "offset": 0.88,
+      "name": "Converted Sniffer",
+      "text": "A Tier 7 creature. 723 health, 10 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns anywhere on Umbra, mostly in caves."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+    "Id": 129070,
+    "ModRev": 18,
+    "Type": 3,
+    "Title": "The last one in",
+    "Text": "The guard for hire at Lena's camp worked at a mountain rescue station. Go to one, in the north's towns and cities, see if the landing pad on its roof is still lit, then tell them.",
+    "CompleteText": "Still lit. Well, it would be, there's nobody up there to see to it. It's a terrible waste of electric. (It's a while before the rest comes.) Leave it on, though.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "superbwarfare:parachute",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "lrtactical:consumable",
+                "Count": 1b,
+                "tag": {
+                    "ConsumableId": "abza:cold_weather_kit"
+                }
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_50",
+                "Count": 1b
+            },
+            {
+                "Slot": 3b,
+                "id": "saros__money_mod:euro_10",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 1,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestLocation": "Go to a mountain rescue station: ",
+    "QuestLocation2": "",
+    "QuestLocation3": ""
+}

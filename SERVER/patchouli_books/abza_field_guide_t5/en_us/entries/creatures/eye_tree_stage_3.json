@@ -1,0 +1,30 @@
+{
+  "name": "eYe Tree",
+  "icon": "the_eyes_are_back:eye_tree_stage_3_spawn",
+  "category": "patchouli:minibosses",
+  "sortnum": 19,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:eye_tree_stage_3",
+      "scale": 0.615,
+      "offset": 1.23,
+      "name": "eYe Tree",
+      "text": "A Tier 5 mini-boss. 653 health, 8 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Sometimes grows where an $(l:creatures/enraged_eye_human)Enraged eYe Humanoid$(), an $(l:creatures/eye_spida)eYe Spida$() or a $(l:creatures/hyper_eye)Hyper Eye$() kills someone.$(li)It starts as a sapling. Break that and no tree grows.$(li)Everyone on Cinder hears it when a tree grows."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move. While you're within 32 blocks it sends out a $(l:creatures/hyper_eye)Hyper Eye$(), a $(l:creatures/hyper_flying_eye)Hyper Flying eYe$() and an $(l:creatures/eye_spida)eYe Spida$() about every 55 seconds.$(li)Hurting it can poison everyone within 4 blocks of it for 10 seconds."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)While someone is near one, every item lying on the ground disappears about every 50 seconds, wherever it is.$(li)Kind: Growth.$(li)Takes 75% more damage from machine guns and explosives.$(li)Takes 60% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

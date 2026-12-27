@@ -1,0 +1,26 @@
+{
+  "name": "Hyper Eye",
+  "icon": "the_eyes_are_back:hyper_eye_spawn_egg",
+  "category": "patchouli:minibosses",
+  "sortnum": 15,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:hyper_eye",
+      "scale": 0.488,
+      "offset": -0.24,
+      "name": "Hyper Eye",
+      "text": "A Tier 5 mini-boss. 403 health, 4 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/eye_tree_stage_3)eYe Tree$() sends one out about every 55 seconds while you're near it.$(li)An $(l:creatures/eye_ling)eYe Ling$() turns into one after three kills, or sooner near an $(l:creatures/eye_tree_stage_3)eYe Tree$().$(li)The meteors of an $(l:creatures/eye_colony_stage_3)eYe Satellite$() bring some.$(li)Sometimes in a $(l:buildings/works)heat works$() or an $(l:buildings/offering)offering house$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Runner.$(li)Takes 75% more damage from submachine guns and shotguns.$(li)Takes 60% less damage from sniper rifles and explosives."
+    }
+  ]
+}

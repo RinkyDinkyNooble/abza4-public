@@ -1,0 +1,6 @@
+{
+  "name": "Tier 8 mini-bosses",
+  "sortnum": 2,
+  "description": "Where each one turns up. One that is asleep wakes if you hurt it or come within 6 blocks.",
+  "icon": "spore:wendigo_spawnegg"
+}

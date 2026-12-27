@@ -22,7 +22,7 @@
 			rotation: 0.0d
 			width: 32.67d
 			x: 14.0d
-			y: -2.62d
+			y: -5.25d
 		}
 		{
 			alpha: 150
@@ -33,12 +33,23 @@
 			rotation: 0.0d
 			width: 32.67d
 			x: 14.0d
-			y: 2.62d
+			y: 0.0d
 		}
 		{
 			alpha: 150
 			color: 5531903
-			height: 6.12d
+			height: 0.14d
+			image: "abza:textures/quests/track.png"
+			order: -1
+			rotation: 0.0d
+			width: 32.67d
+			x: 14.0d
+			y: 5.25d
+		}
+		{
+			alpha: 150
+			color: 5531903
+			height: 12.25d
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
@@ -49,7 +60,7 @@
 		{
 			alpha: 150
 			color: 5531903
-			height: 6.12d
+			height: 12.25d
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
@@ -63,7 +74,7 @@
 			rotation: 0.0d
 			width: 19.5d
 			x: 14.0d
-			y: 8.15d
+			y: 10.78d
 		}
 	]
 	order_index: 7
@@ -110,6 +121,114 @@
 			y: 0.0d
 		}
 		{
+			description: [
+				"Interloper's creatures drop &eMutated Fibre&r, which makes its &eMycelial Extract&r with nerves and &eantimatter&r."
+			]
+			icon: {
+				id: "lrtactical:consumable"
+				Count: 1b
+				tag: {
+					ConsumableId: "abza:regenerative_gel"
+				}
+			}
+			id: "58F08FCA70F44299"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4AB8D90A058A5DC4"
+					item: "abza:mycelial_extract"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "lrtactical:consumable"
+						Count: 1b
+						tag: {
+							ConsumableId: "abza:regenerative_gel"
+						}
+					}
+					id: "3C9900C84C644659"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(lrtactical:consumable)nbt(fuzzy:{ConsumableId:\"abza:regenerative_gel\"})"
+						}
+					}
+					title: "Regenerative Gel"
+					type: "item"
+				}
+			]
+			title: "Regenerative Gel"
+			x: 5.6d
+			y: -5.25d
+		}
+		{
+			description: [
+				"Shows any creature's health, and when an infected evolves."
+			]
+			icon: "spore:scanner"
+			id: "2657EC0F98464B4A"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0EC965C13DAA0F5D"
+					item: "spore:scanner"
+					type: "item"
+				}
+			]
+			title: "Scanner"
+			x: 11.2d
+			y: -5.25d
+		}
+		{
+			description: [
+				"Gives the infected within 20 blocks &eFrostbite&r and turns infested ground back."
+				""
+				"An &eIce Canister&r runs it for 10 minutes."
+			]
+			icon: "spore:cdu"
+			id: "3E483E66B7EECB19"
+			shape: "gear"
+			tasks: [
+				{
+					id: "49D3984A0E39BB75"
+					item: "spore:cdu"
+					type: "item"
+				}
+			]
+			title: "C.D.U."
+			x: 16.8d
+			y: -5.25d
+		}
+		{
+			description: [
+				"&eFrostbite&r takes a share of an infected's max health. Each one thrown adds to it."
+			]
+			icon: "spore:frozen_tumor"
+			id: "54AEE77D9AEF5853"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4B643A4EF243154B"
+					item: "spore:frozen_tumor"
+					type: "item"
+				}
+			]
+			title: "Frozen Tumors"
+			x: 22.4d
+			y: -5.25d
+		}
+		{
+			description: [
+				"A &eDormant Core&r comes alive in &enutritional paste&r. Interloper's biomass makes paste."
+			]
 			icon: "spore:living_core"
 			id: "51D6C5C7E8111A74"
 			shape: "circle"
@@ -122,11 +241,11 @@
 			]
 			title: "Living Core"
 			x: 3.5d
-			y: -2.62d
+			y: 0.0d
 		}
 		{
 			description: [
-				"Made from nuclear waste. The &eSPS&r is built from it and &epolonium&r."
+				"Made from nuclear waste or Umbra's raw plutonium. The &eSPS&r is built from it and &epolonium&r."
 			]
 			icon: "mekanism:pellet_plutonium"
 			id: "1949C5192D024A85"
@@ -140,7 +259,7 @@
 			]
 			title: "Plutonium"
 			x: 7.0d
-			y: -2.62d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -158,7 +277,7 @@
 			]
 			title: "SPS"
 			x: 10.5d
-			y: -2.62d
+			y: 0.0d
 		}
 		{
 			description: [
@@ -176,7 +295,7 @@
 			]
 			title: "Antimatter"
 			x: 14.0d
-			y: -2.62d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -197,7 +316,7 @@
 			]
 			title: "Antiprotonic Nucleosynthesizer"
 			x: 17.5d
-			y: -2.62d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -217,7 +336,7 @@
 			]
 			title: "Supermassive QIO Drive"
 			x: 21.0d
-			y: -2.62d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -239,7 +358,29 @@
 			]
 			title: "Linking Worlds"
 			x: 24.5d
-			y: -2.62d
+			y: 0.0d
+		}
+		{
+			description: [
+				"A &eradio call&r gives you its place when you first land."
+				""
+				"The camp sells &emedicine&r and &efood&r, and repairs gear. A trader there sells the &eTier 8 Field Guide&r."
+			]
+			icon: "minecraft:campfire"
+			id: "03AD65853AE88FEF"
+			shape: "circle"
+			tasks: [
+				{
+					icon: "minecraft:campfire"
+					id: "411A61DFC5B12DC8"
+					stage: "abza_q_met_lena_t8"
+					title: "Talk to Lena"
+					type: "gamestage"
+				}
+			]
+			title: "Interloper's Camp"
+			x: 4.0d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -400,8 +541,8 @@
 				}
 			]
 			title: "Tier 8 Guns"
-			x: 4.67d
-			y: 2.62d
+			x: 8.0d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -434,12 +575,14 @@
 				}
 			]
 			title: "A Tier 8 Vehicle"
-			x: 9.33d
-			y: 2.62d
+			x: 12.0d
+			y: 5.25d
 		}
 		{
 			description: [
 				"Interloper's final boss: &e+140 max health&r for everyone who deals a tenth of its health."
+				""
+				"&eLena&r, at the camp, tells you where it is once you bring the first specimens she asks for."
 			]
 			icon: "spore:howitzer_spawnegg"
 			id: "3A1D9F407B360633"
@@ -456,8 +599,8 @@
 				}
 			]
 			title: "The Howitzer"
-			x: 14.0d
-			y: 2.62d
+			x: 16.0d
+			y: 5.25d
 		}
 		{
 			icon: "trol_armor:exo_chestplate"
@@ -491,8 +634,8 @@
 				}
 			]
 			title: "E-X II"
-			x: 18.67d
-			y: 2.62d
+			x: 20.0d
+			y: 5.25d
 		}
 		{
 			description: [
@@ -520,8 +663,8 @@
 				}
 			]
 			title: "Work on Interloper"
-			x: 23.33d
-			y: 2.62d
+			x: 24.0d
+			y: 5.25d
 		}
 		{
 			description: [

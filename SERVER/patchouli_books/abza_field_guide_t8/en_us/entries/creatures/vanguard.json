@@ -1,0 +1,26 @@
+{
+  "name": "Vanguard",
+  "icon": "spore:vanguard_spawnegg",
+  "category": "patchouli:minibosses",
+  "sortnum": 57,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:vanguard",
+      "scale": 0.477,
+      "offset": 1.04,
+      "name": "Vanguard",
+      "text": "A Tier 8 mini-boss. 5222 health, 8 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/inf_pillager)Infected Pillager$() that has killed someone can turn into one after 5 minutes, if there is a $(l:mobs/proto)Proto Hivemind$() within 300 blocks."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Calls eight creatures to it when it sees you, and again every 5 minutes.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives.$(li)Takes 60% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

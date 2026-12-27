@@ -1,0 +1,26 @@
+{
+  "name": "Infected Evoker",
+  "icon": "spore:inf_evo_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 17,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:inf_evoker",
+      "scale": 0.671,
+      "offset": 0.09,
+      "name": "Infected Evoker",
+      "text": "A Tier 8 creature. 1314 health, 4 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/vigil)Vigil$(), a $(l:creatures/vanguard)Vanguard$() or a $(l:creatures/verva)Verwahrung$() can bring one.$(li)The $(l:mobs/howitzer)Howitzer$() calls some up in its fight.$(li)You find it in every $(l:buildings/same)archive$(), every $(l:buildings/kept)gate house$(), every $(l:buildings/inside)hall$(), all $(l:buildings/stack)homes$(), every $(l:buildings/giant)large house$(), every $(l:buildings/mirror)temple$() and all $(l:buildings/seedbed)terraced houses$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Pulls you in from 14 to 24 blocks away."
+    }
+  ]
+}

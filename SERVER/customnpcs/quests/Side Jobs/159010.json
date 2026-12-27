@@ -1,0 +1,57 @@
+{
+    "Id": 159010,
+    "ModRev": 18,
+    "Type": 3,
+    "Title": "Nothing wrong with it",
+    "Text": "The chip buyer at Cinder's camp wants to know what takes the pictures, now that Everwell's machine has fallen over. It lies out on the ash, away from the cities, with a white lamp lit inside.",
+    "CompleteText": "An eye. In the ring, where the glass was. (They turn the pictures over, one by one, until they're all face down.) I'd been telling people how good they were.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "abza:amber_vial",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 3,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestLocation": "Everwell's machine, out on the ash: ",
+    "QuestLocation2": "",
+    "QuestLocation3": ""
+}

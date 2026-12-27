@@ -1,0 +1,30 @@
+{
+  "name": "eYe Satellite",
+  "icon": "the_eyes_are_back:eye_colony_stage_3_spawn_egg",
+  "category": "patchouli:minibosses",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:eye_colony_stage_3",
+      "scale": 0.527,
+      "offset": 0.76,
+      "name": "eYe Satellite",
+      "text": "A Tier 5 mini-boss. 499 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Grows where a creature that walks dies, about 1 time in 25.$(li)Everyone on Cinder hears it when one grows."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move. Drops a meteor near you about every 7 seconds while you're within 125 blocks.$(li)Meteors explode. A big one can kill you in one hit.$(li)Creatures within 125 blocks of it are faster and take 20% less damage."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Hurting it sometimes calls up an $(l:creatures/eye_turret)eYe Sentry$(), which dies when the Satellite does.$(li)Kind: Growth.$(li)Takes 75% more damage from machine guns and explosives.$(li)Takes 60% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

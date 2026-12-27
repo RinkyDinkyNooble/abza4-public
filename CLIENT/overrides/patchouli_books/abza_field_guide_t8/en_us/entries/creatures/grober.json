@@ -1,0 +1,26 @@
+{
+  "name": "Groberfub",
+  "icon": "spore:groberfub_spawnegg",
+  "category": "patchouli:minibosses",
+  "sortnum": 50,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:grober",
+      "scale": 0.716,
+      "offset": 0.01,
+      "name": "Groberfub",
+      "text": "A Tier 8 mini-boss. 3563 health, 8 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/leaper)Leaper$() that has killed seven times turns into one after 10 minutes.$(li)A $(l:creatures/vigil)Vigil$() or a $(l:creatures/verva)Verwahrung$() can bring one."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Climbs walls, and leaps at you from far away.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives.$(li)Takes 60% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

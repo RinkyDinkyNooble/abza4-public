@@ -1,0 +1,55 @@
+{
+    "Id": 189000,
+    "ModRev": 18,
+    "Type": 3,
+    "Title": "On loan",
+    "Text": "The quartermaster at Interloper's camp lent Davi a spirit level, and wants it back. Go to the forward lab. Lena knows the way.",
+    "CompleteText": "(They look at your hands, and then they don't.) No. (They find the page without having to look for it. 'Back Thursday' goes out. 'Kept' goes in.) He'd have brought it himself, if he could. He was good about that.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "lrtactical:consumable",
+                "Count": 2b,
+                "tag": {
+                    "ConsumableId": "abza:regenerative_gel"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 2b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 2,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestLocation": "The forward lab: ",
+    "QuestLocation2": "",
+    "QuestLocation3": ""
+}

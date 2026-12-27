@@ -5,7 +5,7 @@
 	"Maximum number of hyper infected" = 20
 	"Maximum number of organoids" = 40
 	"Maximum number of scents" = 30
-	"Dissable despawn system?" = false
+	"Dissable despawn system?" = true
 	"Mobs that will not be despawned by the system" = ["spore:proto", "spore:reconstructor", "spore:gastgaber", "spore:vanguard", "spore:reaper", "spore:specter", "spore:inf_construct", "spore:scamper"]
 
 [Compatibilities]
@@ -42,7 +42,7 @@
 	#Default true
 	"Should the infected starve overtime?" = true
 	#Default true
-	"Should certain mobs wear costumes on occasions?" = true
+	"Should certain mobs wear costumes on occasions?" = false
 	#Default false
 	"Should the costumes be always active?" = false
 	#Default true
@@ -1133,7 +1133,7 @@
 	[Mobs.Hexenmeister]
 		#Default 80
 		#Range: 1.0 ~ 1.7976931348623157E308
-		"Infected Hexenmeister Max health" = 80.0
+		"Infected Hexenmeister Max health" = 3800.4
 		#Default 15
 		#Range: 1.0 ~ 1.7976931348623157E308
 		"Infected Hexenmeister Damage" = 15.0

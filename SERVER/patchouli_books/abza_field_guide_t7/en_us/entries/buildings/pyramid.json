@@ -1,0 +1,29 @@
+{
+  "name": "Pyramid",
+  "icon": "abza:health_vial_t7",
+  "category": "patchouli:buildings",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/umbra_pyramid.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x3 chunk building. Rare in Umbra's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)5 creatures.$(li)An $(l:mobs/immaculate_resistor)Immaculate Resistor$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t7,abza:amber_vial,superbwarfare:virtual_blueprint_data_chip,phayriosisreborn:pestilent_marrow",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Usually a health vial, and sometimes an amber vial, specimens or data chips."
+    }
+  ]
+}

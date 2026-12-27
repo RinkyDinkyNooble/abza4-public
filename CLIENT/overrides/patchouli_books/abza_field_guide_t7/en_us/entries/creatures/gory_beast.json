@@ -1,0 +1,30 @@
+{
+  "name": "Gory Beast",
+  "icon": "phayriosisreborn:spawn_gory_beast",
+  "category": "patchouli:minibosses",
+  "sortnum": 58,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:gory_beast",
+      "scale": 0.385,
+      "offset": 0.3,
+      "name": "Gory Beast",
+      "text": "A Tier 7 mini-boss. 1222 health, 10 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/gory_mass)Gory Mass$() grows into one when it eats ten converted creatures.$(li)A dead $(l:mobs/gory_titan)Gory Titan$() leaves two."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)If 15 converted creatures are within 25 blocks of it, it eats ten and grows into a $(l:mobs/gory_titan)Gory Titan$().$(li)Leaves two $(l:creatures/gory_mass)Gory Masses$() when it dies.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 60% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

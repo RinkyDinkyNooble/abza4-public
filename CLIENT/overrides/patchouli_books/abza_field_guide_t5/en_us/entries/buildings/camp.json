@@ -1,0 +1,22 @@
+{
+  "name": "Cinder's joint camp",
+  "icon": "ad_astra:netherite_space_helmet",
+  "category": "patchouli:buildings",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/cinder_camp.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x2 chunk lot. One in each world. A radio call tells you where."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)Lena, a cook, a scientist and a guard for hire, all Survivors.$(li)Major Bello, a quartermaster who repairs gear, a gunner, a guard for hire and a guard, all from the Free Air Corps.$(li)A trader and 2 crew members, all Station Crew."
+    }
+  ]
+}

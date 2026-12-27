@@ -1,0 +1,26 @@
+{
+  "name": "Infected Wandering Trader",
+  "icon": "spore:inf_wanderer_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 24,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:inf_wanderer",
+      "scale": 0.802,
+      "offset": 0.11,
+      "name": "Infected Wandering Trader",
+      "text": "A Tier 8 creature. 751 health, 1 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you in the Burning Gardens.$(li)Up to 4 at a time."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Turns invisible once it hunts you."
+    }
+  ]
+}

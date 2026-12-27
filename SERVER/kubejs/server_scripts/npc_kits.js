@@ -2,7 +2,7 @@
 // the NPC, and its weapon, shots, health and tactics are set from the table at spawn and whenever it loads. A shot
 // does its gun's damage to mobs and NPCs and the kit's share of it to players (npc_shots.js). A bad faction's NPC
 // drops cash, rounds of its gun, sometimes the gun itself (worn) and a find from its region's loot; a player's kill
-// moves faction points.
+// moves faction points. A planet's friendly people without a kit get their tier's health (ABZA_NPC_PEOPLE).
 const $AbzaKitApi = Java.loadClass('noppes.npcs.api.NpcAPI')
 const $AbzaKitLaunched = Java.loadClass('noppes.npcs.api.event.NpcEvent$RangedLaunchedEvent')
 const $AbzaKitDied = Java.loadClass('noppes.npcs.api.event.NpcEvent$DiedEvent')
@@ -19,6 +19,8 @@ const ABZA_KIT_SOUNDS = 3
 const ABZA_KIT_GUARD = 3
 // The clone whose guard targets an armed NPC takes (tab, name)
 const ABZA_KIT_TEMPLATE = [1, 'template_armed']
+// Ticks from an NPC's load to the look at whether it has a kit, so its options are set
+const ABZA_KIT_WAIT = 60
 
 // The kit and tier an NPC carries, with that tier's numbers and weapon, or null
 function abzaNpcKit(npc) {
@@ -102,7 +104,23 @@ function abzaClearKit(npc) {
 ;['customnpcs:customnpc', 'customnpcs:customnpcalex'].forEach(type => EntityEvents.spawned(type, event => {
     var npc = $AbzaKitApi.Instance().getIEntity(event.entity)
     if (npc.getStoreddata().has('abza_kit')) abzaApplyKit(npc, false)
+    else event.server.scheduleInTicks(ABZA_KIT_WAIT, () => abzaToughenPerson(event.entity))
 }))
+
+// The health of someone without a kit, of a good faction, by the tier of the planet they stand on
+function abzaToughenPerson(entity) {
+    if (!entity.isAddedToWorld() || !entity.isAlive()) return
+    var npc = $AbzaKitApi.Instance().getIEntity(entity)
+    var numbers = global.ABZA_NPC_PEOPLE[abzaSpotTier(entity.getLevel(), entity.blockPosition())]
+    if (!numbers || npc.getStoreddata().has('abza_kit')) return
+    if (global.ABZA_NPC_DEATH_POINTS.good.indexOf(Number(npc.getFaction().getId())) < 0) return
+    var stats = npc.getStats()
+    var whole = entity.getHealth() >= entity.getMaxHealth()
+    stats.setMaxHealth(numbers.health)
+    stats.setHealthRegen(numbers.regen)
+    stats.setCombatRegen(numbers.regen)
+    if (whole) npc.setHealth(numbers.health)
+}
 
 // /armNPC <targets> <kit|none> [tier]: gives NPCs already placed another kit (none takes it away), at the tier given,
 // else the one they have, else their spot's

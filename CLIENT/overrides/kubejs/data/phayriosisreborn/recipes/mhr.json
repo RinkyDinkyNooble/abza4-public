@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " c ",
+    "fsf",
+    " p "
+  ],
+  "key": {
+    "c": {
+      "item": "phayriosisreborn:crimsonscale_fragment"
+    },
+    "f": {
+      "item": "phayriosisreborn:converted_flesh"
+    },
+    "s": {
+      "tag": "minecraft:sand"
+    },
+    "p": {
+      "item": "phayriosisreborn:primordial_carapace_fragment"
+    }
+  },
+  "result": {
+    "item": "phayriosisreborn:mind_hourglass"
+  }
+}

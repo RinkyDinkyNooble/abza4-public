@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "abza:block/counted/terracotta"
+      },
+      {
+        "model": "abza:block/counted/terracotta_2"
+      }
+    ]
+  }
+}

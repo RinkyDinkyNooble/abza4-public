@@ -1,0 +1,14 @@
+# Eden's streets: the shapes their parts use
+slab ad_astra:calorite_plating
+slab vslab vstairs quarters ad_astra:conglomerate
+slab quarters ad_astra:polished_conglomerate
+slab ad_astra:venus_sandstone_bricks
+slab quarters minecraft:birch_planks
+slab vslab vstairs quarters minecraft:brown_terracotta
+quarters minecraft:jungle_log
+slab minecraft:light_gray_terracotta
+slab vstairs quarters minecraft:orange_terracotta
+slab vslab stairs vstairs quarters minecraft:terracotta
+slab vslab minecraft:waxed_oxidized_cut_copper
+slab vslab vstairs quarters minecraft:white_terracotta
+slab vslab quarters the_flesh_that_hates:flesh_tree

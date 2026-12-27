@@ -1,0 +1,26 @@
+{
+  "name": "Transportation Reinforcement",
+  "icon": "phayriosisreborn:spawn_reinforcement_transportation",
+  "category": "patchouli:creatures",
+  "sortnum": 54,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:reinforcement_transportation",
+      "scale": 0.152,
+      "offset": 2.46,
+      "name": "Transportation Reinforcement",
+      "text": "A Tier 7 creature. 723 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Falls from the sky around you while an $(l:mobs/immaculate_kingdom)Immaculate Kingdom$() hunts you."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Opens a few seconds after it lands, and lets two big converted creatures out.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives.$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

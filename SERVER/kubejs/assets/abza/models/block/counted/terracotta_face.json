@@ -1,0 +1,7 @@
+{
+  "parent": "abza:block/counted/face",
+  "textures": {
+    "clay": "minecraft:block/terracotta",
+    "strokes": "abza:block/strokes_ten_1"
+  }
+}

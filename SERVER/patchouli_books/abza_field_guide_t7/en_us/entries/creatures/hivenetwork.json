@@ -1,0 +1,26 @@
+{
+  "name": "Nestnetwork",
+  "icon": "phayriosisreborn:spawn_hivenetwork",
+  "category": "patchouli:creatures",
+  "sortnum": 41,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:hivenetwork",
+      "scale": 0.398,
+      "offset": 0.25,
+      "name": "Nestnetwork",
+      "text": "A Tier 7 creature. 723 health, 10 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Grows out of a body left on the ground.$(li)You find it in every $(l:buildings/broken)broken ball$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives.$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

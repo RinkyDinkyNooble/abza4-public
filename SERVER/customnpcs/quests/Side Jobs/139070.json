@@ -1,0 +1,64 @@
+{
+    "Id": 139070,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "A good dog",
+    "Text": "The airfield's storyteller made up a dog, and a girl in a window out west has sent it a biscuit. Two pieces of leather would make the dog's old collar, to send back.",
+    "CompleteText": "(They cut it, and scuff it on the step, and stop with the pen over it.) What do you call a dog who was never there? (They write something, and won't show you.) That goes tonight. Half the biscuit's yours. It's this half. And have these, he's no use for them.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "tacz:ammo",
+                "Count": 30b,
+                "tag": {
+                    "AmmoId": "abza:12g_magnum"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 2,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:leather",
+                "Count": 2b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

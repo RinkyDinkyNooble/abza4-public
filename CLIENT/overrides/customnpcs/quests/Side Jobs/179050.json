@@ -1,0 +1,74 @@
+{
+    "Id": 179050,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "Which way is down",
+    "Text": "The mechanic at Umbra's camp wants a lantern and four string, to hang under a flying rig, so that whoever wears it knows which way is down. Nobody's to know who made it.",
+    "CompleteText": "(It takes about a minute.) Hangs off the boots. (They hold it up. It turns, and settles.) I'll put it in with the rig, when they're all at supper. You were never here. Nor was I.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "lrtactical:consumable",
+                "Count": 1b,
+                "tag": {
+                    "ConsumableId": "abza:umbral_stimulants"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 2b
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 3,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:lantern",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "minecraft:string",
+                "Count": 4b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

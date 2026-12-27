@@ -1,0 +1,25 @@
+{
+  "name": "eYe Destroyer",
+  "icon": "the_eyes_are_back:destroyer_spawn_egg",
+  "category": "patchouli:mobs",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:destroyer",
+      "scale": 0.143,
+      "offset": -0.68,
+      "name": "eYe Destroyer",
+      "text": "Tier 5's final boss. You find it in the $(l:buildings/observatory)observatory$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)6720 health, 10 armour.$(li)Takes only 10% damage from normal bullets. Bring grenades and charges.$(li)Flies, and digs through most blocks to reach you. Obsidian holds."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)If it hasn't hit anyone for 8 seconds, it roars, then blasts you. Any block between you stops the blast.$(li)Sends out $(l:creatures/eye_squiggle)eYe Squiggles$(), which explode.$(li)Heals if you stop attacking it.$(li)Your first kill gives you 25 more max health."
+    }
+  ]
+}

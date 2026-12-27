@@ -1,0 +1,30 @@
+{
+  "name": "Sieger",
+  "icon": "spore:sieger_spawnegg",
+  "category": "patchouli:mobs",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:sieger",
+      "scale": 0.222,
+      "offset": 2.4,
+      "name": "Sieger",
+      "text": "A Tier 8 boss."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/reconstructor)Womb$() can grow into one, most often after a kill between heights 63 and 90."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)16640 health, 12 armour.$(li)Its tail takes twice the damage. Shoot it off and it can't throw anything.$(li)Kind: Armoured.$(li)Takes twice the damage from rifles and sniper rifles.$(li)Takes 75% less damage from pistols, submachine guns, shotguns and melee."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Heals if you stop attacking it."
+    }
+  ]
+}

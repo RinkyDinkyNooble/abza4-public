@@ -1,0 +1,15 @@
+{
+  "name": "Umbral Orb",
+  "sound": "amethyst_block",
+  "light": 14,
+  "hitbox_limit": 6,
+  "mounts": {
+    "floor": {},
+    "wall": {
+      "model": "abza_umbra:block/orb_wall"
+    },
+    "ceiling": {
+      "model": "abza_umbra:block/orb_ceiling"
+    }
+  }
+}

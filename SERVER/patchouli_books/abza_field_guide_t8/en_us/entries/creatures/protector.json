@@ -1,0 +1,26 @@
+{
+  "name": "Protector",
+  "icon": "spore:prot_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 33,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:protector",
+      "scale": 0.697,
+      "offset": 0.07,
+      "name": "Protector",
+      "text": "A Tier 8 creature. 1664 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/inf_player)Infected Adventurer$() that has killed someone can turn into one after 5 minutes."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Within 15 blocks it raises a shield that stops your shots. Shoot it from farther away.$(li)Kind: Armoured.$(li)Takes 50% more damage from rifles and sniper rifles.$(li)Takes 40% less damage from pistols, submachine guns, shotguns and melee."
+    }
+  ]
+}

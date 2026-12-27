@@ -1,9 +1,10 @@
-// Materials: new mob parts, the planet metals' chain items, the eYe Lens and silver dust
+// Materials: new mob parts, the planet metals' chain items, the eYe Lens, the Dormant Core and silver dust
 StartupEvents.registry('item', event => {
     event.create('abza:infected_gland').displayName('Infected Gland').texture('abza:item/infected_gland')
     event.create('abza:abomination_heart').displayName('Abomination Heart').texture('abza:item/abomination_heart')
     event.create('abza:brood_sac').displayName('Brood Sac').texture('abza:item/brood_sac')
     event.create('abza:eye_lens').displayName('eYe Lens').texture('abza:item/eye_lens')
+    event.create('abza:dormant_core').displayName('Dormant Core').texture('abza:item/dormant_core')
     event.create('abza:silver_dust').displayName('Silver Dust').texture('abza:item/silver_dust')
     event.create('abza:ammo_scrap').displayName('Ammo Scrap').texture('abza:item/ammo_scrap')
     event.create('abza:desh_crystal').displayName('Desh Crystal').texture('abza:item/desh_crystal')

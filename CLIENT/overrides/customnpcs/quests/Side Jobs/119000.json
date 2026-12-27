@@ -1,0 +1,60 @@
+{
+    "Id": 119000,
+    "ModRev": 18,
+    "Type": 3,
+    "Title": "The clinic's front door",
+    "Text": "The doorman aboard Prospero never looked to see whether a clinic had locked, that night. They're all on one clock: go into any Everwell clinic, and see whether the door opens.",
+    "CompleteText": "It opens. So they could all walk out. (They stop.) No, hang on. So anybody could have walked in. I sent people home from that door for months, and not one of them ever tried the handle. Here. Take something for the walk.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_50",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_10",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "lrtactical:consumable",
+                "Count": 1b,
+                "tag": {
+                    "ConsumableId": "abza:field_dressing"
+                }
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 0,
+        "OptionFaction1Points": 25,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestLocation": "Inside an Everwell clinic: ",
+    "QuestLocation2": "",
+    "QuestLocation3": ""
+}

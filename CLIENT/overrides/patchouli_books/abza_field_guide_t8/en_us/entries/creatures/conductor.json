@@ -1,0 +1,26 @@
+{
+  "name": "Conductor",
+  "icon": "spore:conductor_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:conductor",
+      "scale": 0.842,
+      "offset": 0.06,
+      "name": "Conductor",
+      "text": "A Tier 8 creature. 939 health, 3 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)The $(l:mobs/howitzer)Howitzer$() calls some up in its fight.$(li)You find it in the $(l:buildings/lab)forward lab$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Strikes you with lightning about every 5 seconds if it sees you."
+    }
+  ]
+}

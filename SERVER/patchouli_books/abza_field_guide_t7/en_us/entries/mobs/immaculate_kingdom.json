@@ -1,0 +1,30 @@
+{
+  "name": "Immaculate Kingdom",
+  "icon": "phayriosisreborn:spawn_immaculate_kingdom",
+  "category": "patchouli:mobs",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:immaculate_kingdom",
+      "scale": 0.164,
+      "offset": -3.6,
+      "name": "Immaculate Kingdom",
+      "text": "A Tier 7 boss."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Hatches from an egg that can grow out of a dead $(l:creatures/phayrector)Phayrector$()'s mound."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)8320 health, 12 armour.$(li)Hangs 30 blocks above you.$(li)Every 20 seconds it calls an $(l:creatures/immaculate_multiplier)Immaculate Multiplier$(), a $(l:creatures/primal_assaulter)Primal Assaulter$() and a $(l:creatures/primal_injector)Primal Injector$().$(li)Brings $(l:creatures/worm_explosive)worms$() up out of the ground and $(l:creatures/reinforcement_explosive)reinforcements$() down from the sky around you."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Kind: Flyer.$(li)Takes twice the damage from shotguns and machine guns.$(li)Takes 75% less damage from sniper rifles and explosives.$(li)Heals if you stop attacking it."
+    }
+  ]
+}

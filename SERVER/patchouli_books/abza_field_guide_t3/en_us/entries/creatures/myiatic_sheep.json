@@ -20,7 +20,7 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Pulls you in from up to 30 blocks away if it sees you.$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+      "text": "$(li)Pulls you in from up to 30 blocks away if it sees you.$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
     }
   ]
 }

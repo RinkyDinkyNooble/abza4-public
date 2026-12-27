@@ -1,5 +1,5 @@
 {
-  "feature": "spore:ground_fungal_foliage",
+  "feature": "abza:planet/interloper/fungal_foliage",
   "placement": [
     {
       "type": "minecraft:count",

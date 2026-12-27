@@ -1,0 +1,30 @@
+{
+  "name": "GazenBreacher",
+  "icon": "spore:gazen_spawnegg",
+  "category": "patchouli:mobs",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:gazenbreacher",
+      "scale": 0.24,
+      "offset": 0.5,
+      "name": "GazenBreacher",
+      "text": "A Tier 8 boss."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Rarely, a $(l:creatures/reconstructor)Womb$() grows into one."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)19413 health, 12 armour.$(li)Its tongue takes 50% more damage. Shoot it off and it can't spit.$(li)Kind: Armoured.$(li)Takes twice the damage from rifles and sniper rifles.$(li)Takes 75% less damage from pistols, submachine guns, shotguns and melee."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Heals if you stop attacking it."
+    }
+  ]
+}

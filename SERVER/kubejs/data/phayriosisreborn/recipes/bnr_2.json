@@ -1,0 +1,17 @@
+{
+  "type": "mekanism:combining",
+  "mainInput": {
+    "ingredient": {
+      "tag": "forge:ingots/copper"
+    }
+  },
+  "extraInput": {
+    "ingredient": {
+      "item": "phayriosisreborn:converted_flesh"
+    }
+  },
+  "output": {
+    "item": "phayriosisreborn:biometal_nugget",
+    "count": 2
+  }
+}

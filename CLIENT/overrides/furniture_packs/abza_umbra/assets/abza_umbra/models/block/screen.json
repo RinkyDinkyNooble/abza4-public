@@ -1,0 +1,1 @@
+{"render_type":"minecraft:translucent","ambientocclusion":false,"textures":{"sheet":"abza_umbra:block/sheet","particle":"abza_umbra:block/sheet"},"elements":[{"from":[0,0,7.9],"to":[16,16,8.1],"faces":{"north":{"texture":"#sheet"},"south":{"texture":"#sheet"}},"shade":false,"forge_data":{"block_light":15,"sky_light":15}}]}

@@ -1,0 +1,26 @@
+{
+  "name": "Axtwerfer",
+  "icon": "spore:hvindicator_spawnegg",
+  "category": "patchouli:minibosses",
+  "sortnum": 45,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:hvindicator",
+      "scale": 0.842,
+      "offset": 0.02,
+      "name": "Axtwerfer",
+      "text": "A Tier 8 mini-boss. 3800 health, 7 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/inf_vindicator)Infected Vindicator$() that has killed seven times turns into one after 10 minutes.$(li)A $(l:creatures/vigil)Vigil$() or a $(l:creatures/verva)Verwahrung$() can bring one.$(li)The $(l:mobs/howitzer)Howitzer$() calls some up in its fight."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Throws an axe at you every 30 seconds.$(li)Blocks one hit in seven.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives.$(li)Takes 60% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

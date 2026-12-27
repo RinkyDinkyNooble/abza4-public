@@ -1,0 +1,29 @@
+{
+  "name": "Forward lab",
+  "icon": "abza:health_vial_t8",
+  "category": "patchouli:buildings",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/interloper_lab.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x2 chunk lot. One in each world. Lena knows the way."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)3 creatures."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t8,abza:amber_vial,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:virtual_blueprint_data_chip,spore:organoid_membrane,spore:frozen_tumor",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of money, medicine and parts. Data chips every time. Usually frozen tumors and specimens, and sometimes blood packs, a health vial or an amber vial."
+    }
+  ]
+}

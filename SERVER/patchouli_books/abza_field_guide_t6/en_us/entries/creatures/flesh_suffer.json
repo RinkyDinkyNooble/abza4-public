@@ -1,0 +1,34 @@
+{
+  "name": "Flesh Suffer",
+  "icon": "the_flesh_that_hates:flesh_suffer_spawn_egg",
+  "category": "patchouli:minibosses",
+  "sortnum": 22,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_flesh_that_hates:flesh_suffer",
+      "scale": 0.863,
+      "offset": 0.07,
+      "name": "Flesh Suffer",
+      "text": "A Tier 6 mini-boss. 839 health, 4 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A grown $(l:creatures/plaqueincubatorone)Flesh Incubator$() sends them out.$(li)A creature that has killed something can merge with two others into a Flesh Suffer.$(li)A $(l:creatures/flesh_human_head)Flesh Human Head$() and a $(l:creatures/plaquecreatureone)Flesh Mutant$() that meet turn into one."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)You find it in every $(l:buildings/arena)arena$(), all $(l:buildings/kilns)kilns$(), all $(l:buildings/tombs)tombs$() and every $(l:buildings/well)well$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Hitting it with a melee weapon slows you to a crawl for 2 seconds.$(li)Its hits give you Decomposition, stronger with each one in a row.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 60% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

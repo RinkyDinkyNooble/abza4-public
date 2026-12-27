@@ -65,6 +65,16 @@
             "OptionSlot": 4,
             "Option": {
                 "OptionType": 1,
+                "Title": "The map you drew.",
+                "Dialog": 8552,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            }
+        },
+        {
+            "OptionSlot": 5,
+            "Option": {
+                "OptionType": 1,
                 "Title": "Something else.",
                 "Dialog": 8510,
                 "DialogCommand": "",

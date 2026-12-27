@@ -4,7 +4,7 @@
     "Type": 0,
     "Title": "Research: Cinder",
     "Text": "Lena wants four eyes and four eye strings from Cinder's creatures. Bring them to Cinder's camp.",
-    "CompleteText": "They're all looking the same way. Even now. (She turns the jar.) Here. My notes.",
+    "CompleteText": "They follow me across the table. Even now. (She turns the jar.) Here. My notes.",
     "CompleterNpc": "Lena",
     "NextQuestId": 5502,
     "RewardExp": 0,

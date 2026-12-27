@@ -1,0 +1,26 @@
+{
+  "name": "Converted Horse",
+  "icon": "phayriosisreborn:spawn_converted_horse",
+  "category": "patchouli:creatures",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:converted_horse",
+      "scale": 0.504,
+      "offset": 0.28,
+      "name": "Converted Horse",
+      "text": "A Tier 7 creature. 542 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns anywhere on Umbra, mostly in caves."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

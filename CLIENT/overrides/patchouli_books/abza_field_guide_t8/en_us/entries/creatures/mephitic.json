@@ -1,0 +1,26 @@
+{
+  "name": "Mephitic",
+  "icon": "spore:meph_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 29,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:mephitic",
+      "scale": 0.75,
+      "offset": 0.22,
+      "name": "Mephitic",
+      "text": "A Tier 8 creature. 939 health, 4 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/inf_witch)Infected Witch$() that has killed someone can turn into one after 5 minutes.$(li)A $(l:creatures/vigil)Vigil$(), a $(l:creatures/vanguard)Vanguard$() or a $(l:creatures/verva)Verwahrung$() can bring one."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Throws three potions at a time, and drinks one to heal."
+    }
+  ]
+}

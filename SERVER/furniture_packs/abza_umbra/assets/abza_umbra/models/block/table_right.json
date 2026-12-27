@@ -1,0 +1,1 @@
+{"ambientocclusion":false,"textures":{"light":"abza_umbra:block/light","particle":"abza_umbra:block/light"},"elements":[{"from":[9.3725,10.3,1.1],"to":[16,11,1.6],"faces":{"north":{"texture":"#light"},"south":{"texture":"#light"},"up":{"texture":"#light"},"down":{"texture":"#light"}},"shade":false,"forge_data":{"block_light":15,"sky_light":15}}]}

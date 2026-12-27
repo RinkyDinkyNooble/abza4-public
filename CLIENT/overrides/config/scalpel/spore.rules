@@ -216,3 +216,26 @@ hide any spore:wall_remains
 
 # Enchantments
 redact enchantment spore:*
+
+# Specimens
+remove item spore:acidic_gland
+remove item spore:alveolic_sack
+remove item spore:decayed_limbs
+remove item spore:decayed_torso
+remove item spore:fins
+remove item spore:ligaments
+remove item spore:reforged_biomass_a
+remove item spore:reforged_biomass_t
+remove item spore:reforged_biomass_w
+remove item spore:shield_fragment
+remove item spore:sickle_fragment
+remove item spore:spike
+remove item spore:spine_fragment
+remove item spore:tendons
+remove item spore:wing_membrane
+
+# Lab parts and the bile tumor
+remove item spore:circuit_board
+remove item spore:pci
+remove item spore:bile_tumor
+hide item spore:bucket_of_bile

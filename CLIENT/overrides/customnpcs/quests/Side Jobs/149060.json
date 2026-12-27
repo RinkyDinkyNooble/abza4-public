@@ -1,0 +1,70 @@
+{
+    "Id": 149060,
+    "ModRev": 18,
+    "Type": 3,
+    "Title": "Under a sheet",
+    "Text": "Somebody at the Moon's station lost a sister's place to a piano. It went to the residences, the luggage hall. Find out if anyone plays it. Orange lights: the detachment is in there.",
+    "CompleteText": "Still under its sheet? In with the cases? (They laugh, and have to stop.) She'd have gone under a sheet. She's only small. She'd have brought sandwiches. (They push something into your hand.) That was for two. You have it.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "abza:health_vial_t3",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "lrtactical:consumable",
+                "Count": 1b,
+                "tag": {
+                    "ConsumableId": "abza:lunar_surgical_kit"
+                }
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 1b
+            },
+            {
+                "Slot": 3b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 1b
+            },
+            {
+                "Slot": 4b,
+                "id": "saros__money_mod:euro_100",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 3,
+        "OptionFaction1Points": 75,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestLocation": "A piano at the residences: ",
+    "QuestLocation2": "",
+    "QuestLocation3": ""
+}

@@ -1,0 +1,30 @@
+{
+  "name": "EXTREME eYe Humanoid",
+  "icon": "the_eyes_are_back:extreme_eye_humanoid_spawn_egg",
+  "category": "patchouli:mobs",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:extreme_eye_humanoid",
+      "scale": 0.567,
+      "offset": -0.31,
+      "name": "EXTREME eYe Humanoid",
+      "text": "A Tier 5 boss. You find it in every $(l:buildings/offering)offering house$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/enraged_eye_human)Enraged eYe Humanoid$() and a $(l:creatures/crawling_eye_human)Crawling eYe Humanoid$() turn into one when they touch.$(li)An $(l:creatures/enraged_eye_human)Enraged eYe Humanoid$() turns into one after three kills.$(li)You hear thunder when one appears."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)2579 health, 6 armour.$(li)Breaks glass and other soft blocks to reach you. Stone and wood hold.$(li)Kind: Brute.$(li)Takes twice the damage from sniper rifles and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 75% less damage from pistols, submachine guns and melee.$(li)Heals if you stop attacking it."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+    "Id": 119010,
+    "ModRev": 18,
+    "Type": 3,
+    "Title": "One long, four short",
+    "Text": "Stand on a beach after dark with a lantern on you, so that the one with the torch aboard Prospero can see whether the lamp ashore says goodnight to you too.",
+    "CompleteText": "I saw you! And then our lamp, and then one along from it did it as well, and another, and one right out past the point. (They're holding up four fingers.) Four! They say it to each other. I'd only ever been looking at the one.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_50",
+                "Count": 1b
+            },
+            {
+                "Slot": 1b,
+                "id": "abza:amber_vial",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 0,
+        "OptionFaction1Points": 25,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestLocation": "A beach, after dark, with a lantern: ",
+    "QuestLocation2": "",
+    "QuestLocation3": ""
+}

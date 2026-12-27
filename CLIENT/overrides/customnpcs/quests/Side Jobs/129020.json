@@ -1,0 +1,66 @@
+{
+    "Id": 129020,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "Small print",
+    "Text": "The supplier at Lena's camp can't read small print any more, and won't say so. An empty glass bottle, filled with water, would do for a lens.",
+    "CompleteText": "(They fill it, and tilt it over the tin.) 'With real rabbit.' That's what I told them. (They tilt it a bit further.) 'For the older dog.' (The tin goes right to the back.) We've had that with rice. Twice.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "infectious:barbed_wire",
+                "Count": 8b
+            },
+            {
+                "Slot": 1b,
+                "id": "infectious:wooden_barricades",
+                "Count": 4b
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_50",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 1,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:glass_bottle",
+                "Count": 1b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

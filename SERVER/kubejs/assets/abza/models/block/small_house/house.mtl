@@ -1,0 +1,59 @@
+newmtl wall
+Ka 0 0 0
+Kd 1 1 1
+map_Kd #house
+
+newmtl shell_up
+Ka 1 1 1
+Kd 1 1 1
+map_Kd #house
+
+newmtl shell_south
+Ka 1 1 1
+Kd 0.8 0.8 0.8
+map_Kd #house
+
+newmtl shell_east
+Ka 1 1 1
+Kd 0.6 0.6 0.6
+map_Kd #house
+
+newmtl shell_down
+Ka 1 1 1
+Kd 0.5 0.5 0.5
+map_Kd #house
+
+newmtl lining_up
+Ka 0.6707 0.6707 0.6707
+Kd 1 1 1
+map_Kd #house
+
+newmtl lining_south
+Ka 0.6707 0.6707 0.6707
+Kd 0.8 0.8 0.8
+map_Kd #house
+
+newmtl lining_east
+Ka 0.6707 0.6707 0.6707
+Kd 0.6 0.6 0.6
+map_Kd #house
+
+newmtl lining_down
+Ka 0.6707 0.6707 0.6707
+Kd 0.5 0.5 0.5
+map_Kd #house
+
+newmtl line
+Ka 0.6707 0.6707 0.6707
+Kd 1 1 1
+map_Kd #house
+
+newmtl light
+Ka 0.6707 0.6707 0.6707
+Kd 1 1 1
+map_Kd #house
+
+newmtl lamp
+Ka 1 1 1
+Kd 1 1 1
+map_Kd #house

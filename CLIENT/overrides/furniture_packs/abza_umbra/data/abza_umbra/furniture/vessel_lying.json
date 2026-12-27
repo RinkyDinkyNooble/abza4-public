@@ -1,0 +1,21 @@
+{
+  "name": "Lying Umbral Vessel",
+  "facing": true,
+  "light": 9,
+  "hardness": 50,
+  "resistance": 1200,
+  "tools": [],
+  "recipe": false,
+  "drops": false,
+  "mounts": [
+    "wall"
+  ],
+  "hitbox_limit": 6,
+  "storage": {
+    "rows": 3,
+    "title": "Vessel",
+    "open_model": "abza_umbra:block/vessel_open",
+    "open_sound": "minecraft:block.amethyst_block.resonate",
+    "close_sound": "minecraft:block.amethyst_block.place"
+  }
+}

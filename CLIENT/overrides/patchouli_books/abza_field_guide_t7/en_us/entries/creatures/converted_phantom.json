@@ -1,0 +1,26 @@
+{
+  "name": "Converted Phantom",
+  "icon": "phayriosisreborn:spawn_converted_phantom",
+  "category": "patchouli:creatures",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:converted_phantom",
+      "scale": 0.287,
+      "offset": -0.25,
+      "name": "Converted Phantom",
+      "text": "A Tier 7 creature. 361 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Never spawns on its own.$(li)You find it in every $(l:buildings/broken)broken ball$(), every $(l:buildings/dome)dome$(), all $(l:buildings/homes)homes$(), every $(l:buildings/leaf)leaf$(), every $(l:buildings/monolith)monolith$(), every $(l:buildings/mooring)mooring$(), every $(l:buildings/needle)needle$(), every $(l:buildings/pyramid)pyramid$(), all $(l:buildings/rings)rings$(), the $(l:buildings/slip)slip$(), every $(l:buildings/trunk)trunk$() and every $(l:buildings/works)tusk works$(), and sometimes in a $(l:buildings/buoy)buoy$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)You can't see it in complete darkness.$(li)Kind: Flyer.$(li)Takes 50% more damage from shotguns and machine guns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

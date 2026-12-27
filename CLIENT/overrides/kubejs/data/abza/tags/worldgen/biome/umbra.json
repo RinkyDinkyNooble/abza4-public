@@ -2,6 +2,9 @@
   "replace": true,
   "values": [
     "abza:frozen_wastes",
-    "abza:the_bloom"
+    "abza:the_bloom",
+    "phayriosisreborn:primordial_hellscape",
+    "phayriosisreborn:blooming_grove",
+    "phayriosisreborn:rotting_forest"
   ]
 }

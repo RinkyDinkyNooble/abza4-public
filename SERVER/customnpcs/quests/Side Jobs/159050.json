@@ -1,0 +1,69 @@
+{
+    "Id": 159050,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "Something that shakes",
+    "Text": "Two nerve strings and an amethyst shard for the one at the pump at Cinder's camp, who wants an alarm that can be seen. Cinder's creatures leave the string.",
+    "CompleteText": "There. It shakes. Now I'll stop the pump, so you can see. (They do. It goes on shaking, until whoever was behind you has gone by.) Well. It's an alarm. I hadn't said what for.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "lrtactical:consumable",
+                "Count": 1b,
+                "tag": {
+                    "ConsumableId": "abza:nerve_suture_kit"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 2b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 3,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "the_eyes_are_back:eye_string",
+                "Count": 2b
+            },
+            {
+                "Slot": 1b,
+                "id": "minecraft:amethyst_shard",
+                "Count": 1b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

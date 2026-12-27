@@ -1,0 +1,26 @@
+{
+  "name": "Primal Hatchery",
+  "icon": "phayriosisreborn:spawn_primal_hatchery",
+  "category": "patchouli:creatures",
+  "sortnum": 47,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:primal_hatchery",
+      "scale": 0.31,
+      "offset": 0.26,
+      "name": "Primal Hatchery",
+      "text": "A Tier 7 creature. 723 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns anywhere on Umbra, mostly in caves."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Bursts when it dies, and $(l:creatures/phayrector)Phayrectors$() come out. Kill it from more than 5 blocks away.$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

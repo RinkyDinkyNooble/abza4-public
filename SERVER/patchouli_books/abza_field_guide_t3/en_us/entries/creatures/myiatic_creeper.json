@@ -20,7 +20,7 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Explodes, and leaves a cloud of Frenzy. Creatures in it hit 75% harder and run 50% faster.$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+      "text": "$(li)Explodes, and leaves a cloud of Frenzy. Creatures in it hit 75% harder and run 50% faster.$(li)Kind: Volatile.$(li)Takes 50% more damage from pistols and rifles.$(li)Takes 40% less damage from shotguns and melee."
     }
   ]
 }

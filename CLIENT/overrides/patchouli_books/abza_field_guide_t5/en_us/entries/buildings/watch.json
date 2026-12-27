@@ -1,0 +1,22 @@
+{
+  "name": "Watch tower",
+  "icon": "the_eyes_are_back:eye_glass",
+  "category": "patchouli:buildings",
+  "sortnum": 12,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/cinder_watch.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Common in Cinder's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)Sometimes an $(l:creatures/eye_protector)eYe Protector$()."
+    }
+  ]
+}

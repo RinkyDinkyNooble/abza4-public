@@ -1,0 +1,11 @@
+{
+  "title": {
+    "translate": "abza_tips.title.space",
+    "color": "#A3B1FF",
+    "bold": true
+  },
+  "tip": {
+    "translate": "abza_tips.tip.space_air"
+  },
+  "cycleTime": 6000
+}

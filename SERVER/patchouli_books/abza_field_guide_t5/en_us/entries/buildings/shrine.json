@@ -1,0 +1,22 @@
+{
+  "name": "Shrine",
+  "icon": "the_eyes_are_back:eye",
+  "category": "patchouli:buildings",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/cinder_shrine.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Uncommon on Cinder, outside its cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)Sometimes an $(l:creatures/eye_humanoid)eYe Person$()."
+    }
+  ]
+}

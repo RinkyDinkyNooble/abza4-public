@@ -1,0 +1,26 @@
+{
+  "name": "Infected Vindicator",
+  "icon": "spore:inf_vind_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 23,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:inf_vindicator",
+      "scale": 0.802,
+      "offset": 0.11,
+      "name": "Infected Vindicator",
+      "text": "A Tier 8 creature. 1051 health, 4 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/vigil)Vigil$() or a $(l:creatures/vanguard)Vanguard$() can bring one."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Runner.$(li)Takes 50% more damage from submachine guns and shotguns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

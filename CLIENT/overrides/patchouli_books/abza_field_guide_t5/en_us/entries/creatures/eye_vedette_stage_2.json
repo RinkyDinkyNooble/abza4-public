@@ -1,0 +1,26 @@
+{
+  "name": "eYe Vedette Growth",
+  "icon": "the_eyes_are_back:eye_vedette_stage_2_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:eye_vedette_stage_2",
+      "scale": 0.365,
+      "offset": 0.96,
+      "name": "eYe Vedette Growth",
+      "text": "A Tier 5 creature. 294 health, 6 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/e_ye_vedette)eYe Vedette$() turns into one when a creature that walks touches it."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move or attack.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives.$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

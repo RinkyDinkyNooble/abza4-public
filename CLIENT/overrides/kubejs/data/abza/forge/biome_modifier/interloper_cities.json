@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#abza:interloper",
+  "features": "lostcities:lostcities",
+  "step": "raw_generation"
+}

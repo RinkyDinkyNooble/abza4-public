@@ -1,0 +1,26 @@
+{
+  "name": "Nestbeacon",
+  "icon": "phayriosisreborn:spawn_hivebeacon",
+  "category": "patchouli:creatures",
+  "sortnum": 40,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:hivebeacon",
+      "scale": 0.604,
+      "offset": 0.22,
+      "name": "Nestbeacon",
+      "text": "A Tier 7 creature. 723 health, 10 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Grows out of a body left on the ground."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move. Calls $(l:creatures/phayrector)Phayrectors$() while it hunts you.$(li)Can turn into a $(l:creatures/nucleus)Nucleus$(). Kill it before it does.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives.$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

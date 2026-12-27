@@ -1,0 +1,21 @@
+{
+  "name": "Infected Husk",
+  "icon": "spore:inf_husk_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 19,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:inf_husk",
+      "scale": 0.837,
+      "offset": 0.07,
+      "name": "Infected Husk",
+      "text": "A Tier 8 creature. 788 health, 3 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/vigil)Vigil$() can bring one.$(li)A cloud of spores in the air can call one up."
+    }
+  ]
+}

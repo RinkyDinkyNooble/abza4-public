@@ -1,0 +1,6 @@
+{
+  "name": "Tier 6 creatures",
+  "description": "Where each one turns up. None spawn where a lamp shines, except out of flesh blocks, which also heal them. Their hits give you One Of Us, a slow poison, for 30 seconds. They break doors, and take twice the damage while they burn.",
+  "sortnum": 3,
+  "icon": "the_flesh_that_hates:flesh_human_spawn_egg"
+}

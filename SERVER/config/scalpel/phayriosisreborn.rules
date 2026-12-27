@@ -401,3 +401,32 @@ hide any phayriosisreborn:warding_node
 
 # Enchantments
 redact enchantment phayriosisreborn:*
+
+# Specimens
+remove item phayriosisreborn:acidic_sac
+remove item phayriosisreborn:gory_ooze
+remove item phayriosisreborn:infectious_honey
+remove item phayriosisreborn:sensitive_antenna
+remove item phayriosisreborn:spewer_cap
+remove item phayriosisreborn:thornweed_stalk
+
+# Infection tools, sluggle eggs and raw fish
+remove item phayriosisreborn:phase_hourglass
+remove item phayriosisreborn:conscious_hourglass
+remove item phayriosisreborn:scent_spray
+remove item phayriosisreborn:sluggle_eggs
+remove item phayriosisreborn:raw_converted_fish
+hide any phayriosisreborn:meteoric_sacrifice
+hide any phayriosisreborn:phayrost_geyser
+hide any phayriosisreborn:greenhouse_glass
+remove recipe phayriosisreborn:sacrmr
+remove recipe phayriosisreborn:pgr_5
+remove recipe phayriosisreborn:ggr_3
+
+# Refinery gem recipes, the third reactor's and hand-made biometal
+remove recipe phayriosisreborn:rfr
+remove recipe phayriosisreborn:upr
+remove recipe phayriosisreborn:upr_2
+remove recipe phayriosisreborn:pcfr
+remove recipe phayriosisreborn:rt_3r
+remove recipe phayriosisreborn:bnr_4

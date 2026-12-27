@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "piece=0": {
+   "model": "abza:block/small_house/0"
+  },
+  "piece=1": {
+   "model": "abza:block/small_house/1"
+  },
+  "piece=2": {
+   "model": "abza:block/small_house/2"
+  },
+  "piece=3": {
+   "model": "abza:block/small_house/3"
+  }
+ }
+}

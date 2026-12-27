@@ -1,0 +1,26 @@
+{
+  "name": "Monstrosity",
+  "icon": "phayriosisreborn:spawn_monstrosity",
+  "category": "patchouli:minibosses",
+  "sortnum": 65,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:monstrosity",
+      "scale": 0.475,
+      "offset": 0.54,
+      "name": "Monstrosity",
+      "text": "A Tier 7 mini-boss. 1019 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)The $(l:mobs/dreadmind)Dreadmind$() can call one up in its fight.$(li)You find it in every $(l:buildings/works)tusk works$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Its spikes burst where they land, up to 3 blocks away.$(li)Its hits wear down your armour.$(li)Kind: Armoured.$(li)Takes 75% more damage from rifles and sniper rifles.$(li)Takes 60% less damage from pistols, submachine guns, shotguns and melee."
+    }
+  ]
+}

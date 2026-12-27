@@ -1,0 +1,26 @@
+{
+  "name": "Converted Sheep",
+  "icon": "phayriosisreborn:spawn_converted_sheep",
+  "category": "patchouli:creatures",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:converted_sheep",
+      "scale": 0.283,
+      "offset": 0.21,
+      "name": "Converted Sheep",
+      "text": "A Tier 7 creature. 294 health, 2 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/scent_spewer)Scent Spewer$() calls them up while it hunts you."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

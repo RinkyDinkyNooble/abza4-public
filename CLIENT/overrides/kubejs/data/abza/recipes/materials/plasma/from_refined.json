@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:oxidizing",
+  "input": {
+    "ingredient": {
+      "item": "phayriosisreborn:refined_plasma"
+    }
+  },
+  "output": {
+    "gas": "crafttweaker:plasma",
+    "amount": 25
+  }
+}

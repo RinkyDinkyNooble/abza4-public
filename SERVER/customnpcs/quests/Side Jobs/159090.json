@@ -1,0 +1,69 @@
+{
+    "Id": 159090,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "Anything with a bottom",
+    "Text": "A bucket for the cook at Cinder's camp, whose good pot stands out in the yard over the lamp. Any bucket.",
+    "CompleteText": "That's a nice bucket. (They look out through the lock, at the lamp, and whoever's sat round it.) No. You can't swap a thing like that, can you? Not while it's being sat round. I'll cook in this.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "farmersdelight:dumplings",
+                "Count": 6b
+            },
+            {
+                "Slot": 1b,
+                "id": "lrtactical:consumable",
+                "Count": 1b,
+                "tag": {
+                    "ConsumableId": "abza:nerve_suture_kit"
+                }
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 1,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:bucket",
+                "Count": 1b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Infected Drowned",
+  "icon": "spore:inf_drowned_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:inf_drowned",
+      "scale": 0.87,
+      "offset": 0.03,
+      "name": "Infected Drowned",
+      "text": "A Tier 8 creature. 614 health, 1 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/vigil)Vigil$() can bring one."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+    "Id": 139020,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "Something soft",
+    "Text": "The airfield's quartermaster keeps rockets under the bunk room, and the top bunks jump down. Sixteen feathers would pack the worst box. They turn up wherever Earth's cities keep odds and materials.",
+    "CompleteText": "(They tuck them in one at a time, and neither of you breathes.) There. Now they can jump. (You both look at the ceiling. Nothing happens.) They can jump, I said! (They push a box at you, very gently.) Have these. That's five fewer.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "superbwarfare:claymore_mine",
+                "Count": 3b
+            },
+            {
+                "Slot": 1b,
+                "id": "lrtactical:throwable",
+                "Count": 2b,
+                "tag": {
+                    "ThrowableId": "lrtactical:m67"
+                }
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_100",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 2,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:feather",
+                "Count": 16b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

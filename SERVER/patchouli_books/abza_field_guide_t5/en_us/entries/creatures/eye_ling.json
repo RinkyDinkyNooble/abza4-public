@@ -1,0 +1,26 @@
+{
+  "name": "eYe Ling",
+  "icon": "the_eyes_are_back:eye_ling_spawn",
+  "category": "patchouli:creatures",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:eye_ling",
+      "scale": 0.37,
+      "offset": 0.34,
+      "name": "eYe Ling",
+      "text": "A Tier 5 creature. 88 health, 1 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/eye_tree_stage_3)eYe Tree$() sends one out now and then.$(li)The meteors of an $(l:creatures/eye_colony_stage_3)eYe Satellite$() bring some.$(li)Sometimes in $(l:buildings/homes)homes$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Soon turns into a $(l:creatures/hyper_eye)Hyper Eye$() near an $(l:creatures/eye_tree_stage_3)eYe Tree$().$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

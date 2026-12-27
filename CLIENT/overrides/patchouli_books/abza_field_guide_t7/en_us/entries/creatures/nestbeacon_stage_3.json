@@ -1,0 +1,26 @@
+{
+  "name": "Dreadbeacon",
+  "icon": "phayriosisreborn:spawn_nestbeacon_stage_3",
+  "category": "patchouli:minibosses",
+  "sortnum": 56,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:nestbeacon_stage_3",
+      "scale": 0.586,
+      "offset": 0.93,
+      "name": "Dreadbeacon",
+      "text": "A Tier 7 mini-boss. 1997 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/nextbeacon_stage_2)Hivebeacon$() can grow into one near a $(l:creatures/nucleus)Nucleus$(), or anywhere while a Hivemind or a $(l:mobs/dreadmind)Dreadmind$() is alive."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move. Every 5 seconds it calls a Primal creature, or sometimes an Immaculate one.$(li)Kind: Growth.$(li)Takes 75% more damage from machine guns and explosives.$(li)Takes 60% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

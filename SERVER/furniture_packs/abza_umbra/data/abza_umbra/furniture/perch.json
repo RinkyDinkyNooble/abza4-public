@@ -1,0 +1,12 @@
+{
+  "name": "Umbral Perch",
+  "facing": true,
+  "light": 7,
+  "mounts": {
+    "floor": {},
+    "wall": {
+      "model": "abza_umbra:block/perch_wall"
+    }
+  },
+  "hitbox_limit": 6
+}

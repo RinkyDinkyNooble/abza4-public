@@ -1,0 +1,30 @@
+{
+  "name": "Wendigo",
+  "icon": "spore:wendigo_spawnegg",
+  "category": "patchouli:minibosses",
+  "sortnum": 58,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:wendigo",
+      "scale": 0.865,
+      "offset": 0.03,
+      "name": "Wendigo",
+      "text": "A Tier 8 mini-boss. 3563 health, 8 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/stalker)Stalker$() that has killed seven times turns into one after 10 minutes.$(li)A $(l:creatures/vigil)Vigil$() or a $(l:creatures/verva)Verwahrung$() can bring one.$(li)The $(l:mobs/howitzer)Howitzer$() calls some up in its fight.$(li)You find it in all $(l:buildings/seedbed)terraced houses$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Creeps up on you while you look away.$(li)Its hits sometimes pull a piece of armour off you into your inventory. Put it back on.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 60% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

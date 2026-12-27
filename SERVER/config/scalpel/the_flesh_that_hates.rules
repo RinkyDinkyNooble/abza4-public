@@ -77,3 +77,9 @@ hide any the_flesh_that_hates:purulent_tumor
 hide any the_flesh_that_hates:tumor
 
 hide any the_flesh_that_hates:testo
+
+# Specimens
+remove item the_flesh_that_hates:infected_bone
+remove item the_flesh_that_hates:ribs
+remove item the_flesh_that_hates:spine
+remove item the_flesh_that_hates:tendons

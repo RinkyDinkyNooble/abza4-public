@@ -1,0 +1,8 @@
+# Where Superb Warfare's vehicles can't fly
+
+# Aircraft and drones fly only where there is air
+[[rule]]
+vehicles = ["flying"]
+dimensions = ["*", "!minecraft:overworld", "!abza:eden"]
+off = ["flight"]
+message = "vehicle.abza.no_air"

@@ -1,0 +1,9 @@
+# spore: the shapes the cities' buildings use
+slab vslab stairs vstairs corners quarters eighths elbows spore:fungal_shell all=spore:block/fungal_shell
+slab vslab stairs vstairs corners quarters eighths elbows spore:biomass_block
+slab corners quarters eighths elbows spore:calcified_biomass_block
+quarters eighths elbows spore:infested_deepslate
+slab spore:infested_stone
+slab vslab vstairs corners quarters eighths elbows spore:mycelium_block
+slab vslab vstairs quarters eighths elbows spore:rooted_biomass
+slab vslab stairs vstairs corners quarters eighths elbows spore:rooted_mycelium

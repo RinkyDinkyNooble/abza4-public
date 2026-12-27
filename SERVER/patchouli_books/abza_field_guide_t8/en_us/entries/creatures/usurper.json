@@ -1,0 +1,26 @@
+{
+  "name": "Usurper",
+  "icon": "spore:usurper_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 39,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:usurper",
+      "scale": 0.621,
+      "offset": 0.05,
+      "name": "Usurper",
+      "text": "A Tier 8 creature. 2253 health, 6 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:mobs/proto)Proto Hivemind$() or a $(l:creatures/hivetumor)Hivetumor$() grows them around whoever it fights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move. Shoots you from up to 32 blocks away.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives.$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Converted Allay",
+  "icon": "phayriosisreborn:spawn_converted_allay",
+  "category": "patchouli:creatures",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:converted_allay",
+      "scale": 0.599,
+      "offset": -0.4,
+      "name": "Converted Allay",
+      "text": "A Tier 7 creature. 294 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns anywhere on Umbra, mostly in caves.$(li)A $(l:creatures/converted_evoker)Converted Evoker$() calls up three at a time."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Flyer.$(li)Takes 50% more damage from shotguns and machine guns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

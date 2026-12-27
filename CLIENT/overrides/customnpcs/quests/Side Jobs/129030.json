@@ -1,0 +1,57 @@
+{
+    "Id": 129030,
+    "ModRev": 18,
+    "Type": 3,
+    "Title": "Be heavy",
+    "Text": "The grocer at Lena's camp believes the ice is coming back. Stand in the middle of one of the north's frozen rivers after dark, then come and say how it held.",
+    "CompleteText": "It held, then. (They don't need telling, your boots are dry.) With all that on your back! The last year we were open, it wouldn't take a waiter. (They're filling bowls without looking.) Eat. You've been out on it.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "farmersdelight:hot_cocoa",
+                "Count": 4b
+            },
+            {
+                "Slot": 1b,
+                "id": "farmersdelight:chicken_soup",
+                "Count": 2b
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_20",
+                "Count": 2b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 1,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestLocation": "Stand on a frozen river, after dark: ",
+    "QuestLocation2": "",
+    "QuestLocation3": ""
+}

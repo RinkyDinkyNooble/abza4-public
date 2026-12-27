@@ -1,0 +1,61 @@
+{
+    "Id": 189030,
+    "ModRev": 18,
+    "Type": 0,
+    "Title": "In tune",
+    "Text": "The one who mends the lamps at Interloper's camp wants two amethyst shards to tune them by. Cinder has geodes of it, and Interloper's cities hold some.",
+    "CompleteText": "(They tap it, and hold it up to one lamp after another, all the way round the hall.) That one's right. That one's right. They're all right. (They sit down.) It's me. I've been flat since the Moon. Here, have these. They work.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "ad_astra:small_yellow_industrial_lamp",
+                "Count": 8b
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 3b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 3,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "Items": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:amethyst_shard",
+                "Count": 2b
+            }
+        ]
+    },
+    "LeaveItems": 0b,
+    "IgnoreDamage": 1b,
+    "IgnoreNBT": 0b
+}

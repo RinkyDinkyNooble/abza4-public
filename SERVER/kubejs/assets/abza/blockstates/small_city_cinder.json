@@ -1,0 +1,388 @@
+{
+ "variants": {
+  "piece=0": {
+   "model": "abza:block/small_city/cinder/0"
+  },
+  "piece=1": {
+   "model": "abza:block/small_city/cinder/1"
+  },
+  "piece=2": {
+   "model": "abza:block/small_city/cinder/2"
+  },
+  "piece=3": {
+   "model": "abza:block/small_city/cinder/3"
+  },
+  "piece=4": {
+   "model": "abza:block/small_city/cinder/4"
+  },
+  "piece=5": {
+   "model": "abza:block/small_city/cinder/5"
+  },
+  "piece=6": {
+   "model": "abza:block/small_city/cinder/6"
+  },
+  "piece=7": {
+   "model": "abza:block/small_city/cinder/7"
+  },
+  "piece=8": {
+   "model": "abza:block/small_city/cinder/8"
+  },
+  "piece=9": {
+   "model": "abza:block/small_city/cinder/9"
+  },
+  "piece=10": {
+   "model": "abza:block/small_city/cinder/10"
+  },
+  "piece=11": {
+   "model": "abza:block/small_city/cinder/11"
+  },
+  "piece=12": {
+   "model": "abza:block/small_city/cinder/12"
+  },
+  "piece=13": {
+   "model": "abza:block/small_city/cinder/13"
+  },
+  "piece=14": {
+   "model": "abza:block/small_city/cinder/14"
+  },
+  "piece=15": {
+   "model": "abza:block/small_city/cinder/15"
+  },
+  "piece=16": {
+   "model": "abza:block/small_city/cinder/16"
+  },
+  "piece=17": {
+   "model": "abza:block/small_city/cinder/17"
+  },
+  "piece=18": {
+   "model": "abza:block/small_city/cinder/18"
+  },
+  "piece=19": {
+   "model": "abza:block/small_city/cinder/19"
+  },
+  "piece=20": {
+   "model": "abza:block/small_city/cinder/20"
+  },
+  "piece=21": {
+   "model": "abza:block/small_city/cinder/21"
+  },
+  "piece=22": {
+   "model": "abza:block/small_city/cinder/22"
+  },
+  "piece=23": {
+   "model": "abza:block/small_city/cinder/23"
+  },
+  "piece=24": {
+   "model": "abza:block/small_city/cinder/24"
+  },
+  "piece=25": {
+   "model": "abza:block/small_city/cinder/25"
+  },
+  "piece=26": {
+   "model": "abza:block/small_city/cinder/26"
+  },
+  "piece=27": {
+   "model": "abza:block/small_city/cinder/27"
+  },
+  "piece=28": {
+   "model": "abza:block/small_city/cinder/28"
+  },
+  "piece=29": {
+   "model": "abza:block/small_city/cinder/29"
+  },
+  "piece=30": {
+   "model": "abza:block/small_city/cinder/30"
+  },
+  "piece=31": {
+   "model": "abza:block/small_city/cinder/31"
+  },
+  "piece=32": {
+   "model": "abza:block/small_city/cinder/32"
+  },
+  "piece=33": {
+   "model": "abza:block/small_city/cinder/33"
+  },
+  "piece=34": {
+   "model": "abza:block/small_city/cinder/34"
+  },
+  "piece=35": {
+   "model": "abza:block/small_city/cinder/35"
+  },
+  "piece=36": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=37": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=38": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=39": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=40": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=41": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=42": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=43": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=44": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=45": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=46": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=47": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=48": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=49": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=50": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=51": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=52": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=53": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=54": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=55": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=56": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=57": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=58": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=59": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=60": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=61": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=62": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=63": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=64": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=65": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=66": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=67": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=68": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=69": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=70": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=71": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=72": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=73": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=74": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=75": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=76": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=77": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=78": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=79": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=80": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=81": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=82": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=83": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=84": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=85": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=86": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=87": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=88": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=89": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=90": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=91": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=92": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=93": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=94": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=95": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=96": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=97": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=98": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=99": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=100": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=101": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=102": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=103": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=104": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=105": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=106": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=107": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=108": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=109": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=110": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=111": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=112": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=113": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=114": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=115": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=116": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=117": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=118": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=119": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=120": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=121": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=122": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=123": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=124": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=125": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=126": {
+   "model": "abza:block/small_city/empty"
+  },
+  "piece=127": {
+   "model": "abza:block/small_city/empty"
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+    "Id": 169000,
+    "ModRev": 18,
+    "Type": 1,
+    "Title": "By the stove",
+    "Text": "Nobody at Eden's camp sits in the middle of the table, by the stove. Ask the cook, the quartermaster and the pump hand from the Moon why not, then tell the one who sweeps.",
+    "CompleteText": "The cook's keeping it for the Corps, the Corps for the Moon lot, and the Moon lot for... (They look at the broom.) For me? All this time? (They sit down, on the wrong crate, and get straight up again.) Well. You'll want pie.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "farmersdelight:apple_pie",
+                "Count": 2b
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 1b
+            },
+            {
+                "Slot": 3b,
+                "id": "saros__money_mod:euro_100",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 1,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": 2,
+        "OptionFaction2Points": 25,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestDialogs": [
+        {
+            "Slot": 0,
+            "Integer": 169007
+        },
+        {
+            "Slot": 1,
+            "Integer": 169008
+        },
+        {
+            "Slot": 2,
+            "Integer": 169009
+        }
+    ]
+}

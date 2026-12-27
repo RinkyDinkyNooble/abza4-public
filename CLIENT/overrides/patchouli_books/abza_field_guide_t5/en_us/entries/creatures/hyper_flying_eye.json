@@ -1,0 +1,26 @@
+{
+  "name": "Hyper Flying eYe",
+  "icon": "the_eyes_are_back:hyper_flying_eye_spawn_egg",
+  "category": "patchouli:minibosses",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:hyper_flying_eye",
+      "scale": 0.185,
+      "offset": -0.32,
+      "name": "Hyper Flying eYe",
+      "text": "A Tier 5 mini-boss. 442 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/eye_tree_stage_3)eYe Tree$() sends one out about every 55 seconds while you're near it.$(li)Two $(l:creatures/flying_eye_ling)Small Flying eYe Lings$() turn into one when they touch. A single one does after two kills."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Flies, and breaks glass and other soft blocks to reach you. Stone and wood hold.$(li)Kind: Flyer.$(li)Takes 75% more damage from shotguns and machine guns.$(li)Takes 60% less damage from sniper rifles and explosives."
+    }
+  ]
+}

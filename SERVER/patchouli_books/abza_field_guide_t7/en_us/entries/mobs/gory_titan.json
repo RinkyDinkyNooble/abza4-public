@@ -1,0 +1,30 @@
+{
+  "name": "Gory Titan",
+  "icon": "phayriosisreborn:spawn_gory_titan",
+  "category": "patchouli:mobs",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:gory_titan",
+      "scale": 0.319,
+      "offset": 0.15,
+      "name": "Gory Titan",
+      "text": "A Tier 7 boss. You find it in every $(l:buildings/broken)broken ball$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/gory_beast)Gory Beast$() grows into one when it eats ten converted creatures."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)9984 health, 12 armour.$(li)Throws a $(l:creatures/gory_mass)Gory Mass$() at you every 6 seconds.$(li)Its stamp hits everyone within 7 blocks.$(li)Leaves two $(l:creatures/gory_beast)Gory Beasts$() when it dies.$(li)Kind: Armoured.$(li)Takes twice the damage from rifles and sniper rifles."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 75% less damage from pistols, submachine guns, shotguns and melee.$(li)Heals if you stop attacking it."
+    }
+  ]
+}

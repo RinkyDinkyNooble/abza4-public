@@ -1,0 +1,29 @@
+{
+  "name": "Dome",
+  "icon": "phayriosisreborn:elastic_tendon",
+  "category": "patchouli:buildings",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/umbra_dome.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x3 chunk building. Uncommon in Umbra's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)6 to 7 creatures."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "phayriosisreborn:elastic_tendon",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Seeds, and lots of food. Sometimes specimens."
+    }
+  ]
+}

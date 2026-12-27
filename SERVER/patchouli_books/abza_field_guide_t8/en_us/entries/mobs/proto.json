@@ -1,0 +1,34 @@
+{
+  "name": "Proto Hivemind",
+  "icon": "spore:proto_spawnegg",
+  "category": "patchouli:mobs",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:proto",
+      "scale": 0.431,
+      "offset": 0.01,
+      "name": "Proto Hivemind",
+      "text": "A Tier 8 boss."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)$(l:creatures/mound)Flesh Mounds$() that are left alone can start one. Creatures that have killed feed it until it rises.$(li)Chat says \"Endure...\" when it does.$(li)A $(l:creatures/hivetumor)Hivetumor$() turns into one after 20 minutes."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)14400 health, 10 armour.$(li)Doesn't move. Sees you through walls within 128 blocks.$(li)Hurting it brings up to three $(l:creatures/verva)Verwahrungen$() at a time.$(li)Under half its health it takes 20% less damage."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)If you kill creatures near it, it can send a boss after you. Chat says \"Incoming...\" when it does.$(li)Leaves brain remnants. Light one with flint and steel and waves of creatures come. There's usually a reward at the end.$(li)Kind: Growth."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes twice the damage from machine guns and explosives.$(li)Takes 75% less damage from pistols, submachine guns and sniper rifles.$(li)Heals if you stop attacking it."
+    }
+  ]
+}

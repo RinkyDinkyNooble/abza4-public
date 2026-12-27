@@ -1,0 +1,38 @@
+{
+  "name": "Flesh Incubator Embryo Phase",
+  "icon": "the_flesh_that_hates:plaqueincubatorstart_spawn_egg",
+  "category": "patchouli:minibosses",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_flesh_that_hates:plaqueincubatorstart",
+      "scale": 0.836,
+      "offset": -0.01,
+      "name": "Flesh Incubator Embryo Phase",
+      "text": "A Tier 6 mini-boss. 1536 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Appears on the surface near you, with a sound. The next one is at least 2,000 blocks away.$(li)Never appears within 80 blocks of your bed.$(li)After you kill one, none appears for 15 minutes."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move or attack. Every 70 seconds it sends out 2 creatures, up to 8 at a time.$(li)Hurting it turns every creature within 64 blocks on you."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Under three quarters of its health it calls up to 6 more and makes your view sway. Stay more than 24 blocks away and it does neither.$(li)Flesh spreads from it until you kill it, and turns most blocks, chests too. Iron, copper and terracotta are safe."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Flesh that is already there stays. Fire next to it burns it away.$(li)After about 8 minutes it grows into a $(l:creatures/plaqueincubatorone)Flesh Incubator Biogenesis Phase$().$(li)Kind: Growth.$(li)Takes 75% more damage from machine guns and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 60% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Flesh Dog",
+  "icon": "the_flesh_that_hates:flesh_dog_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_flesh_that_hates:flesh_dog",
+      "scale": 0.407,
+      "offset": 0.16,
+      "name": "Flesh Dog",
+      "text": "A Tier 6 creature. 356 health, no armour. Hits hard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/plaqueincubatorstart)Flesh Incubator$() sends them out, and a $(l:creatures/flesh_howler)Flesh Howler$() calls them up.$(li)You find it in every $(l:buildings/arena)arena$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Each of its kills brings another Flesh Dog, up to 4 more.$(li)Jumps over fences.$(li)Kind: Runner.$(li)Takes 50% more damage from submachine guns and shotguns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

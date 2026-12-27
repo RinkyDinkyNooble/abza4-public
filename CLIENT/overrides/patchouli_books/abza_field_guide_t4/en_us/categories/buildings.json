@@ -1,0 +1,6 @@
+{
+  "name": "Tier 4 buildings",
+  "description": "What's inside and what to look for. All of them have air inside, except the solar lot.",
+  "sortnum": 1,
+  "icon": "ad_astra:space_helmet"
+}

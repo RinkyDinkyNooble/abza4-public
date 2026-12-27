@@ -1,0 +1,26 @@
+{
+  "name": "Evoker Claw",
+  "icon": "spore:hevoker_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:claw",
+      "scale": 0.309,
+      "offset": -0.17,
+      "name": "Evoker Claw",
+      "text": "A Tier 8 creature. 563 health, 3 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/inf_evoker)Infected Evoker$() can lose its arm when you hurt it. The arm fights on."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move, so stay 3 blocks away from it.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives.$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

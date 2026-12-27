@@ -20,8 +20,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 44.92d
-			x: 19.25d
+			width: 53.08d
+			x: 22.75d
 			y: -2.62d
 		}
 		{
@@ -31,8 +31,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 44.92d
-			x: 19.25d
+			width: 53.08d
+			x: 22.75d
 			y: 2.62d
 		}
 		{
@@ -54,7 +54,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 38.5d
+			x: 45.5d
 			y: 0.0d
 		}
 		{
@@ -62,7 +62,7 @@
 			image: "abza:textures/quests/ores_t5.png"
 			rotation: 0.0d
 			width: 3.85d
-			x: 19.25d
+			x: 22.75d
 			y: 8.18d
 		}
 	]
@@ -130,7 +130,7 @@
 				}
 			]
 			title: "Cinder's Ores"
-			x: 7.7d
+			x: 9.1d
 			y: -2.62d
 		}
 		{
@@ -150,12 +150,12 @@
 				}
 			]
 			title: "Ostrum Crystal"
-			x: 15.4d
+			x: 18.2d
 			y: -2.62d
 		}
 		{
 			description: [
-				"The Tier 5 Material Pack takes it."
+				"The Tier 5 Material Pack and every laser weapon take it. &aKeep one&r for &efusion&r."
 			]
 			icon: "abza:eye_lens"
 			id: "27FFB9B14C8B6F34"
@@ -168,7 +168,7 @@
 				}
 			]
 			title: "eYe Lens"
-			x: 23.1d
+			x: 27.3d
 			y: -2.62d
 		}
 		{
@@ -189,8 +189,30 @@
 				}
 			]
 			title: "Tier 5 Material Pack"
-			x: 30.8d
+			x: 36.4d
 			y: -2.62d
+		}
+		{
+			description: [
+				"A &eradio call&r gives you its place when you first land."
+				""
+				"The camp sells &eTier 5 guns&r, their rounds, medicine and food, and repairs gear. A trader there sells the &eTier 5 Field Guide&r."
+			]
+			icon: "minecraft:campfire"
+			id: "1152D8ECC8E7D8F6"
+			shape: "circle"
+			tasks: [
+				{
+					icon: "minecraft:campfire"
+					id: "19268DDF4E27C5D3"
+					stage: "abza_q_met_lena_t5"
+					title: "Talk to Lena"
+					type: "gamestage"
+				}
+			]
+			title: "Cinder's Camp"
+			x: 3.5d
+			y: 2.62d
 		}
 		{
 			icon: "sophisticatedbackpacks:diamond_backpack"
@@ -212,7 +234,7 @@
 				}
 			]
 			title: "Tier 5 Backpack"
-			x: 3.5d
+			x: 7.0d
 			y: 2.62d
 		}
 		{
@@ -237,7 +259,52 @@
 				}
 			]
 			title: "Tier 5 Backpack Upgrades"
-			x: 7.0d
+			x: 10.5d
+			y: 2.62d
+		}
+		{
+			description: [
+				"Cinder's creatures drop &eeYes&r, which make its &eOcular Serum&r."
+			]
+			icon: {
+				id: "lrtactical:consumable"
+				Count: 1b
+				tag: {
+					ConsumableId: "abza:nerve_suture_kit"
+				}
+			}
+			id: "06F46AEA888C1FFF"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "0C2532C0C8AC622E"
+					item: "abza:ocular_serum"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "lrtactical:consumable"
+						Count: 1b
+						tag: {
+							ConsumableId: "abza:nerve_suture_kit"
+						}
+					}
+					id: "09BC1EE0D564E25A"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(lrtactical:consumable)nbt(fuzzy:{ConsumableId:\"abza:nerve_suture_kit\"})"
+						}
+					}
+					title: "Nerve Suture Kit"
+					type: "item"
+				}
+			]
+			title: "Nerve Suture Kit"
+			x: 14.0d
 			y: 2.62d
 		}
 		{
@@ -377,7 +444,7 @@
 				}
 			]
 			title: "Tier 5 Guns"
-			x: 10.5d
+			x: 17.5d
 			y: 2.62d
 		}
 		{
@@ -405,7 +472,7 @@
 				}
 			]
 			title: "Planet Shells"
-			x: 14.0d
+			x: 21.0d
 			y: 2.62d
 		}
 		{
@@ -439,12 +506,14 @@
 				}
 			]
 			title: "A Tier 5 Vehicle"
-			x: 17.5d
+			x: 24.5d
 			y: 2.62d
 		}
 		{
 			description: [
 				"Cinder's final boss: &e+25 max health&r for everyone who deals a tenth of its health."
+				""
+				"&eLena&r, at the camp, tells you where it is once you bring the first specimens she asks for."
 			]
 			icon: "the_eyes_are_back:destroyer_spawn_egg"
 			id: "5550F549DC9A84EA"
@@ -461,7 +530,7 @@
 				}
 			]
 			title: "The Destroyer"
-			x: 21.0d
+			x: 28.0d
 			y: 2.62d
 		}
 		{
@@ -499,7 +568,7 @@
 				}
 			]
 			title: "Super Earth Armour"
-			x: 24.5d
+			x: 31.5d
 			y: 2.62d
 		}
 		{
@@ -518,7 +587,7 @@
 				}
 			]
 			title: "Level 3 Rocket"
-			x: 28.0d
+			x: 35.0d
 			y: 2.62d
 		}
 		{
@@ -536,7 +605,7 @@
 				}
 			]
 			title: "Lithium Fuel"
-			x: 31.5d
+			x: 38.5d
 			y: 2.62d
 		}
 		{
@@ -565,7 +634,7 @@
 				}
 			]
 			title: "Work on Cinder"
-			x: 35.0d
+			x: 42.0d
 			y: 2.62d
 		}
 		{
@@ -584,7 +653,7 @@
 				}
 			]
 			title: "Ashen Gaze Vaccine"
-			x: 38.5d
+			x: 45.5d
 			y: 0.0d
 		}
 	]

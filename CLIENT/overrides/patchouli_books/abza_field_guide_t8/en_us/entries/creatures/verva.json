@@ -1,0 +1,26 @@
+{
+  "name": "Verwahrung",
+  "icon": "spore:verva_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 41,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:verva",
+      "scale": 0.576,
+      "offset": -0.01,
+      "name": "Verwahrung",
+      "text": "A Tier 8 creature. 751 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:mobs/proto)Proto Hivemind$() grows up to three at a time when you hurt it."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move. Bursts 4 seconds after it comes up and lets a creature out. Hit it in the first second and it sinks away instead.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives.$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

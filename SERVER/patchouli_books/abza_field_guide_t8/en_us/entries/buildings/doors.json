@@ -1,0 +1,29 @@
+{
+  "name": "Narrow tower",
+  "icon": "spore:fang",
+  "category": "patchouli:buildings",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/interloper_doors.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Common in Interloper's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)Sometimes a creature.$(li)A creature, asleep."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "spore:fang",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Sometimes specimens."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Leaper",
+  "icon": "spore:leaper_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 28,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:leaper",
+      "scale": 0.759,
+      "offset": 0.22,
+      "name": "Leaper",
+      "text": "A Tier 8 creature. 1502 health, 3 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/inf_villager)Infected Villager$() that has killed someone can turn into one after 5 minutes.$(li)A $(l:creatures/vigil)Vigil$() or a $(l:creatures/verva)Verwahrung$() can bring one.$(li)The $(l:mobs/howitzer)Howitzer$() calls some up in its fight."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Climbs walls, and leaps at you from far away."
+    }
+  ]
+}

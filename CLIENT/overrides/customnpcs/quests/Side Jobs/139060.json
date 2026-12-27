@@ -1,0 +1,58 @@
+{
+    "Id": 139060,
+    "ModRev": 18,
+    "Type": 4,
+    "Title": "Not a word",
+    "Text": "A guard at the Corps' airfield was pulled off a wall by a sheep, and wants three Myiatic Sheep killed. They walk the desert at night, and its dark rooms.",
+    "CompleteText": "Did it get you? By the belt? (They wait.) It did, didn't it? Right across the road. (It's the first time you've seen them smile.) Good. No, I mean, well done. It's just been me, up to now. Take these. I was keeping them for the sheep.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "tacz:ammo",
+                "Count": 24b,
+                "tag": {
+                    "AmmoId": "tacz:308"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 2,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestDialogs": [
+        {
+            "Slot": "entomophobia:myiatic_sheep",
+            "Value": 3
+        }
+    ]
+}

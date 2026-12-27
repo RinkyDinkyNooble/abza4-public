@@ -1,0 +1,29 @@
+{
+  "name": "Monolith",
+  "icon": "abza:health_vial_t7",
+  "category": "patchouli:buildings",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/umbra_monolith.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x1 chunk building. Common in Umbra's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)4 to 6 creatures."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t7,abza:amber_vial,superbwarfare:virtual_blueprint_data_chip",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of ammo. Sometimes data chips, a health vial or an amber vial."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "eYe Sentry",
+  "icon": "the_eyes_are_back:eye_turret_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:eye_turret",
+      "scale": 0.333,
+      "offset": 0.74,
+      "name": "eYe Sentry",
+      "text": "A Tier 5 creature. 90 health, 2 armour. Hits hard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/eye_colony_stage_3)eYe Satellite$() sometimes calls one up when you hurt it."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move. Shoots poison from up to 18 blocks away.$(li)Gone after 25 seconds.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives.$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

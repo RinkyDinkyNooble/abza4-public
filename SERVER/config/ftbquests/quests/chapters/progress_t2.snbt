@@ -474,7 +474,7 @@
 				}
 			]
 			title: "Tier 2 Backpack"
-			x: 4.9d
+			x: 4.45d
 			y: 5.25d
 		}
 		{
@@ -507,7 +507,7 @@
 				}
 			]
 			title: "Tier 2 Backpack Upgrades"
-			x: 9.8d
+			x: 8.91d
 			y: 5.25d
 		}
 		{
@@ -545,7 +545,54 @@
 				}
 			]
 			title: "Ammo Box"
-			x: 14.7d
+			x: 13.36d
+			y: 5.25d
+		}
+		{
+			description: [
+				"The Snow's creatures drop &eInfected Meat&r, which makes its &eRendered Fat&r."
+				""
+				"&aKeep old medicine&r: each tier's is made from the last one's."
+			]
+			icon: {
+				id: "lrtactical:consumable"
+				Count: 1b
+				tag: {
+					ConsumableId: "abza:cold_weather_kit"
+				}
+			}
+			id: "7EBED3D1EEE6C7A1"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "7DA451146167A15E"
+					item: "abza:rendered_fat"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "lrtactical:consumable"
+						Count: 1b
+						tag: {
+							ConsumableId: "abza:cold_weather_kit"
+						}
+					}
+					id: "595C153D23EF0B30"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(lrtactical:consumable)nbt(fuzzy:{ConsumableId:\"abza:cold_weather_kit\"})"
+						}
+					}
+					title: "Cold-Weather Kit"
+					type: "item"
+				}
+			]
+			title: "Cold-Weather Kit"
+			x: 17.82d
 			y: 5.25d
 		}
 		{
@@ -687,7 +734,7 @@
 				}
 			]
 			title: "Tier 2 Guns"
-			x: 19.6d
+			x: 22.27d
 			y: 5.25d
 		}
 		{
@@ -724,7 +771,7 @@
 				}
 			]
 			title: "A Dual Grappling Hook"
-			x: 24.5d
+			x: 26.73d
 			y: 5.25d
 		}
 		{
@@ -758,7 +805,7 @@
 				}
 			]
 			title: "A Tier 2 Vehicle"
-			x: 29.4d
+			x: 31.18d
 			y: 5.25d
 		}
 		{
@@ -780,7 +827,7 @@
 				}
 			]
 			title: "The Hive"
-			x: 34.3d
+			x: 35.64d
 			y: 5.25d
 		}
 		{
@@ -808,7 +855,7 @@
 				}
 			]
 			title: "Small Shells"
-			x: 39.2d
+			x: 40.09d
 			y: 5.25d
 		}
 		{
@@ -846,7 +893,7 @@
 				}
 			]
 			title: "Heat Gear"
-			x: 44.1d
+			x: 44.55d
 			y: 5.25d
 		}
 		{

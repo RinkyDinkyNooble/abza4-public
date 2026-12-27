@@ -1,0 +1,23 @@
+{
+  "name": "Umbral Light Column",
+  "facing": false,
+  "sound": "amethyst_block",
+  "light": 14,
+  "hitbox": [
+    [
+      5,
+      0,
+      5,
+      11,
+      16,
+      11
+    ]
+  ],
+  "joins": {
+    "kind": "column",
+    "ends": {
+      "up": "abza_umbra:block/column_up",
+      "down": "abza_umbra:block/column_down"
+    }
+  }
+}

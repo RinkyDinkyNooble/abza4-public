@@ -1,0 +1,15 @@
+{
+  "name": "Hanging Umbral Console",
+  "facing": true,
+  "light": 9,
+  "hardness": 50,
+  "resistance": 1200,
+  "tools": [],
+  "recipe": false,
+  "drops": false,
+  "mounts": [
+    "ceiling"
+  ],
+  "hitbox_limit": 6,
+  "joins": "row"
+}

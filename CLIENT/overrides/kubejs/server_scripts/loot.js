@@ -14,13 +14,21 @@
 //   ['home/keepsakes', [['linen', 4]], [5, 10], [['note', 'safe', 0.33]]]
 
 // The regions buildings stand in: each tier's biomes
-const ABZA_LOOT_REGIONS = { 1: '#abza:tier1', 2: '#abza:tier2', 3: '#abza:tier3', 4: '#abza:moon' }
+const ABZA_LOOT_REGIONS = { 1: '#abza:tier1', 2: '#abza:tier2', 3: '#abza:tier3', 4: '#abza:moon', 5: '#abza:cinder', 6: '#abza:eden', 7: '#abza:umbra', 8: '#abza:interloper' }
 
 // Tiers whose pools are the tier's own together with the one before, by category (a category a tier has no pool for
 // takes the nearest earlier tier's), and what is never found in a tier
-const ABZA_POOL_JOINS = { 4: ['gear', 'materials'] }
+const ABZA_POOL_JOINS = { 4: ['gear', 'materials'], 5: ['materials'], 6: ['materials'], 7: ['gear', 'materials'], 8: ['gear', 'materials', 'parts'] }
 const ABZA_NEVER_FOUND = {
     4: ['superbwarfare:ancient_cpu', 'dyairdrop:flaregun1', 'dyairdrop:flaregun2', 'dyairdrop:flaregun3',
+        'superbwarfare:parachute'],
+    5: ['superbwarfare:ancient_cpu', 'dyairdrop:flaregun1', 'dyairdrop:flaregun2', 'dyairdrop:flaregun3',
+        'superbwarfare:parachute'],
+    6: ['superbwarfare:ancient_cpu', 'dyairdrop:flaregun1', 'dyairdrop:flaregun2', 'dyairdrop:flaregun3',
+        'superbwarfare:parachute'],
+    7: ['superbwarfare:ancient_cpu', 'dyairdrop:flaregun1', 'dyairdrop:flaregun2', 'dyairdrop:flaregun3',
+        'superbwarfare:parachute'],
+    8: ['superbwarfare:ancient_cpu', 'dyairdrop:flaregun1', 'dyairdrop:flaregun2', 'dyairdrop:flaregun3',
         'superbwarfare:parachute']
 }
 
@@ -76,7 +84,8 @@ function abzaLootChance(event, table, entry, chance, region) {
 
 // Kinds of things a place holds, drawn from the categories' pools of each tier: only the items listed, or every item
 // but those listed (an id, or an id and its NBT); weights: an item's weight in this kind instead of its rank's;
-// share: a factor on the weights of a category's items; tiers: from a tier on, items added to or dropped from the list and weights changed (each step kept by the tiers after it)
+// share: a factor on the weights of a category's items; tiers: from a tier on, items added to or dropped from the list and weights changed (each step kept by the tiers after it);
+// stack: the least and most in a stack, in place of the pool's
 const ABZA_WOOL = ['white', 'light_gray', 'gray', 'black', 'brown', 'red', 'orange', 'yellow', 'lime', 'green', 'cyan',
     'light_blue', 'blue', 'purple', 'magenta', 'pink'].map(colour => `minecraft:${colour}_wool`)
 const ABZA_LOOT_KINDS = {
@@ -148,11 +157,12 @@ const ABZA_LOOT_KINDS = {
     // Police armour, the officers' set
     police: { from: ['armour'], only: ['trol_armor:police_helmet', 'trol_armor:police_chestplate',
         'trol_armor:police_leggings', 'trol_armor:police_boots'] },
-    // The soldiers' armour: Light Tactical, RIG Hazard from the third tier
+    // The soldiers' armour: Light Tactical, RIG Hazard from the third tier, the space suit on the Moon
     tactical: { from: ['armour'], only: ['trol_armor:ltv_helmet', 'trol_armor:ltv_chestplate',
         'trol_armor:ltv_leggings', 'trol_armor:ltv_boots'],
         tiers: { 3: { add: ['trol_armor:rigmk_1_helmet', 'trol_armor:rigmk_1_chestplate',
-            'trol_armor:rigmk_1_leggings', 'trol_armor:rigmk_1_boots'] } } },
+            'trol_armor:rigmk_1_leggings', 'trol_armor:rigmk_1_boots'] },
+            4: { add: ['ad_astra:space_helmet', 'ad_astra:space_suit', 'ad_astra:space_pants', 'ad_astra:space_boots'] } } },
     // The flash shield
     shield: { from: ['melee'], only: ['lrtactical:flash_shield'] },
     // Flash and smoke grenades
@@ -207,8 +217,202 @@ const ABZA_LOOT_KINDS = {
         'ad_astra:space_boots'] },
     // The Moon's ice, and its desh raw and worked
     ice: { from: ['materials'], tier: 4, most: 4, only: ['ad_astra:ice_shard'] },
+    icestore: { from: ['materials'], tier: 4, most: 4, only: ['ad_astra:ice_shard'], stack: [6, 16] },
+    // A garden's harvest: the vegetables its beds grow, from the first tier's pool
+    harvest: { from: ['food'], tier: 1, most: 1, only: ['farmersdelight:cabbage', 'farmersdelight:onion', 'farmersdelight:tomato',
+        'minecraft:beetroot', 'minecraft:carrot', 'minecraft:potato'], stack: [8, 24] },
+    // A farm's packed crates: the same vegetables in smaller stacks
+    packed: { from: ['food'], tier: 1, most: 1, only: ['farmersdelight:cabbage', 'farmersdelight:onion', 'farmersdelight:tomato',
+        'minecraft:beetroot', 'minecraft:carrot', 'minecraft:potato'], stack: [4, 12] },
     desh: { from: ['materials'], tier: 4, most: 4, only: ['ad_astra:raw_desh', 'ad_astra:desh_ingot', 'ad_astra:desh_nugget',
         'ad_astra:desh_plate'] },
+    // Desh worked into plates and ingots
+    deshwork: { from: ['materials'], tier: 4, most: 4, only: ['ad_astra:desh_plate', 'ad_astra:desh_ingot'] },
+    // Power cells, and the redstone in them
+    cells: { from: ['parts', 'materials'], only: ['mekanism:energy_tablet', 'minecraft:redstone'],
+        weights: { 'mekanism:energy_tablet': 12, 'minecraft:redstone': 6 }, stack: [2, 4] },
+    // What the Moon's residents brought with them: gems and fine metals
+    treasures: { from: ['materials'], only: ['minecraft:diamond', 'minecraft:emerald', 'minecraft:gold_ingot',
+        'superbwarfare:silver_ingot', 'minecraft:netherite_scrap'], weights: { 'minecraft:diamond': 5, 'minecraft:emerald': 5,
+        'minecraft:netherite_scrap': 3 } },
+    // Cinder's houses: cloth and hides
+    weaves: { from: ['materials'], tier: 3, most: 3, only: ['minecraft:white_wool', 'minecraft:light_gray_wool', 'minecraft:gray_wool',
+        'minecraft:black_wool', 'minecraft:red_wool', 'minecraft:string', 'minecraft:leather'],
+        weights: { 'minecraft:string': 16, 'minecraft:leather': 16 } },
+    // What a larder keeps: honey and roots from the first tier's pool, berries and mushrooms from the third's
+    pantry: { from: ['food'], tier: 1, most: 1, only: ['minecraft:honey_bottle', 'minecraft:beetroot'], stack: [2, 6] },
+    berries: { from: ['food', 'farming'], tier: 3, most: 3, only: ['minecraft:glow_berries', 'minecraft:brown_mushroom',
+        'minecraft:red_mushroom'], weights: { 'minecraft:glow_berries': 8, 'minecraft:brown_mushroom': 4,
+        'minecraft:red_mushroom': 2 }, stack: [2, 6] },
+    // Small things kept at home: beads of metal, stones, a shard
+    trinkets: { from: ['materials'], tier: 5, most: 5, only: ['minecraft:gold_nugget', 'minecraft:lapis_lazuli', 'minecraft:amethyst_shard',
+        'superbwarfare:silver_ingot', 'minecraft:gold_ingot', 'minecraft:emerald', 'ad_astra:ostrum_nugget'],
+        weights: { 'minecraft:gold_ingot': 4, 'minecraft:emerald': 3 } },
+    // Amethyst, and amethyst in quantity
+    amethyst: { from: ['materials'], tier: 5, most: 5, only: ['minecraft:amethyst_shard'] },
+    chimes: { from: ['materials'], tier: 5, most: 5, only: ['minecraft:amethyst_shard'], stack: [8, 20] },
+    // Ostrum, raw and worked, and only worked
+    ostrum: { from: ['materials'], tier: 5, most: 5, only: ['ad_astra:raw_ostrum', 'ad_astra:ostrum_ingot', 'ad_astra:ostrum_nugget',
+        'ad_astra:ostrum_plate'], weights: { 'ad_astra:ostrum_nugget': 3 }, stack: [1, 5] },
+    ostrumwork: { from: ['materials'], tier: 5, most: 5, only: ['ad_astra:ostrum_plate', 'ad_astra:ostrum_ingot'], stack: [3, 8] },
+    // Metals laid by: Cinder's own, silver, gold, tungsten, netherite scrap
+    metals: { from: ['materials'], tier: 5, most: 5, only: ['ad_astra:ostrum_ingot', 'ad_astra:ostrum_plate', 'superbwarfare:silver_ingot',
+        'minecraft:gold_ingot', 'superbwarfare:tungsten_ingot', 'minecraft:netherite_scrap'], weights: { 'ad_astra:ostrum_ingot': 4,
+        'ad_astra:ostrum_plate': 3, 'minecraft:netherite_scrap': 2 } },
+    // What holds heat: sulfur, glowstone, redstone, fluorite, uranium
+    embers: { from: ['materials'], tier: 5, most: 5, only: ['mekanism:dust_sulfur', 'minecraft:glowstone_dust', 'minecraft:redstone',
+        'mekanism:fluorite_gem', 'mekanism:ingot_uranium'], stack: [2, 8] },
+    // Crystal tools
+    crystaltools: { from: ['gear'], tier: 3, most: 3, only: ['minecraft:diamond_pickaxe', 'minecraft:diamond_axe', 'minecraft:diamond_shovel',
+        'minecraft:diamond_hoe'] },
+    // The eYes' parts: eyes and their discharge, nerve strings, lenses, soul essence and serum
+    eyes: { from: ['organics'], tier: 5, most: 5, only: ['the_eyes_are_back:eye', 'the_eyes_are_back:eye_discharge'],
+        weights: { 'the_eyes_are_back:eye_discharge': 3 } },
+    nerves: { from: ['organics'], tier: 5, most: 5, only: ['the_eyes_are_back:eye_string', 'the_eyes_are_back:eye_string_bundle'],
+        weights: { 'the_eyes_are_back:eye_string_bundle': 3 } },
+    lenses: { from: ['organics'], tier: 5, most: 5, only: ['abza:eye_lens'] },
+    essence: { from: ['organics'], tier: 5, most: 5, only: ['the_eyes_are_back:eye_soul', 'abza:ocular_serum'],
+        weights: { 'the_eyes_are_back:eye_soul': 3 } },
+    // Eden's houses: cloth and hides
+    cloth: { from: ['materials'], tier: 3, most: 3, only: ['minecraft:white_wool', 'minecraft:brown_wool', 'minecraft:orange_wool',
+        'minecraft:yellow_wool', 'minecraft:red_wool', 'minecraft:string', 'minecraft:leather'],
+        weights: { 'minecraft:string': 16, 'minecraft:leather': 16 } },
+    // Beads of metal and small stones; and what was dear to them, a piece or two of each
+    charms: { from: ['materials'], tier: 6, most: 6, only: ['minecraft:gold_nugget', 'minecraft:lapis_lazuli', 'ad_astra:calorite_nugget',
+        'superbwarfare:silver_ingot', 'minecraft:gold_ingot', 'minecraft:emerald'], weights: { 'superbwarfare:silver_ingot': 2,
+        'minecraft:gold_ingot': 2, 'minecraft:emerald': 2 }, stack: [1, 4] },
+    riches: { from: ['materials'], tier: 6, most: 6, only: ['minecraft:diamond', 'minecraft:emerald', 'minecraft:gold_ingot',
+        'superbwarfare:silver_ingot', 'minecraft:netherite_scrap'], weights: { 'minecraft:diamond': 5, 'minecraft:emerald': 5,
+        'minecraft:gold_ingot': 4, 'superbwarfare:silver_ingot': 4, 'minecraft:netherite_scrap': 2 }, stack: [1, 2] },
+    // Its jars: honey and roots from the first tier's pool, its jungle's fruit from the third's, and what keeps dry
+    roots: { from: ['food'], tier: 1, most: 1, only: ['minecraft:honey_bottle', 'minecraft:beetroot', 'minecraft:carrot',
+        'minecraft:potato'], stack: [2, 6] },
+    fruits: { from: ['food', 'farming'], tier: 3, most: 3, only: ['minecraft:sweet_berries', 'minecraft:glow_berries',
+        'minecraft:melon_slice', 'minecraft:brown_mushroom'], weights: { 'minecraft:brown_mushroom': 4 }, stack: [2, 6] },
+    drygoods: { from: ['farming', 'materials'], tier: 3, most: 3, only: ['minecraft:wheat_seeds', 'minecraft:beetroot_seeds',
+        'minecraft:melon_seeds', 'minecraft:pumpkin_seeds', 'minecraft:cocoa_beans', 'minecraft:sugar', 'mekanism:salt'] },
+    // Calorite, raw and worked, and only worked
+    calorite: { from: ['materials'], tier: 6, most: 6, only: ['ad_astra:raw_calorite', 'ad_astra:calorite_ingot', 'ad_astra:calorite_nugget',
+        'ad_astra:calorite_plate'], weights: { 'ad_astra:calorite_nugget': 3 }, stack: [1, 4] },
+    caloritework: { from: ['materials'], tier: 6, most: 6, only: ['ad_astra:calorite_plate', 'ad_astra:calorite_ingot'], stack: [2, 4] },
+    // The plaques of a hall: calorite, gold and silver, beaten or cast, and their inlay
+    plaques: { from: ['materials'], tier: 6, most: 6, only: ['ad_astra:calorite_plate', 'ad_astra:calorite_ingot', 'ad_astra:calorite_nugget',
+        'minecraft:gold_ingot', 'minecraft:gold_nugget', 'superbwarfare:silver_ingot', 'minecraft:lapis_lazuli', 'minecraft:emerald'],
+        weights: { 'ad_astra:calorite_ingot': 6, 'ad_astra:calorite_nugget': 4, 'minecraft:gold_ingot': 3, 'minecraft:gold_nugget': 4,
+            'superbwarfare:silver_ingot': 3, 'minecraft:lapis_lazuli': 4, 'minecraft:emerald': 2 }, stack: [1, 4] },
+    // Metals laid by: Eden's own, silver, gold, tungsten, netherite scrap
+    edenmetals: { from: ['materials'], tier: 6, most: 6, only: ['ad_astra:calorite_ingot', 'ad_astra:calorite_plate', 'superbwarfare:silver_ingot',
+        'minecraft:gold_ingot', 'superbwarfare:tungsten_ingot', 'minecraft:netherite_scrap'], weights: { 'superbwarfare:silver_ingot': 4,
+        'minecraft:gold_ingot': 4, 'superbwarfare:tungsten_ingot': 4, 'minecraft:netherite_scrap': 1 }, stack: [1, 3] },
+    // Biometal
+    biometal: { from: ['materials'], tier: 6, most: 6, only: ['phayriosisreborn:biometal_nugget', 'phayriosisreborn:biometal_ingot'],
+        weights: { 'phayriosisreborn:biometal_nugget': 8, 'phayriosisreborn:biometal_ingot': 5 }, stack: [2, 6] },
+    // What the flesh leaves: stomachs and the culture made of it, mutated flesh
+    stomachs: { from: ['organics'], tier: 6, most: 6, only: ['the_flesh_that_hates:stomach'] },
+    culture: { from: ['organics'], tier: 6, most: 6, only: ['abza:flesh_culture'] },
+    mutated: { from: ['organics'], tier: 6, most: 6, only: ['the_flesh_that_hates:mutated_flesh'] },
+    // The survey's data chips on Eden
+    chips: { from: ['intel'], tier: 6, most: 6, only: ['superbwarfare:legendary_blueprint_data_chip', 'superbwarfare:superb_blueprint_data_chip'],
+        weights: { 'superbwarfare:legendary_blueprint_data_chip': 3, 'superbwarfare:superb_blueprint_data_chip': 1 } },
+    // Umbra's homes: cloth, undyed and in the colours of ice
+    spun: { from: ['materials'], tier: 3, most: 3, only: ['minecraft:white_wool', 'minecraft:light_gray_wool', 'minecraft:gray_wool',
+        'minecraft:light_blue_wool', 'minecraft:cyan_wool', 'minecraft:string'], weights: { 'minecraft:string': 20 } },
+    // Small fine things; and what was dear, a piece or two of each
+    trifles: { from: ['materials'], tier: 7, most: 7, only: ['minecraft:gold_nugget', 'minecraft:lapis_lazuli', 'minecraft:amethyst_shard',
+        'phayriosisreborn:dravarium_495_nugget', 'superbwarfare:silver_ingot', 'minecraft:diamond'], weights: {
+        'phayriosisreborn:dravarium_495_nugget': 5, 'superbwarfare:silver_ingot': 2, 'minecraft:diamond': 1 }, stack: [1, 4] },
+    finery: { from: ['materials'], tier: 7, most: 7, only: ['minecraft:diamond', 'minecraft:emerald', 'minecraft:gold_ingot',
+        'mekanism:ingot_refined_glowstone', 'minecraft:netherite_scrap'], weights: { 'minecraft:diamond': 5, 'minecraft:emerald': 5,
+        'minecraft:gold_ingot': 4, 'mekanism:ingot_refined_glowstone': 3, 'minecraft:netherite_scrap': 2 }, stack: [1, 2] },
+    // The fruit of its one garden
+    orchard: { from: ['food'], tier: 3, most: 3, only: ['minecraft:apple', 'minecraft:glow_berries', 'minecraft:sweet_berries',
+        'minecraft:melon_slice'], stack: [2, 6] },
+    // What reckons: redstone, glowstone, gems and fine metal
+    reckoning: { from: ['materials'], tier: 7, most: 7, only: ['minecraft:redstone', 'minecraft:glowstone_dust', 'minecraft:amethyst_shard',
+        'mekanism:fluorite_gem', 'minecraft:lapis_lazuli', 'minecraft:gold_ingot', 'mekanism:ingot_refined_glowstone', 'minecraft:diamond'],
+        weights: { 'mekanism:ingot_refined_glowstone': 5, 'minecraft:gold_ingot': 5, 'minecraft:diamond': 3 }, stack: [1, 5] },
+    // Umbra's metals: dravarium, plutonium, plasma and crimsonscale, raw and worked; the worked ones; metals laid by
+    dravarium: { from: ['materials'], tier: 7, most: 7, only: ['phayriosisreborn:unrefined_dravarium_495',
+        'phayriosisreborn:dravarium_495_nugget', 'phayriosisreborn:dravarium_495_ingot'], weights: {
+        'phayriosisreborn:dravarium_495_nugget': 5, 'phayriosisreborn:dravarium_495_ingot': 5 }, stack: [1, 4] },
+    plutonium: { from: ['materials'], tier: 7, most: 7, only: ['phayriosisreborn:raw_plutonium', 'phayriosisreborn:plutonium_nugget',
+        'phayriosisreborn:plutonium_ingot'], weights: { 'phayriosisreborn:plutonium_ingot': 4 }, stack: [1, 5] },
+    plasma: { from: ['materials'], tier: 7, most: 7, only: ['phayriosisreborn:unrefined_plasma', 'phayriosisreborn:refined_plasma',
+        'phayriosisreborn:plasma_ingot'], weights: { 'phayriosisreborn:plasma_ingot': 3 }, stack: [1, 4] },
+    scales: { from: ['materials'], tier: 7, most: 7, only: ['phayriosisreborn:crimsonscale_fragment', 'phayriosisreborn:crimsonscale'],
+        weights: { 'phayriosisreborn:crimsonscale': 4 }, stack: [1, 4] },
+    umbrawork: { from: ['materials'], tier: 7, most: 7, only: ['phayriosisreborn:dravarium_495_ingot', 'phayriosisreborn:plasma_ingot',
+        'phayriosisreborn:refined_plasma', 'phayriosisreborn:crimsonscale'], weights: { 'phayriosisreborn:plasma_ingot': 5,
+        'phayriosisreborn:refined_plasma': 5, 'phayriosisreborn:crimsonscale': 5 }, stack: [1, 3] },
+    umbrametals: { from: ['materials'], tier: 7, most: 7, only: ['phayriosisreborn:dravarium_495_ingot', 'phayriosisreborn:plutonium_ingot',
+        'superbwarfare:silver_ingot', 'superbwarfare:tungsten_ingot', 'minecraft:gold_ingot', 'minecraft:netherite_scrap'], weights: {
+        'phayriosisreborn:plutonium_ingot': 5, 'superbwarfare:silver_ingot': 4, 'superbwarfare:tungsten_ingot': 5, 'minecraft:gold_ingot': 4,
+        'minecraft:netherite_scrap': 1 }, stack: [1, 3] },
+    batteries: { from: ['materials'], tier: 7, most: 7, only: ['phayriosisreborn:plasma_battery'] },
+    // What its creatures leave: flesh, a primordial carapace; the serum made of it; the eye that finds them
+    remains: { from: ['organics'], tier: 7, most: 7, only: ['phayriosisreborn:converted_flesh'], stack: [2, 6] },
+    carapace: { from: ['organics'], tier: 7, most: 7, only: ['phayriosisreborn:primordial_carapace_fragment'] },
+    serum: { from: ['organics'], tier: 7, most: 7, only: ['abza:crimson_serum'] },
+    wards: { from: ['gear'], tier: 7, most: 7, only: ['phayriosisreborn:all_seer'] },
+    // The survey's data chips on Umbra, and the dearest alone
+    umbrachips: { from: ['intel'], tier: 7, most: 7, only: ['superbwarfare:superb_blueprint_data_chip', 'superbwarfare:virtual_blueprint_data_chip'],
+        weights: { 'superbwarfare:superb_blueprint_data_chip': 3, 'superbwarfare:virtual_blueprint_data_chip': 1 } },
+    virtualchip: { from: ['intel'], tier: 7, most: 7, only: ['superbwarfare:virtual_blueprint_data_chip'] },
+    // Interloper's copies: the cloth of three worlds; the small fine things of each; what was dear in all three
+    patches: { from: ['materials'], tier: 3, most: 3, only: ['minecraft:white_wool', 'minecraft:gray_wool', 'minecraft:black_wool',
+        'minecraft:brown_wool', 'minecraft:orange_wool', 'minecraft:red_wool', 'minecraft:light_blue_wool', 'minecraft:cyan_wool',
+        'minecraft:string', 'minecraft:leather'], weights: { 'minecraft:string': 18, 'minecraft:leather': 12 }, stack: [2, 8] },
+    oddments: { from: ['materials'], tier: 8, most: 8, only: ['ad_astra:ostrum_nugget', 'ad_astra:calorite_nugget',
+        'phayriosisreborn:dravarium_495_nugget', 'minecraft:gold_nugget', 'minecraft:amethyst_shard', 'superbwarfare:silver_ingot',
+        'minecraft:gold_ingot', 'minecraft:diamond', 'minecraft:emerald'], weights: { 'ad_astra:ostrum_nugget': 5,
+        'ad_astra:calorite_nugget': 5, 'phayriosisreborn:dravarium_495_nugget': 5, 'minecraft:gold_nugget': 5, 'minecraft:amethyst_shard': 5,
+        'superbwarfare:silver_ingot': 4, 'minecraft:gold_ingot': 3, 'minecraft:diamond': 2, 'minecraft:emerald': 2 }, stack: [2, 6] },
+    jewels: { from: ['materials'], tier: 8, most: 8, only: ['minecraft:diamond', 'minecraft:emerald', 'minecraft:gold_ingot',
+        'mekanism:ingot_refined_glowstone', 'minecraft:netherite_scrap'], weights: { 'minecraft:diamond': 5, 'minecraft:emerald': 5,
+        'minecraft:gold_ingot': 4, 'mekanism:ingot_refined_glowstone': 3, 'minecraft:netherite_scrap': 3 }, stack: [2, 4] },
+    // What reckons, in quantity
+    circuitry: { from: ['materials'], tier: 8, most: 8, only: ['minecraft:redstone', 'minecraft:glowstone_dust', 'minecraft:amethyst_shard',
+        'mekanism:fluorite_gem', 'minecraft:gold_ingot', 'mekanism:ingot_refined_glowstone', 'minecraft:diamond'],
+        weights: { 'mekanism:ingot_refined_glowstone': 5, 'minecraft:gold_ingot': 5, 'minecraft:diamond': 3 }, stack: [2, 8] },
+    // The metals of three worlds: raw, and worked
+    rawmetals: { from: ['materials'], tier: 8, most: 8, only: ['ad_astra:raw_ostrum', 'ad_astra:raw_calorite',
+        'phayriosisreborn:unrefined_dravarium_495', 'phayriosisreborn:unrefined_plasma', 'phayriosisreborn:raw_plutonium',
+        'phayriosisreborn:crimsonscale_fragment'], weights: { 'ad_astra:raw_ostrum': 4, 'ad_astra:raw_calorite': 5,
+        'phayriosisreborn:unrefined_dravarium_495': 8, 'phayriosisreborn:unrefined_plasma': 5, 'phayriosisreborn:raw_plutonium': 5,
+        'phayriosisreborn:crimsonscale_fragment': 5 }, stack: [3, 8] },
+    workedmetals: { from: ['materials'], tier: 8, most: 8, only: ['ad_astra:ostrum_plate', 'ad_astra:calorite_plate',
+        'phayriosisreborn:dravarium_495_ingot', 'phayriosisreborn:plasma_ingot', 'phayriosisreborn:refined_plasma',
+        'phayriosisreborn:plutonium_ingot', 'phayriosisreborn:crimsonscale'], weights: { 'ad_astra:ostrum_plate': 4,
+        'ad_astra:calorite_plate': 5, 'phayriosisreborn:dravarium_495_ingot': 8, 'phayriosisreborn:plasma_ingot': 5,
+        'phayriosisreborn:refined_plasma': 5, 'phayriosisreborn:plutonium_ingot': 4, 'phayriosisreborn:crimsonscale': 5 }, stack: [2, 5] },
+    // Rounds, attachments, and what guns and armour are made of
+    gunwork: { from: ['parts', 'materials'], tier: 8, most: 8, only: ['superbwarfare:crystal_action', 'superbwarfare:crystal_barrel',
+        'superbwarfare:crystal_spring', 'superbwarfare:crystal_trigger', 'superbwarfare:superb_material_pack', 'spore:armor_plate'],
+        weights: { 'superbwarfare:superb_material_pack': 3, 'spore:armor_plate': 6 }, stack: [1, 2] },
+    // The growth: biomass, fibre, fragments, nerves, a tumor; what is made of it for the wounded
+    growths: { from: ['organics'], tier: 8, most: 8, only: ['spore:biomass', 'spore:mutated_fiber', 'spore:armor_fragment', 'spore:nerves',
+        'spore:tumor'], weights: { 'spore:biomass': 8, 'spore:mutated_fiber': 8, 'spore:armor_fragment': 9, 'spore:nerves': 5,
+        'spore:tumor': 2 }, stack: [2, 6] },
+    extract: { from: ['organics'], tier: 8, most: 8, only: ['abza:mycelial_extract'] },
+    // Its organs, a dormant core and a living one, each alone
+    organs: { from: ['organics'], tier: 8, most: 8, only: ['spore:cerebrum', 'spore:mutated_heart'], weights: { 'spore:cerebrum': 5,
+        'spore:mutated_heart': 3 } },
+    dormant: { from: ['organics'], tier: 8, most: 8, only: ['abza:dormant_core'] },
+    living: { from: ['organics'], tier: 8, most: 8, only: ['spore:living_core'] },
+    antimatter: { from: ['materials'], tier: 8, most: 8, only: ['mekanism:pellet_antimatter'] },
+    // The rarest part of each world's creatures, by world
+    cinderrare: { from: ['organics'], tier: 5, most: 5, only: ['abza:eye_lens', 'the_eyes_are_back:eye_soul'] },
+    edenrare: { from: ['organics'], tier: 6, most: 6, only: ['the_flesh_that_hates:mutated_flesh'] },
+    // Specimens of three worlds, and Interloper's own
+    lostspecimens: { from: ['specimens'], tier: 6, most: 6, only: ['the_flesh_that_hates:damned_flesh_eye',
+        'the_flesh_that_hates:mutant_hand', 'the_flesh_that_hates:nervous_system', 'the_flesh_that_hates:rotten_jaw'] },
+    lostspecimens_two: { from: ['specimens'], tier: 7, most: 7, only: ['phayriosisreborn:converted_heart', 'phayriosisreborn:crimson_bone',
+        'phayriosisreborn:eye_piece', 'phayriosisreborn:perennial_membrane'] },
+    ownspecimens: { from: ['specimens'], tier: 8, most: 8 },
+    // The laboratory: its plastic, canisters and frozen tumors; its two instruments
+    labgoods: { from: ['lab', 'materials'], tier: 8, most: 8, only: ['spore:compound', 'spore:compound_plate', 'spore:ice_canister',
+        'spore:frozen_tumor'], weights: { 'spore:frozen_tumor': 4 }, stack: [1, 4] },
+    labtools: { from: ['lab'], tier: 8, most: 8, only: ['spore:cdu', 'spore:scanner'] },
     // Alien Navigation Cores, from the fourth tier's pool
     cores: { from: ['intel'], tier: 4, only: ['superbwarfare:ancient_cpu'] },
     // What a big building's containers hold in place of plain things: small valuables where papers, cloth and household
@@ -241,8 +445,8 @@ function abzaPoolEntries(category, tier) {
     var from = tier
     while (from > 1 && !global.ABZA_LOOT[category + '_t' + from]) from--
     var entries = global.ABZA_LOOT[category + '_t' + from] || []
-    if (from == tier && ABZA_POOL_JOINS[tier] && ABZA_POOL_JOINS[tier].indexOf(category) >= 0) {
-        entries = entries.concat(abzaPoolEntries(category, tier - 1))
+    if (ABZA_POOL_JOINS[from] && ABZA_POOL_JOINS[from].indexOf(category) >= 0) {
+        entries = entries.concat(abzaPoolEntries(category, from - 1))
     }
     return entries
 }
@@ -274,7 +478,8 @@ function abzaSourceEntries(source, tier) {
             var weight = weights ? weights[entry[0]] : undefined
             if (weight === undefined) weight = entry[2]
             if (kind && kind.share && kind.share[category]) weight *= kind.share[category]
-            entries.push([entry[0], entry[1], weight, entry[3], entry[4], entry[5]])
+            var size = kind && kind.stack ? kind.stack : [entry[3], entry[4]]
+            entries.push([entry[0], entry[1], weight, size[0], size[1], entry[5]])
         })
     })
     if (entries.length == 0) console.warn('loot.js: nothing for ' + source + ' in tier ' + tier)
@@ -380,7 +585,8 @@ const ABZA_GRADES = [
 // What a plain find becomes, by the first of its table's sources that stands here
 const ABZA_BETTER = { toiletries: 'medicine', dispensing: 'finestock', kitchenware: 'shelffood', gardening: 'farming', farming: 'farming',
     workshop: 'finestock', supplies: 'finestock', defence: 'finestock', parts: 'finestock', household: 'valuables', personal: 'valuables',
-    linen: 'valuables', exhibits: 'valuables' }
+    linen: 'valuables', exhibits: 'valuables', weaves: 'treasures', trinkets: 'treasures', charms: 'riches', cloth: 'riches',
+    trifles: 'finery', spun: 'finery', patches: 'jewels', oddments: 'jewels' }
 // Those that only a container with nothing better gets, and the tables of no grade: Prospero's and the Survivors' holdouts
 const ABZA_BETTER_ONCE = ['medicine', 'shelffood']
 const ABZA_GRADELESS = /^(hub|holdout)\//
@@ -408,7 +614,7 @@ function abzaGradeStacks(stacks, sources, tier, grade, taken) {
     }
     if (!abzaStockIds) {
         abzaStockIds = {}
-        Object.keys(global.ABZA_LOOT).filter(key => /^(materials|farming)_/.test(key)).forEach(key => {
+        Object.keys(global.ABZA_LOOT).filter(key => /^(materials|farming|organics)_/.test(key)).forEach(key => {
             global.ABZA_LOOT[key].forEach(entry => { abzaStockIds[entry[0]] = true })
         })
     }
@@ -421,13 +627,14 @@ function abzaGradeStacks(stacks, sources, tier, grade, taken) {
 }
 var abzaStockIds = null
 
-// How many different items a container holds, by its size: a chest or barrel 3 to 6 (a double one 5 to 10), other
-// storage 1 to 2 up to 9 slots, 1 to 3 up to 18, 2 to 4 up to 27, 3 to 6 up to 36, 5 to 10 above
-function abzaLootCount(level, pos) {
+// How many different items a container holds, by its size: a chest or barrel 3 to 6 (a double one 5 to 10), Lootr's pod
+// as a chest on Umbra and Interloper (regions 7 and 8), other storage 1 to 2 up to 9 slots, 1 to 3 up to 18, 2 to 4 up to 27, 3 to 6 up to 36,
+// 5 to 10 above
+function abzaLootCount(level, pos, region) {
     var slots = 27
     var chest = false
     try {
-        chest = /chest|barrel/.test(String(level.getBlockState(pos).getBlock().id))
+        chest = (region >= 7 ? /chest|barrel|lootr_shulker/ : /chest|barrel/).test(String(level.getBlockState(pos).getBlock().id))
         var entity = level.getBlockEntity(pos)
         if (entity && entity.getContainerSize) slots = entity.getContainerSize()
     } catch (e) {
@@ -441,21 +648,22 @@ function abzaLootCount(level, pos) {
 // Fills a building's loot table by the region its container stands in: different items from its sources, cash
 // ([least, most, chance] in tier 1 dollars, doubled for each tier above; every time when the chance is left out) and
 // extras: ['note', lock, share] the lock's note where this copy of the building has the lock (abzaLockHere),
-// ['story', document, chance, region] a story document, ['pool', source, chance] one more item; at: the tier it rolls
-// in every region, its own region's when left out
+// ['story', document, chance, region] a story document (story_notes.js; nothing where it holds none of that name),
+// ['pool', source, chance] one more item; at: the tier it rolls in every region, its own region's when left out
 function abzaBuildingLoot(event, name, sources, cash, extras, at) {
-    ;[1, 2, 3, 4].forEach(region => {
+    ;[1, 2, 3, 4, 5, 6, 7, 8].forEach(region => {
         var tier = at || region
         event.addLootTableModifier('abza:chests/' + name).anyBiome(ABZA_LOOT_REGIONS[region]).apply(ctx => {
             var level = ctx.getLevel()
             var pos = ctx.getBlockPos()
             var taken = {}
             var grade = ABZA_GRADELESS.test(name) ? ABZA_GRADES[0] : abzaGrade(level, pos)
-            var stacks = abzaGradeStacks(abzaPickStacks(sources, tier, abzaLootCount(level, pos), taken, true), sources, tier, grade, taken)
+            var stacks = abzaGradeStacks(abzaPickStacks(sources, tier, abzaLootCount(level, pos, region), taken, true), sources, tier, grade, taken)
             ;(extras || []).forEach(extra => {
                 if (extra[0] == 'note' && abzaLockHere(level, extra[1], pos, extra[2])) {
                     stacks.push(abzaLockItem(level, extra[1], pos))
-                } else if (extra[0] == 'story' && (!extra[3] || extra[3] == region) && Math.random() < extra[2]) {
+                } else if (extra[0] == 'story' && ABZA_STORY_DOCS[extra[1]] && (!extra[3] || extra[3] == region) &&
+                    Math.random() < extra[2]) {
                     stacks.push(abzaStoryDoc(extra[1], level))
                 } else if (extra[0] == 'pool' && Math.random() < extra[2]) {
                     stacks = stacks.concat(abzaPickStacks([[extra[1], 1]], tier, 1, taken))
@@ -657,12 +865,111 @@ const ABZA_BUILDING_LOOT_TABLES = [
     // The space centre: the passengers' bags, the suit room's racks; behind the clean store's keypad door its shelves
     ['space/bags', [['linen', 4], ['personal', 3], ['toiletries', 2], ['medicine', 0.2], ['shelffood', 0.3]], [1, 6, 0.25]],
     ['space/suits', [['supplies', 2], ['linen', 1], ['parts', 0.5]], null, [['pool', 'spacesuit', 0.2]]],
-    // The Moon's bases: the air plant's cabinets, the ice store, the workshops' desh, the crew's stores
+    // The Moon's bases: the air plant's cabinets, the ice store, a garden's harvest crates, a farm's packed crates, the
+    // workshops' desh, the crew's stores
     ['moon/plant', [['workshop', 3], ['parts', 1], ['ice', 1.5]]],
-    ['moon/ice', [['ice', 4], ['workshop', 1]]],
+    ['moon/ice', [['icestore', 4], ['workshop', 1]]],
+    ['moon/harvest', [['harvest', 4], ['gardening', 1]]],
+    ['moon/packed', [['packed', 4], ['gardening', 1]]],
     ['moon/desh', [['desh', 3], ['parts', 1], ['workshop', 1]]],
     ['moon/stores', [['shelffood', 0.4], ['supplies', 2], ['household', 2], ['workshop', 1], ['ice', 0.5]]],
     ['space/parts', [['parts', 3], ['workshop', 1], ['supplies', 0.5]], null, [['pool', 'intel', 0.06], ['pool', 'healthvial', 0.05], ['pool', 'ambervial', 0.03]]],
+    // The port: the flight parts behind its bonded store's keypad door, the cargo bay's unclaimed personal effects
+    ['moon/bonded', [['parts', 5], ['workshop', 0.5], ['supplies', 0.3]], null, [['pool', 'intel', 0.06], ['pool', 'healthvial', 0.05], ['pool', 'ambervial', 0.03]]],
+    ['moon/effects', [['linen', 3], ['personal', 3], ['toiletries', 1]], [1, 6, 0.05]],
+    // The residences: the residents' trunks, the strongroom's shelves behind its keycard reader
+    ['moon/trunks', [['treasures', 1.5], ['linen', 2], ['personal', 1.5], ['toiletries', 1]], [1, 6, 0.05], [['pool', 'prize', 0.02], ['pool', 'healthvial', 0.01], ['pool', 'ambervial', 0.01]]],
+    ['moon/strongroom', [['treasures', 5], ['personal', 1]], [5, 15, 0.25], [['pool', 'prize', 0.15], ['pool', 'guns', 0.05], ['pool', 'healthvial', 0.06], ['pool', 'ambervial', 0.04]]],
+    // The station: the chest in its member's safe, a roll for every player
+    ['moon/platinum', [['treasures', 4], ['personal', 1]], [40, 80], [['pool', 'prize', 1], ['pool', 'intel', 0.5], ['pool', 'healthvial', 1], ['pool', 'ambervial', 0.6]]],
+    // The laboratory's finished parts, a solar lot's power cells
+    ['moon/worked', [['deshwork', 3], ['parts', 2], ['workshop', 0.5]]],
+    ['moon/cells', [['cells', 3], ['workshop', 1], ['parts', 0.5]]],
+    // Cinder's ruins: a home's store, the healing house's cups, the weavers' spools, the hearing ring's hollows, the lens
+    // house's bench, the works' store, the shut house's household store, larder and tools, an offering, the red chamber, a
+    // hoard laid by, the observatory's last chest, a stash
+    ['cinder/home', [['weaves', 2.5], ['trinkets', 2], ['pantry', 1], ['berries', 1], ['nerves', 0.5], ['eyes', 0.3], ['medicine', 0.25]]],
+    ['cinder/cups', [['essence', 1], ['medicine', 1.2], ['eyes', 1.5], ['nerves', 1]], null, [['pool', 'healthvial', 0.015], ['pool', 'ambervial', 0.01]]],
+    ['cinder/spools', [['nerves', 3], ['weaves', 2], ['medicine', 0.5], ['trinkets', 0.5]]],
+    ['cinder/crystal', [['chimes', 3], ['trinkets', 1], ['ostrum', 0.5]]],
+    ['cinder/bench', [['lenses', 0.6], ['amethyst', 1.5], ['eyes', 1.5], ['ostrum', 1.5]]],
+    ['cinder/works', [['ostrum', 2.5], ['embers', 3], ['metals', 1]]],
+    ['cinder/household', [['weaves', 2.5], ['trinkets', 2], ['pantry', 1], ['berries', 1], ['medicine', 0.5]]],
+    ['cinder/larder', [['pantry', 2], ['berries', 2], ['weaves', 0.5]]],
+    ['cinder/tools', [['metals', 3], ['embers', 1], ['weaves', 0.5], ['crystaltools', 0.08]]],
+    ['cinder/offering', [['trinkets', 2], ['treasures', 1], ['eyes', 1.5], ['amethyst', 1], ['lenses', 0.2]]],
+    ['cinder/chamber', [['ostrumwork', 2], ['treasures', 1.5], ['amethyst', 1]], null, [['pool', 'lenses', 1], ['pool', 'essence', 0.5], ['pool', 'healthvial', 0.3], ['pool', 'ambervial', 0.2]]],
+    ['cinder/hoard', [['ostrumwork', 2], ['treasures', 2], ['metals', 1]], null, [['pool', 'healthvial', 0.3], ['pool', 'ambervial', 0.2]]],
+    ['cinder/last', [['ostrumwork', 2], ['treasures', 2], ['amethyst', 1]], null, [['pool', 'lenses', 1], ['pool', 'essence', 1], ['pool', 'healthvial', 1], ['pool', 'ambervial', 0.6]]],
+    ['cinder/stash', [['trinkets', 1.5], ['amethyst', 1], ['ostrum', 1], ['nerves', 0.5], ['medicine', 0.5]], null, [['pool', 'lenses', 0.35], ['pool', 'healthvial', 0.03], ['pool', 'ambervial', 0.02]]],
+    // People from Earth on Cinder: the probe's racks and the chest with its two papers, a lost expedition's pack
+    ['cinder/probe', [['parts', 3], ['cells', 1]], null, [['pool', 'intel', 0.6]]],
+    ['cinder/probe_papers', [['parts', 3], ['cells', 1]], null, [['pool', 'intel', 0.6], ['story', 'probe_cinder', 1], ['story', 'probe_cinder_2', 1]]],
+    ['cinder/pack', [['ammo', 2], ['medicine', 1], ['shelffood', 1], ['supplies', 0.5]], [15, 30], [['pool', 'intel', 0.35], ['pool', 'ambervial', 0.05]]],
+    // Eden's cities: a home's store, a jar, a workshop's store, the kilns' store, the plaques of a hall of law, the well's
+    // niches, a grave, an offering, the mouth, the mouth behind a guard, a treasury, the colossus' last chest, a stash
+    ['eden/home', [['cloth', 2.5], ['charms', 2], ['fruits', 0.4], ['medicine', 0.25]]],
+    ['eden/jar', [['roots', 1.8], ['fruits', 1.5], ['drygoods', 1.5]]],
+    ['eden/tools', [['edenmetals', 2.5], ['embers', 1], ['cloth', 1], ['crystaltools', 0.07]]],
+    ['eden/kiln', [['biometal', 2], ['calorite', 1.2], ['embers', 2]]],
+    ['eden/plaque', [['plaques', 4], ['riches', 0.3]]],
+    ['eden/well', [['stomachs', 1.2], ['culture', 0.4], ['medicine', 1], ['charms', 0.6], ['cloth', 0.8]], null, [['pool', 'mutated', 0.03], ['pool', 'healthvial', 0.04], ['pool', 'ambervial', 0.025]]],
+    ['eden/grave', [['cloth', 2], ['charms', 2], ['treasures', 0.8]], null, [['pool', 'specimens', 0.2]]],
+    ['eden/offering', [['charms', 2], ['fruits', 1], ['riches', 0.5], ['plaques', 0.3]]],
+    ['eden/mouth', [['caloritework', 1.2], ['riches', 1.2], ['charms', 1]], null, [['pool', 'mutated', 0.6], ['pool', 'specimens', 0.25], ['pool', 'healthvial', 0.05], ['pool', 'ambervial', 0.03]]],
+    ['eden/guarded', [['caloritework', 2], ['riches', 1.5], ['charms', 0.5]], null, [['pool', 'mutated', 0.6], ['pool', 'specimens', 0.25], ['pool', 'healthvial', 0.3], ['pool', 'ambervial', 0.2]]],
+    ['eden/treasury', [['caloritework', 2], ['treasures', 2], ['edenmetals', 1]], null, [['pool', 'healthvial', 0.3], ['pool', 'ambervial', 0.2]]],
+    ['eden/last', [['caloritework', 2], ['treasures', 2], ['edenmetals', 1]], null, [['pool', 'specimens', 1], ['pool', 'healthvial', 1], ['pool', 'ambervial', 0.6]]],
+    ['eden/stash', [['charms', 1.5], ['calorite', 1], ['cloth', 0.5], ['fruits', 0.5], ['medicine', 0.9]], null, [['pool', 'healthvial', 0.03], ['pool', 'ambervial', 0.02]]],
+    // People from Earth on Eden: the probe's racks and the chest with its two papers, a lost expedition's pack
+    ['eden/probe', [['parts', 3], ['cells', 1]], null, [['pool', 'chips', 0.6]]],
+    ['eden/probe_papers', [['parts', 3], ['cells', 1]], null, [['pool', 'chips', 0.6], ['story', 'probe_eden', 1], ['story', 'probe_eden_2', 1]]],
+    ['eden/pack', [['ammo', 2], ['medicine', 1], ['shelffood', 1], ['supplies', 0.5]], [15, 30], [['pool', 'chips', 0.35], ['pool', 'ambervial', 0.05]]],
+    // Umbra's cities: a home's vessel, what reckons, the healers' vessels, the works' store, the garden's, the hangar's tools,
+    // the best find of a room, an amber room behind a guard, a treasury, what a torn ball spilled, the last chest, a stash
+    ['umbra/home', [['spun', 2.5], ['trifles', 2], ['orchard', 0.4], ['medicine', 0.25]]],
+    ['umbra/compute', [['reckoning', 3], ['trifles', 0.7], ['plasma', 0.5], ['ammo', 0.6]], null, [['pool', 'virtualchip', 0.025]]],
+    ['umbra/medicine', [['medicine', 1.2], ['serum', 1.2], ['remains', 0.6], ['spun', 0.8], ['trifles', 0.5]], null, [['pool', 'carapace', 0.05], ['pool', 'wards', 0.02], ['pool', 'healthvial', 0.04], ['pool', 'ambervial', 0.025]]],
+    ['umbra/works', [['dravarium', 2], ['plasma', 1.3], ['plutonium', 1.2], ['scales', 1], ['embers', 0.5]]],
+    ['umbra/food', [['orchard', 1.8], ['roots', 1.2], ['drygoods', 0.8], ['farming', 0.8]]],
+    ['umbra/tools', [['umbrametals', 2.5], ['plasma', 0.7], ['scales', 0.7], ['embers', 0.7], ['spun', 0.4], ['crystaltools', 0.07]], null, [['pool', 'batteries', 0.12]]],
+    ['umbra/find', [['umbrawork', 1.2], ['finery', 1.2], ['trifles', 1]], null, [['pool', 'carapace', 0.6], ['pool', 'specimens', 0.25], ['pool', 'healthvial', 0.05], ['pool', 'ambervial', 0.03]]],
+    ['umbra/amber', [['umbrawork', 2], ['finery', 1.5], ['trifles', 0.5]], null, [['pool', 'carapace', 0.6], ['pool', 'specimens', 0.25], ['pool', 'healthvial', 0.3], ['pool', 'ambervial', 0.2]]],
+    ['umbra/treasury', [['umbrawork', 2], ['treasures', 2], ['umbrametals', 1]], null, [['pool', 'batteries', 0.3], ['pool', 'healthvial', 0.3], ['pool', 'ambervial', 0.2]]],
+    ['umbra/broken', [['remains', 1.5], ['scales', 1.2], ['spun', 1], ['trifles', 1], ['medicine', 0.4]], null, [['pool', 'specimens', 0.12], ['pool', 'carapace', 0.08], ['pool', 'wards', 0.03]]],
+    ['umbra/last', [['umbrawork', 2], ['treasures', 2], ['umbrametals', 1]], null, [['pool', 'specimens', 1], ['pool', 'healthvial', 1], ['pool', 'ambervial', 0.6]]],
+    ['umbra/stash', [['trifles', 1.5], ['dravarium', 0.8], ['spun', 0.5], ['orchard', 0.5], ['medicine', 0.9]], null, [['pool', 'healthvial', 0.03], ['pool', 'ambervial', 0.02]]],
+    // People from Earth on Umbra: the probe's racks and the chest with its two papers, a lost expedition's pack
+    ['umbra/probe', [['parts', 3], ['cells', 1]], null, [['pool', 'umbrachips', 0.4]]],
+    ['umbra/probe_papers', [['parts', 3], ['cells', 1]], null, [['pool', 'umbrachips', 0.4], ['story', 'probe_umbra', 1], ['story', 'probe_umbra_2', 1]]],
+    ['umbra/pack', [['ammo', 2], ['medicine', 1], ['shelffood', 1], ['supplies', 0.5]], [15, 30], [['pool', 'umbrachips', 0.25], ['pool', 'ambervial', 0.05]]],
+    // Interloper's copies: a home's vessel, food and roots, the healers', what reckons, the works' store, rounds and gun
+    // parts, the growth's own; the best find of a room, the one in the root behind its guard, a treasury, the lure's mouth,
+    // the kept's store, a stash
+    ['interloper/home', [['patches', 2.2], ['oddments', 2.2], ['jewels', 0.4], ['orchard', 0.4], ['medicine', 0.35], ['growths', 0.4]]],
+    ['interloper/jar', [['roots', 1.5], ['orchard', 1.5], ['fruits', 1], ['drygoods', 1], ['farming', 0.5]]],
+    ['interloper/medicine', [['medicine', 1.4], ['extract', 1.2], ['serum', 0.6], ['growths', 0.8], ['patches', 0.6]], null, [['pool', 'organs', 0.06], ['pool', 'healthvial', 0.05], ['pool', 'ambervial', 0.03]]],
+    ['interloper/compute', [['circuitry', 3], ['oddments', 0.7], ['ammo', 0.7], ['plasma', 0.4]], null, [['pool', 'virtualchip', 0.03]]],
+    ['interloper/works', [['workedmetals', 2], ['rawmetals', 2], ['embers', 0.5], ['growths', 0.4]], null, [['pool', 'batteries', 0.08]]],
+    ['interloper/arms', [['ammo', 2.5], ['attachments', 0.8], ['gunwork', 1], ['workedmetals', 0.7]]],
+    ['interloper/growth', [['growths', 4], ['extract', 0.4]], null, [['pool', 'organs', 0.1], ['pool', 'ownspecimens', 0.06]]],
+    ['interloper/find', [['workedmetals', 1.3], ['jewels', 1.2], ['growths', 1]], null, [['pool', 'organs', 0.6], ['pool', 'ownspecimens', 0.25], ['pool', 'healthvial', 0.06], ['pool', 'ambervial', 0.04]]],
+    ['interloper/guarded', [['workedmetals', 2], ['jewels', 1.5], ['growths', 1]], null, [['pool', 'organs', 1], ['pool', 'ownspecimens', 0.3], ['pool', 'dormant', 0.12], ['pool', 'healthvial', 0.25], ['pool', 'ambervial', 0.15]]],
+    ['interloper/treasury', [['workedmetals', 2], ['jewels', 2], ['gunwork', 0.6]], null, [['pool', 'cinderrare', 0.35], ['pool', 'edenrare', 0.35], ['pool', 'carapace', 0.35], ['pool', 'batteries', 0.3], ['pool', 'healthvial', 0.3], ['pool', 'ambervial', 0.2]]],
+    ['interloper/mouth', [['workedmetals', 1.5], ['jewels', 1.5], ['growths', 1.5]], null, [['pool', 'organs', 1], ['pool', 'dormant', 0.3], ['pool', 'ownspecimens', 0.5], ['pool', 'healthvial', 0.45], ['pool', 'ambervial', 0.3]]],
+    ['interloper/kept', [['growths', 1], ['remains', 0.6], ['stomachs', 0.6], ['eyes', 0.6], ['patches', 0.8], ['oddments', 0.8], ['medicine', 0.7]], null, [['pool', 'lostspecimens', 0.06], ['pool', 'lostspecimens_two', 0.06], ['pool', 'ownspecimens', 0.08], ['pool', 'healthvial', 0.03], ['pool', 'ambervial', 0.02]]],
+    ['interloper/stash', [['oddments', 1.5], ['ammo', 0.8], ['workedmetals', 0.7], ['orchard', 0.4], ['medicine', 1]], null, [['pool', 'healthvial', 0.03], ['pool', 'ambervial', 0.02]]],
+    // Its base: a vault for each of the three worlds, and what the last one leaves
+    ['interloper/vault_cinder', [['ostrumwork', 2], ['treasures', 1.5], ['chimes', 1], ['essence', 0.6]], null, [['pool', 'lenses', 1], ['pool', 'healthvial', 0.6], ['pool', 'ambervial', 0.4]]],
+    ['interloper/vault_eden', [['caloritework', 2], ['jewels', 1.5], ['biometal', 1], ['culture', 0.6]], null, [['pool', 'edenrare', 1], ['pool', 'lostspecimens', 0.5], ['pool', 'healthvial', 0.6], ['pool', 'ambervial', 0.4]]],
+    ['interloper/vault_umbra', [['umbrawork', 2], ['jewels', 1.5], ['plutonium', 0.8], ['serum', 0.6]], null, [['pool', 'carapace', 1], ['pool', 'batteries', 1], ['pool', 'lostspecimens_two', 0.5], ['pool', 'healthvial', 0.6], ['pool', 'ambervial', 0.4]]],
+    ['interloper/last', [['workedmetals', 2], ['jewels', 2], ['gunwork', 1]], null, [['pool', 'living', 1], ['pool', 'antimatter', 1], ['pool', 'organs', 1], ['pool', 'healthvial', 1], ['pool', 'ambervial', 1]]],
+    // People from Earth on Interloper: the forward laboratory's tanks and shelves, its medicine, the chest by its radio;
+    // a lost expedition's pack
+    ['interloper/lab', [['labgoods', 2], ['growths', 1.5], ['parts', 1], ['cells', 0.5]], null, [['pool', 'virtualchip', 0.12], ['pool', 'ownspecimens', 0.1], ['pool', 'labtools', 0.04]]],
+    ['interloper/lab_medicine', [['medicine', 2], ['extract', 1.5], ['labgoods', 0.6]], null, [['pool', 'bloodpack', 0.12], ['pool', 'healthvial', 0.08], ['pool', 'ambervial', 0.05]]],
+    ['interloper/lab_papers', [['labgoods', 1], ['parts', 1]], null, [['pool', 'virtualchip', 1]]],
+    ['interloper/pack', [['ammo', 2], ['medicine', 1], ['shelffood', 1], ['supplies', 0.5]], [15, 30], [['pool', 'virtualchip', 0.25], ['pool', 'ambervial', 0.05]]],
     // The mountain rescue station: the bays' gear racks, the crew's lockers
     ['rescue/gear', [['supplies', 2.5], ['linen', 1], ['workshop', 1], ['medicine', 0.3], ['homegear', 0.08]], null, [['pool', 'parachute', 0.06], ['pool', 'hooks', 0.02]]],
     ['rescue/locker', [['personal', 3], ['toiletries', 1], ['linen', 1]], [1, 6, 0.3], [['pool', 'trauma', 0.1]]],

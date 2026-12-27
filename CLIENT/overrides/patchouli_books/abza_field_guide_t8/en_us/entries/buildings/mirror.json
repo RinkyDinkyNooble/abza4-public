@@ -1,0 +1,29 @@
+{
+  "name": "Temple",
+  "icon": "abza:health_vial_t8",
+  "category": "patchouli:buildings",
+  "sortnum": 13,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/interloper_mirror.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x3 chunk building. Uncommon in Interloper's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)6 creatures.$(li)An $(l:creatures/umarmed)Umarmer$().$(li)A $(l:creatures/hevoker)Hexenmeister$(), asleep."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t8,abza:amber_vial,superbwarfare:virtual_blueprint_data_chip,spore:fang",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of gems. Usually a health vial, and sometimes an amber vial, specimens or data chips."
+    }
+  ]
+}

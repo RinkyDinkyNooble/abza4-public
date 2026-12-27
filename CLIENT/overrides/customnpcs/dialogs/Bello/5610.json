@@ -45,7 +45,7 @@
             "OptionSlot": 2,
             "Option": {
                 "OptionType": 1,
-                "Title": "I went to Interloper.",
+                "Title": "I landed too early, didn't I?",
                 "Dialog": 5612,
                 "DialogCommand": "",
                 "DialogColor": 14737632
@@ -55,7 +55,7 @@
             "OptionSlot": 3,
             "Option": {
                 "OptionType": 1,
-                "Title": "The camp on Interloper.",
+                "Title": "Who'd go to Interloper?",
                 "Dialog": 5613,
                 "DialogCommand": "",
                 "DialogColor": 14737632

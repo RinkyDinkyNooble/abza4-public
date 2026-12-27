@@ -1,0 +1,29 @@
+{
+  "name": "Shut house",
+  "icon": "abza:health_vial_t5",
+  "category": "patchouli:buildings",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/cinder_shut.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "4x3 chunk building. Uncommon in Cinder's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)2 $(l:creatures/enraged_eye_human)Enraged eYe Humanoids$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t5,abza:amber_vial",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of food, ingots and ostrum. Sometimes a health vial or an amber vial."
+    }
+  ]
+}

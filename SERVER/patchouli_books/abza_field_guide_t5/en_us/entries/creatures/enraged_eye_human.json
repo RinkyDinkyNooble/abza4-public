@@ -1,0 +1,26 @@
+{
+  "name": "Enraged eYe Humanoid",
+  "icon": "the_eyes_are_back:enraged_eye_human_spawn",
+  "category": "patchouli:creatures",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:enraged_eye_human",
+      "scale": 0.733,
+      "offset": 0.11,
+      "name": "Enraged eYe Humanoid",
+      "text": "A Tier 5 creature. 110 health, 3 armour. Hits hard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Cinder.$(li)Up to 10 at a time.$(li)An $(l:creatures/eye_human)eYe Humanoid$() turns into one when it dies.$(li)You find it in every $(l:buildings/healing)healing house$() and every $(l:buildings/shut)shut house$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)If it touches a $(l:creatures/crawling_eye_human)Crawling eYe Humanoid$(), the two turn into an $(l:mobs/extreme_eye_humanoid)EXTREME eYe Humanoid$(), a boss.$(li)Kind: Runner.$(li)Takes 50% more damage from submachine guns and shotguns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

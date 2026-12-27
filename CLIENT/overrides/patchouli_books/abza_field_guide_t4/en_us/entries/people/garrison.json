@@ -1,0 +1,29 @@
+{
+  "name": "Garrison soldiers",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:hk_g3\"}",
+  "category": "patchouli:people",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:m700\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},tacz:modern_kinetic_gun{GunId:\"tacz:timeless50\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},tacz:modern_kinetic_gun{GunId:\"tacz:hk_g3\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},tacz:modern_kinetic_gun{GunId:\"tacz:ak47\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
+      "link_recipe": false,
+      "title": "Garrison soldiers",
+      "text": "The only enemies in Tier 4. They attack on sight. Each building's page says how many it has."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find them",
+      "text": "$(li)In every $(l:buildings/company_tower)company tower$(), $(l:buildings/keep)keep$(), $(l:buildings/lab)laboratory$(), $(l:buildings/port)port$() and $(l:buildings/residences)residence tower$().$(li)Some are in the $(l:buildings/station)Moon station$().$(li)A $(l:buildings/keep)keep$() has the most, 12 of them."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting them",
+      "text": "$(li)197 to 247 health. A leader has 493.$(li)See you from 64 blocks away.$(li)Heal once the fight stops.$(li)Leave cash, and often ammo. A leader leaves five times as much cash."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Each one you kill raises your standing with the Free Air Corps and Station Crew."
+    }
+  ]
+}

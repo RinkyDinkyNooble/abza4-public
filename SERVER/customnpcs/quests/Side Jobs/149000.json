@@ -1,0 +1,55 @@
+{
+    "Id": 149000,
+    "ModRev": 18,
+    "Type": 3,
+    "Title": "Small news",
+    "Text": "The trader at the Moon's station wants small news from Earth. Look into a school in the Plains, and a cafe and a corner shop there or in the Snow, then go back and say what's lying about.",
+    "CompleteText": "The boards still written on. Plates on the counter. A delivery, half unpacked. (They've stopped writing.) So they'd only popped out, then. All of them. (They open the till, and it takes them a while.) Here. That's the going rate.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 2b
+            },
+            {
+                "Slot": 1b,
+                "id": "lrtactical:consumable",
+                "Count": 1b,
+                "tag": {
+                    "ConsumableId": "abza:lunar_surgical_kit"
+                }
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 3,
+        "OptionFaction1Points": 75,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestLocation": "A school: ",
+    "QuestLocation2": "A cafe: ",
+    "QuestLocation3": "A corner shop: "
+}

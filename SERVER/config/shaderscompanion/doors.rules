@@ -3,3 +3,18 @@
 glass abza:glass_door
 metal abza:steel_door
 paint abza:front_door abza:interior_door
+
+# Ad Astra's doors in the Moon's buildings
+metal ad_astra:airlock ad_astra:reinforced_door ad_astra:steel_door
+
+# The Moon's lit pillar and tanks
+metal ad_astra:glowing_iron_pillar mekanism:basic_fluid_tank mekanism:basic_chemical_tank
+
+# The Moon's lamps
+iron ad_astra:white_industrial_lamp ad_astra:green_industrial_lamp ad_astra:yellow_industrial_lamp ad_astra:small_white_industrial_lamp ad_astra:small_blue_industrial_lamp ad_astra:small_red_industrial_lamp ad_astra:small_magenta_industrial_lamp ad_astra:small_purple_industrial_lamp
+
+# The Moon's alarm
+metal mekanism:industrial_alarm
+
+# The Moon's desh plates
+copper ad_astra:desh_plating_slab

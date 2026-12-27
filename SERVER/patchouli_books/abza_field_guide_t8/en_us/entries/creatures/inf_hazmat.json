@@ -1,0 +1,21 @@
+{
+  "name": "Infected Scientist",
+  "icon": "spore:inf_hazmat_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 21,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:inf_hazmat",
+      "scale": 0.922,
+      "offset": -0.04,
+      "name": "Infected Scientist",
+      "text": "A Tier 8 creature. 751 health, 6 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Never spawns on its own.$(li)You find it in the $(l:buildings/lab)forward lab$()."
+    }
+  ]
+}

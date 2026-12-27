@@ -1,0 +1,29 @@
+{
+  "name": "Needle",
+  "icon": "phayriosisreborn:bundle_of_veins",
+  "category": "patchouli:buildings",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/umbra_needle.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Common in Umbra's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)2 to 3 creatures."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "phayriosisreborn:bundle_of_veins",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Sometimes specimens."
+    }
+  ]
+}

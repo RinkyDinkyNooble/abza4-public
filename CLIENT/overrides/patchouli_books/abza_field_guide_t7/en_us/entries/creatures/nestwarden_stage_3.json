@@ -1,0 +1,26 @@
+{
+  "name": "Dreadwarden",
+  "icon": "phayriosisreborn:spawn_nestwarden_stage_3",
+  "category": "patchouli:minibosses",
+  "sortnum": 57,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:nestwarden_stage_3",
+      "scale": 0.678,
+      "offset": -0.36,
+      "name": "Dreadwarden",
+      "text": "A Tier 7 mini-boss. 1630 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:mobs/dreadmind)Dreadmind$() that grew outside the slip calls them up."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)If you stand on the ground, it burrows over to you every 4 seconds.$(li)Kind: Growth.$(li)Takes 75% more damage from machine guns and explosives.$(li)Takes 60% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

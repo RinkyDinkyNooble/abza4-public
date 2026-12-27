@@ -1,0 +1,12 @@
+{
+  "name": "Umbral Halo",
+  "facing": false,
+  "sound": "amethyst_block",
+  "light": 14,
+  "mounts": [
+    "ceiling",
+    "floor"
+  ],
+  "joins": "flat",
+  "hitbox_limit": 5
+}

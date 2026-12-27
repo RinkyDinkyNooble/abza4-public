@@ -1,0 +1,27 @@
+{
+  "name": "Ring habitat",
+  "icon": "farmersdelight:tomato",
+  "category": "patchouli:buildings",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/moon_ring.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x3 chunk building. Uncommon in the Moon's bases."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)A trader and 4 crew members, all Station Crew."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Notable loot",
+      "text": "Seeds, and lots of food."
+    }
+  ]
+}

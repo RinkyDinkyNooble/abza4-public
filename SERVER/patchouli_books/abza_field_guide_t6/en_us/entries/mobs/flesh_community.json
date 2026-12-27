@@ -1,0 +1,29 @@
+{
+  "name": "Flesh Community",
+  "icon": "the_flesh_that_hates:flesh_community_spawn_egg",
+  "category": "patchouli:mobs",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_flesh_that_hates:flesh_community",
+      "scale": 0.381,
+      "offset": 0.38,
+      "name": "Flesh Community",
+      "text": "Tier 6's final boss. You find it in the $(l:buildings/colossus)colossus$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)23360 health, no armour.$(li)Takes four times the damage while it burns.$(li)Takes only 10% damage from normal bullets. Bring grenades and charges."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)If you stand 3 blocks above it, or it hasn't hit anyone for 12 seconds, it roars, then blasts you. Any block between you stops the blast.$(li)Mouths open in the floor, one at a time. An open one heals it and lets creatures out."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Stand next to an open mouth and its lid closes in a few seconds, for good. Leave too early and it slides open again.$(li)With every mouth closed it takes 50% more damage.$(li)Heals if you stop attacking it.$(li)Your first kill gives you 30 more max health."
+    }
+  ]
+}

@@ -5,14 +5,19 @@
 //   cell, through open doors and vents, never through a shut door); when nobody is, the cells are given back
 // - a room that isn't closed has no air: it is tried again while a player is near, so a hole that is mended fills again
 // - garden: a room with plants or water, filled from further off, before anything in it freezes or dies
-// /sealedRooms: how many rooms the world keeps, how many are filled and with how many cells (operators)
+// - a garden's first air sows its bare farmland: each empty cell over farmland takes the crop that grows beside it, once
+//   the cell has the light a crop needs, set without updating its neighbours; once a garden, kept in the world's data
+// /sealedRooms: how many rooms the world keeps, how many are filled and with how many cells, how many gardens are sown
+// (operators)
 const $AbzaAirSearch = Java.loadClass('earth.terrarium.adastra.common.utils.floodfill.FloodFill3D')
 const $AbzaAirOxygen = Java.loadClass('earth.terrarium.adastra.api.systems.OxygenApi')
 const $AbzaAirWarmth = Java.loadClass('earth.terrarium.adastra.api.systems.TemperatureApi')
 const $AbzaAirSet = Java.loadClass('java.util.HashSet')
+const $AbzaAirCrop = Java.loadClass('net.minecraft.world.level.block.CropBlock')
+const $AbzaAirFarmland = Java.loadClass('net.minecraft.world.level.block.FarmBlock')
 
 const ABZA_AIR = {
-    near: 56,           // blocks from a player within which a room is filled
+    near: 56,           // blocks from a player, height aside, within which a room is filled
     garden: 144,        // the same for a garden
     leave: 24,          // blocks further than that before it is given back
     most: 24000,        // cells a room has at most; a search that finds more has found a way out
@@ -21,19 +26,25 @@ const ABZA_AIR = {
     fills: 2,           // rooms filled in one look at most, the nearest first
     wait: 40,           // ticks from the command to the first search, so the building's other commands have run
     retry: 200,         // ticks before a room with a way out is tried again
-    bucket: 64          // blocks of the squares the rooms are sorted into
+    bucket: 64,         // blocks of the squares the rooms are sorted into
+    sow: 40,            // ticks from a garden's air to its sowing, and between two sowings
+    sowings: 5          // sowings of a garden at most, while cells beside a crop are still too dark for one
 }
 
-// The rooms by dimension: { id: { 'x,z of a square': [{ x, y, z, garden, from, cells }] } }, read from the world's data once
+// The rooms by dimension: { id: { 'x,z of a square': [{ x, y, z, garden, sown, from, cells }] } }, read from the world's
+// data once
 function abzaAirRooms(server) {
     if (global.ABZA_AIR_ROOMS) return global.ABZA_AIR_ROOMS
     var rooms = {}
     var data = server.persistentData.getCompound('abza_sealed_rooms')
+    var sown = server.persistentData.getCompound('abza_sown_gardens')
     data.getAllKeys().forEach(dimension => {
         var saved = data.getCompound(dimension)
+        var done = sown.getCompound(dimension)
         saved.getAllKeys().forEach(key => {
             var at = String(key).split(' ').map(Number)
-            abzaAirKeep(rooms, String(dimension), { x: at[0], y: at[1], z: at[2], garden: saved.getByte(key) == 2, from: 0, cells: null })
+            abzaAirKeep(rooms, String(dimension), { x: at[0], y: at[1], z: at[2], garden: saved.getByte(key) == 2,
+                sown: done.getByte(key) == 1, from: 0, cells: null })
         })
     })
     global.ABZA_AIR_ROOMS = rooms
@@ -61,7 +72,8 @@ function abzaSealRoom(source, garden) {
     var pos = BlockPos.containing(source.position)
     var dimension = String(level.dimension)
     level.removeBlock(pos, false)
-    var room = abzaAirKeep(abzaAirRooms(server), dimension, { x: pos.getX(), y: pos.getY(), z: pos.getZ(), garden: garden, from: 0, cells: null })
+    var room = abzaAirKeep(abzaAirRooms(server), dimension, { x: pos.getX(), y: pos.getY(), z: pos.getZ(), garden: garden,
+        sown: false, from: 0, cells: null })
     room.from = server.getTickCount() + ABZA_AIR.wait
     var data = server.persistentData.getCompound('abza_sealed_rooms')
     var saved = data.getCompound(dimension)
@@ -92,6 +104,61 @@ function abzaAirGiveBack(level, room) {
     room.cells = null
 }
 
+// The crop growing beside a cell, on its own row: its state, or null
+function abzaAirCropBeside(level, pos) {
+    var x = pos.getX(), y = pos.getY(), z = pos.getZ()
+    var sides = [[1, 0], [-1, 0], [0, 1], [0, -1]]
+    for (var i = 0; i < sides.length; i++) {
+        var state = level.getBlockState(new BlockPos(x + sides[i][0], y, z + sides[i][1]))
+        if (state.getBlock() instanceof $AbzaAirCrop) return state
+    }
+    return null
+}
+
+// Sows a filled garden's bare farmland: every empty cell of its air over farmland takes the crop beside it, as it stands,
+// cell by cell along a bed, without updating its neighbours. A cell too dark for a crop waits for the next sowing; after
+// the last one the garden is sown for good. Returns the cells sown
+function abzaAirSow(level, room, now) {
+    var bare = {}
+    room.cells.forEach(pos => {
+        if (level.getBlockState(pos).isAir() && level.getBlockState(pos.below()).getBlock() instanceof $AbzaAirFarmland) {
+            bare[pos.getX() + ' ' + pos.getY() + ' ' + pos.getZ()] = pos
+        }
+    })
+    var sown = [], dark = 0, more = true
+    while (more) {
+        more = false
+        dark = 0
+        Object.keys(bare).forEach(key => {
+            var crop = abzaAirCropBeside(level, bare[key])
+            if (!crop) return
+            if (!crop.canSurvive(level, bare[key])) {
+                dark++
+                return
+            }
+            level.setBlock(bare[key], crop, 18)
+            sown.push(bare[key])
+            delete bare[key]
+            more = true
+        })
+    }
+    room.sowings = (room.sowings || 0) + 1
+    if (dark && room.sowings < ABZA_AIR.sowings) room.sowAt = now + ABZA_AIR.sow
+    else abzaAirSown(level, room)
+    return sown
+}
+
+function abzaAirSown(level, room) {
+    room.sown = true
+    var server = level.getServer()
+    var dimension = String(level.dimension)
+    var data = server.persistentData.getCompound('abza_sown_gardens')
+    var saved = data.getCompound(dimension)
+    saved.putByte(room.x + ' ' + room.y + ' ' + room.z, 1)
+    data.put(dimension, saved)
+    server.persistentData.put('abza_sown_gardens', data)
+}
+
 // Where the players of a level stand: [[x, y, z], ...]
 function abzaAirPlayers(level) {
     var out = []
@@ -99,11 +166,12 @@ function abzaAirPlayers(level) {
     return out
 }
 
+// Blocks from a room's cell to the nearest player, height aside: a tall building is one room from its foot to its head
 function abzaAirDistance(room, players) {
     var least = Infinity
     players.forEach(at => {
-        var dx = at[0] - room.x, dy = at[1] - room.y, dz = at[2] - room.z
-        least = Math.min(least, Math.sqrt(dx * dx + dy * dy + dz * dz))
+        var dx = at[0] - room.x, dz = at[2] - room.z
+        least = Math.min(least, Math.sqrt(dx * dx + dz * dz))
     })
     return least
 }
@@ -136,6 +204,7 @@ function abzaAirLook(level, squares, now) {
         fills++
         if (abzaAirFill(level, room)) {
             global.ABZA_AIR_FILLED.push([String(level.dimension), room])
+            if (room.garden && !room.sown) room.sowAt = now + ABZA_AIR.sow
         } else {
             if (!room.told) console.warn('sealed_rooms.js: a way out of the room at ' + room.x + ' ' + room.y + ' ' + room.z)
             room.told = true
@@ -148,6 +217,10 @@ function abzaAirLook(level, squares, now) {
         if (abzaAirDistance(room, players) <= (room.garden ? ABZA_AIR.garden : ABZA_AIR.near) + ABZA_AIR.leave) return true
         abzaAirGiveBack(level, room)
         return false
+    })
+    global.ABZA_AIR_FILLED.forEach(entry => {
+        var room = entry[1]
+        if (entry[0] == String(level.dimension) && room.garden && !room.sown && !(room.sowAt > now)) abzaAirSow(level, room, now)
     })
 }
 
@@ -186,11 +259,15 @@ ServerEvents.commandRegistry(event => {
         .then(Commands.literal('garden').executes(ctx => abzaSealRoom(ctx.source, true))))
     event.register(Commands.literal('sealedRooms').requires(operator).executes(ctx => {
         var rooms = abzaAirRooms(ctx.source.server)
-        var kept = 0, cells = 0
-        Object.keys(rooms).forEach(d => Object.keys(rooms[d]).forEach(key => { kept += rooms[d][key].length }))
+        var kept = 0, cells = 0, gardens = 0, sown = 0
+        Object.keys(rooms).forEach(d => Object.keys(rooms[d]).forEach(key => rooms[d][key].forEach(room => {
+            kept++
+            if (room.garden) gardens++
+            if (room.sown) sown++
+        })))
         global.ABZA_AIR_FILLED.forEach(entry => { cells += entry[1].cells ? entry[1].cells.size() : 0 })
         ctx.source.sendSystemMessage(Text.of('Sealed rooms: ' + kept + ', filled now: ' + global.ABZA_AIR_FILLED.length +
-            ' (' + cells + ' cells)'))
+            ' (' + cells + ' cells), gardens sown: ' + sown + ' of ' + gardens))
         return 1
     }))
 })

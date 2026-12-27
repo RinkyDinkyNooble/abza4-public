@@ -1,0 +1,26 @@
+{
+  "name": "Naiad",
+  "icon": "spore:naiad_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 30,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:naiad",
+      "scale": 0.345,
+      "offset": -0.08,
+      "name": "Naiad",
+      "text": "A Tier 8 creature. 1314 health, 3 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/inf_drowned)Infected Drowned$() that has killed someone can turn into one after 5 minutes."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

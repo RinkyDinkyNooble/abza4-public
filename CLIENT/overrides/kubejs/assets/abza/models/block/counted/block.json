@@ -1,0 +1,101 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "#clay"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#clay",
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#clay",
+          "cullface": "up"
+        },
+        "north": {
+          "texture": "#clay",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#clay",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#clay",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#clay",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        -0.02,
+        0,
+        -0.02
+      ],
+      "to": [
+        16.02,
+        16,
+        16.02
+      ],
+      "faces": {
+        "north": {
+          "texture": "#strokes",
+          "cullface": "north",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#strokes",
+          "cullface": "south",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#strokes",
+          "cullface": "east",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#strokes",
+          "cullface": "west",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Offering house",
+  "icon": "abza:health_vial_t5",
+  "category": "patchouli:buildings",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/cinder_offering.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x3 chunk building. Uncommon in Cinder's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)2 $(l:creatures/eye_humanoid)eYe People$().$(li)Sometimes a $(l:creatures/hyper_eye)Hyper Eye$().$(li)An $(l:mobs/extreme_eye_humanoid)EXTREME eYe Humanoid$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t5,abza:amber_vial,superbwarfare:epic_blueprint_data_chip",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of amethyst and eYe Lenses. Sometimes a health vial, an amber vial or data chips."
+    }
+  ]
+}

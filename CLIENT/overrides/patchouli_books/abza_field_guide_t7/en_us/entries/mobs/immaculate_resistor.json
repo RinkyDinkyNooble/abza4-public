@@ -1,0 +1,21 @@
+{
+  "name": "Immaculate Resistor",
+  "icon": "phayriosisreborn:spawn_immaculate_resistor",
+  "category": "patchouli:mobs",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:immaculate_resistor",
+      "scale": 0.637,
+      "offset": 0.16,
+      "name": "Immaculate Resistor",
+      "text": "A Tier 7 boss. You find it in every $(l:buildings/pyramid)pyramid$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)6656 health, 12 armour.$(li)Kind: Armoured.$(li)Takes twice the damage from rifles and sniper rifles.$(li)Takes 75% less damage from pistols, submachine guns, shotguns and melee.$(li)Heals if you stop attacking it."
+    }
+  ]
+}

@@ -20,8 +20,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 40.83d
-			x: 17.5d
+			width: 44.92d
+			x: 19.25d
 			y: -2.62d
 		}
 		{
@@ -31,8 +31,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 40.83d
-			x: 17.5d
+			width: 44.92d
+			x: 19.25d
 			y: 2.62d
 		}
 		{
@@ -54,7 +54,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 35.0d
+			x: 38.5d
 			y: 0.0d
 		}
 		{
@@ -62,7 +62,7 @@
 			image: "abza:textures/quests/ores_t4.png"
 			rotation: 0.0d
 			width: 3.85d
-			x: 17.5d
+			x: 19.25d
 			y: 8.18d
 		}
 	]
@@ -156,6 +156,24 @@
 			y: -2.62d
 		}
 		{
+			description: [
+				"Fills a sealed room with air, from &eliquid&r oxygen."
+			]
+			icon: "ad_astra:oxygen_distributor"
+			id: "00AC475E84A52501"
+			shape: "gear"
+			tasks: [
+				{
+					id: "02186CE22C6B9C71"
+					item: "ad_astra:oxygen_distributor"
+					type: "item"
+				}
+			]
+			title: "Oxygen Distributor"
+			x: 10.5d
+			y: -2.62d
+		}
+		{
 			icon: "mekanism:ultimate_control_circuit"
 			id: "28BB97F0D0EBA28E"
 			shape: "circle"
@@ -167,7 +185,7 @@
 				}
 			]
 			title: "Ultimate Control Circuit"
-			x: 10.5d
+			x: 14.0d
 			y: -2.62d
 		}
 		{
@@ -182,7 +200,7 @@
 				}
 			]
 			title: "Chemical Crystallizer"
-			x: 14.0d
+			x: 17.5d
 			y: -2.62d
 		}
 		{
@@ -203,7 +221,7 @@
 				}
 			]
 			title: "5× Ore"
-			x: 17.5d
+			x: 21.0d
 			y: -2.62d
 		}
 		{
@@ -229,7 +247,7 @@
 				}
 			]
 			title: "Crystals: Ore Stage 4"
-			x: 21.0d
+			x: 24.5d
 			y: -2.62d
 		}
 		{
@@ -250,7 +268,7 @@
 				}
 			]
 			title: "Desh Crystal"
-			x: 24.5d
+			x: 28.0d
 			y: -2.62d
 		}
 		{
@@ -275,7 +293,7 @@
 				}
 			]
 			title: "Bigger QIO Drives"
-			x: 28.0d
+			x: 31.5d
 			y: -2.62d
 		}
 		{
@@ -292,8 +310,30 @@
 				}
 			]
 			title: "Ultimate Energy Cube"
-			x: 31.5d
+			x: 35.0d
 			y: -2.62d
+		}
+		{
+			description: [
+				"An &earrivals beacon&r gives you its place when you first land."
+				""
+				"&ePaz&r sells food and medicine, and repairs gear. A trader there sells &eliquid oxygen&r, rounds and the &eTier 4 Field Guide&r."
+			]
+			icon: "ad_astra:airlock"
+			id: "675746595DFB3ADE"
+			shape: "circle"
+			tasks: [
+				{
+					icon: "ad_astra:airlock"
+					id: "3ED09973D3079BCF"
+					stage: "abza_q_met_paz"
+					title: "Talk to Paz"
+					type: "gamestage"
+				}
+			]
+			title: "The Moon's Station"
+			x: 3.85d
+			y: 2.62d
 		}
 		{
 			icon: "sophisticatedbackpacks:gold_backpack"
@@ -315,7 +355,7 @@
 				}
 			]
 			title: "Tier 4 Backpack"
-			x: 5.0d
+			x: 7.7d
 			y: 2.62d
 		}
 		{
@@ -346,7 +386,52 @@
 				}
 			]
 			title: "Tier 4 Backpack Upgrades"
-			x: 10.0d
+			x: 11.55d
+			y: 2.62d
+		}
+		{
+			description: [
+				"Its &eCryo Gel&r is made from &eChitin Gel&r. &aBring some from the Badlands.&r"
+			]
+			icon: {
+				id: "lrtactical:consumable"
+				Count: 1b
+				tag: {
+					ConsumableId: "abza:lunar_surgical_kit"
+				}
+			}
+			id: "22A3873A72CCB5D7"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "4437FFE6E08C9F7A"
+					item: "abza:cryo_gel"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "lrtactical:consumable"
+						Count: 1b
+						tag: {
+							ConsumableId: "abza:lunar_surgical_kit"
+						}
+					}
+					id: "19CC19DACC7B5821"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(lrtactical:consumable)nbt(fuzzy:{ConsumableId:\"abza:lunar_surgical_kit\"})"
+						}
+					}
+					title: "Lunar Surgical Kit"
+					type: "item"
+				}
+			]
+			title: "Lunar Surgical Kit"
+			x: 15.4d
 			y: 2.62d
 		}
 		{
@@ -380,7 +465,7 @@
 				}
 			]
 			title: "A Tier 4 Vehicle"
-			x: 15.0d
+			x: 19.25d
 			y: 2.62d
 		}
 		{
@@ -418,7 +503,25 @@
 				}
 			]
 			title: "Netherite Space Suit"
-			x: 20.0d
+			x: 23.1d
+			y: 2.62d
+		}
+		{
+			description: [
+				"Makes cryo fuel from &eice shards&r."
+			]
+			icon: "ad_astra:cryo_freezer"
+			id: "0EA83B6747B97AC2"
+			shape: "gear"
+			tasks: [
+				{
+					id: "17BDF3649F1FBD78"
+					item: "ad_astra:cryo_freezer"
+					type: "item"
+				}
+			]
+			title: "Cryo Freezer"
+			x: 26.95d
 			y: 2.62d
 		}
 		{
@@ -436,7 +539,7 @@
 				}
 			]
 			title: "Cryo Fuel"
-			x: 25.0d
+			x: 30.8d
 			y: 2.62d
 		}
 		{
@@ -472,7 +575,7 @@
 				}
 			]
 			title: "Work on the Moon"
-			x: 30.0d
+			x: 34.65d
 			y: 2.62d
 		}
 		{
@@ -493,7 +596,7 @@
 				}
 			]
 			title: "Level 2 Rocket"
-			x: 35.0d
+			x: 38.5d
 			y: 0.0d
 		}
 	]

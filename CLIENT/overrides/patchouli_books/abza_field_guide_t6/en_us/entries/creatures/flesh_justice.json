@@ -1,0 +1,30 @@
+{
+  "name": "Flesh Justice",
+  "icon": "the_flesh_that_hates:flesh_justice_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_flesh_that_hates:flesh_justice",
+      "scale": 0.496,
+      "offset": 0.18,
+      "name": "Flesh Justice",
+      "text": "A Tier 6 creature. 499 health, 4 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Sometimes appears where another creature has just died."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move or attack. Creatures that die within 32 blocks of it end up in $(l:creatures/flesh_cocoon)Flesh Cocoons$(), up to three.$(li)Leaves once nothing has died near it for 25 seconds.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

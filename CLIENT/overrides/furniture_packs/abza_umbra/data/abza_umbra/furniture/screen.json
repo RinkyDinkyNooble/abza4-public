@@ -1,0 +1,23 @@
+{
+  "name": "Umbral Light Screen",
+  "sound": "amethyst_block",
+  "light": 9,
+  "passable": true,
+  "hitbox": [
+    [
+      0,
+      0,
+      7,
+      16,
+      16,
+      9
+    ]
+  ],
+  "joins": {
+    "kind": "row",
+    "ends": {
+      "left": "abza_umbra:block/screen_east",
+      "right": "abza_umbra:block/screen_west"
+    }
+  }
+}

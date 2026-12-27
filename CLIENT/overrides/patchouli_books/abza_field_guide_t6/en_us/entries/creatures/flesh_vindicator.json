@@ -1,0 +1,21 @@
+{
+  "name": "Flesh Vindicator",
+  "icon": "the_flesh_that_hates:flesh_vindicator_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 16,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_flesh_that_hates:flesh_vindicator",
+      "scale": 0.782,
+      "offset": 0.13,
+      "name": "Flesh Vindicator",
+      "text": "A Tier 6 creature. 428 health, 4 armour. Hits hard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Eden.$(li)One at a time, 2 at night."
+    }
+  ]
+}

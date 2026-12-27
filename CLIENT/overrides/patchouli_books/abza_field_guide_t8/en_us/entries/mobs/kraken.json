@@ -1,0 +1,30 @@
+{
+  "name": "Grakensenker",
+  "icon": "spore:kraken_spawnegg",
+  "category": "patchouli:mobs",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:kraken",
+      "scale": 0.169,
+      "offset": 3.04,
+      "name": "Grakensenker",
+      "text": "A Tier 8 boss."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Rarely, a $(l:creatures/reconstructor)Womb$() grows into one."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)22187 health, 12 armour.$(li)Its body, high up behind its arms, takes three times the damage.$(li)Its arms grab you. Crouch to get loose.$(li)Kind: Armoured.$(li)Takes twice the damage from rifles and sniper rifles."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 75% less damage from pistols, submachine guns, shotguns and melee.$(li)Heals if you stop attacking it."
+    }
+  ]
+}

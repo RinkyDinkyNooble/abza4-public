@@ -1,11 +1,20 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "category": "misc",
-  "pattern": ["AFA", "FHF", "AFA"],
-  "key": {
-    "A": {"item": "spore:armor_fragment"},
-    "F": {"item": "spore:mutated_fiber"},
-    "H": {"item": "spore:mutated_heart"}
+  "type": "mekanism:reaction",
+  "duration": 400,
+  "itemInput": {
+    "ingredient": {
+      "item": "abza:dormant_core"
+    }
   },
-  "result": {"item": "spore:living_core"}
+  "fluidInput": {
+    "amount": 1000,
+    "fluid": "mekanism:nutritional_paste"
+  },
+  "gasInput": {
+    "amount": 500,
+    "gas": "mekanism:oxygen"
+  },
+  "itemOutput": {
+    "item": "spore:living_core"
+  }
 }

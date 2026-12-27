@@ -1,0 +1,15 @@
+{
+  "name": "Lying Umbral Lower Cradle",
+  "facing": true,
+  "light": 7,
+  "hardness": 50,
+  "resistance": 1200,
+  "tools": [],
+  "recipe": false,
+  "drops": false,
+  "mounts": [
+    "floor",
+    "ceiling"
+  ],
+  "hitbox_limit": 6
+}

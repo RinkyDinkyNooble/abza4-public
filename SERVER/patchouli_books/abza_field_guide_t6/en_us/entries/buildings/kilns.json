@@ -1,0 +1,29 @@
+{
+  "name": "Kilns",
+  "icon": "abza:health_vial_t6",
+  "category": "patchouli:buildings",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/eden_kilns.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x2 chunk building. Uncommon in Eden's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)A $(l:creatures/flesh_suffer)Flesh Suffer$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t6,abza:amber_vial,superbwarfare:legendary_blueprint_data_chip,the_flesh_that_hates:lungs",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Biometal, and lots of uranium. Sometimes a health vial, specimens, an amber vial or data chips."
+    }
+  ]
+}

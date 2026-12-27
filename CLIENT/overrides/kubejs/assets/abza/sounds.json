@@ -171,6 +171,22 @@
       }
     ]
   },
+  "moment.boss_grand": {
+    "sounds": [
+      {
+        "name": "abza:music/boss_grand",
+        "stream": true
+      }
+    ]
+  },
+  "moment.boss_grand_end": {
+    "sounds": [
+      {
+        "name": "abza:music/boss_grand_end",
+        "stream": true
+      }
+    ]
+  },
   "moment.final_boss": {
     "sounds": [
       {

@@ -1,0 +1,26 @@
+{
+  "name": "Immaculate Whisperer",
+  "icon": "phayriosisreborn:spawn_immaculate_whisperer",
+  "category": "patchouli:minibosses",
+  "sortnum": 64,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:immaculate_whisperer",
+      "scale": 0.586,
+      "offset": 0.44,
+      "name": "Immaculate Whisperer",
+      "text": "A Tier 7 mini-boss. 1630 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:mobs/dreadmind)Dreadmind$() that grew outside the slip calls them up."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Armoured.$(li)Takes 75% more damage from rifles and sniper rifles.$(li)Takes 60% less damage from pistols, submachine guns, shotguns and melee."
+    }
+  ]
+}

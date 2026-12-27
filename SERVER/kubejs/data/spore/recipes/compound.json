@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:combining",
+  "mainInput": {
+    "ingredient": {
+      "item": "mekanism:hdpe_pellet"
+    }
+  },
+  "extraInput": {
+    "ingredient": {
+      "item": "spore:amethyst_dust"
+    }
+  },
+  "output": {
+    "item": "spore:compound"
+  }
+}

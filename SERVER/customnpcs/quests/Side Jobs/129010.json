@@ -1,0 +1,65 @@
+{
+    "Id": 129010,
+    "ModRev": 18,
+    "Type": 3,
+    "Title": "From their side",
+    "Text": "A guard at Lena's gate wants to know if the camp can be seen from the dig site. Stand near the site's fence after dark and look back, then tell them. Lena can draw the way.",
+    "CompleteText": "(They listen with their eyes shut.) So if they can see us, they've let us be, all this while. And if they can't, it's luck. Which of those would you sooner have? No, don't say.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "lrtactical:consumable",
+                "Count": 1b,
+                "tag": {
+                    "ConsumableId": "abza:cold_weather_kit"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_50",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_20",
+                "Count": 1b
+            },
+            {
+                "Slot": 3b,
+                "id": "saros__money_mod:euro_10",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 1,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestLocation": "Look back from the dig site, after dark: ",
+    "QuestLocation2": "",
+    "QuestLocation3": ""
+}

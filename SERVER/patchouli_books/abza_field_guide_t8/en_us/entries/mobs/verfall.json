@@ -1,0 +1,30 @@
+{
+  "name": "Verfalldrache",
+  "icon": "spore:verfall_spawnegg",
+  "category": "patchouli:mobs",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:verfall",
+      "scale": 0.257,
+      "offset": -0.09,
+      "name": "Verfalldrache",
+      "text": "A Tier 8 boss."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/reconstructor)Womb$() can grow into one, most often after a kill above height 90."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)16640 health, 12 armour.$(li)Can't fly once you shoot off a wing.$(li)A head you shoot off fights on by itself.$(li)Kind: Flyer.$(li)Takes twice the damage from shotguns and machine guns."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 75% less damage from sniper rifles and explosives.$(li)Heals if you stop attacking it."
+    }
+  ]
+}

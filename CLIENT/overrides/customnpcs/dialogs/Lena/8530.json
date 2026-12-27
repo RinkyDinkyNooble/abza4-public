@@ -25,24 +25,14 @@
             "OptionSlot": 0,
             "Option": {
                 "OptionType": 4,
-                "Title": "Samples.",
+                "Title": "I've got samples.",
                 "Dialog": -1,
-                "DialogCommand": "abza market @dp lena_interloper_1",
+                "DialogCommand": "abza market @dp lena_interloper",
                 "DialogColor": 14737632
             }
         },
         {
             "OptionSlot": 1,
-            "Option": {
-                "OptionType": 4,
-                "Title": "More samples.",
-                "Dialog": -1,
-                "DialogCommand": "abza market @dp lena_interloper_2",
-                "DialogColor": 14737632
-            }
-        },
-        {
-            "OptionSlot": 2,
             "Option": {
                 "OptionType": 0,
                 "Title": "[Leave.]",

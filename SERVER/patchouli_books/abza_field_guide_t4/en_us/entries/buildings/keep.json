@@ -1,0 +1,29 @@
+{
+  "name": "Keep",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:m16a4\",GunFireMode:\"BURST\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "category": "patchouli:buildings",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/moon_keep.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "4x2 chunk building. Common in the Moon's bases."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)12 $(l:people/garrison)Garrison soldiers$(), one of them their leader. They attack on sight.$(br2)One room needs a keycard."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:m16a4\",GunFireMode:\"BURST\",GunCurrentAmmoCount:0,HideFlags:61},superbwarfare:epic_blueprint_data_chip,ad_astra:space_helmet",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Attachments, explosives and munitions, and lots of ammo. A gun every time. Usually space suit pieces, and sometimes data chips."
+    }
+  ]
+}

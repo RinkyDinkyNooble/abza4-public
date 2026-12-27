@@ -1,0 +1,12 @@
+{
+ "name": "Fallen Clay Jar",
+ "facing": true,
+ "split": false,
+ "sound": "decorated_pot",
+ "hardness": 1,
+ "resistance": 2,
+ "tools": [],
+ "recipe": false,
+ "drops": false,
+ "hitbox_limit": 4
+}

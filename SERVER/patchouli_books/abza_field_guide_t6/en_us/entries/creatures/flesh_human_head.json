@@ -1,0 +1,26 @@
+{
+  "name": "Flesh Human Head",
+  "icon": "the_flesh_that_hates:flesh_human_head_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_flesh_that_hates:flesh_human_head",
+      "scale": 1.185,
+      "offset": -0.21,
+      "name": "Flesh Human Head",
+      "text": "A Tier 6 creature. 160 health, no armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Can crawl off a dead $(l:creatures/flesh_human)Flesh Human$(), $(l:creatures/flesh_villager)Flesh Villager$(), $(l:creatures/flesh_pillager)Flesh Pillager$() or $(l:creatures/flesh_vindicator)Flesh Vindicator$() that was caught in a $(l:creatures/flesh_boomer)Flesh Boomer$()'s burst."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Keeps away from you and looks for a $(l:creatures/plaquecreatureone)Flesh Mutant$(). If it reaches one, the two turn into a $(l:creatures/flesh_suffer)Flesh Suffer$().$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

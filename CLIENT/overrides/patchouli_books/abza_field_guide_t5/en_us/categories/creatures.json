@@ -1,0 +1,6 @@
+{
+  "name": "Tier 5 creatures",
+  "description": "Where each one turns up. Light keeps them from spawning near you. They find you through walls from about 20 blocks away. Their hits give you Eye Sickness. If you die with it, an eYe Person sometimes rises where you fell.",
+  "sortnum": 3,
+  "icon": "the_eyes_are_back:eye_humanoid_spawn_egg"
+}

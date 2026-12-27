@@ -1,0 +1,34 @@
+{
+  "name": "Howitzer",
+  "icon": "spore:howitzer_spawnegg",
+  "category": "patchouli:mobs",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:howitzer",
+      "scale": 0.332,
+      "offset": 3.89,
+      "name": "Howitzer",
+      "text": "Tier 8's final boss. You find it in $(l:buildings/crown)Interloper's base$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/reconstructor)Womb$() can grow into one too."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)61440 health, 10 armour.$(li)The barrels on its back take twice the damage, its arms 50% more.$(li)Takes only 10% damage from normal bullets. Bring grenades and charges."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Crouches, then leaps at where you stood. A ring of dust shows where it comes down.$(li)If it comes down near the middle of its room it gets stuck there for a few seconds, and takes twice the damage."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Throws shells at you if you're more than 9 blocks away, more of them as its health falls.$(li)Heals if you stop attacking it.$(li)Your first kill gives you 140 more max health."
+    }
+  ]
+}

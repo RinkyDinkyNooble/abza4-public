@@ -1,0 +1,26 @@
+{
+  "name": "Crawling eYe Humanoid",
+  "icon": "the_eyes_are_back:crawling_eye_human_spawn",
+  "category": "patchouli:creatures",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:crawling_eye_human",
+      "scale": 0.297,
+      "offset": 0.05,
+      "name": "Crawling eYe Humanoid",
+      "text": "A Tier 5 creature. 110 health, 3 armour. Hits hard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Cinder.$(li)One at a time.$(li)Two $(l:creatures/eye_human)eYe Humanoids$() turn into one when they touch.$(li)Sometimes in $(l:buildings/homes)homes$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)If it touches an $(l:creatures/enraged_eye_human)Enraged eYe Humanoid$(), the two turn into an $(l:mobs/extreme_eye_humanoid)EXTREME eYe Humanoid$(), a boss.$(li)Fits through a gap one block high.$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

@@ -13,6 +13,8 @@ global.ABZA_MUSIC = {
         dawn: { over: 1.5, leave: 3 },
         boss: { loop: true, over: 0.5, leave: 2, end: 'boss_end' },
         boss_end: { over: 0.3, leave: 1 },
+        boss_grand: { loop: true, over: 0.5, leave: 2, end: 'boss_grand_end' },
+        boss_grand_end: { over: 0.3, leave: 1 },
         final_boss: { loop: true, over: 0.5, leave: 2, end: 'final_boss_end' },
         final_boss_end: { over: 0.3, leave: 1 },
         death: { over: 0.2, leave: 1 }

@@ -1,0 +1,26 @@
+{
+  "name": "Specter",
+  "icon": "spore:specter_spawnegg",
+  "category": "patchouli:minibosses",
+  "sortnum": 55,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:specter",
+      "scale": 0.724,
+      "offset": 0.2,
+      "name": "Specter",
+      "text": "A Tier 8 mini-boss. 3325 health, 8 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/inf_wanderer)Infected Wandering Trader$() that has killed someone can turn into one after 5 minutes, if there is a $(l:mobs/proto)Proto Hivemind$() within 300 blocks."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Climbs walls. Often invisible when it comes for you.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives.$(li)Takes 60% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

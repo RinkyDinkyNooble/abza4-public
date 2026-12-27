@@ -1,0 +1,21 @@
+{
+  "name": "Flesh Pig",
+  "icon": "the_flesh_that_hates:flesh_pig_spawn_egg",
+  "category": "patchouli:creatures",
+  "sortnum": 11,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_flesh_that_hates:flesh_pig",
+      "scale": 0.619,
+      "offset": -0.17,
+      "name": "Flesh Pig",
+      "text": "A Tier 6 creature. 314 health, no armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Eden.$(li)One at a time, 2 at night.$(li)Sometimes in a $(l:buildings/granary)granary$()."
+    }
+  ]
+}

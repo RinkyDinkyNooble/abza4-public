@@ -1,0 +1,6 @@
+# Umbra's blocks: the material class of each
+
+polished abza:umbral_shell abza:umbral_line_dead
+obsidian abza:umbral_field abza:umbral_deep abza:umbral_line abza:umbral_line_amber
+concrete abza:umbral_lining abza:umbral_seam abza:umbral_seam_dead
+none abza:umbral_post abza:umbral_post_dead

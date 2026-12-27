@@ -1,0 +1,21 @@
+{
+  "name": "Infected Villager",
+  "icon": "spore:inf_villager_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 22,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:inf_villager",
+      "scale": 0.802,
+      "offset": 0.11,
+      "name": "Infected Villager",
+      "text": "A Tier 8 creature. 751 health, 1 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you in the Burning Gardens.$(li)Up to 11 at a time."
+    }
+  ]
+}

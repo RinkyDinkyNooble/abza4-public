@@ -1,0 +1,29 @@
+{
+  "name": "Colossus",
+  "icon": "abza:health_vial_t6",
+  "category": "patchouli:buildings",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/eden_colossus.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "5x5 chunk lot. One in each world. Lena knows the way."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)A $(l:creatures/flesh_servant)Flesh Servant$().$(li)A $(l:creatures/bruteplaquecreatureone)Flesh Brute One$().$(li)Tier 6's final boss, $(l:mobs/flesh_community)the Flesh Community$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t6,abza:amber_vial,superbwarfare:legendary_blueprint_data_chip,the_flesh_that_hates:rotten_eye",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of money, ingots and gems. A health vial and specimens every time. Usually an amber vial, and sometimes data chips."
+    }
+  ]
+}

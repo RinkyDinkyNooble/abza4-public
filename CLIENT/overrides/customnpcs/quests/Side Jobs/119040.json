@@ -1,0 +1,60 @@
+{
+    "Id": 119040,
+    "ModRev": 18,
+    "Type": 1,
+    "Title": "Two decks down",
+    "Text": "Somebody aboard Prospero rang the owner's bell one night, and can't face the one who folds the towels. Say sorry for them, then go back.",
+    "CompleteText": "Halfway up before they'd woken? (They sit down.) Oh, that's so much worse. No. No, it's better, it wasn't me they were running for. Is that better? Take these. They were in his drawer, and I don't want those either.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "minecraft:gold_ingot",
+                "Count": 2b
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_20",
+                "Count": 1b
+            },
+            {
+                "Slot": 2b,
+                "id": "saros__money_mod:euro_10",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 0,
+        "OptionFaction1Points": 25,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestDialogs": [
+        {
+            "Slot": 0,
+            "Integer": 119047
+        }
+    ]
+}

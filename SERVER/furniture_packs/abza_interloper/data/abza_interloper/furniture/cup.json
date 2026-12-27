@@ -1,0 +1,12 @@
+{
+ "name": "Bone Cup",
+ "facing": true,
+ "split": false,
+ "sound": "bone_block",
+ "hardness": 1,
+ "resistance": 2,
+ "tools": [],
+ "recipe": false,
+ "drops": false,
+ "hitbox_limit": 4
+}

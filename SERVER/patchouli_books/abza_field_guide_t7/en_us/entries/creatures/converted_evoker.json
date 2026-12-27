@@ -1,0 +1,30 @@
+{
+  "name": "Converted Evoker",
+  "icon": "phayriosisreborn:spawn_converted_evoker",
+  "category": "patchouli:creatures",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:converted_evoker",
+      "scale": 0.601,
+      "offset": 0.27,
+      "name": "Converted Evoker",
+      "text": "A Tier 7 creature. 542 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns anywhere on Umbra, mostly in caves.$(li)You find it in every $(l:buildings/dome)dome$(), all $(l:buildings/homes)homes$(), every $(l:buildings/leaf)leaf$(), every $(l:buildings/monolith)monolith$(), every $(l:buildings/mooring)mooring$(), every $(l:buildings/pyramid)pyramid$(), all $(l:buildings/rings)rings$(), the $(l:buildings/slip)slip$(), every $(l:buildings/trunk)trunk$() and every $(l:buildings/works)tusk works$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Every 12 seconds it calls up three $(l:creatures/converted_allay)Converted Allays$(), or a $(l:creatures/converted_pillager)Converted Pillager$(), a $(l:creatures/converted_vindicator)Converted Vindicator$() and a $(l:creatures/converted_witch)Converted Witch$().$(li)Kind: Runner.$(li)Takes 50% more damage from submachine guns and shotguns."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

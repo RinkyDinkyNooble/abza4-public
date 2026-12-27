@@ -1,0 +1,30 @@
+{
+  "name": "Vigil",
+  "icon": "spore:vigil_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 42,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:vigil",
+      "scale": 0.847,
+      "offset": -0.2,
+      "name": "Vigil",
+      "text": "A Tier 8 creature. 2253 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:mobs/proto)Proto Hivemind$() grows one now and then near anyone within 300 blocks.$(li)A boss that came out of a $(l:creatures/reconstructor)Womb$() calls one under half its health."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move or attack. While it sees you it calls waves of 15 creatures, each wave stronger than the last.$(li)Sinks away within 10 seconds of your first hit, or if you come within 12 blocks.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

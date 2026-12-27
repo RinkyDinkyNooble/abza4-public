@@ -1,0 +1,26 @@
+{
+  "name": "Converted Vindicator",
+  "icon": "phayriosisreborn:spawn_converted_vindicator",
+  "category": "patchouli:creatures",
+  "sortnum": 26,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:converted_vindicator",
+      "scale": 0.596,
+      "offset": 0.27,
+      "name": "Converted Vindicator",
+      "text": "A Tier 7 creature. 452 health, 5 armour. Hits hard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Umbra.$(li)Up to 2 at a time.$(li)You find it in all $(l:buildings/rings)rings$(), the $(l:buildings/slip)slip$() and every $(l:buildings/trunk)trunk$(), and sometimes in a $(l:buildings/monolith)monolith$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Runner.$(li)Takes 50% more damage from submachine guns and shotguns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

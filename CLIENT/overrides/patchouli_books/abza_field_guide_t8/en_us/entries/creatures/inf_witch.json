@@ -1,0 +1,26 @@
+{
+  "name": "Infected Witch",
+  "icon": "spore:inf_witch_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 25,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:inf_witch",
+      "scale": 0.624,
+      "offset": 0.42,
+      "name": "Infected Witch",
+      "text": "A Tier 8 creature. 939 health, 1 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you in the Burning Gardens.$(li)Up to 4 at a time."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Heals the creatures around it. Shoot it first."
+    }
+  ]
+}

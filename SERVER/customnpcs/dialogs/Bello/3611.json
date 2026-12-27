@@ -35,6 +35,26 @@
             "OptionSlot": 1,
             "Option": {
                 "OptionType": 1,
+                "Title": "The Moon?",
+                "Dialog": 3619,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            }
+        },
+        {
+            "OptionSlot": 2,
+            "Option": {
+                "OptionType": 1,
+                "Title": "The Moon?",
+                "Dialog": 3618,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            }
+        },
+        {
+            "OptionSlot": 3,
+            "Option": {
+                "OptionType": 1,
                 "Title": "Their dish.",
                 "Dialog": 3613,
                 "DialogCommand": "",
@@ -42,7 +62,7 @@
             }
         },
         {
-            "OptionSlot": 2,
+            "OptionSlot": 4,
             "Option": {
                 "OptionType": 1,
                 "Title": "Something else.",
@@ -52,7 +72,7 @@
             }
         },
         {
-            "OptionSlot": 3,
+            "OptionSlot": 5,
             "Option": {
                 "OptionType": 0,
                 "Title": "[Leave.]",

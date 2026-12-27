@@ -1,0 +1,26 @@
+{
+  "name": "Victim",
+  "icon": "phayriosisreborn:spawn_victim",
+  "category": "patchouli:minibosses",
+  "sortnum": 68,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:victim",
+      "scale": 0.734,
+      "offset": 0.25,
+      "name": "Victim",
+      "text": "A Tier 7 mini-boss. 1222 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)The $(l:mobs/dreadmind)Dreadmind$() can call one up in its fight."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Every 11 seconds it pulls you in from up to 15 blocks away. A second later it bursts, up to 7 blocks away.$(li)Kind: Armoured.$(li)Takes 75% more damage from rifles and sniper rifles.$(li)Takes 60% less damage from pistols, submachine guns, shotguns and melee."
+    }
+  ]
+}

@@ -48,7 +48,7 @@ power_comparators = true
 #when true, custom inventories will act like trapped chests when opened
 trapped_custom = false
 #lootr chests cannot be destroyed by creeper or TNT explosions
-blast_resistant = false
+blast_resistant = true
 #lootr chests cannot be destroyed by any explosion
 blast_immune = false
 #prevent notifications of decaying or refreshed chests

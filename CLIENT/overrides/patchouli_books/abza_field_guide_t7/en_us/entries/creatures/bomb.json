@@ -1,0 +1,26 @@
+{
+  "name": "Bomb",
+  "icon": "phayriosisreborn:spawn_bomb",
+  "category": "patchouli:creatures",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:bomb",
+      "scale": 0.248,
+      "offset": 1.31,
+      "name": "Bomb",
+      "text": "A Tier 7 creature. 361 health, 10 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/immaculate_bomber)Immaculate Bomber$() drops them."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Bursts a few seconds after it lands, or when you kill it, up to 7 blocks away.$(li)Kind: Volatile.$(li)Takes 50% more damage from pistols and rifles.$(li)Takes 40% less damage from shotguns and melee."
+    }
+  ]
+}

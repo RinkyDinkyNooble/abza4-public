@@ -1,0 +1,29 @@
+{
+  "name": "Large house",
+  "icon": "abza:health_vial_t8",
+  "category": "patchouli:buildings",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/interloper_giant.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x3 chunk building. Uncommon in Interloper's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)7 creatures.$(li)A $(l:creatures/hevoker)Hexenmeister$(), asleep."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t8,abza:amber_vial,spore:claw_fragment",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Seeds, and lots of food. Sometimes a health vial, specimens or an amber vial."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Stahlmorder",
+  "icon": "spore:stahl_spawnegg",
+  "category": "patchouli:mobs",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:stahl",
+      "scale": 0.255,
+      "offset": 1.28,
+      "name": "Stahlmorder",
+      "text": "A Tier 8 boss."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/reconstructor)Womb$() can grow into one, most often after a kill between heights 63 and 90."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)14400 health, 10 armour.$(li)Hits hardest with its blade arm. Shoot that off first, it takes 50% more damage there.$(li)Kind: Brute.$(li)Takes twice the damage from sniper rifles and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 75% less damage from pistols, submachine guns and melee.$(li)Heals if you stop attacking it."
+    }
+  ]
+}

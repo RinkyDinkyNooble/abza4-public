@@ -1,0 +1,26 @@
+{
+  "name": "Nestwarden",
+  "icon": "phayriosisreborn:spawn_hivewarden",
+  "category": "patchouli:creatures",
+  "sortnum": 42,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:hivewarden",
+      "scale": 0.85,
+      "offset": -0.32,
+      "name": "Nestwarden",
+      "text": "A Tier 7 creature. 542 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Grows out of a body left on the ground."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)If you stand on the ground, it burrows over to you every 5 seconds.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives.$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

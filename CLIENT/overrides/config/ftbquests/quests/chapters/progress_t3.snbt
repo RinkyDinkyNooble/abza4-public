@@ -14,8 +14,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 73.5d
-			x: 31.5d
+			width: 77.58d
+			x: 33.25d
 			y: -5.25d
 		}
 		{
@@ -25,8 +25,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 73.5d
-			x: 31.5d
+			width: 77.58d
+			x: 33.25d
 			y: 0.0d
 		}
 		{
@@ -36,8 +36,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 73.5d
-			x: 31.5d
+			width: 77.58d
+			x: 33.25d
 			y: 5.25d
 		}
 		{
@@ -59,7 +59,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 63.0d
+			x: 66.5d
 			y: 0.0d
 		}
 		{
@@ -67,7 +67,7 @@
 			image: "abza:textures/quests/ores_t3.png"
 			rotation: 0.0d
 			width: 7.0d
-			x: 31.5d
+			x: 33.25d
 			y: 10.8d
 		}
 	]
@@ -135,7 +135,7 @@
 				}
 			]
 			title: "The Badlands' Ores"
-			x: 5.73d
+			x: 6.05d
 			y: -5.25d
 		}
 		{
@@ -150,7 +150,7 @@
 				}
 			]
 			title: "Atomic Alloy"
-			x: 11.45d
+			x: 12.09d
 			y: -5.25d
 		}
 		{
@@ -165,7 +165,7 @@
 				}
 			]
 			title: "Elite Control Circuit"
-			x: 17.18d
+			x: 18.14d
 			y: -5.25d
 		}
 		{
@@ -180,7 +180,7 @@
 				}
 			]
 			title: "Hydrogen Chloride"
-			x: 22.91d
+			x: 24.18d
 			y: -5.25d
 		}
 		{
@@ -203,7 +203,7 @@
 				}
 			]
 			title: "Chemical Injection Chamber"
-			x: 28.64d
+			x: 30.23d
 			y: -5.25d
 		}
 		{
@@ -229,7 +229,7 @@
 				}
 			]
 			title: "Shards: Ore Stage 3"
-			x: 34.36d
+			x: 36.27d
 			y: -5.25d
 		}
 		{
@@ -238,6 +238,8 @@
 			]
 			description: [
 				"Mines whole areas. In &eSilk Touch&r mode it digs &eore blocks&r, which give the full 2×, 3× and 4× (5× from Tier 4), at &c12× the energy&r."
+				""
+				"It takes a &eBrood Sac&r, from the &eHive Heart&r in a nest."
 			]
 			icon: "mekanism:digital_miner"
 			id: "495985744C788A84"
@@ -250,7 +252,7 @@
 				}
 			]
 			title: "Digital Miner"
-			x: 40.09d
+			x: 42.32d
 			y: -5.25d
 		}
 		{
@@ -268,7 +270,7 @@
 				}
 			]
 			title: "Tier 3 Material Pack"
-			x: 45.82d
+			x: 48.36d
 			y: -5.25d
 		}
 		{
@@ -292,7 +294,7 @@
 				}
 			]
 			title: "QIO"
-			x: 51.55d
+			x: 54.41d
 			y: -5.25d
 		}
 		{
@@ -316,7 +318,7 @@
 				}
 			]
 			title: "QIO Drive"
-			x: 57.27d
+			x: 60.45d
 			y: -5.25d
 		}
 		{
@@ -336,7 +338,7 @@
 				}
 			]
 			title: "Evaporation Plant"
-			x: 5.25d
+			x: 5.54d
 			y: 0.0d
 		}
 		{
@@ -351,7 +353,7 @@
 				}
 			]
 			title: "Sulfuric Acid"
-			x: 10.5d
+			x: 11.08d
 			y: 0.0d
 		}
 		{
@@ -374,7 +376,7 @@
 				}
 			]
 			title: "Heat Generator"
-			x: 15.75d
+			x: 16.62d
 			y: 0.0d
 		}
 		{
@@ -395,7 +397,7 @@
 				}
 			]
 			title: "Hydrofluoric Acid"
-			x: 21.0d
+			x: 22.17d
 			y: 0.0d
 		}
 		{
@@ -413,7 +415,7 @@
 				}
 			]
 			title: "Fissile Fuel"
-			x: 26.25d
+			x: 27.71d
 			y: 0.0d
 		}
 		{
@@ -434,7 +436,7 @@
 				}
 			]
 			title: "Fission Reactor"
-			x: 31.5d
+			x: 33.25d
 			y: 0.0d
 		}
 		{
@@ -452,7 +454,7 @@
 				}
 			]
 			title: "Turbine"
-			x: 36.75d
+			x: 38.79d
 			y: 0.0d
 		}
 		{
@@ -472,7 +474,7 @@
 				}
 			]
 			title: "Reactor Safety"
-			x: 42.0d
+			x: 44.33d
 			y: 0.0d
 		}
 		{
@@ -490,7 +492,7 @@
 				}
 			]
 			title: "Polonium"
-			x: 47.25d
+			x: 49.88d
 			y: 0.0d
 		}
 		{
@@ -507,7 +509,7 @@
 				}
 			]
 			title: "Elite Energy Cube"
-			x: 52.5d
+			x: 55.42d
 			y: 0.0d
 		}
 		{
@@ -527,7 +529,7 @@
 				}
 			]
 			title: "Induction Matrix"
-			x: 57.75d
+			x: 60.96d
 			y: 0.0d
 		}
 		{
@@ -682,6 +684,51 @@
 		}
 		{
 			description: [
+				"The Badlands' creatures drop &eLustrous Tissue&r, which makes its &eChitin Gel&r."
+			]
+			icon: {
+				id: "lrtactical:consumable"
+				Count: 1b
+				tag: {
+					ConsumableId: "abza:cooling_balm"
+				}
+			}
+			id: "05DD0C6F97094499"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "79E3D5A9F4159035"
+					item: "abza:chitin_gel"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "lrtactical:consumable"
+						Count: 1b
+						tag: {
+							ConsumableId: "abza:cooling_balm"
+						}
+					}
+					id: "1B0660101A4DBE01"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(lrtactical:consumable)nbt(fuzzy:{ConsumableId:\"abza:cooling_balm\"})"
+						}
+					}
+					title: "Cooling Balm"
+					type: "item"
+				}
+			]
+			title: "Cooling Balm"
+			x: 21.0d
+			y: 5.25d
+		}
+		{
+			description: [
 				"Pickaxe, axe and shovel in one, on energy. Its &eVein&r mode mines a whole ore deposit or fells a tree."
 			]
 			icon: "mekanism:atomic_disassembler"
@@ -695,7 +742,7 @@
 				}
 			]
 			title: "Atomic Disassembler"
-			x: 21.0d
+			x: 24.5d
 			y: 5.25d
 		}
 		{
@@ -715,7 +762,7 @@
 				}
 			]
 			title: "Thermal Imaging Goggles"
-			x: 24.5d
+			x: 28.0d
 			y: 5.25d
 		}
 		{
@@ -879,7 +926,7 @@
 				}
 			]
 			title: "Tier 3 Guns"
-			x: 28.0d
+			x: 31.5d
 			y: 5.25d
 		}
 		{
@@ -916,7 +963,7 @@
 				}
 			]
 			title: "A Rocket Grappling Hook"
-			x: 31.5d
+			x: 35.0d
 			y: 5.25d
 		}
 		{
@@ -950,7 +997,7 @@
 				}
 			]
 			title: "A Tier 3 Vehicle"
-			x: 35.0d
+			x: 38.5d
 			y: 5.25d
 		}
 		{
@@ -972,7 +1019,7 @@
 				}
 			]
 			title: "The Myiatic Cow"
-			x: 38.5d
+			x: 42.0d
 			y: 5.25d
 		}
 		{
@@ -1000,7 +1047,7 @@
 				}
 			]
 			title: "Large Shells and Missiles"
-			x: 42.0d
+			x: 45.5d
 			y: 5.25d
 		}
 		{
@@ -1018,7 +1065,7 @@
 				}
 			]
 			title: "Rocket Workbench"
-			x: 45.5d
+			x: 49.0d
 			y: 5.25d
 		}
 		{
@@ -1036,7 +1083,7 @@
 				}
 			]
 			title: "Liquid Oxygen"
-			x: 49.0d
+			x: 52.5d
 			y: 5.25d
 		}
 		{
@@ -1074,7 +1121,7 @@
 				}
 			]
 			title: "Space Suit"
-			x: 52.5d
+			x: 56.0d
 			y: 5.25d
 		}
 		{
@@ -1096,7 +1143,7 @@
 				}
 			]
 			title: "Level 1 Rocket"
-			x: 56.0d
+			x: 59.5d
 			y: 5.25d
 		}
 		{
@@ -1115,7 +1162,7 @@
 				}
 			]
 			title: "Rocket Fuel"
-			x: 59.5d
+			x: 63.0d
 			y: 5.25d
 		}
 		{
@@ -1134,7 +1181,7 @@
 				}
 			]
 			title: "Brood Fever Vaccine"
-			x: 63.0d
+			x: 66.5d
 			y: 0.0d
 		}
 	]

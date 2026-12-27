@@ -20,7 +20,7 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Flies, and throws a $(l:creatures/tumor)Tumor$() at you every 40 seconds.$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+      "text": "$(li)Flies, and throws a $(l:creatures/tumor)Tumor$() at you every 40 seconds.$(li)Kind: Flyer.$(li)Takes 50% more damage from shotguns and machine guns.$(li)Takes 40% less damage from sniper rifles and explosives."
     }
   ]
 }

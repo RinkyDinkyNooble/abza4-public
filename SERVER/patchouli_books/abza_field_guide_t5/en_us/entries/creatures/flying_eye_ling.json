@@ -1,0 +1,26 @@
+{
+  "name": "Small Flying eYe Ling",
+  "icon": "the_eyes_are_back:flying_eye_spawn",
+  "category": "patchouli:creatures",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:flying_eye_ling",
+      "scale": 0.693,
+      "offset": 0.0,
+      "name": "Small Flying eYe Ling",
+      "text": "A Tier 5 creature. 78 health, 0.5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/eye_tree_stage_3)eYe Tree$() sends one out now and then.$(li)The meteors of an $(l:creatures/eye_colony_stage_3)eYe Satellite$() bring some.$(li)Sometimes in a $(l:buildings/lens)lens house$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Shoots poison from up to 12 blocks away.$(li)Two that touch turn into a $(l:creatures/hyper_flying_eye)Hyper Flying eYe$().$(li)Kind: Flyer.$(li)Takes 50% more damage from shotguns and machine guns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

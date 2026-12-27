@@ -1,0 +1,11 @@
+{
+  "name": "Umbral Plate",
+  "facing": false,
+  "solid": true,
+  "hardness": 5,
+  "hitbox": "full",
+  "tools": [
+    "pickaxe"
+  ],
+  "recipe": false
+}

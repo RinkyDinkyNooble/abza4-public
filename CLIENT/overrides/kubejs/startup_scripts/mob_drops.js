@@ -132,11 +132,13 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.EntityJoinLevelEvent', even
     if (late) event.setCanceled(true)
 })
 
-// Totems of undying are cut: one a mob hands out anyway (Spore's Hexenmeister, finished off while it plays dead)
-// never reaches the world
+// Cut items a mod's code hands out anyway never reach the world: a totem of undying (Spore's Hexenmeister, finished off
+// while it plays dead) and Scalpel's stand-in for a removed item (a calamity's cut-off wings and its corpse)
 const $AbzaItems = Java.loadClass('net.minecraft.world.item.Items')
 
 ForgeEvents.onEvent('net.minecraftforge.event.entity.EntityJoinLevelEvent', event => {
     var entity = event.getEntity()
-    if (entity instanceof $ItemEntity && entity.getItem().getItem() == $AbzaItems.TOTEM_OF_UNDYING) event.setCanceled(true)
+    if (!(entity instanceof $ItemEntity)) return
+    var stack = entity.getItem()
+    if (stack.getItem() == $AbzaItems.TOTEM_OF_UNDYING || String(stack.getId()) == 'scalpel:removed') event.setCanceled(true)
 })

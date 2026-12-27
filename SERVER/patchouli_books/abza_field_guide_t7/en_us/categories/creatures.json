@@ -1,0 +1,6 @@
+{
+  "name": "Tier 7 creatures",
+  "description": "Where each one turns up. Most never spawn where there is light.$(br2)Many leave a body or a mound when they die, and new creatures can grow out of those. Break them.",
+  "sortnum": 3,
+  "icon": "phayriosisreborn:spawn_phayrector"
+}

@@ -1,0 +1,61 @@
+
+#Far terrain sharing: a server with Shaders Companion sends its players who have the mod (and the far store on) the world's saved
+#chunks around them for their far terrain, so they see what has been explored without going there. That shows every such player
+#the land and the buildings on it out to the radius below, far past the view distance. Where players hide their bases from each
+#other, set enabled to false or name the dimension in excludedDimensions. Nothing is sent from player to player, no chunk is
+#generated for it, and a player can turn it down (/shaderscompanion far server deny).
+#The file is read again when you save it, and changes apply at once to the players online.
+[farShare]
+	#Share the world's saved chunks with players who have Shaders Companion.
+	enabled = true
+	#Most chunks around a player that are sent (each player asks for at most their own farRange). 64 chunks = 1,024 blocks.
+	#Range: 8 ~ 512
+	radius = 64
+	#Most KB a second sent to one player.
+	#Range: 16 ~ 1048576
+	kbpsPerPlayer = 512
+	#Most KB a second sent to all players together (0: no limit beyond each player's).
+	#Range: 0 ~ 1048576
+	kbpsTotal = 4096
+	#Send new and changed chunks as the server saves them (about 10 seconds after a change) to players for whom they are far terrain.
+	updates = true
+	#Before sending, replace what can't be seen from outside with the rock around it (against x-ray): blocks with full blocks on
+	#all six sides, such as ores, and rooms closed in by full blocks that lie inside one chunk (16 x 16 blocks). Rooms that cross
+	#a chunk border or have a door or a window are sent as they are, with what stands in them, and so are ores on cave walls.
+	#This doesn't hide bases.
+	hideEnclosed = true
+	#Also share when a singleplayer world is opened to LAN (with the players who join it).
+	lan = true
+	#Dimensions never shared, by id: ["minecraft:the_nether"].
+	excludedDimensions = []
+	#Memory for columns already packed for sending, in MB (players near each other get the same columns).
+	#Range: 0 ~ 1024
+	cacheMb = 32
+
+#Distant entities (Minecraft 1.20.1): players who have Shaders Companion see other players and vehicles far past the view distance,
+#as far as their far terrain reaches. Such a player's game is told where those are, so set enabled to false where nobody may
+#know. Entities are only shown where the server has them loaded anyway: no chunk is loaded for it. A vehicle whose chunk is
+#unloaded stays where it was last seen. Invisible players and spectators are never shown. Also used in singleplayer.
+#The file is read again when you save it, and changes apply at once to the players online.
+[distantEntities]
+	#Show distant entities to players who have Shaders Companion.
+	enabled = true
+	#Which entities: an id (minecraft:boat), every entity of a mod (minecraft:*), a tag (#minecraft:raiders) or
+	#@superbwarfare_vehicles for the vehicles of Superb Warfare and its addons. An entry with ! in front leaves out what the others
+	#choose (!superbwarfare:drone). What a chosen entity rides is shown with it.
+	entities = ["minecraft:player", "@superbwarfare_vehicles", "!superbwarfare:vehicle_assembling_table", "infectious:ancient_zombie_boss", "prionmod:hive", "entomophobia:myiatic_cow", "the_eyes_are_back:destroyer", "the_flesh_that_hates:flesh_community", "phayriosisreborn:dreadmind", "spore:howitzer", "dyairdrop:transportplane", "dyairdrop:plane", "dyairdrop:airdrop", "dyairdrop:smallairdrop", "dyairdrop:weaponairdrop", "dyairdrop:medicalairdrop"]
+	#How far away they are shown, in blocks (each player sees at most as far as their own farRange).
+	#Range: 64 ~ 8192
+	range = 4096
+	#Most entities shown to one player at a time: players first, then the nearest.
+	#Range: 1 ~ 512
+	maxPerPlayer = 64
+	#Most KB a second sent to one player for this.
+	#Range: 4 ~ 1048576
+	kbpsPerPlayer = 64
+	#Don't show entities that no sky light reaches: in caves, cellars and closed rooms. Nobody could see them from afar, and a
+	#cheating client can't learn where they are.
+	hideUnderground = true
+	#Dimensions where none are shown, by id: ["minecraft:the_nether"].
+	excludedDimensions = []
+

@@ -1,0 +1,26 @@
+{
+  "name": "Jagdhund",
+  "icon": "spore:jagd_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 26,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:jagd",
+      "scale": 0.331,
+      "offset": 0.01,
+      "name": "Jagdhund",
+      "text": "A Tier 8 creature. 1314 health, 4 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/inf_husk)Infected Husk$() that has killed someone can turn into one after 5 minutes.$(li)A $(l:creatures/vigil)Vigil$() can bring one."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Goes underground and comes up next to you. Bullets can't hurt it down there.$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

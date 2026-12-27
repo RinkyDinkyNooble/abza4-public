@@ -1,0 +1,30 @@
+{
+  "name": "Hindenburg",
+  "icon": "spore:hinden_spawnegg",
+  "category": "patchouli:mobs",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:hindenburg",
+      "scale": 0.294,
+      "offset": -0.66,
+      "name": "Hindenburg",
+      "text": "A Tier 8 boss."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/reconstructor)Womb$() can grow into one, most often after a kill above height 90."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)22187 health, 5 armour.$(li)The cannons on its sides take three times the damage.$(li)About every two minutes it drops a bomb when it's above you. The bomb goes off after 4 seconds and reaches 30 blocks. Get away, or behind a wall.$(li)Kind: Flyer."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes twice the damage from shotguns and machine guns.$(li)Takes 75% less damage from sniper rifles and explosives.$(li)Heals if you stop attacking it."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "abza:block/clay_face/block",
+  "textures": {
+    "face": "abza:block/clay_face/2_open"
+  }
+}

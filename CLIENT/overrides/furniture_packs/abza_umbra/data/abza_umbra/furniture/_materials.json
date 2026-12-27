@@ -1,0 +1,30 @@
+{
+  "abza_umbra:block/void": {
+    "smoothness": 190,
+    "reflectance": 40
+  },
+  "abza_umbra:block/edge": {
+    "smoothness": 170,
+    "reflectance": 60
+  },
+  "abza_umbra:block/light": "glow",
+  "abza_umbra:block/sheet": {
+    "smoothness": 200,
+    "reflectance": 20,
+    "glow": 120
+  },
+  "abza_umbra:block/shut": {
+    "smoothness": 200,
+    "reflectance": 20,
+    "glow": 160
+  },
+  "abza_umbra:block/awake": "glow",
+  "abza_umbra:block/signs": {
+    "dark": {
+      "smoothness": 190,
+      "reflectance": 40
+    },
+    "bright": "glow",
+    "at": 0.3
+  }
+}

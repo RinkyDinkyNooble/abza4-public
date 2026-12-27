@@ -1,0 +1,97 @@
+// The Moon's bases: the profile of ad_astra:moon
+// Keys left out keep Lost Cities' defaults.
+{
+  "cities": {
+    // Chance a chunk is a base's centre
+    "cityChance": 0.006,
+    // A base's radius in blocks, rolled between these
+    "cityMinRadius": 30,
+    "cityMaxRadius": 110,
+    // How far from its centre a base still counts as base
+    "cityThreshold": 0.35,
+    // Every base on one level
+    "cityLevel0Height": 384
+  },
+  "lostcity": {
+    "description": "ABZA's Moon: Everwell's sealed bases",
+    // The icon on the world creation screen
+    "icon": "textures/gui/icon_space.png",
+    // The world style
+    "worldStyle": "abza:moon",
+    // A base's ground, in the upper half of the Moon's own
+    "groundLevel": 108,
+    // The rock under a base
+    "baseBlock": "ad_astra:moon_stone",
+    // No liquid
+    "liquidBlock": "minecraft:air",
+    // Chance a base's chunk off the roads holds a one-chunk building (the city style sets its own)
+    "buildingChance": 0.4,
+    // No parks on streets
+    "parkChance": 0.0,
+    // An open lot (no building, no road) is dust with one of the open lot parts
+    "openLotParkChance": 1.0,
+    // No ring of the street's block round an open lot
+    "parkBorder": false,
+    // An open lot level with the streets
+    "parkElevation": false,
+    // Nothing grows
+    "avoidFoliage": true,
+    // Avenues: a line every 8 chunks may hold one, every second line does
+    "primaryRoadSpacingX": 8,
+    "primaryRoadSpacingZ": 8,
+    "primaryRoadForceEvery": 2,
+    // Streets between two avenues: one or two each way, three chunks apart or more
+    "secondaryRoadMinCountX": 1,
+    "secondaryRoadMaxCountX": 2,
+    "secondaryRoadMinCountZ": 1,
+    "secondaryRoadMaxCountZ": 2,
+    "minimumRoadSeparation": 3,
+    "minimumRoadEdgeDistance": 2,
+    // Lanes: a short one in six blocks of ten
+    "tertiaryRoadChance": 0.6,
+    "tertiaryRoadMinLength": 2,
+    "tertiaryRoadMaxLength": 4,
+    // Highways in straight lines along chunk rows and columns
+    "highwayGenerationMode": "LEGACY",
+    // A highway row or column every 64 chunks
+    "highwayDistanceMask": 63,
+    // A row holds a highway where the noise is above this
+    "highwayPerlinFactor": -2.0,
+    // A highway needs a base at one of its ends
+    "highwayRequiresTwoCities": false,
+    // The freight line's stations underground only
+    "railwaySurfaceStationsEnabled": false,
+    // No rooms beside the freight line
+    "railwayDungeonChance": 0.0,
+    // No doorways cut between buildings, and no corridors under the streets
+    "buildingDoorwayChance": 0.0,
+    "corridorChance": 0.0,
+    // No bridges over liquid: there is none
+    "bridgeChance": 0.0,
+    // No fountains
+    "fountainChance": 0.0,
+    // Storeys: the minimum, the cap, and the random range that grows toward a base's centre
+    "buildingMinFloors": 0,
+    "buildingMaxFloors": 8,
+    "buildingMinFloorsChance": 1,
+    "buildingMaxFloorsChance": 5,
+    // Cellars come from each building's own range
+    "buildingMinCellars": 0,
+    "buildingMaxCellars": 0,
+    // Every building keeps what it was given
+    "buildingWithoutLootChance": 0.0,
+    // No spawners or loot of Lost Cities' own
+    "generateSpawners": false,
+    // Whole bases: no ruins, rubble, vines or stray leaves
+    "ruinChance": 0.0,
+    "rubbleLayer": false,
+    "vineChance": 0.0,
+    "randomLeafBlockChance": 0.0
+  },
+  "explosions": {
+    // No explosion damage
+    "explosionChance": 0.0,
+    "miniExplosionChance": 0.0
+  },
+  "public": false
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Infected Pillager",
+  "icon": "spore:inf_pillager_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:inf_pillager",
+      "scale": 0.802,
+      "offset": 0.11,
+      "name": "Infected Pillager",
+      "text": "A Tier 8 creature. 751 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you in the Burning Gardens.$(li)Up to 6 at a time."
+    }
+  ]
+}

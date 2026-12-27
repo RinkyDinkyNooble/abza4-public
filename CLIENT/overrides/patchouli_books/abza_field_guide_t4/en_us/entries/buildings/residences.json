@@ -1,0 +1,29 @@
+{
+  "name": "Residence tower",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:m16a4\",GunFireMode:\"BURST\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "category": "patchouli:buildings",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/moon_residences.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "2x2 chunk building. Common in the Moon's bases."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)5 $(l:people/garrison)Garrison soldiers$(), one of them their leader. They attack on sight.$(br2)One room needs a keycard."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:m16a4\",GunFireMode:\"BURST\",GunCurrentAmmoCount:0,HideFlags:61},abza:health_vial_t3,abza:amber_vial,sophisticatedbackpacks:backpack,tacz:ammo_box{Level:0},grapplemod:grapplinghook,superbwarfare:drone",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of money. Sometimes a backpack, an ammo box, a grappling hook, a drone, a health vial, an amber vial or a gun."
+    }
+  ]
+}

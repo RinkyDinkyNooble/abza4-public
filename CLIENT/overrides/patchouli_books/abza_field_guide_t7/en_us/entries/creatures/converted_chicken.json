@@ -1,0 +1,26 @@
+{
+  "name": "Converted Chicken",
+  "icon": "phayriosisreborn:spawn_converted_chicken",
+  "category": "patchouli:creatures",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:converted_chicken",
+      "scale": 0.651,
+      "offset": -0.09,
+      "name": "Converted Chicken",
+      "text": "A Tier 7 creature. 294 health, 2 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/scent_spewer)Scent Spewer$() calls them up while it hunts you.$(li)Hatches out of the egg a dead one leaves."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Leaves an egg when it dies. Break it before another one hatches.$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+    }
+  ]
+}

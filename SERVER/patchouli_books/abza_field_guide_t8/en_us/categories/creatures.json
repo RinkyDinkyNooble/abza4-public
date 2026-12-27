@@ -1,0 +1,6 @@
+{
+  "name": "Tier 8 creatures",
+  "description": "Where each one turns up. Most of their hits give you Mycelium Infection, which drains your food. They don't spawn on a lit block, but a cloud of spores in the air can call them to one. Throw frozen tumors to freeze them. The stronger ones need a few.",
+  "sortnum": 3,
+  "icon": "spore:infected_human_spawnegg"
+}

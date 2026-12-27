@@ -1,0 +1,30 @@
+{
+  "name": "Braurei",
+  "icon": "spore:braurei_spawnegg",
+  "category": "patchouli:minibosses",
+  "sortnum": 46,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:braurei",
+      "scale": 0.435,
+      "offset": 0.19,
+      "name": "Braurei",
+      "text": "A Tier 8 mini-boss. 3800 health, 6 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:mobs/proto)Proto Hivemind$() or a $(l:creatures/hivetumor)Hivetumor$() grows them around whoever it fights."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move. Throws potions up to 20 blocks.$(li)Every 15 seconds it strengthens the creatures within 32 blocks, or weakens you.$(li)Kind: Growth.$(li)Takes 75% more damage from machine guns and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 60% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

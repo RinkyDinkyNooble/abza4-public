@@ -1,0 +1,26 @@
+{
+  "name": "Scent Erupter",
+  "icon": "phayriosisreborn:spawn_scenteruptor",
+  "category": "patchouli:minibosses",
+  "sortnum": 67,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:scent_erupter",
+      "scale": 0.403,
+      "offset": 0.33,
+      "name": "Scent Erupter",
+      "text": "A Tier 7 mini-boss. 1997 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/scent_engulfer)Scent Engulfer$() can grow into one near a $(l:creatures/nucleus)Nucleus$(), or anywhere while a Hivemind or a $(l:mobs/dreadmind)Dreadmind$() is alive."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move. Every 5 seconds it calls a big converted creature.$(li)Kind: Growth.$(li)Takes 75% more damage from machine guns and explosives.$(li)Takes 60% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

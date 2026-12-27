@@ -1,0 +1,29 @@
+{
+  "name": "Healing house",
+  "icon": "abza:health_vial_t5",
+  "category": "patchouli:buildings",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/cinder_healing.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x2 chunk building. Uncommon in Cinder's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)4 creatures.$(li)An $(l:creatures/eye_protector)eYe Protector$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t5,abza:amber_vial",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of medicine, eYe Soul Essence and Nerve Strings. Sometimes a health vial or an amber vial."
+    }
+  ]
+}

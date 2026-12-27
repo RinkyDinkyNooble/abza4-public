@@ -1,0 +1,26 @@
+{
+  "name": "Flesh Hunter One",
+  "icon": "the_flesh_that_hates:plaquecreaturetwo_spawn_egg",
+  "category": "patchouli:minibosses",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_flesh_that_hates:plaquecreaturetwo",
+      "scale": 0.764,
+      "offset": 0.08,
+      "name": "Flesh Hunter One",
+      "text": "A Tier 6 mini-boss. 1049 health, 6 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A grown $(l:creatures/plaqueincubatorone)Flesh Incubator$() sends them out.$(li)A creature that has killed something can merge with two others into a Flesh Hunter One.$(li)You find it in every $(l:buildings/temple)temple$() and all $(l:buildings/tombs)tombs$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Its hit can grab you. You can't get more than a block away until one of you is dead."
+    }
+  ]
+}

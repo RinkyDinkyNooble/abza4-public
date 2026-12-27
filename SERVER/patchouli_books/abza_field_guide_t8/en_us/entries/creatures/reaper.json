@@ -1,0 +1,26 @@
+{
+  "name": "Reaper",
+  "icon": "spore:reaper_spawnegg",
+  "category": "patchouli:minibosses",
+  "sortnum": 54,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:reaper",
+      "scale": 0.749,
+      "offset": 0.24,
+      "name": "Reaper",
+      "text": "A Tier 8 mini-boss. 3800 health, 8 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/inf_diseased_villager)Infected Diseased Villager$() that has killed someone can turn into one after 5 minutes, if there is a $(l:mobs/proto)Proto Hivemind$() within 300 blocks."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Climbs walls. Its hits poison you.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives.$(li)Takes 60% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

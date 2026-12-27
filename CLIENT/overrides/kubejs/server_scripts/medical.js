@@ -22,8 +22,11 @@ function abzaAfflictionEffects() {
     return abzaMedical.effects
 }
 
-// The region a player stands in (0: none), from the biome's tags; on Earth outside every region, the last one
+// The region a player stands in (0: none): their planet's, or by the biome's tags; on Earth outside every region, the last
+// one there
 function abzaPlayerRegion(player) {
+    var planet = ABZA_PLANET_REGIONS[String(player.level.getDimension())]
+    if (planet) return planet
     var data = player.getPersistentData()
     var tags = player.serverLevel().getBiome(player.blockPosition()).tags().iterator()
     while (tags.hasNext()) {

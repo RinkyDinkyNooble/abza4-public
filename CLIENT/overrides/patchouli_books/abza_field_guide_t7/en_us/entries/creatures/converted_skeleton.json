@@ -1,0 +1,26 @@
+{
+  "name": "Converted Skeleton",
+  "icon": "phayriosisreborn:spawn_converted_skeleton",
+  "category": "patchouli:creatures",
+  "sortnum": 22,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:converted_skeleton",
+      "scale": 0.736,
+      "offset": 0.19,
+      "name": "Converted Skeleton",
+      "text": "A Tier 7 creature. 361 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Gets up when a $(l:creatures/converted_husk)Converted Husk$() dies."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Shoots you from up to 16 blocks away."
+    }
+  ]
+}

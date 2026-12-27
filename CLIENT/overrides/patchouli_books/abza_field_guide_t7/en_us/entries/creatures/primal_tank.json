@@ -1,0 +1,26 @@
+{
+  "name": "Primal Tank",
+  "icon": "phayriosisreborn:spawn_primal_tank",
+  "category": "patchouli:minibosses",
+  "sortnum": 66,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:primal_tank",
+      "scale": 0.241,
+      "offset": 0.69,
+      "name": "Primal Tank",
+      "text": "A Tier 7 mini-boss. 1222 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/nestbeacon_stage_3)Dreadbeacon$() calls them up.$(li)An $(l:creatures/infester)Infester$() near a $(l:creatures/nucleus)Nucleus$() can turn into one if your Threat is over 50."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Armoured.$(li)Takes 75% more damage from rifles and sniper rifles.$(li)Takes 60% less damage from pistols, submachine guns, shotguns and melee."
+    }
+  ]
+}

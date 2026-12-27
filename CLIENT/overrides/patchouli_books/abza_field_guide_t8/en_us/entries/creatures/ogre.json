@@ -1,0 +1,26 @@
+{
+  "name": "Ogre",
+  "icon": "spore:ogre_spawnegg",
+  "category": "patchouli:minibosses",
+  "sortnum": 53,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:ogre",
+      "scale": 0.308,
+      "offset": 0.45,
+      "name": "Ogre",
+      "text": "A Tier 8 mini-boss. 3994 health, 12 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:creatures/brute)Brute$() that has killed seven times turns into one after 10 minutes.$(li)A $(l:creatures/vigil)Vigil$() or a $(l:creatures/verva)Verwahrung$() can bring one."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Throws blocks at you every 10 seconds.$(li)One hit in five puts you on its back. Crouch to get loose.$(li)Kind: Armoured.$(li)Takes 75% more damage from rifles and sniper rifles.$(li)Takes 60% less damage from pistols, submachine guns, shotguns and melee."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Hexenmeister",
+  "icon": "spore:hevoker_spawnegg",
+  "category": "patchouli:minibosses",
+  "sortnum": 51,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:hevoker",
+      "scale": 0.717,
+      "offset": 0.11,
+      "name": "Hexenmeister",
+      "text": "A Tier 8 mini-boss. 3800 health, 10 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/inf_evoker)Infected Evoker$() that has killed seven times turns into one after 10 minutes.$(li)A $(l:creatures/vigil)Vigil$() or a $(l:creatures/verva)Verwahrung$() can bring one.$(li)The $(l:mobs/howitzer)Howitzer$() calls some up in its fight."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)You find it in every $(l:buildings/same)archive$(), every $(l:buildings/kept)gate house$(), every $(l:buildings/inside)hall$(), $(l:buildings/crown)Interloper's base$(), every $(l:buildings/giant)large house$(), every $(l:buildings/mirror)temple$() and every $(l:buildings/lying)tower$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Pulls you in from 14 to 24 blocks away if it sees you.$(li)Can play dead. Hit the totem on it within 10 seconds, or it gets up again.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 60% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

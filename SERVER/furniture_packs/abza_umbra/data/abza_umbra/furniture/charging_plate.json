@@ -1,0 +1,25 @@
+{
+  "name": "Umbral Charging Plate",
+  "facing": false,
+  "sound": "amethyst_block",
+  "light": 11,
+  "hardness": 50,
+  "resistance": 1200,
+  "tools": [],
+  "recipe": false,
+  "drops": false,
+  "mounts": [
+    "floor"
+  ],
+  "joins": "flat",
+  "hitbox": [
+    [
+      0,
+      0,
+      0,
+      16,
+      1,
+      16
+    ]
+  ]
+}

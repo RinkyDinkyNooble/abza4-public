@@ -1,0 +1,95 @@
+// Umbra's cities: the profile of abza:umbra
+// Keys left out keep Lost Cities' defaults.
+{
+  "cities": {
+    // Chance a chunk is a city's centre
+    "cityChance": 0.005,
+    // A city's radius in blocks, rolled between these
+    "cityMinRadius": 60,
+    "cityMaxRadius": 150,
+    // How far from its centre a city still counts as city
+    "cityThreshold": 0.35,
+    // Only on ground between these heights: the plains, over the frozen seas and under the hills
+    "cityMinHeight": 54,
+    "cityMaxHeight": 80,
+    // Every city on one level
+    "cityLevel0Height": 384
+  },
+  "lostcity": {
+    "description": "ABZA's Umbra: the harbour",
+    // The icon on the world creation screen
+    "icon": "textures/gui/icon_space.png",
+    // The world style
+    "worldStyle": "abza:umbra",
+    // A city's ground, twenty rows over the frozen seas
+    "groundLevel": 65,
+    // The rock under a street
+    "baseBlock": "ad_astra:glacio_stone",
+    // No liquid
+    "liquidBlock": "minecraft:air",
+    // Chance a lot no larger building took holds a one-chunk one
+    "buildingChance": 0.2,
+    // No parks on streets
+    "parkChance": 0.0,
+    // An open lot (no building, no road) always holds one of the open lot parts
+    "openLotParkChance": 1.0,
+    // No ring of the street's block round an open lot
+    "parkBorder": false,
+    // An open lot level with the streets
+    "parkElevation": false,
+    "avoidFoliage": false,
+    // Avenues: a line every 8 chunks may hold one, every second line does
+    "primaryRoadSpacingX": 8,
+    "primaryRoadSpacingZ": 8,
+    "primaryRoadForceEvery": 2,
+    // Streets between two avenues: one each way
+    "secondaryRoadMinCountX": 1,
+    "secondaryRoadMaxCountX": 1,
+    "secondaryRoadMinCountZ": 1,
+    "secondaryRoadMaxCountZ": 1,
+    "minimumRoadSeparation": 3,
+    "minimumRoadEdgeDistance": 2,
+    // Lanes: a short one in three blocks of ten
+    "tertiaryRoadChance": 0.3,
+    "tertiaryRoadMinLength": 2,
+    "tertiaryRoadMaxLength": 3,
+    // No bridges
+    "plannedPrimaryBridgeChance": 0.0,
+    // No highways
+    "highwayGenerationMode": "LEGACY",
+    "highwayDistanceMask": 0,
+    // No railways and no stations
+    "railwaysEnabled": false,
+    "railwayStationsEnabled": false,
+    "railwaySurfaceStationsEnabled": false,
+    "railwayDungeonChance": 0.0,
+    // No doorways cut between buildings, no corridors under the streets
+    "buildingDoorwayChance": 0.0,
+    "corridorChance": 0.0,
+    // No bridges and no fountains
+    "bridgeChance": 0.0,
+    "fountainChance": 0.0,
+    // Storeys: every building gives its own number
+    "buildingMinFloors": 0,
+    "buildingMaxFloors": 20,
+    "buildingMinFloorsChance": 1,
+    "buildingMaxFloorsChance": 5,
+    "buildingMinCellars": 0,
+    "buildingMaxCellars": 5,
+    // Every building keeps what it was given
+    "buildingWithoutLootChance": 0.0,
+    // No spawners or loot of Lost Cities' own
+    "generateSpawners": false,
+    // No tops cut off, no heaps of rubble, no vines or stray leaves
+    "ruinChance": 0.0,
+    "rubbleLayer": false,
+    "vineChance": 0.0,
+    "randomLeafBlockChance": 0.0
+  },
+  "explosions": {
+    // No blasts
+    "explosionChance": 0.0,
+    "miniExplosionChance": 0.0
+  },
+  "public": false
+}

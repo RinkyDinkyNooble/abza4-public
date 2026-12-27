@@ -1,0 +1,29 @@
+{
+  "name": "Arena",
+  "icon": "abza:health_vial_t6",
+  "category": "patchouli:buildings",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/eden_arena.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "4x4 chunk building. Uncommon in Eden's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)2 $(l:creatures/flesh_dog)Flesh Dogs$().$(li)A $(l:creatures/flesh_suffer)Flesh Suffer$().$(li)A $(l:mobs/plaquethreelegcreature)Flesh Hysterizer$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t6,abza:amber_vial,superbwarfare:legendary_blueprint_data_chip,the_flesh_that_hates:rotten_eye",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Lots of ingots and gems. Usually specimens and a health vial, and sometimes an amber vial or data chips."
+    }
+  ]
+}

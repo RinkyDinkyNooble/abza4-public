@@ -1,0 +1,30 @@
+{
+  "name": "Umarmer",
+  "icon": "spore:umarmed_spawnegg",
+  "category": "patchouli:minibosses",
+  "sortnum": 56,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:umarmed",
+      "scale": 0.785,
+      "offset": 0.01,
+      "name": "Umarmer",
+      "text": "A Tier 8 mini-boss. 3325 health, 6 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)A $(l:mobs/proto)Proto Hivemind$() or a $(l:creatures/hivetumor)Hivetumor$() grows them around whoever it fights.$(li)You find it in every $(l:buildings/same)archive$(), every $(l:buildings/kept)gate house$(), every $(l:buildings/inside)hall$(), all $(l:buildings/wheel)row houses$(), every $(l:buildings/mirror)temple$() and every $(l:buildings/lying)tower$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Doesn't move. Hits you from 4 blocks away, and sends a wave along the ground if you're farther.$(li)Grabs you within 2 blocks. Crouch to get loose.$(li)Kind: Growth.$(li)Takes 75% more damage from machine guns and explosives."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Takes 60% less damage from pistols, submachine guns and sniper rifles."
+    }
+  ]
+}

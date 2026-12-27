@@ -1,0 +1,26 @@
+{
+  "name": "Flying Eye Squid",
+  "icon": "the_eyes_are_back:flying_eye_squid_spawn",
+  "category": "patchouli:creatures",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "the_eyes_are_back:flying_eye_squid",
+      "scale": 0.162,
+      "offset": -0.11,
+      "name": "Flying Eye Squid",
+      "text": "A Tier 5 creature. 132 health, 3 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Cinder.$(li)Up to 4 at a time."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Its hits often blind you for 4 seconds.$(li)Kind: Flyer.$(li)Takes 50% more damage from shotguns and machine guns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+ "copies": {
+  "name": "Interloper's Copies",
+  "icon": "cup",
+  "items": [
+   "cup",
+   "jar_lidded",
+   "jar_fallen"
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Converted Pillager",
+  "icon": "phayriosisreborn:spawn_converted_pillager",
+  "category": "patchouli:creatures",
+  "sortnum": 18,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:converted_pillager",
+      "scale": 0.601,
+      "offset": 0.27,
+      "name": "Converted Pillager",
+      "text": "A Tier 7 creature. 361 health, 2 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Umbra.$(li)Up to 2 at a time."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Runner.$(li)Takes 50% more damage from submachine guns and shotguns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}

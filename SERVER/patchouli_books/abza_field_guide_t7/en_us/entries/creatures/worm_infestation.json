@@ -1,0 +1,26 @@
+{
+  "name": "Infestation Worm",
+  "icon": "phayriosisreborn:spawn_worm_infestation",
+  "category": "patchouli:creatures",
+  "sortnum": 38,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:worm_infestation",
+      "scale": 0.358,
+      "offset": 0.76,
+      "name": "Infestation Worm",
+      "text": "A Tier 7 creature. 361 health, 10 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Comes up out of the ground around you while you are Infested.$(li)Stepping on a Veiny Cyst does that. So can a $(l:creatures/nestnetwork_stage_2)Hivenetwork$()'s hit or an $(l:mobs/immaculate_kingdom)Immaculate Kingdom$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Bursts 2 seconds after it comes up, up to 5 blocks away. $(l:creatures/phayrector)Phayrectors$() come out.$(li)Kind: Volatile.$(li)Takes 50% more damage from pistols and rifles.$(li)Takes 40% less damage from shotguns and melee."
+    }
+  ]
+}

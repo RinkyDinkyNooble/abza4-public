@@ -1,0 +1,47 @@
+{
+    "Id": 139090,
+    "ModRev": 18,
+    "Type": 3,
+    "Title": "Try the bed",
+    "Text": "A guard at the airfield wants to know what it's like to sleep in the crew quarters: the round towers of dark glass, a white ribbon winding up them, in the desert's cities. Go inside one, then tell them what you heard.",
+    "CompleteText": "And what did you hear? (They wait. They go on waiting.) Nothing. Not a boot, not a cough, nobody wanting to know who's had their socks. (They put eleven slips of paper back in their pocket.) What would I do with that? Who'd I swap with? No. A deal's a deal. Here.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "saros__money_mod:euro_500",
+                "Count": 1b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 2,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": -1,
+        "OptionFaction2Points": 0,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestLocation": "The crew quarters: ",
+    "QuestLocation2": "",
+    "QuestLocation3": ""
+}

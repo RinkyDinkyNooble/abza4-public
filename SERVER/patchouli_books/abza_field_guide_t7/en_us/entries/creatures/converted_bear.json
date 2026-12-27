@@ -1,0 +1,26 @@
+{
+  "name": "Converted Bear",
+  "icon": "phayriosisreborn:spawn_converted_bear",
+  "category": "patchouli:creatures",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:converted_bear",
+      "scale": 0.514,
+      "offset": 0.38,
+      "name": "Converted Bear",
+      "text": "A Tier 7 creature. 723 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns anywhere on Umbra, mostly in caves."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Obelisk",
+  "icon": "the_flesh_that_hates:lungs",
+  "category": "patchouli:buildings",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/eden_obelisk.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Common in Eden's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)Sometimes a $(l:creatures/flesh_howler)Flesh Howler$()."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "the_flesh_that_hates:lungs",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Sometimes specimens."
+    }
+  ]
+}

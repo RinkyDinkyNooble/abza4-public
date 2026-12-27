@@ -1,0 +1,42 @@
+{
+  "variants": {
+    "facing=north": [
+      {
+        "model": "abza:block/counted/terracotta_face"
+      },
+      {
+        "model": "abza:block/counted/terracotta_face_2"
+      }
+    ],
+    "facing=east": [
+      {
+        "model": "abza:block/counted/terracotta_face",
+        "y": 90
+      },
+      {
+        "model": "abza:block/counted/terracotta_face_2",
+        "y": 90
+      }
+    ],
+    "facing=south": [
+      {
+        "model": "abza:block/counted/terracotta_face",
+        "y": 180
+      },
+      {
+        "model": "abza:block/counted/terracotta_face_2",
+        "y": 180
+      }
+    ],
+    "facing=west": [
+      {
+        "model": "abza:block/counted/terracotta_face",
+        "y": 270
+      },
+      {
+        "model": "abza:block/counted/terracotta_face_2",
+        "y": 270
+      }
+    ]
+  }
+}

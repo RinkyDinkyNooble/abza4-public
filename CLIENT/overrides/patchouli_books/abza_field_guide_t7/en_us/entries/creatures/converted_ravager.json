@@ -1,0 +1,26 @@
+{
+  "name": "Converted Ravager",
+  "icon": "phayriosisreborn:spawn_converted_ravager",
+  "category": "patchouli:creatures",
+  "sortnum": 20,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:converted_ravager",
+      "scale": 0.346,
+      "offset": 0.19,
+      "name": "Converted Ravager",
+      "text": "A Tier 7 creature. 960 health, 10 armour. Hits hard."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Umbra.$(li)One at a time."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+    }
+  ]
+}

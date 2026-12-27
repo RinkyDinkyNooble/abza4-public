@@ -1,0 +1,58 @@
+{
+    "Id": 159060,
+    "ModRev": 18,
+    "Type": 1,
+    "Title": "A chair with arms",
+    "Text": "The soldier by the lock at Cinder's camp wants the armchair in the mess kept free, for the one it belongs to. Ask the cook.",
+    "CompleteText": "So there's this dish on it, and we're all standing up to eat, and nobody says why, and in comes you know who, and the cook lifts the dish off. (They hold two fingers a little way apart.) That much of a smile. I saw it.",
+    "CompleterNpc": "",
+    "NextQuestId": -1,
+    "RewardExp": 0,
+    "Rewards": {
+        "NpcMiscInv": [
+            {
+                "Slot": 0b,
+                "id": "tacz:ammo",
+                "Count": 30b,
+                "tag": {
+                    "AmmoId": "abza:cinder_heavy"
+                }
+            },
+            {
+                "Slot": 1b,
+                "id": "saros__money_mod:euro_200",
+                "Count": 2b
+            }
+        ]
+    },
+    "QuestCommand": "",
+    "RandomReward": 0b,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
+    "QuestFactionPoints": {
+        "OptionFactions1": 3,
+        "OptionFaction1Points": 50,
+        "DecreaseFaction1Points": 0b,
+        "OptionFactions2": 2,
+        "OptionFaction2Points": 25,
+        "DecreaseFaction2Points": 0b
+    },
+    "QuestMail": {
+        "Subject": "",
+        "MailQuest": -1,
+        "BeenRead": 0b,
+        "MailItems": [
+        ],
+        "Sender": "",
+        "Message": {
+        },
+        "Time": 0L,
+        "TimePast": 0L
+    },
+    "QuestDialogs": [
+        {
+            "Slot": 0,
+            "Integer": 159067
+        }
+    ]
+}

@@ -16,7 +16,7 @@ const ABZA_MUSIC = {
     lost: 300,                  // ticks the music outlasts a fight that has stopped
     rest: 180,                  // ticks after a boss's death before another moment
     dawn: 140,                  // ticks from a horde night's end to the dawn
-    last: 'spore:howitzer',     // the boss with the last boss's music
+    last: 'spore:howitzer',     // the boss with the last boss's music; every other final boss has the grand one
     below: 62                   // the height under which a place without sky light is underground
 }
 
@@ -35,7 +35,8 @@ EntityEvents.spawned(event => {
     var row = global.ABZA_MOBS[id]
     if (!row || (row[1] != 'boss' && row[1] != 'final')) return
     global.ABZA_MUSIC_BOSSES[String(entity.getStringUuid())] = {
-        entity: entity, final: row[1] == 'final', moment: id == ABZA_MUSIC.last ? 'final_boss' : 'boss', fighting: false
+        entity: entity, final: row[1] == 'final', fighting: false,
+        moment: id == ABZA_MUSIC.last ? 'final_boss' : row[1] == 'final' ? 'boss_grand' : 'boss'
     }
 })
 

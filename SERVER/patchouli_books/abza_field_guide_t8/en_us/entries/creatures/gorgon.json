@@ -1,0 +1,30 @@
+{
+  "name": "Gorgon",
+  "icon": "spore:gorgon_spawnegg",
+  "category": "patchouli:creatures",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:gorgon",
+      "scale": 0.681,
+      "offset": 0.29,
+      "name": "Gorgon",
+      "text": "A Tier 8 creature. 1877 health, 10 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)An $(l:creatures/inf_witch)Infected Witch$() that has killed someone can turn into one after 5 minutes.$(li)A $(l:creatures/vigil)Vigil$() can bring one.$(li)The $(l:mobs/howitzer)Howitzer$() calls some up in its fight."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)You find it in every $(l:buildings/same)archive$(), every $(l:buildings/lure)courtyard house$(), every $(l:buildings/kept)gate house$(), every $(l:buildings/inside)hall$(), all $(l:buildings/stack)homes$(), $(l:buildings/crown)Interloper's base$(), every $(l:buildings/giant)large house$(), all $(l:buildings/wheel)row houses$(), every $(l:buildings/seventh)small house$(), every $(l:buildings/mirror)temple$(), all $(l:buildings/seedbed)terraced houses$() and every $(l:buildings/lying)tower$(), and sometimes in a $(l:buildings/doors)narrow tower$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Breathes spores at you if it sees you within 25 blocks. They never miss, and they slow and blind you. Get behind something."
+    }
+  ]
+}

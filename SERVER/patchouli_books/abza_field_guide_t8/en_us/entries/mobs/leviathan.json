@@ -1,0 +1,30 @@
+{
+  "name": "Leviathan",
+  "icon": "spore:levi_spawnegg",
+  "category": "patchouli:mobs",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "spore:leviathan",
+      "scale": 0.18,
+      "offset": 0.62,
+      "name": "Leviathan",
+      "text": "A Tier 8 boss."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Rarely, a $(l:creatures/reconstructor)Womb$() grows into one."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)24960 health, 12 armour.$(li)Its head takes half the damage, but twice as much while it spits.$(li)Kind: Armoured.$(li)Takes twice the damage from rifles and sniper rifles.$(li)Takes 75% less damage from pistols, submachine guns, shotguns and melee."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)Heals if you stop attacking it."
+    }
+  ]
+}

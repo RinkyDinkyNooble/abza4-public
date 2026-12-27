@@ -1,0 +1,26 @@
+{
+  "name": "Immaculate Bomber",
+  "icon": "phayriosisreborn:spawnimmaculatebomber",
+  "category": "patchouli:minibosses",
+  "sortnum": 60,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:immaculate_bomber",
+      "scale": 0.186,
+      "offset": -1.58,
+      "name": "Immaculate Bomber",
+      "text": "A Tier 7 mini-boss. 1426 health, 10 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Hatches from an egg that can grow out of a dead $(l:creatures/phayrector)Phayrector$()'s mound.$(li)A $(l:creatures/nestbeacon_stage_3)Dreadbeacon$() calls them up.$(li)The $(l:mobs/dreadmind)Dreadmind$() can call one up in its fight."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Drops a $(l:creatures/bomb)Bomb$() at you every 4 seconds.$(li)Bursts when it dies. Kill it from more than 7 blocks away.$(li)Kind: Flyer.$(li)Takes 75% more damage from shotguns and machine guns.$(li)Takes 60% less damage from sniper rifles and explosives."
+    }
+  ]
+}

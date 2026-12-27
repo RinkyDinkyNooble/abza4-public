@@ -1,0 +1,29 @@
+{
+  "name": "Archive",
+  "icon": "abza:health_vial_t8",
+  "category": "patchouli:buildings",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/interloper_same.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "3x2 chunk building. Uncommon in Interloper's cities."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Who's inside",
+      "text": "$(li)6 creatures.$(li)An $(l:creatures/umarmed)Umarmer$().$(li)A $(l:creatures/hevoker)Hexenmeister$(), asleep."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "abza:health_vial_t8,abza:amber_vial,superbwarfare:virtual_blueprint_data_chip,spore:corrosive_sack",
+      "link_recipe": false,
+      "title": "Notable loot",
+      "text": "Seeds, and lots of food and gems. Usually a health vial, and sometimes specimens, an amber vial or data chips."
+    }
+  ]
+}

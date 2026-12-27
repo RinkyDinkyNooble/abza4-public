@@ -55,6 +55,26 @@
             "OptionSlot": 3,
             "Option": {
                 "OptionType": 1,
+                "Title": "Primordial mindtissue.",
+                "Dialog": 5624,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            }
+        },
+        {
+            "OptionSlot": 4,
+            "Option": {
+                "OptionType": 1,
+                "Title": "A mindshell.",
+                "Dialog": 5625,
+                "DialogCommand": "",
+                "DialogColor": 14737632
+            }
+        },
+        {
+            "OptionSlot": 5,
+            "Option": {
+                "OptionType": 1,
                 "Title": "Something else.",
                 "Dialog": 5610,
                 "DialogCommand": "",

@@ -1,0 +1,20 @@
+{
+  "name": "Hive Core",
+  "icon": "the_eyes_are_back:hive_core",
+  "category": "patchouli:buildings",
+  "sortnum": 99,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "the_eyes_are_back:hive_core",
+      "link_recipe": false,
+      "title": "Hive Core",
+      "text": "Break it with an iron axe or better and it drops an Eye Core. A pickaxe gets you nothing.$(br2)Major Bello pays $1,000 for every Eye Core, at $(l:buildings/camp)Cinder's joint camp$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find one",
+      "text": "$(li)One in every $(l:buildings/healing)healing house$(), $(l:buildings/lens)lens house$(), $(l:buildings/offering)offering house$() and $(l:buildings/temple)temple$().$(li)One in the $(l:buildings/observatory)observatory$()."
+    }
+  ]
+}

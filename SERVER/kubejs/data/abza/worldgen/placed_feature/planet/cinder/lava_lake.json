@@ -6,7 +6,106 @@
       "chance": 5
     },
     {
-      "type": "minecraft:in_square"
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:constant",
+        "value": {
+          "absolute": 52
+        }
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:all_of",
+        "predicates": [
+          {
+            "type": "minecraft:matching_blocks",
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "blocks": [
+              "minecraft:air",
+              "minecraft:cave_air",
+              "minecraft:lava",
+              "ad_astra:mars_stone",
+              "ad_astra:mars_sand",
+              "minecraft:tuff",
+              "minecraft:gravel"
+            ]
+          },
+          {
+            "type": "minecraft:matching_blocks",
+            "offset": [
+              15,
+              0,
+              0
+            ],
+            "blocks": [
+              "minecraft:air",
+              "minecraft:cave_air",
+              "minecraft:lava",
+              "ad_astra:mars_stone",
+              "ad_astra:mars_sand",
+              "minecraft:tuff",
+              "minecraft:gravel"
+            ]
+          },
+          {
+            "type": "minecraft:matching_blocks",
+            "offset": [
+              0,
+              0,
+              15
+            ],
+            "blocks": [
+              "minecraft:air",
+              "minecraft:cave_air",
+              "minecraft:lava",
+              "ad_astra:mars_stone",
+              "ad_astra:mars_sand",
+              "minecraft:tuff",
+              "minecraft:gravel"
+            ]
+          },
+          {
+            "type": "minecraft:matching_blocks",
+            "offset": [
+              15,
+              0,
+              15
+            ],
+            "blocks": [
+              "minecraft:air",
+              "minecraft:cave_air",
+              "minecraft:lava",
+              "ad_astra:mars_stone",
+              "ad_astra:mars_sand",
+              "minecraft:tuff",
+              "minecraft:gravel"
+            ]
+          },
+          {
+            "type": "minecraft:matching_blocks",
+            "offset": [
+              8,
+              0,
+              8
+            ],
+            "blocks": [
+              "minecraft:air",
+              "minecraft:cave_air",
+              "minecraft:lava",
+              "ad_astra:mars_stone",
+              "ad_astra:mars_sand",
+              "minecraft:tuff",
+              "minecraft:gravel"
+            ]
+          }
+        ]
+      }
     },
     {
       "type": "minecraft:heightmap",

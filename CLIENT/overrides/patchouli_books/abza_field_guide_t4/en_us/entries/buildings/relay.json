@@ -1,0 +1,17 @@
+{
+  "name": "Relay spire",
+  "icon": "ad_astra:radio",
+  "category": "patchouli:buildings",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:image",
+      "images": [
+        "abza:textures/book/moon_relay.png"
+      ],
+      "title": "Top-down map view",
+      "border": true,
+      "text": "1x1 chunk building. Uncommon on the Moon, outside its bases."
+    }
+  ]
+}

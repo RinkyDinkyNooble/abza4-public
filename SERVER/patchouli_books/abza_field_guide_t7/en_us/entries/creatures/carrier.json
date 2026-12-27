@@ -1,0 +1,26 @@
+{
+  "name": "Carrier",
+  "icon": "phayriosisreborn:spawn_carrier",
+  "category": "patchouli:creatures",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:carrier",
+      "scale": 0.167,
+      "offset": -0.29,
+      "name": "Carrier",
+      "text": "A Tier 7 creature. 361 health, 5 armour."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Umbra.$(li)Up to 2 at a time."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Bursts when it dies, and $(l:creatures/phayrector)Phayrectors$() come out. Kill it from more than 4 blocks away.$(li)Kind: Volatile.$(li)Takes 50% more damage from pistols and rifles.$(li)Takes 40% less damage from shotguns and melee."
+    }
+  ]
+}

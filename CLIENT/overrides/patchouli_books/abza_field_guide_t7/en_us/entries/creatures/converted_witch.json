@@ -1,0 +1,26 @@
+{
+  "name": "Converted Witch",
+  "icon": "phayriosisreborn:spawn_converted_witch",
+  "category": "patchouli:creatures",
+  "sortnum": 28,
+  "pages": [
+    {
+      "type": "patchouli:entity",
+      "entity": "phayriosisreborn:converted_witch",
+      "scale": 0.601,
+      "offset": 0.27,
+      "name": "Converted Witch",
+      "text": "A Tier 7 creature. 452 health, 2 armour. Hits weakly."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Where to find it",
+      "text": "$(li)Spawns near you anywhere on Umbra.$(li)One at a time.$(li)You find it in every $(l:buildings/leaf)leaf$(), every $(l:buildings/monolith)monolith$(), all $(l:buildings/rings)rings$(), the $(l:buildings/slip)slip$(), every $(l:buildings/trunk)trunk$() and every $(l:buildings/works)tusk works$(), and sometimes in a $(l:buildings/dome)dome$()."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Fighting it",
+      "text": "$(li)Strengthens the converted creatures within 20 blocks of it. Kill it first.$(li)Kind: Runner.$(li)Takes 50% more damage from submachine guns and shotguns.$(li)Takes 40% less damage from sniper rifles and explosives."
+    }
+  ]
+}
