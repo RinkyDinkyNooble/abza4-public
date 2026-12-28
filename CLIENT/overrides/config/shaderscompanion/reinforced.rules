@@ -1,0 +1,5 @@
+# SecurityCraft's reinforced blocks: the material class of the plain block
+
+concrete securitycraft:reinforced_white_concrete securitycraft:reinforced_light_gray_concrete securitycraft:reinforced_gray_concrete
+glazed securitycraft:reinforced_quartz_stairs
+polished securitycraft:reinforced_smooth_stone

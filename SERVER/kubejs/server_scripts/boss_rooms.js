@@ -25,7 +25,8 @@
 //                                      floor's top row down, hall the radius of the floor round it
 // A mark belongs to the nearest wake cell within ABZA_BOSS_ROOM_REACH blocks across. Keycard readers and keypads
 // placed "disabled" in a room (building_commands.js) are its exits, enabled when the boss dies. The boss of a room with
-// a lid and no such lock carries no keycard.
+// a lid and no such lock carries no keycard. The bosses of the places that stand once a world come back (ABZA_BOSS_BACK): once
+// everybody has left, a player who steps into the room finds its lids whole and the boss awake.
 const $AbzaBossUuid = Java.loadClass('java.util.UUID')
 const $AbzaBossEffects = Java.loadClass('net.minecraft.world.effect.MobEffects')
 const $AbzaBossEffect = Java.loadClass('net.minecraft.world.effect.MobEffectInstance')
@@ -172,6 +173,11 @@ const ABZA_BOSS_HOWITZER = {
     crack: 'betterblockz:cyberlight_secret_blockz_9',
     parting: { after: 2, ring: 3, float: 60 }
 }
+// The bosses that come back, those of the regions from FROM on. Everybody has left once no player is within AWAY blocks across.
+// After that the boss is there again for a player without its region's reward, and for one who has it DAYS days after its death.
+// Not while a player is within UNDER rows below a pore's lid, within LID blocks of any other lid, or beside the room and not in
+// it: within ROUND blocks across, from LOW rows under its floor to OVER rows over its waking box
+const ABZA_BOSS_BACK = { from: 5, away: 64, days: 3, under: 40, lid: 6, round: 12, low: 8, over: 2 }
 // The creatures that bring a dead one of the flesh back, kept out of all of its boss's building
 const ABZA_BOSS_REVIVERS = ['the_flesh_that_hates:flesh_justice', 'the_flesh_that_hates:flesh_cocoon']
 // A way in: seconds from the boss's waking to its shutting, and seconds without a player in the room to its opening; its
@@ -372,6 +378,7 @@ function abzaBossWake(level, rooms, room, key) {
     }
     if (String(boss.type) == ABZA_BOSS_DREADMIND.id) abzaBossBlind(boss)
     if (String(boss.type) == ABZA_BOSS_HOWITZER.id) abzaBossReady(boss)
+    abzaBossMarks(rooms, key, 'lid').forEach(cell => abzaBossLidKeep(level, cell))
     room.woke = true
     room.uuid = String(boss.getStringUuid())
     abzaBossSave(level.getServer())
@@ -1128,6 +1135,53 @@ function abzaBossParting(level, rooms, key, room) {
     global.ABZA_BOSS_PARTINGS[key] = { level: level, room: room, pore: pore, ticks: 0, next: 0 }
 }
 
+// A dead boss's room, every second: left when no player is near, and asleep again, its lids whole and its mouths no longer covered, when a player
+// the boss comes back for stands in it after that
+function abzaBossBack(level, rooms, key, room) {
+    var back = ABZA_BOSS_BACK, pore = abzaBossMarks(rooms, key, 'pore')[0], lids = abzaBossMarks(rooms, key, 'lid')
+    if (pore && !room.opened) return
+    var near = 0, beside = 0, due = false, stage = 'abza_final_t' + room.region
+    var late = room.died === undefined || Number(level.getTime()) - room.died >= back.days * 24000
+    level.getPlayers().forEach(player => {
+        if (player.isSpectator()) return
+        var across = abzaBossAcross(pore || room, player.getX(), player.getZ()), inside = abzaBossInBox(room, player)
+        if (across <= back.away) near++
+        if (pore && across <= pore.box[0] + 1 && player.getY() < pore.y - 0.5 && player.getY() > pore.y - back.under) beside++
+        if (lids.length > 0 && !inside && abzaBossBeside(room, player)) beside++
+        if (lids.some(cell => abzaBossAtLid(cell, player, inside ? 1 : back.lid))) beside++
+        if (player.isAlive() && inside && (late || !player.stages.has(stage))) due = true
+    })
+    if (!room.left) {
+        if (near > 0) return
+        room.left = true
+        return abzaBossSave(level.getServer())
+    }
+    if (!due || beside > 0 || String(level.getDifficulty().getKey()) == 'peaceful') return
+    if (pore) {
+        if (!level.isAreaLoaded(new BlockPos(pore.x, pore.y, pore.z), pore.box[2])) return
+        abzaBossFloor(level, pore).shown = -1
+    }
+    if (!lids.every(cell => abzaBossLidKept(level, cell))) return
+    lids.forEach(cell => abzaBossLidBack(level, cell))
+    abzaBossMarks(rooms, key, 'mouth').forEach(mouth => { mouth.shut = false })
+    room.dead = room.woke = room.opened = room.left = false
+    room.wave = room.cracks = 0
+    abzaBossSave(level.getServer())
+}
+
+// Whether a player is close round a room at its height
+function abzaBossBeside(room, player) {
+    var back = ABZA_BOSS_BACK, up = player.getY() - room.y
+    return Math.abs(player.getX() - room.x - 0.5) <= room.r + back.round && Math.abs(player.getZ() - room.z - 0.5) <= room.r + back.round &&
+        up >= -back.low && up <= room.h + back.over
+}
+
+// Whether a player is within so many blocks of a lid's box
+function abzaBossAtLid(cell, player, blocks) {
+    var box = abzaBossBox(cell), at = [player.getX(), player.getY(), player.getZ()]
+    return at.every((v, i) => v >= box[i][0] - blocks - (i == 1 ? 2 : 0) && v <= box[i][1] + 1 + blocks)
+}
+
 function abzaBossPart(key, part) {
     var how = ABZA_BOSS_HOWITZER.parting, level = part.level, pore = part.pore, room = part.room
     var floor = abzaBossFloor(level, pore), radius = pore.box[0]
@@ -1537,6 +1591,59 @@ function abzaBossOpen(level, cell) {
         $AbzaBossSounds.WITHER_BREAK_BLOCK, $AbzaBossSoundSource.BLOCKS, 4.0, 0.6)
 }
 
+function abzaBossLidName(cell) {
+    return `abza_boss_lid ${cell.dim} ${cell.x} ${cell.y} ${cell.z}`
+}
+
+// Whether every cell of a mark's box is loaded: its corners stand for it
+function abzaBossBoxLoaded(level, cell) {
+    var box = abzaBossBox(cell)
+    return box[0].every(x => box[2].every(z => level.isLoaded(new BlockPos(x, cell.y, z))))
+}
+
+// A lid as it stands before it breaks for the first time: each block's state once, and one sign a cell of its box, a point for an
+// empty one; kept in the world's data by the mark's cell
+function abzaBossLidKeep(level, cell) {
+    var data = level.getServer().persistentData, name = abzaBossLidName(cell)
+    if (data.contains(name) || !abzaBossBoxLoaded(level, cell)) return
+    var states = [], signs = '', list = new $AbzaBossList()
+    abzaBossCells(cell, pos => {
+        var state = level.getBlockState(pos)
+        if (state.isAir()) {
+            signs += '.'
+            return
+        }
+        var n = states.findIndex(other => other.equals(state))
+        if (n < 0) {
+            n = states.push(state) - 1
+            list.add($AbzaBossNbt.writeBlockState(state))
+        }
+        signs += ABZA_BOSS_SIGNS[n]
+    })
+    if (states.length == 0) return
+    var kept = new $AbzaBossTag()
+    kept.put('states', list)
+    kept.putString('cells', signs)
+    data.put(name, kept)
+}
+
+// Whether a lid can be laid again now
+function abzaBossLidKept(level, cell) {
+    return level.getServer().persistentData.contains(abzaBossLidName(cell)) && abzaBossBoxLoaded(level, cell)
+}
+
+// A lid laid again as it stood
+function abzaBossLidBack(level, cell) {
+    var kept = level.getServer().persistentData.getCompound(abzaBossLidName(cell)), lookup = $AbzaBossBuiltIn.BLOCK.asLookup()
+    var list = kept.getList('states', 10), signs = String(kept.getString('cells')), states = [], n = 0
+    for (var i = 0; i < list.size(); i++) states.push($AbzaBossNbt.readBlockState(lookup, list.getCompound(i)))
+    abzaBossCells(cell, pos => {
+        var sign = signs[n++]
+        if (sign && sign != '.') level.setBlock(pos, states[ABZA_BOSS_SIGNS.indexOf(sign)], 18)
+    })
+    level.playSound(null, cell.x, cell.y, cell.z, $AbzaBossSounds.STONE_PLACE, $AbzaBossSoundSource.BLOCKS, 4.0, 0.5)
+}
+
 // The boss's death: the room's exits enabled and its lids opened, the way out filled, and the players in the room told
 function abzaBossDied(level, key) {
     var server = level.getServer()
@@ -1544,6 +1651,8 @@ function abzaBossDied(level, key) {
     var room = rooms.wakes[key]
     if (!room || room.dead) return
     room.dead = true
+    room.left = false
+    room.died = Number(level.getTime())
     delete global.ABZA_BOSS_FULL[key]
     abzaBossSave(server)
     var enable = new $AbzaBossTag()
@@ -1554,6 +1663,7 @@ function abzaBossDied(level, key) {
         if (blockEntity) abzaMergeBlockData(blockEntity, enable)
         else console.error(`boss_rooms.js: no exit to enable at ${cell.dim} ${cell.x} ${cell.y} ${cell.z}`)
     })
+    abzaBossMarks(rooms, key, 'lid').forEach(cell => abzaBossLidKeep(level, cell))
     abzaBossMarks(rooms, key, 'lid').forEach(cell => abzaBossOpen(level, cell))
     abzaBossGate(level, rooms, key, false)
     if (abzaBossMarks(rooms, key, 'light').length > 0) {
@@ -1688,6 +1798,21 @@ ServerEvents.tick(event => {
             abzaBossHowitzer(level, rooms, boss, key, room, share)
             if (String(boss.type) != ABZA_BOSS_HOWITZER.id) abzaBossReach(server, boss)
         })
+    })
+})
+
+// Every second, in worlds with nobody in them too: the rooms whose boss comes back
+ServerEvents.tick(event => {
+    var server = event.server
+    if (server.getTickCount() % 20 != 10) return
+    var rooms = abzaBossRooms(server)
+    Object.keys(rooms.wakes).forEach(key => {
+        var room = rooms.wakes[key]
+        if (!room.dead) return
+        var level = server.getLevel(room.dim)
+        if (!level) return
+        if (room.region === undefined) room.region = Number(abzaCellRegion(level, new BlockPos(room.x, room.y, room.z)))
+        if (room.region >= ABZA_BOSS_BACK.from) abzaBossBack(level, rooms, key, room)
     })
 })
 

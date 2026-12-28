@@ -10,6 +10,7 @@
 - 73 new buildings: 13 on the Moon, 14 on Cinder, 15 on Eden, 15 on Umbra and 16 on Interloper. Each world has its own streets, its own style and its own loot.
 - The Moon has bases with sealed rooms that hold their own air.
 - Each planet's final boss waits in a place of its own that stands once in the world.
+- The planets' final bosses can be fought again: right away by players who haven't beaten them, after three days by those who have.
 - The Moon's station and a camp on each planet are safe. They have traders, guards for hire and work, and a radio call gives you their place when you land.
 - Bosses and camps no longer appear near you on the planets, and their creatures no longer drop finds. The cities hold the loot now, health vials included.
 - The keycard for the Badlands' core vaults is in the Moon's station.
@@ -26,6 +27,7 @@
 - A Field Guide for each of Tiers 4 to 8, sold in its own world. The guides for Tiers 1 to 3 say how common each building really is.
 - 25 new steps in the questbook: medicine from Tier 2 on, each planet's camp, the later machines, and tools it never mentioned, like the crowbar.
 - Each planet's final boss step says who can show you the way.
+- A last step appears in the questbook once every vaccine and the last boss are done. It rolls the credits.
 - Five new loading tips about space.
 
 **Gear and tech**

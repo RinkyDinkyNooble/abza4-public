@@ -52,7 +52,7 @@ global.ABZA_MEDICAL = {
             "effect": "abza:affliction_t8",
             "name": "Spore Lung",
             "region": "the Tier 8 region",
-            "colour": 11022918
+            "colour": 13649759
         }
     },
     "vaccines": {
@@ -89,7 +89,7 @@ global.ABZA_MEDICAL = {
         "abza:vaccine_t8": {
             "region": 8,
             "name": "Spore Lung Vaccine",
-            "colour": 11022918
+            "colour": 13649759
         }
     },
     "reagents": {
@@ -149,7 +149,7 @@ global.ABZA_MEDICAL = {
         },
         "abza:antigen_t8": {
             "name": "Mycelium Spores",
-            "colour": 11022918
+            "colour": 13649759
         }
     },
     "rest": {

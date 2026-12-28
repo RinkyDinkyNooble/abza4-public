@@ -1,6 +1,6 @@
 // Item tooltips: the tier an item can be crafted in, in that tier's colour; a note for some items; and, in
 // dark grey, an earlier tier it can be found in
-const TIER_COLOURS = {"1": 10212186, "2": 7329512, "3": 14725184, "4": 13158600, "5": 14708778, "6": 5223306, "7": 9417945, "8": 11022918}
+const TIER_COLOURS = {"1": 10212186, "2": 7329512, "3": 14725184, "4": 13158600, "5": 14708778, "6": 5223306, "7": 9417945, "8": 13649759}
 
 function tierLines(entry) {
     const lines = []

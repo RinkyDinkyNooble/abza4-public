@@ -685,6 +685,40 @@
 			x: 28.0d
 			y: 0.0d
 		}
+		{
+			dependencies: [
+				"6DD232F1C9634D89"
+				"109D96944424023C"
+				"47A4227B7964D3EC"
+				"2835C840EE1EF73C"
+				"5CC5E8AB46FB8E3C"
+				"665492608AFCEB10"
+				"40D1D36FB89C5C32"
+				"3A1D9F407B360633"
+			]
+			description: [
+				"Every vaccine made, the Howitzer dead. &cInterloper&r is still up there."
+			]
+			disable_toast: true
+			hide_until_deps_complete: true
+			icon: "minecraft:clock"
+			id: "5448BFC95A8E589A"
+			optional: true
+			progression_mode: "linear"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [
+				{
+					disable_toast: true
+					id: "47CC773443BB7FFC"
+					title: "Roll the credits"
+					type: "checkmark"
+				}
+			]
+			title: "The End, for Now"
+			x: 31.5d
+			y: 0.0d
+		}
 	]
 	title: "Tier 8: Interloper"
 }
