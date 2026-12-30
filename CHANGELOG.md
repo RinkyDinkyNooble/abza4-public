@@ -2,7 +2,7 @@
 
 ## [10.0.0-alpha] CLIENT and SERVER
 
-**This is an alpha.** Every tier is in and can be played, but expect bugs, rough edges and the odd crash. 6.0.0 is still the last full release.
+**This is an alpha.** Every tier is in and can be played, but expect bugs, rough edges and the odd crash.
 
 **Start a new world:** worlds from 6.0.0 and before aren't supported. A server needs the 10.0.0-alpha server pack.
 
