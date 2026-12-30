@@ -76,7 +76,7 @@ const ABZA_NEST_PESTS = ['entomophobia:centipede_pest', 'entomophobia:cockroach_
     'entomophobia:spider_pest']
 // Never picked for a class: incubators, which clear what stands round them and start a spread of flesh
 const ABZA_INCUBATORS = ['the_flesh_that_hates:plaqueincubatorstart', 'the_flesh_that_hates:plaqueincubatorone']
-// Never picked for a class: Phayriosis' growths, minds, bombs, worms, webs and the Kingdom
+// Never picked for a class but final: Phayriosis' growths, minds, bombs, worms, webs and the Kingdom
 const ABZA_PHAYRIOSIS_NEVER = /^phayriosisreborn:(bulb|dome|nucleus|dreadmind|bomb|ensnaring|carrier|infestation_root|converted_spider|immaculate_kingdom|(hive|nest|next|dread)(beacon|network|warden).*|worm_.*|reinforcement_.*|scent_.*|.*engulfer|.*erupter)$/
 
 // Where a command ran, for the log
@@ -252,7 +252,7 @@ function abzaSpawnEntities(source, id, count, nbt) {
     if (mobClass) {
         ids = Object.keys(global.ABZA_MOBS).filter(mobId => global.ABZA_MOBS[mobId][0] == region && global.ABZA_MOBS[mobId][1] == mobClass &&
             ABZA_WATER_MOBS.indexOf(mobId) < 0 && ABZA_NEST_PESTS.indexOf(mobId) < 0 && ABZA_INCUBATORS.indexOf(mobId) < 0 &&
-            !ABZA_PHAYRIOSIS_NEVER.test(mobId))
+            (mobClass == 'final' || !ABZA_PHAYRIOSIS_NEVER.test(mobId)))
         if (ids.length == 0) return abzaCommandFail(source, `no ${mobClass} mobs in region ${region}`)
     } else if (!$AbzaSpawnEntityType.byString(id).isPresent()) {
         return abzaCommandFail(source, `no entity ${id}`)

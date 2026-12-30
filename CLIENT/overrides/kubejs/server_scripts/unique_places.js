@@ -167,7 +167,8 @@ const ABZA_PLACING = {
     crown: 3,           // blocks from a trunk its leaves are removed in
     rise: 16,           // the most the lot's ground may rise, its slope's with it
     rough: 6,           // how far off the land's broad shape, read first, may be from its ground
-    broken: 0.02,       // the share of a generated lot's columns that may lie further from the yard than the slope
+    broken: 0.02,       // the share of a generated lot's columns, its slope's with them, that may lie further over the yard
+                        // than the slope, or on the slope further under it
     run: 200,           // ticks the springs near a lot run before its ground is looked at for their lava
     dry: 14,            // blocks round a lot without lava
     bare: 16,           // blocks round a lot without a meteor
@@ -420,6 +421,10 @@ function abzaPlaceSearch(level, place, x, z) {
         ring: place.near, side: 0, along: 0, broad: {}, ground: {},
         depth: level.getChunkSource().randomState().router().depth()
     }
+    var refused = level.getServer().persistentData
+    if (place.from && refused.contains('abza_refused_' + place.id)) {
+        global.ABZA_PLACE_SEARCH.ring = refused.getCompound('abza_refused_' + place.id).getInt('ring')
+    }
 }
 
 // Whether a place's structure is in the pack
@@ -577,24 +582,63 @@ function abzaPlaceSpikes(level, place, lot, ground) {
 
 // Whether a lot's ground, once generated, holds no ravine and every step of the walk out of its gate is a block at most
 function abzaPlaceSound(level, place, lot, yard) {
+    return abzaPlaceFlaws(level, place, lot, yard) <= ABZA_PLACING.broken
+}
+
+// The share of a generated lot's columns that are broken, 1 more where its gate can't be walked up to. A hole on the lot
+// itself is none: it is filled
+function abzaPlaceFlaws(level, place, lot, yard) {
     var x0 = lot[0] * 16, z0 = lot[1] * 16, w = place.chunks[0] * 16, d = place.chunks[1] * 16, slope = ABZA_PLACING.slope
     var columns = 0, broken = 0
     for (var x = x0 - slope; x < x0 + w + slope; x += 2) {
         for (var z = z0 - slope; z < z0 + d + slope; z += 2) {
             columns++
-            if (Math.abs(abzaPlaceTop(level, x, z) - yard) > slope) broken++
+            var off = abzaPlaceTop(level, x, z) - yard
+            var inside = x >= x0 && x < x0 + w && z >= z0 && z < z0 + d
+            if (off > slope || (off < -slope && !inside)) broken++
         }
     }
-    if (broken > columns * ABZA_PLACING.broken) return false
+    var flaws = broken / columns
     for (var side = -1; side <= 1; side++) {
         var last = yard
-        for (var off = 1; off <= slope + 4; off++) {
-            var y = abzaPlaceTop(level, x0 + place.gate + side, z0 + d + off - 1)
-            if (off <= slope) y = Math.max(yard - off, Math.min(yard + off, y))
-            if (Math.abs(y - last) > 1) return false
+        for (var out = 1; out <= slope + 4; out++) {
+            var y = abzaPlaceTop(level, x0 + place.gate + side, z0 + d + out - 1)
+            if (out <= slope) y = Math.max(yard - out, Math.min(yard + out, y))
+            if (Math.abs(y - last) > 1) return flaws + 1
             last = y
         }
     }
+    return flaws
+}
+
+// A lot refused for its ground kept in the world while it has the fewest flaws, with the ring the search has come to
+function abzaPlaceRefuse(server, search, flaws) {
+    var key = 'abza_refused_' + search.place.id
+    var kept = server.persistentData.contains(key) ? server.persistentData.getCompound(key) : null
+    if (!kept || flaws < kept.getDouble('flaws')) {
+        kept = new $AbzaPlaceCompound()
+        kept.putInt('x', search.lot[0])
+        kept.putInt('z', search.lot[1])
+        kept.putInt('yard', search.yard)
+        kept.putDouble('flaws', flaws)
+    }
+    kept.putInt('ring', search.ring)
+    server.persistentData.put(key, kept)
+}
+
+// The refused lot with the fewest flaws taken after all, once no better one was found; gives whether there is one
+function abzaPlaceTakeRefused(server, search) {
+    var key = 'abza_refused_' + search.place.id
+    if (!server.persistentData.contains(key)) return false
+    var kept = server.persistentData.getCompound(key)
+    search.lot = [kept.getInt('x'), kept.getInt('z')]
+    search.yard = kept.getInt('yard')
+    search.felling = false
+    search.bared = false
+    search.wait = 0
+    search.ran = 0
+    search.taken = true
+    abzaPlaceTickets(search.level, search.place, search.lot, true)
     return true
 }
 
@@ -913,6 +957,7 @@ function abzaPlaceKeep(level, place, lot, yard, doors) {
     saved.putInt('z', (lot[1] + place.chunks[1]) * 16)
     if (doors !== null) saved.putString('doors', doors)
     level.getServer().persistentData.put('abza_' + place.id, saved)
+    level.getServer().persistentData.remove('abza_refused_' + place.id)
     console.info(`unique_places.js: ${place.id} placed at ${lot[0] * 16} ${yard - place.under} ${lot[1] * 16}`)
 }
 
@@ -977,10 +1022,15 @@ ServerEvents.tick(event => {
             abzaPlaceSpikes(search.level, place, search.lot, abzaPlaceLand(search.level, place, search.lot))
             search.bared = true
         }
-        if (!search.felling && (!abzaPlaceSound(search.level, place, search.lot, search.yard) || (place.lava && !abzaPlaceDry(search.level, place, search.lot)))) {
-            abzaPlaceTickets(search.level, place, search.lot, false)
-            search.lot = false
-            return
+        if (!search.felling && !search.taken) {
+            var wet = place.lava && !abzaPlaceDry(search.level, place, search.lot)
+            var flaws = wet ? 0 : abzaPlaceFlaws(search.level, place, search.lot, search.yard)
+            if (wet || flaws > ABZA_PLACING.broken) {
+                if (!wet) abzaPlaceRefuse(event.server, search, flaws)
+                abzaPlaceTickets(search.level, place, search.lot, false)
+                search.lot = false
+                return
+            }
         }
         if (place.jungle) {
             if (!search.felling) search.felling = { at: 0, trees: 0, seen: {}, bare: {}, todo: [], logs: [], leaves: [], leaf: 0, top: -999, crown: {}, cut: [] }
@@ -1000,6 +1050,7 @@ ServerEvents.tick(event => {
     while (Date.now() < until) {
         var lot = abzaPlaceNext(search)
         if (!lot) {
+            if (!search.taken && abzaPlaceTakeRefused(event.server, search)) return
             console.warn(`unique_places.js: no ground found for ${place.id} round chunk ${search.cx}, ${search.cz}`)
             global.ABZA_PLACE_FAILED[place.id] = { x: search.cx * 16, z: search.cz * 16 }
             global.ABZA_PLACE_REST = event.server.getTickCount() + ABZA_PLACING.again
@@ -1026,6 +1077,13 @@ function abzaPlaceNote(player, place) {
     player.give(Item.of('minecraft:written_book', ABZA_STORY_DOCS[place.note].nbt
         .replace('[PLACE]', `x ${saved.getInt('x')}, z ${saved.getInt('z')}`)))
     return true
+}
+
+// How far a place that doesn't stand is, for an operator
+function abzaPlaceProgress(place) {
+    var search = global.ABZA_PLACE_SEARCH
+    if (!search || search.place.id != place.id) return 'not placed yet'
+    return search.lot ? 'being placed' : `being looked for, ${search.ring} of ${ABZA_PLACING.radius} chunks out`
 }
 
 // The region a player stands in (0: none): on the Overworld by its biome, elsewhere by the dimension
@@ -1203,7 +1261,7 @@ ServerEvents.commandRegistry(event => {
         ABZA_PLACES.forEach(place => {
             var saved = abzaPlaceSaved(ctx.source.getServer(), place.id)
             ctx.source.sendSystemMessage(Text.of(`${place.name}: ` + (saved
-                ? `${saved.getInt('x')}, ${saved.getInt('y')}, ${saved.getInt('z')}` : 'not placed yet')))
+                ? `${saved.getInt('x')}, ${saved.getInt('y')}, ${saved.getInt('z')}` : abzaPlaceProgress(place))))
         })
         return 1
     })
@@ -1213,7 +1271,7 @@ ServerEvents.commandRegistry(event => {
             if (!player) return 0
             var saved = abzaPlaceSaved(server, place.id)
             if (!saved) {
-                ctx.source.sendSystemMessage(Text.of(`${place.name}: not placed yet`))
+                ctx.source.sendSystemMessage(Text.of(`${place.name}: ${abzaPlaceProgress(place)}`))
                 return 0
             }
             server.runCommandSilent(`execute in ${place.dimension || 'minecraft:overworld'} run tp ${player.getStringUuid()} ` +

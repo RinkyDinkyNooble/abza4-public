@@ -1,8 +1,10 @@
 # Changelog
 
-## [10.0.0] CLIENT and SERVER
+## [10.0.0-alpha] CLIENT and SERVER
 
-**Start a new world:** worlds from 6.0.0 and before aren't supported. A server needs the 10.0.0 server pack.
+**This is an alpha.** Every tier is in and can be played, but expect bugs, rough edges and the odd crash. 6.0.0 is still the last full release.
+
+**Start a new world:** worlds from 6.0.0 and before aren't supported. A server needs the 10.0.0-alpha server pack.
 
 ### New since 6.0.0
 
@@ -38,6 +40,7 @@
 - 50 creatures from Tier 2 on changed kind, so other weapons work on them. What bursts is volatile, what never moves is a growth and what flies is a flyer.
 - With a gun in hand, the interact key talks to people, boards vehicles and rockets, and opens the planets' containers.
 - With the shader on, you can see air drops and final bosses from far away.
+- With the shader on, mirrors show you and the room, and the air shimmers over lava, fire, running machines and hot ground.
 
 **Fixes**
 - An empty server no longer fills its memory and crashes while it makes the sea around the yacht.
@@ -51,7 +54,7 @@
 
 **Mods**
 - New: Spore Performance Fix 1.0.0.
-- Updated: ABZA Shader 4.2.0 and Shaders Companion 4.2.0 (both beta), Modern Furniture Forked 1.1.0, Superb Warfare Performance Fix 1.2.0 and TFTH Performance Fix 1.1.0.
+- Updated: ABZA Shader 4.3.0 and Shaders Companion 4.3.0 (both beta), Modern Furniture Forked 1.1.0, Superb Warfare Performance Fix 1.2.0 and TFTH Performance Fix 1.1.0.
 
 ## [6.0.0] CLIENT and SERVER
 
