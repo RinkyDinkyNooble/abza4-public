@@ -219,8 +219,9 @@ redact any minecraft:turtle_egg
 redact any minecraft:rabbit_foot
 redact any minecraft:rabbit_hide
 
-# Bee nests
+# Bee nests and hives
 hide item minecraft:bee_nest
+redact any minecraft:beehive
 
 # Paths, farmland, tall plants and the petrified slab
 hide any minecraft:petrified_oak_slab

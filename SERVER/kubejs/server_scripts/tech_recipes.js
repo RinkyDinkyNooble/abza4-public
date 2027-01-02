@@ -1,7 +1,7 @@
 // Tech ladder: tier-gating edits to Mekanism's circuits, alloys, generators, key machines, QIO and netherite dust,
 // Ad Astra's NASA workbench, suits and rover, Superb Warfare's drone, monitor, propeller, artillery indicator,
 // copper plate and tungsten powder, straw from grass, fusion's focus matrix, Spore's C.D.U. and scanner, bronze
-// pumps, propellers and bearings, the glass bottle, gunpowder and TROL armour per tier.
+// pumps, propellers and bearings, the glass bottle, sugar from honeycomb, gunpowder and TROL armour per tier.
 // New ingredients in place of pistons, dispensers, hoppers, observers, tripwire hooks, powered rails, TNT and
 // the crusher's lava.
 // Each entry replaces the original recipe (by id) with the edited version; new recipes have new ids.
@@ -53,6 +53,7 @@ ServerEvents.recipes(event => {
         ["mekanismgenerators:rotational_complex", {"type": "minecraft:crafting_shaped", "key": {"A": {"tag": "mekanism:alloys/infused"}, "C": {"tag": "forge:circuits/advanced"}, "S": {"tag": "forge:ingots/bronze"}}, "pattern": ["SAS", "CAC", "SAS"], "result": {"item": "mekanismgenerators:rotational_complex"}}],
         ["minecraft:glass_bottle", {"type": "minecraft:crafting_shaped", "category": "misc", "pattern": [" K ", "P P", " P "], "key": {"K": {"item": "minecraft:iron_ingot"}, "P": {"item": "minecraft:glass_pane"}}, "result": {"item": "minecraft:glass_bottle"}}],
         ["abza:crushing/iron_ingot_from_glass_bottle", {"type": "mekanism:crushing", "input": {"ingredient": {"item": "minecraft:glass_bottle"}}, "output": {"item": "minecraft:iron_ingot"}}],
+        ["abza:crushing/sugar_from_honeycomb", {"type": "mekanism:crushing", "input": {"ingredient": {"item": "minecraft:honeycomb"}}, "output": {"item": "minecraft:sugar", "count": 2}}],
         ["abza:infusing/gunpowder_from_flint", {"type": "mekanism:metallurgic_infusing", "chemicalInput": {"amount": 10, "tag": "mekanism:carbon"}, "itemInput": {"ingredient": {"item": "minecraft:flint"}}, "output": {"item": "minecraft:gunpowder"}}],
         ["abza:infusing/gunpowder_from_sulfur", {"type": "mekanism:metallurgic_infusing", "chemicalInput": {"amount": 10, "tag": "mekanism:carbon"}, "itemInput": {"ingredient": {"tag": "forge:dusts/sulfur"}}, "output": {"item": "minecraft:gunpowder", "count": 16}}],
         ["superbwarfare:artillery_indicator", {"type": "minecraft:crafting_shaped", "category": "misc", "key": {"a": {"tag": "forge:glass_panes"}, "b": {"item": "superbwarfare:monitor"}, "c": {"tag": "forge:circuits/elite"}}, "pattern": [" b ", "aca"], "result": {"item": "superbwarfare:artillery_indicator"}, "show_notification": true}],

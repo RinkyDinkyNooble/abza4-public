@@ -1045,7 +1045,6 @@ const ITEM_TOOLTIPS = {
     "minecraft:barrel": [1, 0],
     "minecraft:basalt": [1, 0],
     "minecraft:beef": [0, 1],
-    "minecraft:beehive": [1, 0],
     "minecraft:beetroot": [0, 1],
     "minecraft:beetroot_seeds": [0, 1],
     "minecraft:beetroot_soup": [1, 0],

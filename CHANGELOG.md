@@ -60,6 +60,7 @@
 - Solar Generators give five times as much power, Advanced Solar Generators eight times.
 - Medicine's materials are no longer bottles, and a Blood Pack doesn't take a glass bottle. An Empty Syringe takes a steel nugget too.
 - A glass bottle takes an iron ingot, and the crusher turns it back into one.
+- The crusher turns a honeycomb into two sugar. The beehive, which did nothing, is gone.
 - New book: the Mekanism Handbook. It shows every process step by step with pictures: each fuel, acid, ore stage, planet metal, plastic, gunpowder, vaccine and the late game's pellets. Traders sell it for $100.
 - Hold the book and sneak and right-click a Mekanism machine to open that machine's page. With the book in your hotbar, hold Ctrl over an item in your inventory to see how it's made.
 - Gunpowder is made in the Metallurgic Infuser with carbon: one from flint, sixteen from sulfur. Flint in the crusher no longer gives any.
