@@ -120,6 +120,7 @@
 - New: Mekanism: Ponders. Hold W over a fission reactor casing, an evaporation block or another multiblock's part to watch how it is built.
 - New: Auto Quest HUD. Your next three quests show at the top left, and the space suit's gauges moved below them. F7 moves the panel, hides a quest or turns it off, and a quest you pin in the questbook goes first.
 - Gone: Corpse, Corpse x Curios API Compat, BaguetteLib and FTB Quests Optimizer.
+- The game and a server each need at least 6 GB of RAM. The server pack starts with 6 GB, up from 4.
 
 ## [10.0.0-alpha] CLIENT and SERVER
 
