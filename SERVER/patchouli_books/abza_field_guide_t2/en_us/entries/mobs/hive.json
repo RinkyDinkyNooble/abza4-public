@@ -15,15 +15,28 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)1512 health, 10 armour.$(li)Takes only 10% damage from normal bullets. Bring grenades and charges.$(li)A $(l:buildings/hive_arena)Hive's arena$() usually has some."
+      "text": "$(li)$(num)1512$() health, $(num)10$() armour.$(li)Takes only $(num)10%$() damage from normal bullets. Bring $(item)grenades$() and $(item)charges$().$(li)Melee does $(num)60%$() of its damage. A $(l:buildings/hive_arena)Hive's arena$() usually has some.$(li)If you stand $(num)1.5$() blocks above it or $(num)12$() away, it roars, then blasts you. Any block between you stops the blast."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)If you stand 1.5 blocks above it or 12 away, it roars, then blasts you. Any block between you stops the blast.$(li)At half health it takes root, and from then on blasts anyone it sees.$(li)Throws $(l:creatures/tumor)Tumors$(), which burst into more creatures."
+      "text": "$(li)A shield in your main hand stops the blast too, if you face it. It loses $(num)150$() durability, or breaks if it has less.$(li)At half health it takes root, and from then on blasts anyone it sees.$(li)Throws $(l:creatures/tumor)$(mob)Tumors$(), which burst into more creatures.$(li)When it dies, the creatures around it wither and die."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)When it dies, the creatures around it wither and die.$(li)Heals if you stop attacking it.$(li)Your first kill gives you 10 more max health."
+      "text": "$(li)Heals if you stop attacking it.$(li)Your first kill gives you $(num)10$() more max health."
+    },
+    {
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "prionmod:element_120",
+      "item2": "prionmod:brain",
+      "item3": "prionmod:fat",
+      "item4": "prionmod:meat",
+      "item5": "tacz:ammo{AmmoId:\"abza:snow_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:snow_rifle\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:snow_shell\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:snow_heavy\"}",
+      "text": "$(li)Every time: $(item)Element 120$(), $(item)Infected Brain$(), $(item)Infected Fat$(), $(item)Infected Meat$() and $(num)120$() to $(num)160$() rounds."
     }
   ]
 }

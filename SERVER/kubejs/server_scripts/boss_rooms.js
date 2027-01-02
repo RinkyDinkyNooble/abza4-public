@@ -110,8 +110,18 @@ const ABZA_BOSS_RANGED = ['infectious:radioactive_zombie', 'undead_revamp2:thehe
     'phayriosisreborn:converted_phantom', 'phayriosisreborn:immaculate_multiplier', 'phayriosisreborn:immaculate_bomber',
     'spore:spitter', 'spore:gorgon', 'spore:conductor', 'spore:hevoker', 'spore:hvindicator']
 // The ranged answer: a target this far above it or across is out of reach; after OUT seconds out of reach, a blast
-// WIND_UP ticks after its roar, stopped by any block between them; then COOLDOWN seconds
-const ABZA_BOSS_REACH = { above: 3, across: 12, out: 3, windUp: 30, cooldown: 6, damage: 8, push: 1.2, range: 40 }
+// WIND_UP ticks after its roar, stopped by any block between them
+const ABZA_BOSS_REACH = { above: 3, across: 12, out: 3, windUp: 30, push: 1.2, range: 40 }
+// Each boss's blast: what it does to a player, the seconds from one roar to the next at least, what it takes off a shield's
+// durability, and the colour of its rings (startup_scripts/boss_blasts.js)
+const ABZA_BOSS_BLASTS = {
+    'infectious:ancient_zombie_boss': { damage: 6, every: 12, wear: 110, colour: 'green' },
+    'prionmod:hive': { damage: 9, every: 10, wear: 150, colour: 'red' },
+    'entomophobia:myiatic_cow': { damage: 16, every: 15, wear: 225, colour: 'amber' },
+    'the_eyes_are_back:destroyer': { damage: 20, every: 8, wear: 450, colour: 'orange' },
+    'the_flesh_that_hates:flesh_community': { damage: 50, every: 15, wear: 900, colour: 'yellow' },
+    'phayriosisreborn:dreadmind': { damage: 38, every: 10, wear: 1100, colour: 'violet' }
+}
 // The Hive: on foot until this share of its health, then rooted where it stands. A tumor at most every so many seconds
 // in each half, its growing ring up to this many blocks out, its blast from this far above its feet
 const ABZA_BOSS_HIVE = { roots: 0.5, tumors: { hunting: 30, rooted: 20 }, ring: 22, above: 1.5 }
@@ -129,6 +139,7 @@ const ABZA_BOSS_PESTS = ['entomophobia:grub_pest', 'entomophobia:cockroach_pest'
 // from its middle and so high over its underside
 const ABZA_BOSS_DESTROYER = { unhit: 8, middle: 1.75, out: 1.6, up: [0.2, 3.3] }
 const $AbzaBossPose = Java.loadClass('net.minecraft.world.entity.Pose')
+const $AbzaBossShield = Java.loadClass('me.xjqsh.lrtactical.item.FlashShieldItem')
 // The Dreadmind never moves. The room keeps it blind, which stops its own calls, and calls for it: one flying or shooting
 // common every CALLS.every seconds while it sees, as many at once as CALLS.most says for its share of health. One of the
 // room's hoops is lit at a time; whoever is within NEAR blocks of its middle holds the light on the eye, which then neither
@@ -1471,6 +1482,8 @@ function abzaBossNearest(mob, test) {
 
 // A target out of its reach for long enough: a roar, then a blast WIND_UP ticks later
 function abzaBossReach(server, boss) {
+    var blast = ABZA_BOSS_BLASTS[String(boss.type)]
+    if (!blast) return
     var state = abzaBossState(boss)
     if (state.cool > 0) state.cool--
     var rooted = boss.rooted === true
@@ -1492,7 +1505,7 @@ function abzaBossReach(server, boss) {
     state.out = out ? state.out + 1 : 0
     if (state.out < (destroyer ? ABZA_BOSS_DESTROYER.unhit : ABZA_BOSS_REACH.out) || state.cool > 0) return
     state.out = 0
-    state.cool = ABZA_BOSS_REACH.cooldown
+    state.cool = blast.every
     var wind = ABZA_BOSS_REACH.windUp
     boss.addEffect(new $AbzaBossEffect($AbzaBossEffects.MOVEMENT_SLOWDOWN, wind, 100, false, false))
     boss.addEffect(new $AbzaBossEffect($AbzaBossEffects.WEAKNESS, wind, 100, false, false))
@@ -1518,10 +1531,25 @@ function abzaBossBody(boss) {
     return points
 }
 
-// The blast: along the line from its eyes to the target's, stopped by the first block in the way
+// The share of a blast that gets past a player's shield, from 1 (no shield, or turned away) to 0. One in the main hand and
+// turned to where the blast comes from loses the blast's wear; one with less left than that breaks and lets the rest through
+function abzaBossPast(target, from, wear) {
+    var stack = target.getMainHandItem()
+    if (!(stack.getItem() instanceof $AbzaBossShield) || !target.isBlocking()) return 1
+    if (target.getLookAngle().dot(from.subtract(target.getEyePosition())) <= 0) return 1
+    var left = stack.getMaxDamage() - stack.getDamageValue()
+    stack.hurtAndBreak(Math.min(wear, left), target, holder => holder.getLevel().broadcastEntityEvent(holder, 47))
+    target.level.playSound(null, target.getX(), target.getY(), target.getZ(), $AbzaBossSounds.SHIELD_BLOCK,
+        $AbzaBossSoundSource.PLAYERS, 1.0, 0.7)
+    return Math.max(0, 1 - left / wear)
+}
+
+// The blast: along the line from its eyes to the target's, stopped by the first block in the way; a shield that takes all of it
+// halves the push
 function abzaBossBlast(shot) {
     var boss = shot.boss
     var target = shot.target
+    var blast = ABZA_BOSS_BLASTS[String(boss.type)]
     if (!boss.isAlive() || !target.isAlive() || target.level != boss.level) return
     if (boss.distanceToEntity(target) > ABZA_BOSS_REACH.range) return
     var level = boss.level
@@ -1538,20 +1566,23 @@ function abzaBossBlast(shot) {
     }
     var end = blocked ? hit.getLocation() : to
     var length = end.subtract(from).length()
+    var rings = $AbzaBossBuiltIn.PARTICLE_TYPE.get(new $AbzaBossLocation(`abza:blast_${blast.colour}`)) || $AbzaBossParticles.SONIC_BOOM
     for (var step = 1; step < length; step += 1.5) {
         var point = from.add(end.subtract(from).scale(step / length))
-        level.sendParticles($AbzaBossParticles.SONIC_BOOM, point.x(), point.y(), point.z(), 1, 0, 0, 0, 0)
+        level.sendParticles(rings, point.x(), point.y(), point.z(), 1, 0, 0, 0, 0)
     }
     level.playSound(null, boss.getX(), boss.getY(), boss.getZ(), $AbzaBossSounds.WARDEN_SONIC_BOOM,
         $AbzaBossSoundSource.HOSTILE, 3.0, 0.8)
     if (blocked) return
-    target.attack(boss.damageSources().sonicBoom(boss), ABZA_BOSS_REACH.damage)
+    var past = abzaBossPast(target, from, blast.wear)
+    var push = past > 0 ? ABZA_BOSS_REACH.push : ABZA_BOSS_REACH.push / 2
+    if (past > 0) target.attack(boss.damageSources().sonicBoom(boss), blast.damage * past)
     var dx = target.getX() - boss.getX()
     var dz = target.getZ() - boss.getZ()
     var across = Math.max(0.01, Math.sqrt(dx * dx + dz * dz))
-    target.setMotionX(target.getMotionX() + dx / across * ABZA_BOSS_REACH.push)
-    target.setMotionY(target.getMotionY() + 0.35)
-    target.setMotionZ(target.getMotionZ() + dz / across * ABZA_BOSS_REACH.push)
+    target.setMotionX(target.getMotionX() + dx / across * push)
+    target.setMotionY(target.getMotionY() + (past > 0 ? 0.35 : 0.175))
+    target.setMotionZ(target.getMotionZ() + dz / across * push)
     target.hurtMarked = true
 }
 

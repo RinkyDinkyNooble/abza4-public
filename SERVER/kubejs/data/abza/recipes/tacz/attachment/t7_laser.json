@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PLP",
+    "ECE",
+    "FMF"
+  ],
+  "key": {
+    "P": {
+      "item": "superbwarfare:superb_material_pack"
+    },
+    "L": {
+      "item": "abza:eye_lens"
+    },
+    "E": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "mekanism:ultimate_control_circuit"
+    },
+    "F": {
+      "item": "phayriosisreborn:dravarium_495_nugget"
+    },
+    "M": {
+      "item": "phayriosisreborn:dravarium_495_ingot"
+    }
+  },
+  "result": {
+    "item": "tacz:attachment",
+    "nbt": "{AttachmentId:\"abza:t7_laser\"}"
+  }
+}

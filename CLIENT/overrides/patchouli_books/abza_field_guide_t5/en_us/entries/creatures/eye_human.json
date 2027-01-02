@@ -10,21 +10,30 @@
       "scale": 0.733,
       "offset": 0.11,
       "name": "eYe Humanoid",
-      "text": "A Tier 5 creature. 147 health, 2 armour."
+      "text": "A Tier 5 creature. $(num)147$() health, $(num)2$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)The meteors of an $(l:creatures/eye_colony_stage_3)eYe Satellite$() bring some.$(li)You find it in all $(l:buildings/homes)homes$()."
+      "text": "$(li)The meteors of an $(l:creatures/eye_colony_stage_3)$(mob)eYe Satellite$() bring some.$(li)You find it in all $(l:buildings/homes)homes$()."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)When it dies, it gets up as an $(l:creatures/enraged_eye_human)Enraged eYe Humanoid$().$(li)Two that touch turn into a $(l:creatures/crawling_eye_human)Crawling eYe Humanoid$().$(li)Kind: Runner.$(li)Takes 50% more damage from submachine guns and shotguns."
+      "text": "$(li)When it dies, it gets up as an $(l:creatures/enraged_eye_human)$(mob)Enraged eYe Humanoid$().$(li)Two that touch turn into a $(l:creatures/crawling_eye_human)$(mob)Crawling eYe Humanoid$().$(li)Kind: Runner.$(li)Takes $(num)50%$() more damage from submachine guns and shotguns.$(li)Takes $(num)40%$() less damage from sniper rifles and $(item)explosives$()."
     },
     {
-      "type": "patchouli:text",
-      "text": "$(li)Takes 40% less damage from sniper rifles and explosives."
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_eyes_are_back:eye",
+      "item2": "the_eyes_are_back:eye_string",
+      "item3": "abza:health_vial_t5",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:cinder_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:cinder_heavy\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:cinder_rifle\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:cinder_shell\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)eYe$().$(li)Sometimes: $(item)Nerve String$().$(li)Rarely: $(item)Tier 5 Health Vial$() and $(item)Amber Vial$()."
     }
   ]
 }

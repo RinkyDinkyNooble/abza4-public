@@ -1,0 +1,35 @@
+{
+  "model": "abza:melee/ribsplitter_geo",
+  "animation": "abza:melee/ribsplitter",
+  "state_machine": "lrtactical:default_melee_state_machine",
+  "texture": "abza:melee/ribsplitter",
+  "slot_texture": "abza:melee/slot/ribsplitter",
+  "sounds": {
+    "attack_left_hit": "minecraft:entity.player.attack.knockback",
+    "attack_right_hit": "minecraft:entity.iron_golem.attack",
+    "kill": "minecraft:entity.iron_golem.attack",
+    "crit": "minecraft:entity.player.attack.crit"
+  },
+  "transforms": {
+    "thirdperson_righthand": {"rotation": [0, 0, 0], "translation": [0, -3.0, 0.6], "scale": [0.84, 0.84, 0.84]},
+    "thirdperson_lefthand": {"rotation": [0, 0, 0], "translation": [0, -3.0, 0.6], "scale": [0.84, 0.84, 0.84]},
+    "ground": {"rotation": [25, 0, 90], "scale": [0.56, 0.56, 0.56], "translation": [3.57, 1.61, 1.29]},
+    "fixed": {"rotation": [0, 90, 0], "scale": [0.54, 0.54, 0.54], "translation": [1.38, -3.44, 0]},
+    "head": {"translation": [0, 6, 0]}
+  },
+  "third_person_animation": {
+    "animation": "abza:melee/ribsplitter",
+    "upper": {
+      "idle": "hold",
+      "walk": "walk",
+      "run": "walk",
+      "sprint": "run",
+      "sneak": "hold",
+      "sneak_walk": "walk",
+      "jump": "hold",
+      "fall": "hold",
+      "attack_left": ["sweep_back", "sweep"],
+      "attack_right": "split"
+    }
+  }
+}

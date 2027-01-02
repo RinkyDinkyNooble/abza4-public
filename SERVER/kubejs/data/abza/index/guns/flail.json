@@ -1,0 +1,7 @@
+{
+  "name": "abza.gun.flail.name",
+  "display": "abza:flail_display",
+  "data": "abza:flail_data",
+  "type": "smg",
+  "sort": 10
+}

@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Looking up",
-    "Text": "The one with the map aboard Prospero wants a compass, to look down less. They turn up in shops and houses ashore, and Teddy has them.",
+    "Text": "The one with the map aboard Prospero wants a compass, to look down less. They turn up in shops and houses ashore, and Teddy has them.
+
+Difficulty: Easy (Tier 1)",
     "CompleteText": "It's moving, look, it's working. (They hold it flat, and look up, and down, and up.) Did you see that? One second. I could have seen... (They shut their hand on it.) Thank you. I'm going to go and practise.",
     "CompleterNpc": "",
     "NextQuestId": -1,

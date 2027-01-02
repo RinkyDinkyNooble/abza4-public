@@ -1,6 +1,6 @@
 {
   "name": "Bank",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"abza:thresher\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"abza:sickle\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
   "category": "patchouli:buildings",
   "sortnum": 0,
   "pages": [
@@ -11,19 +11,22 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x1 chunk building. Uncommon in Tier 1 cities."
+      "text": "$(num)2x1$() chunk building. Uncommon in Tier 1 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)3 to 7 zombies.$(li)Sometimes a mini-boss.$(br2)One room is locked by a code."
+      "text": "$(li)$(num)3$() to $(num)7$() zombies.$(li)Sometimes a mini-boss.$(br2)One room is locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "tacz:modern_kinetic_gun{GunId:\"abza:thresher\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61},abza:health_vial_t1,abza:amber_vial,sophisticatedbackpacks:backpack,tacz:ammo_box{Level:0}",
-      "link_recipe": false,
+      "type": "patchouli:icons_5",
       "title": "Notable loot",
-      "text": "Lots of money. Sometimes a health vial, an amber vial, a gun, a backpack or an ammo box."
+      "item1": "tacz:modern_kinetic_gun{GunId:\"abza:sickle\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+      "item2": "abza:health_vial_t1",
+      "item3": "abza:amber_vial",
+      "item4": "sophisticatedbackpacks:backpack",
+      "item5": "tacz:ammo_box{Level:0}",
+      "text": "Lots of $(item)money$(). Sometimes a $(item)health vial$(), an $(item)amber vial$(), a $(item)gun$(), a $(item)backpack$() or an $(item)ammo box$()."
     }
   ]
 }

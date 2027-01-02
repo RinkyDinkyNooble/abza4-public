@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Very nice",
-    "Text": "The cook at Interloper's camp wants three onions from Earth, for the one who mends the lamps. Kitchens have them, and so do farms.",
+    "Text": "The cook at Interloper's camp wants three onions from Earth, for the one who mends the lamps. Kitchens have them, and so do farms.
+
+Difficulty: Easy (Tier 8)",
     "CompleteText": "(They go in the pan. Down the far end, the mending's stopped.) Look at that. That isn't 'very nice'. That's a face. (They turn the gas down.) Here, take this, before I say something stupid.",
     "CompleterNpc": "",
     "NextQuestId": -1,

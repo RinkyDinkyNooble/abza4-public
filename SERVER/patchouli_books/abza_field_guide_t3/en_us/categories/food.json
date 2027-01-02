@@ -1,0 +1,6 @@
+{
+  "name": "Tier 3 food",
+  "description": "Food you find in the Badlands, and what it gives you.$(br2)Cold food cools you down, a Melon Popsicle the most. You can eat all of it on a full hunger bar.",
+  "icon": "farmersdelight:kelp_roll",
+  "sortnum": 4
+}

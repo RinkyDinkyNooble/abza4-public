@@ -9,6 +9,7 @@
 // pieces  small things dealt to people, by the id of their line: for good, or for a day (fresh)
 // jobs    by name: the id of their first line and quest, who gives them, what a player must have
 // aloud   what is said aloud, by whom and when
+// watch   by place: who of it is asked first when the next horde comes, and the answers' lines
 ABZA_TALK.north = {
     people: {
         warm_hands: { open: [12000], trades: 12001, back: [12003], o: [12006, 12008], t: [12006, 121370], b: [12006, 121370], says: ["My fingers have gone again. Give me a minute."], suits: ["shop", "guard", "talk"], temper: "host", deal: ["from", "habit", "carries"], kept: 3 },
@@ -324,6 +325,18 @@ ABZA_TALK.north = {
         121330: { of: "dressmaker", kind: "ask", ask: "What should I wear, up here?", say: "A whole set, and all of it warm. Each piece does its quarter. People come in here with a lovely hat on, and blue knees." },
         121331: { of: "dressmaker", kind: "back", say: "There's sand in this hem. Nobody tells me anything.", when: [["read", 9903]] },
         121370: { of: "warm_hands", kind: "ask", ask: "I've had the north's vaccine.", say: "Did it hurt? No, what I mean is, are you warm? I'd have it just for the warm.", when: [["read", 9922]] },
+        127960: { kind: "watch", ask: "When's the next horde?", say: "That's them, isn't it? That noise? Get in, or get your back to something.", when: [["horde", -1, -1]] },
+        127961: { kind: "watch", ask: "When's the next horde?", say: "This midnight. The lights won't stop them, they never do. But we'd see them coming, at least.", when: [["horde", 0, 0]] },
+        127962: { kind: "watch", ask: "When's the next horde?", say: "Tonight you can thaw out. It's tomorrow night they come, at twelve.", when: [["horde", 1, 1]] },
+        127963: { kind: "watch", ask: "When's the next horde?", say: "The night after tomorrow night. Nobody'll grudge you the stove before then.", when: [["horde", 2, 2]] },
+        127964: { kind: "watch", ask: "When's the next horde?", say: "Three nights you can have, counting this one. The fourth's theirs.", when: [["horde", 3, 3]] },
+        127965: { kind: "watch", ask: "When's the next horde?", say: "Not for days. Not this side of the weekend, if anybody still had one.", when: [["horde", 4, 99]] },
+        127968: { kind: "watch", ask: "When's the next horde?", say: "Turn round. (They've already got the gun up.) Those are yours.", when: [["horde", -1, -1]] },
+        127969: { kind: "watch", ask: "When's the next horde?", say: "Midnight, tonight. Eat something hot first. It's a long one on an empty stomach.", when: [["horde", 0, 0]] },
+        127970: { kind: "watch", ask: "When's the next horde?", say: "Tonight's only cold. Tomorrow night they come for you.", when: [["horde", 1, 1]] },
+        127971: { kind: "watch", ask: "When's the next horde?", say: "Snow tonight, snow tomorrow night, and nothing in it. The night after, it's you they want.", when: [["horde", 2, 2]] },
+        127972: { kind: "watch", ask: "When's the next horde?", say: "It's four from one to the next. That leaves you three quiet ones, with tonight.", when: [["horde", 3, 3]] },
+        127973: { kind: "watch", ask: "When's the next horde?", say: "Long enough yet that I wouldn't stand about in the cold asking. Days.", when: [["horde", 4, 99]] },
         128000: { kind: "piece", ask: "Are you from round here?", say: "Three valleys over. That's abroad." },
         128004: { kind: "piece", ask: "What was your village like?", say: "One lamp. It was on a timer." },
         128008: { kind: "piece", ask: "Did you grow up by the sea?", say: "On a boat. I don't trust a floor." },
@@ -679,5 +692,6 @@ ABZA_TALK.north = {
         { places: ["t2_holdout"], lines: [[0, "Behind the big doors! Not those ones, those are glass!"]], when: [["attack"]] },
         { places: ["t2_holdout"], lines: [[0, "They've never been so quiet. I keep wanting to apologise."]], temper: ["uneasy", "warm"], when: [["lately", "final_t2", 2]] },
     ],
-    alone: {"lena_camp": "Nobody's left up here. The stoves are still lit. You leave it on the long table, where it'll be found."}
+    alone: {"lena_camp": "Nobody's left up here. The stoves are still lit. You leave it on the long table, where it'll be found."},
+    watch: {"lena_camp": {"who": ["north_sticks", "north_password"], "lines": [127960, 127961, 127962, 127963, 127964, 127965]}, "t2_holdout": {"who": [], "lines": [127968, 127969, 127970, 127971, 127972, 127973]}}
 }

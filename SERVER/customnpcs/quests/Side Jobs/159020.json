@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Thirty left gloves",
-    "Text": "Bring six leather to the quartermaster at Cinder's camp, who has run out of right gloves and hasn't told anybody. The old homes in Cinder's cities keep hides in their baskets.",
+    "Text": "Bring six leather to the quartermaster at Cinder's camp, who has run out of right gloves and hasn't told anybody. The old homes in Cinder's cities keep hides in their baskets.
+
+Difficulty: Easy (Tier 5)",
     "CompleteText": "(The old ones are laid out in a row, palm up.) Look at that. It's the same patch on all of them. From here, down to here. (They find it on their own.) Well. It's the work.",
     "CompleterNpc": "",
     "NextQuestId": -1,

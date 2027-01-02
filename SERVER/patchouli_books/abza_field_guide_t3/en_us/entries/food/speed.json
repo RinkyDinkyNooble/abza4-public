@@ -1,0 +1,14 @@
+{
+  "name": "Speed",
+  "icon": "farmersdelight:sweet_berry_cheesecake",
+  "category": "patchouli:food",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:icons_1",
+      "title": "Speed for 1 minute",
+      "item1": "farmersdelight:sweet_berry_cheesecake",
+      "text": "Place it and eat it in bites. Each bite gives Speed and cools you down. You can eat it on a full hunger bar."
+    }
+  ]
+}

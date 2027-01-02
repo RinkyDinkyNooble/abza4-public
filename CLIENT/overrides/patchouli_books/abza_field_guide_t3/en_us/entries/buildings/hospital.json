@@ -11,19 +11,24 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x2 chunk building. Uncommon in Tier 3 cities."
+      "text": "$(num)3x2$() chunk building. Uncommon in Tier 3 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)13 to 19 creatures.$(li)Up to 2 $(l:creatures/celestial_carrion)Celestial Carrions$().$(br2)One room is locked by a code."
+      "text": "$(li)$(num)13$() to $(num)19$() creatures.$(li)Up to $(num)2$() $(l:creatures/celestial_carrion)$(mob)Celestial Carrions$().$(br2)One room is locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t3,abza:amber_vial,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:epic_blueprint_data_chip,trol_armor:trauma_team_chestplate,trol_armor:rigmk_1_chestplate",
-      "link_recipe": false,
+      "type": "patchouli:icons_7",
       "title": "Notable loot",
-      "text": "Lots of medicine. Sometimes a health vial, Trauma Team armour, data chips, an amber vial, an Mi-28 helicopter, blood packs or RIG Hazard armour. The Mi-28's battery is empty."
+      "item1": "abza:health_vial_t3",
+      "item2": "abza:amber_vial",
+      "item3": "lrtactical:consumable{ConsumableId:\"abza:blood_pack\"}",
+      "item4": "superbwarfare:epic_blueprint_data_chip",
+      "item5": "trol_armor:trauma_team_chestplate",
+      "item6": "trol_armor:rigmk_1_chestplate",
+      "item7": "lrtactical:consumable{ConsumableId:\"abza:cooling_balm\"}",
+      "text": "Lots of $(item)medicine$(). Sometimes a $(item)health vial$(), $(item)Trauma Team armour$(), an $(item)amber vial$(), $(item)data chips$(), an $(item)Mi-28 helicopter$(), $(item)blood packs$() or $(item)RIG Hazard armour$(). The Mi-$(num)28$()'s battery is empty."
     }
   ]
 }

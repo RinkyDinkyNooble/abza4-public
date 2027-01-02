@@ -1,0 +1,35 @@
+{
+  "components": [
+    {
+      "type": "patchouli:header",
+      "text": "#title",
+      "x": -1,
+      "y": -1,
+      "scale": 0.88
+    },
+    {
+      "type": "patchouli:image",
+      "image": "abza:textures/book/mek_page.png",
+      "x": 49,
+      "y": 13,
+      "u": 20,
+      "v": 0,
+      "width": 18,
+      "height": 18,
+      "texture_width": 128,
+      "texture_height": 64
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#item1",
+      "x": 50,
+      "y": 14
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#text1",
+      "x": 0,
+      "y": 35
+    }
+  ]
+}

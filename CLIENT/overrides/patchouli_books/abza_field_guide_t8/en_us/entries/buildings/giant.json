@@ -11,19 +11,22 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x3 chunk building. Uncommon in Interloper's cities."
+      "text": "$(num)3x3$() chunk building. Uncommon in Interloper's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)7 creatures.$(li)A $(l:creatures/hevoker)Hexenmeister$(), asleep."
+      "text": "$(li)$(num)7$() creatures.$(li)A $(l:creatures/hevoker)$(mob)Hexenmeister$(), asleep."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t8,abza:amber_vial,spore:claw_fragment",
-      "link_recipe": false,
+      "type": "patchouli:icons_5",
       "title": "Notable loot",
-      "text": "Seeds, and lots of food. Sometimes a health vial, specimens or an amber vial."
+      "item1": "abza:health_vial_t8",
+      "item2": "abza:amber_vial",
+      "item3": "spore:corrosive_sack",
+      "item4": "minecraft:melon_seeds",
+      "item5": "minecraft:melon_slice",
+      "text": "$(item)Seeds$(), and lots of $(item)food$(). Sometimes a $(item)health vial$(), $(item)specimens$() or an $(item)amber vial$()."
     }
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "ingredient": {
+      "item": "abza:purified_spores"
+    }
+  },
+  "output": {
+    "item": "abza:concentrated_spores"
+  }
+}

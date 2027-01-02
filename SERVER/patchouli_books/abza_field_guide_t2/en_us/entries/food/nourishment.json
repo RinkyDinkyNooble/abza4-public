@@ -1,0 +1,45 @@
+{
+  "name": "Nourishment",
+  "icon": "farmersdelight:pumpkin_soup",
+  "category": "patchouli:food",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:icons_9",
+      "title": "Nourishment for 5 minutes",
+      "item1": "farmersdelight:pumpkin_soup",
+      "item2": "farmersdelight:baked_cod_stew",
+      "item3": "farmersdelight:noodle_soup",
+      "item4": "farmersdelight:roasted_mutton_chops",
+      "item5": "farmersdelight:vegetable_noodles",
+      "item6": "farmersdelight:squid_ink_pasta",
+      "item7": "farmersdelight:roast_chicken",
+      "item8": "farmersdelight:stuffed_pumpkin",
+      "item9": "farmersdelight:shepherds_pie",
+      "text": "You lose no hunger while it lasts."
+    },
+    {
+      "type": "patchouli:icons_10",
+      "title": "Nourishment for 3 minutes",
+      "item1": "farmersdelight:beef_stew",
+      "item2": "farmersdelight:chicken_soup",
+      "item3": "farmersdelight:vegetable_soup",
+      "item4": "farmersdelight:onion_soup",
+      "item5": "farmersdelight:fish_stew",
+      "item6": "farmersdelight:fried_rice",
+      "item7": "farmersdelight:mushroom_rice",
+      "item8": "farmersdelight:pasta_with_meatballs",
+      "item9": "farmersdelight:pasta_with_mutton_chop",
+      "item10": "farmersdelight:grilled_salmon",
+      "text": ""
+    },
+    {
+      "type": "patchouli:icons_3",
+      "title": "Shorter Nourishment",
+      "item1": "farmersdelight:bone_broth",
+      "item2": "farmersdelight:ratatouille",
+      "item3": "farmersdelight:cooked_rice",
+      "text": "$(li)$(num)1$() minute: $(item)Bone Broth$() and $(item)Ratatouille$().$(li)$(num)30$() seconds: $(item)Cooked Rice$()."
+    }
+  ]
+}

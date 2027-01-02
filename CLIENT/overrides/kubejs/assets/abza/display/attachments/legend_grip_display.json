@@ -1,0 +1,10 @@
+{
+  "slot": "abza:attachment/slot/legend_grip",
+  "model": "abza:attachment/legend_grip_geo",
+  "texture": "abza:attachment/uv/legend_grip",
+  "lod": {"model": "abza:attachment/lod/legend_grip", "texture": "abza:attachment/lod/legend_grip"},
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_b",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

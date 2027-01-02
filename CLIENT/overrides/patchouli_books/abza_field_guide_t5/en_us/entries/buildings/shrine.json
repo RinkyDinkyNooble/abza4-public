@@ -11,12 +11,12 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Uncommon on Cinder, outside its cities."
+      "text": "$(num)1x1$() chunk building. Uncommon on Cinder, outside its cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)Sometimes an $(l:creatures/eye_humanoid)eYe Person$()."
+      "text": "$(li)Sometimes an $(l:creatures/eye_humanoid)$(mob)eYe Person$()."
     }
   ]
 }

@@ -1,13 +1,9 @@
 {
-  "type": "mekanism:injecting",
-  "itemInput": {
+  "type": "mekanism:enriching",
+  "input": {
     "ingredient": {
-      "item": "the_eyes_are_back:eye_soul"
+      "item": "abza:soul_clump"
     }
-  },
-  "chemicalInput": {
-    "amount": 1,
-    "gas": "mekanism:hydrofluoric_acid"
   },
   "output": {
     "item": "abza:antigen_t5"

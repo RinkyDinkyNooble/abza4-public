@@ -1,0 +1,13 @@
+{
+  "type": "mekanism:oxidizing",
+  "input": {
+    "ingredient": {
+      "item": "abza:flesh_culture"
+    },
+    "amount": 2
+  },
+  "output": {
+    "amount": 200,
+    "gas": "crafttweaker:flesh_serum"
+  }
+}

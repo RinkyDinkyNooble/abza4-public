@@ -15,16 +15,27 @@
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)Myiatics gather in swarms. A swarm of 15 digs a nest underground.$(li)A line in chat tells you when a nest starts.$(li)A tunnel runs from the surface down to its biggest chamber. The Hive Heart is in there.$(li)Nests are about 2,000 blocks apart."
+      "text": "$(li)Myiatics gather in swarms. A swarm of $(num)15$() digs a nest underground.$(li)A line in chat tells you when a nest starts.$(li)A tunnel runs from the surface down to its biggest chamber. The $(mob)Hive Heart$() is in there.$(li)Nests are about $(num)2,000$() blocks apart."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)1600 health, 5 armour.$(li)Doesn't move. Hitting it can bring up to 16 myiatics out of the nest at once.$(li)Under a fifth of its health, more come out every 5 seconds.$(li)Killing it stops the nest.$(li)Kind: Growth."
+      "text": "$(li)$(num)1600$() health, $(num)5$() armour.$(li)Doesn't move. Hitting it can bring up to $(num)16$() myiatics out of the nest at once.$(li)Under a fifth of its health, more come out every $(num)5$() seconds.$(li)Killing it stops the nest.$(li)Kind: Growth.$(li)Takes twice the damage from machine guns and $(item)explosives$().$(li)Takes $(num)40%$() less damage from melee."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Takes twice the damage from machine guns and explosives.$(li)Takes 75% less damage from pistols, submachine guns and sniper rifles.$(li)Heals if you stop attacking it."
+      "text": "$(li)Takes $(num)75%$() less damage from pistols, submachine guns and sniper rifles.$(li)Heals if you stop attacking it."
+    },
+    {
+      "type": "patchouli:icons_6",
+      "title": "Drops",
+      "item1": "abza:brood_sac",
+      "item2": "entomophobia:bottled_corpsedew",
+      "item3": "tacz:ammo{AmmoId:\"abza:badlands_pistol\"}",
+      "item4": "tacz:ammo{AmmoId:\"abza:badlands_rifle\"}",
+      "item5": "tacz:ammo{AmmoId:\"abza:badlands_shell\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:badlands_heavy\"}",
+      "text": "$(li)Every time: $(item)Brood Sac$(), $(item)Bottled Corpsedew$() and $(num)40$() to $(num)60$() rounds."
     }
   ]
 }

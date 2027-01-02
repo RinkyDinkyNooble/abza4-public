@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PFP",
+    "MSM",
+    "MFM"
+  ],
+  "key": {
+    "P": {
+      "item": "superbwarfare:virtual_material_pack"
+    },
+    "F": {
+      "item": "ad_astra:calorite_nugget"
+    },
+    "M": {
+      "item": "ad_astra:calorite_plate"
+    },
+    "S": {
+      "item": "superbwarfare:crystal_spring"
+    }
+  },
+  "result": {
+    "item": "tacz:attachment",
+    "nbt": "{AttachmentId:\"abza:t6_mag\"}"
+  }
+}

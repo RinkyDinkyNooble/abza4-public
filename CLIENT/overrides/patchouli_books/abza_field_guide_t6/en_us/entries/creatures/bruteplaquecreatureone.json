@@ -10,17 +10,30 @@
       "scale": 0.832,
       "offset": 0.1,
       "name": "Flesh Brute One",
-      "text": "A Tier 6 mini-boss. 944 health, 5 armour."
+      "text": "A Tier 6 mini-boss. $(num)944$() health, $(num)5$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)A $(l:creatures/plaqueincubatorstart)Flesh Incubator$() sends them out, and a $(l:creatures/flesh_howler)Flesh Howler$() calls them up.$(li)You find it in the $(l:buildings/colossus)colossus$() and every $(l:buildings/council)council house$()."
+      "text": "$(li)A $(l:creatures/plaqueincubatorstart)$(mob)Flesh Incubator$() sends them out, and a $(l:creatures/flesh_howler)$(mob)Flesh Howler$() calls them up.$(li)You find it in the $(l:buildings/colossus)colossus$() and every $(l:buildings/council)council house$()."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Creatures within 10 blocks of it take 30% less damage. It takes that damage itself.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives.$(li)Takes 60% less damage from pistols, submachine guns and melee."
+      "text": "$(li)Creatures within $(num)10$() blocks of it take $(num)30%$() less damage. It takes that damage itself.$(li)Kind: Brute.$(li)Takes $(num)75%$() more damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)60%$() less damage from pistols, submachine guns and melee."
+    },
+    {
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_flesh_that_hates:mutated_flesh",
+      "item2": "the_flesh_that_hates:piece_of_flesh",
+      "item3": "abza:health_vial_t6",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:eden_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:eden_rifle\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:eden_shell\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:eden_heavy\"}",
+      "text": "$(li)Every time: $(item)Mutated Flesh$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)Piece of Flesh$().$(li)Sometimes: $(item)Tier 6 Health Vial$().$(li)Rarely: $(item)Amber Vial$()."
     }
   ]
 }

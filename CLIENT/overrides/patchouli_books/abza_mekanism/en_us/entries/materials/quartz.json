@@ -1,0 +1,26 @@
+{
+  "name": "Quartz",
+  "icon": "minecraft:quartz",
+  "category": "patchouli:materials",
+  "sortnum": 9,
+  "extra_recipe_mappings": {
+    "minecraft:quartz": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:step_dd6443",
+      "anchor": "quartz",
+      "title": "Quartz",
+      "item1": "minecraft:sand,minecraft:red_sand",
+      "image1": "abza:textures/book/mek_fluid_water.png",
+      "amount1": "250",
+      "tip1": "250 mB Water",
+      "image2": "abza:textures/book/mek_gas_sodium.png",
+      "amount2": "10",
+      "tip2": "10 mB Sodium",
+      "item2": "mekanism:pressurized_reaction_chamber",
+      "item3": "minecraft:quartz",
+      "text1": "$(l)Needs$() $(item)Sand$(), $(num)250 mB$() $(l:gases/water#water)Water$(), $(num)10 mB$() $(l:gases/chlorine#chlorine)Sodium$()$(br)$(l)In$() the $(l:machines/pressurized_reaction_chamber)Pressurized Reaction Chamber$(), Tier 2$(br)$(l)Gives$() $(item)Quartz$()$(br2)No ore gives it."
+    }
+  ]
+}

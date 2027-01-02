@@ -1,0 +1,7 @@
+{
+  "name": "abza.attachment.t8_muzzle.name",
+  "display": "abza:t8_muzzle_display",
+  "data": "abza:t8_muzzle_data",
+  "type": "muzzle",
+  "sort": 80
+}

@@ -1,0 +1,44 @@
+{
+  "name": "2x ore",
+  "icon": "mekanism:dust_iron",
+  "category": "patchouli:ores",
+  "sortnum": 0,
+  "extra_recipe_mappings": {
+    "mekanism:dust_iron": 1,
+    "mekanism:dust_copper": 1,
+    "mekanism:dust_gold": 1,
+    "mekanism:dust_tin": 1,
+    "mekanism:dust_osmium": 1,
+    "mekanism:dust_lead": 1,
+    "mekanism:dust_uranium": 1,
+    "mekanism:ingot_tin": 0,
+    "mekanism:ingot_osmium": 0,
+    "mekanism:ingot_lead": 0,
+    "mekanism:ingot_uranium": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_1107fb",
+      "anchor": "glance",
+      "title": "2x ore",
+      "item1": "minecraft:raw_iron#3,minecraft:raw_copper#3,minecraft:raw_gold#3,mekanism:raw_tin#3,mekanism:raw_osmium#3,mekanism:raw_lead#3,mekanism:raw_uranium#3",
+      "item2": "mekanism:enrichment_chamber",
+      "item3": "mekanism:dust_iron#4,mekanism:dust_copper#4,mekanism:dust_gold#4,mekanism:dust_tin#4,mekanism:dust_osmium#4,mekanism:dust_lead#4,mekanism:dust_uranium#4",
+      "text1": "$(l:machines/enrichment_chamber)Enrichment Chamber$(): $(l:ores/two#dust)Dust$()",
+      "item4": "mekanism:dust_iron,mekanism:dust_copper,mekanism:dust_gold,mekanism:dust_tin,mekanism:dust_osmium,mekanism:dust_lead,mekanism:dust_uranium",
+      "item5": "mekanism:energized_smelter",
+      "item6": "minecraft:iron_ingot,minecraft:copper_ingot,minecraft:gold_ingot,mekanism:ingot_tin,mekanism:ingot_osmium,mekanism:ingot_lead,mekanism:ingot_uranium",
+      "text2": "$(l:machines/energized_smelter)Smelter$(): $(item)Ingot$()",
+      "text3": "From Tier 1 on.$(br2)$(num)3$() raw ore give $(num)4$() ingots, an ore block $(num)2$().$(br2)Iron, copper, gold, tin, osmium, lead and uranium all go this way."
+    },
+    {
+      "type": "patchouli:step_cde6b6",
+      "anchor": "dust",
+      "title": "Dust from raw ore",
+      "item1": "minecraft:raw_iron#3,minecraft:raw_copper#3,minecraft:raw_gold#3,mekanism:raw_tin#3,mekanism:raw_osmium#3,mekanism:raw_lead#3,mekanism:raw_uranium#3",
+      "item2": "mekanism:enrichment_chamber",
+      "item3": "mekanism:dust_iron#4,mekanism:dust_copper#4,mekanism:dust_gold#4,mekanism:dust_tin#4,mekanism:dust_osmium#4,mekanism:dust_lead#4,mekanism:dust_uranium#4",
+      "text1": "$(l)Needs$() $(num)3x$() $(item)Raw Ore$()$(br)$(l)In$() the $(l:machines/enrichment_chamber)Enrichment Chamber$(), Tier 1$(br)$(l)Gives$() $(num)4x$() $(item)Dust$()"
+    }
+  ]
+}

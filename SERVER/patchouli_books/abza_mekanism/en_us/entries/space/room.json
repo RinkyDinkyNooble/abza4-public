@@ -1,0 +1,20 @@
+{
+  "name": "Air for a room",
+  "icon": "ad_astra:oxygen_distributor",
+  "category": "patchouli:space",
+  "sortnum": 5,
+  "extra_recipe_mappings": {
+    "ad_astra:oxygen_distributor": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:step_e4a9f0",
+      "anchor": "distributor",
+      "title": "Oxygen Distributor",
+      "image1": "abza:textures/book/mek_fluid_oxygen.png",
+      "tip1": "Liquid Oxygen",
+      "item1": "ad_astra:oxygen_distributor",
+      "text1": "$(l)Needs$() $(l:space/suit#oxygen)Liquid Oxygen$()$(br)$(l)In$() the Oxygen Distributor, Tier 4$(br2)Fills a closed room with air. Where there is no water, oxygen starts with $(l:gases/water#glance)ice$()."
+    }
+  ]
+}

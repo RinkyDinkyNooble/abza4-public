@@ -1,0 +1,11 @@
+{
+  "title": {
+    "translate": "abza_tips.title.tech",
+    "color": "#A3B1FF",
+    "bold": true
+  },
+  "tip": {
+    "translate": "abza_tips.tip.tech_handbook"
+  },
+  "cycleTime": 6000
+}

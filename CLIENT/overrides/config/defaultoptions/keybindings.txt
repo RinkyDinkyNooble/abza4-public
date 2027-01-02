@@ -35,7 +35,6 @@ key_key.hotbar.9:key.keyboard.9:NONE
 key_key.entityculling.toggle:key.keyboard.unknown:NONE
 key_key.modernfix.config:key.keyboard.unknown:NONE
 key_key.memoryusagescreen.show:key.keyboard.unknown:NONE
-key_key.corpse.death_history:key.keyboard.unknown:NONE
 key_key.infectious.jetpack_jump:key.keyboard.space:NONE
 key_key.curios.open.desc:key.keyboard.unknown:NONE
 key_iris.keybind.reload:key.keyboard.unknown:NONE
@@ -256,3 +255,4 @@ key_key.parcool.QuickTurn:key.keyboard.unknown:NONE
 key_key.parcool.Flipping:key.keyboard.unknown:NONE
 key_key.parcool.HangDown:key.mouse.right:NONE
 key_key.presencefootsteps.settings:key.keyboard.unknown:NONE
+key_key.autoquesthud.config:key.keyboard.f7:NONE

@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "ingredient": {
+      "item": "minecraft:string"
+    },
+    "amount": 4
+  },
+  "output": {
+    "item": "abza:silk_fibre"
+  }
+}

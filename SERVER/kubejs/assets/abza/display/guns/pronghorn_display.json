@@ -1,0 +1,38 @@
+{
+  "model": "abza:gun/pronghorn_geo",
+  "texture": "abza:gun/uv/pronghorn",
+  "lod": {"model": "abza:gun/lod/pronghorn", "texture": "abza:gun/lod/pronghorn"},
+  "hud": "abza:gun/hud/pronghorn",
+  "slot": "abza:gun/slot/pronghorn",
+  "animation": "abza:pronghorn",
+  "use_default_animation": "rifle",
+  "third_person_animation": "default",
+  "state_machine": "abza:pronghorn_state_machine",
+  "iron_zoom": 1.4,
+  "transform": {
+    "scale": {"thirdperson": [0.6, 0.6, 0.6], "ground": [0.6, 0.6, 0.6], "fixed": [1.2, 1.2, 1.2]}
+  },
+  "muzzle_flash": {"texture": "tacz:flash/common_muzzle_flash", "scale": 1.0},
+  "shell": {
+    "model": "abza:shell/badlands_heavy",
+    "texture": "abza:shell/badlands_heavy",
+    "initial_velocity": [4.6, 3.6, 1.0],
+    "random_velocity": [0.8, 0.6, 0.4],
+    "acceleration": [0.0, -12, 0.0],
+    "angular_velocity": [460, -720, 140],
+    "living_time": 1.0
+  },
+  "sounds": {
+    "shoot": "tacz:ai_awp/awp_shoot",
+    "shoot_3p": "tacz:ai_awp/awp_shoot_3p",
+    "silence": "tacz:ai_awp/awp_silence",
+    "silence_3p": "tacz:ai_awp/awp_silence_3p",
+    "melee_push": "tacz:melee_stock/melee_stock_02",
+    "melee_stock": "tacz:melee_stock/melee_stock_01"
+  },
+  "offhand_show": {"pos": [1, 20, 3.5], "rotate": [0, 0, 60], "scale": [0.5, 0.5, 0.5]},
+  "hotbar_show": {
+    "0": {"pos": [-1, 20, 3], "rotate": [-180, 0, 120], "scale": [0.5, 0.5, 0.5]}
+  },
+  "state_machine_param": {"bolt_shell_ejecting_time": 0.32}
+}

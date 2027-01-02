@@ -1,0 +1,17 @@
+{
+  "name": "Nucleosynthesizer",
+  "icon": "mekanism:antiprotonic_nucleosynthesizer",
+  "category": "patchouli:machines",
+  "sortnum": 22,
+  "extra_recipe_mappings": {
+    "mekanism:antiprotonic_nucleosynthesizer": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_6acd30",
+      "title": "Antiprotonic Nucleosynthesizer",
+      "item1": "mekanism:antiprotonic_nucleosynthesizer",
+      "text1": "Tier 8. Turns Earth's metals into the planets' with antimatter. Interloper has Earth's ores and none of theirs.$(br2)$(l)In this book$() $(l:medicine/vaccine_t8)Tier 8 vaccine$(), $(l:nuclear/transmute)Planet metals from Earth's$()"
+    }
+  ]
+}

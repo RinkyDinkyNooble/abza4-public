@@ -1,0 +1,17 @@
+{
+  "name": "Energized Smelter",
+  "icon": "mekanism:energized_smelter",
+  "category": "patchouli:machines",
+  "sortnum": 2,
+  "extra_recipe_mappings": {
+    "mekanism:energized_smelter": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_06eba4",
+      "title": "Energized Smelter",
+      "item1": "mekanism:energized_smelter",
+      "text1": "Tier 1. A furnace that runs on power.$(br2)$(l)In this book$() $(l:ores/two)2x ore$(), $(l:ores/three)3x ore$(), $(l:ores/four)4x ore$(), $(l:ores/five)5x ore$(), $(l:ores/netherite)Netherite$(), $(l:ores/tungsten)Tungsten and silver$(), $(l:planets/desh)Desh$(), $(l:planets/ostrum)Ostrum$(), $(l:planets/calorite)Calorite$(), $(l:planets/dravarium)Dravarium-495$(), $(l:planets/compound)Compound$(), $(l:materials/steel)Steel$(), $(l:medicine/vaccine_t1)Tier 1 vaccine$(), $(l:medicine/string)String and leather$()"
+    }
+  ]
+}

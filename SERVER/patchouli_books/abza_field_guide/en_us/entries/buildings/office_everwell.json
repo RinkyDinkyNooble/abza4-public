@@ -11,19 +11,18 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x2 chunk building. Rare in Tier 1 cities."
+      "text": "$(num)2x2$() chunk building. Rare in Tier 1 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)6 to 11 zombies.$(li)Sometimes a mini-boss.$(br2)Sometimes a safe locked by a code."
+      "text": "$(li)$(num)6$() to $(num)11$() zombies.$(li)Sometimes a mini-boss.$(br2)Sometimes a safe locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "superbwarfare:common_blueprint_data_chip",
-      "link_recipe": false,
+      "type": "patchouli:icons_1",
       "title": "Notable loot",
-      "text": "Sometimes data chips."
+      "item1": "superbwarfare:common_blueprint_data_chip",
+      "text": "Sometimes $(item)data chips$()."
     }
   ]
 }

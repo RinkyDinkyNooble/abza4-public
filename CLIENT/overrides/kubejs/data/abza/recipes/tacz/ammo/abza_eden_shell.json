@@ -3,7 +3,7 @@
   "category": "equipment",
   "ingredients": [
     {
-      "item": "minecraft:paper"
+      "item": "ad_astra:calorite_ingot"
     },
     {
       "item": "minecraft:gunpowder"

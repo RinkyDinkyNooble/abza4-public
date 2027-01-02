@@ -10,17 +10,30 @@
       "scale": 0.403,
       "offset": 0.33,
       "name": "Scent Erupter",
-      "text": "A Tier 7 mini-boss. 1997 health, 12 armour."
+      "text": "A Tier 7 mini-boss. $(num)1997$() health, $(num)12$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)A $(l:creatures/scent_engulfer)Scent Engulfer$() can grow into one near a $(l:creatures/nucleus)Nucleus$(), or anywhere while a Hivemind or a $(l:mobs/dreadmind)Dreadmind$() is alive."
+      "text": "$(li)A $(l:creatures/scent_engulfer)$(mob)Scent Engulfer$() can grow into one near a $(l:creatures/nucleus)$(mob)Nucleus$(), or anywhere while a Hivemind or a $(l:mobs/dreadmind)$(mob)Dreadmind$() is alive."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Doesn't move. Every 5 seconds it calls a big converted creature.$(li)Kind: Growth.$(li)Takes 75% more damage from machine guns and explosives.$(li)Takes 60% less damage from pistols, submachine guns and sniper rifles."
+      "text": "$(li)Doesn't move. Every $(num)5$() seconds it calls a big converted creature.$(li)Kind: Growth.$(li)Takes $(num)75%$() more damage from machine guns and $(item)explosives$().$(li)Takes $(num)60%$() less damage from pistols, submachine guns and sniper rifles."
+    },
+    {
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "phayriosisreborn:primordial_carapace_fragment",
+      "item2": "phayriosisreborn:converted_flesh",
+      "item3": "abza:health_vial_t7",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:umbra_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:umbra_rifle\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:umbra_shell\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:umbra_heavy\"}",
+      "text": "$(li)Every time: $(item)Primordial Carapace Fragment$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)Converted Flesh$().$(li)Sometimes: $(item)Tier 7 Health Vial$().$(li)Rarely: $(item)Amber Vial$()."
     }
   ]
 }

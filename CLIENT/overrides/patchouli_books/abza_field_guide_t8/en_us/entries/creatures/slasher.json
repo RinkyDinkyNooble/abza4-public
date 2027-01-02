@@ -10,17 +10,38 @@
       "scale": 0.395,
       "offset": 0.18,
       "name": "Slasher",
-      "text": "A Tier 8 creature. 1314 health, 2 armour. Hits hard."
+      "text": "A Tier 8 creature. $(num)1314$() health, $(num)2$() armour. Hits hard."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)An $(l:creatures/inf_villager)Infected Villager$() that has killed someone can turn into one after 5 minutes.$(li)A $(l:creatures/vigil)Vigil$() or a $(l:creatures/verva)Verwahrung$() can bring one.$(li)You find it in every $(l:buildings/same)archive$(), every $(l:buildings/kept)gate house$(), every $(l:buildings/mirror)temple$() and every $(l:buildings/lying)tower$()."
+      "text": "$(li)An $(l:creatures/inf_villager)$(mob)Infected Villager$() that has killed someone can turn into one after $(num)5$() minutes.$(li)A $(l:creatures/vigil)$(mob)Vigil$() or a $(l:creatures/verva)$(mob)Verwahrung$() can bring one.$(li)You find it in every $(l:buildings/same)archive$(), every $(l:buildings/kept)gate house$(), every $(l:buildings/mirror)temple$() and every $(l:buildings/lying)tower$()."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Some pull you in from 5 blocks away. Others can knock what you hold out of your hands."
+      "text": "$(li)Some pull you in from $(num)5$() blocks away. Others can knock what you hold out of your hands."
+    },
+    {
+      "type": "patchouli:icons_16",
+      "title": "Drops",
+      "item1": "spore:mutated_fiber",
+      "item2": "spore:tumor",
+      "item3": "spore:altered_spleen",
+      "item4": "spore:claw_fragment",
+      "item5": "spore:corrosive_sack",
+      "item6": "spore:fang",
+      "item7": "spore:hyperbolized_liver",
+      "item8": "spore:innards",
+      "item9": "spore:organoid_membrane",
+      "item10": "spore:vigil_eye",
+      "item11": "abza:health_vial_t8",
+      "item12": "abza:amber_vial",
+      "item13": "tacz:ammo{AmmoId:\"abza:interloper_pistol\"}",
+      "item14": "tacz:ammo{AmmoId:\"abza:interloper_heavy\"}",
+      "item15": "tacz:ammo{AmmoId:\"abza:interloper_rifle\"}",
+      "item16": "tacz:ammo{AmmoId:\"abza:interloper_shell\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Mutated Fibre$().$(li)Sometimes: $(mob)Tumor$().$(li)Rarely: $(item)Tier 8 Health Vial$(), $(item)Amber Vial$() and a specimen."
     }
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "abza.ammo.snow_heavy.name": "Schwere Munition der Stufe 2",
+  "abza.ammo.snow_pistol.name": "Pistolenmunition der Stufe 2",
+  "abza.ammo.snow_rifle.name": "Gewehrmunition der Stufe 2",
+  "abza.ammo.snow_rocket.name": "Rakete der Stufe 2",
+  "abza.ammo.snow_shell.name": "Schrotmunition der Stufe 2",
+  "abza.attachment.legend_grip.name": "Griff der Erstbesteigung",
+  "abza.attachment.t2_brake.name": "Eisschraubenbremse",
+  "abza.attachment.t2_laser.name": "Stirnlampen-Laser",
+  "abza.attachment.t2_scope.name": "Feldstecher-Zielfernrohr",
+  "abza.attachment.t2_stock.name": "Schneeschuh-Schulterstütze",
+  "abza.gun.alpenstock.name": "Alpenstock",
+  "abza.gun.avalanche.name": "Avalanche",
+  "abza.gun.crampon.name": "Crampon",
+  "abza.gun.crosscut.name": "Crosscut",
+  "abza.gun.peavey.name": "Peavey",
+  "abza.gun.piton.name": "Piton",
+  "abza.gun.snowplough.name": "Snowplough"
+}

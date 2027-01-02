@@ -1,0 +1,17 @@
+{
+  "name": "Solar Neutron Activator",
+  "icon": "mekanism:solar_neutron_activator",
+  "category": "patchouli:machines",
+  "sortnum": 20,
+  "extra_recipe_mappings": {
+    "mekanism:solar_neutron_activator": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_6e8173",
+      "title": "Solar Neutron Activator",
+      "item1": "mekanism:solar_neutron_activator",
+      "text1": "Tier 3. Changes a gas by sunlight. It needs no power, only the open sky by day.$(br2)$(l)In this book$() $(l:power/fusion_fuel)Fusion fuel$(), $(l:medicine/vaccine_t3)Tier 3 vaccine$(), $(l:nuclear/polonium)Polonium$()"
+    }
+  ]
+}

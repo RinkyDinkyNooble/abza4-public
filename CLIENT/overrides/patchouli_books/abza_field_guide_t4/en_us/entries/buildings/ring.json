@@ -11,17 +11,19 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x3 chunk building. Uncommon in the Moon's bases."
+      "text": "$(num)3x3$() chunk building. Uncommon in the Moon's bases."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)A trader and 4 crew members, all Station Crew."
+      "text": "$(li)A trader and $(num)4$() crew members, all Station Crew."
     },
     {
-      "type": "patchouli:text",
+      "type": "patchouli:icons_2",
       "title": "Notable loot",
-      "text": "Seeds, and lots of food."
+      "item1": "farmersdelight:cabbage_seeds",
+      "item2": "farmersdelight:sweet_berry_cookie",
+      "text": "$(item)Seeds$(), and lots of $(item)food$()."
     }
   ]
 }

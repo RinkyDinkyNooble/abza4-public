@@ -68,6 +68,9 @@ hide any the_eyes_are_back:short_withered_bush
 hide any the_eyes_are_back:squidbeakopen
 hide any the_eyes_are_back:tall_withered_bush
 
+# TNT recipe
+remove recipe the_eyes_are_back:tnt
+
 # Eye tree sapling
 hide any the_eyes_are_back:eye_tree_sapling
 remove recipe the_eyes_are_back:sapling

@@ -10,17 +10,30 @@
       "scale": 0.179,
       "offset": 0.84,
       "name": "eYe Spida",
-      "text": "A Tier 5 creature. 132 health, 1 armour."
+      "text": "A Tier 5 creature. $(num)132$() health, $(num)1$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)Spawns near you anywhere on Cinder.$(li)Up to 7 at a time.$(li)Sometimes in a $(l:buildings/weavers)weavers' house$()."
+      "text": "$(li)Spawns near you anywhere on Cinder.$(li)Up to $(num)7$() at a time.$(li)Sometimes in a $(l:buildings/weavers)weavers' house$()."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Webs you in from up to 6 blocks away. Killing it clears the webs.$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+      "text": "$(li)Webs you in from up to $(num)6$() blocks away. Killing it clears the webs.$(li)Kind: Small.$(li)Takes $(num)50%$() more damage from shotguns and melee.$(li)Takes $(num)40%$() less damage from sniper rifles."
+    },
+    {
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_eyes_are_back:eye",
+      "item2": "the_eyes_are_back:eye_string",
+      "item3": "abza:health_vial_t5",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:cinder_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:cinder_heavy\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:cinder_rifle\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:cinder_shell\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)eYe$().$(li)Sometimes: $(item)Nerve String$().$(li)Rarely: $(item)Tier 5 Health Vial$() and $(item)Amber Vial$()."
     }
   ]
 }

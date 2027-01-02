@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 1,
     "Title": "Who ate it?",
-    "Text": "The airfield's supplier once fired a flare, and found nothing but the crate's lid in an empty swimming pool. Ask the guard who pins the map, the guard for hire who draws on the crates, and the trader beside the map.",
+    "Text": "The airfield's supplier once fired a flare, and found nothing but the crate's lid in an empty swimming pool. Ask the guard who pins the map, the guard for hire who draws on the crates, and the trader beside the map.
+
+Difficulty: Easy (Tier 3)",
     "CompleteText": "The trader? (They look across the hall. The trader waves.) We've had this out every morning for months, over that map. I say they miss people, and I'm told they never have. (They wave back.) I was right. Look at that face. What am I supposed to do with it now?",
     "CompleterNpc": "",
     "NextQuestId": -1,

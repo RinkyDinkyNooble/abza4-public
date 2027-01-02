@@ -1,0 +1,17 @@
+{
+  "name": "Chemical Infuser",
+  "icon": "mekanism:chemical_infuser",
+  "category": "patchouli:machines",
+  "sortnum": 8,
+  "extra_recipe_mappings": {
+    "mekanism:chemical_infuser": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_06eba4",
+      "title": "Chemical Infuser",
+      "item1": "mekanism:chemical_infuser",
+      "text1": "Tier 1. Joins two gases into one. Either side takes either gas.$(br2)$(l)In this book$() $(l:gases/hydrogen_chloride)Hydrogen chloride$(), $(l:gases/sulfuric_acid)Sulfuric acid$(), $(l:power/fissile_fuel)Fissile fuel$(), $(l:power/fusion_fuel)Fusion fuel$(), $(l:planets/dravarium)Dravarium-495$(), $(l:medicine)medicine and vaccines$()"
+    }
+  ]
+}

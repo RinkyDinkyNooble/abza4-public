@@ -15,16 +15,25 @@
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)A grown $(l:creatures/plaqueincubatorone)Flesh Incubator$() sends them out.$(li)A creature that has killed something can merge with two others into a Flesh Hysterizer."
+      "text": "$(li)A grown $(l:creatures/plaqueincubatorone)$(mob)Flesh Incubator$() sends them out.$(li)A creature that has killed something can merge with two others into a $(mob)Flesh Hysterizer$()."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)5040 health, 4 armour.$(li)Hits everyone within 3 blocks of it at once.$(li)Breaks glass and other soft blocks around it.$(li)Kind: Brute.$(li)Takes twice the damage from sniper rifles and explosives."
+      "text": "$(li)$(num)5040$() health, $(num)4$() armour.$(li)Hits everyone within $(num)3$() blocks of it at once.$(li)Breaks glass and other soft blocks around it.$(li)Kind: Brute.$(li)Takes twice the damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)50%$() less damage from melee.$(li)Takes $(num)75%$() less damage from pistols and submachine guns.$(li)Heals if you stop attacking it."
     },
     {
-      "type": "patchouli:text",
-      "text": "$(li)Takes 75% less damage from pistols, submachine guns and melee.$(li)Heals if you stop attacking it."
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_flesh_that_hates:flesh_heart",
+      "item2": "the_flesh_that_hates:mutated_flesh",
+      "item3": "abza:health_vial_t6",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:eden_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:eden_rifle\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:eden_shell\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:eden_heavy\"}",
+      "text": "$(li)Every time: $(item)Flesh Heart$(), $(item)Mutated Flesh$(), $(item)Tier 6 Health Vial$() and $(num)40$() to $(num)60$() rounds.$(li)Usually: $(item)Amber Vial$()."
     }
   ]
 }

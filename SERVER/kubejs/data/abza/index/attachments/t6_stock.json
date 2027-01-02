@@ -1,0 +1,7 @@
+{
+  "name": "abza.attachment.t6_stock.name",
+  "display": "abza:t6_stock_display",
+  "data": "abza:t6_stock_data",
+  "type": "stock",
+  "sort": 60
+}

@@ -1,0 +1,20 @@
+{
+  "abza.ammo.interloper_heavy.name": "ティア8大口径弾",
+  "abza.ammo.interloper_pistol.name": "ティア8拳銃弾",
+  "abza.ammo.interloper_rifle.name": "ティア8ライフル弾",
+  "abza.ammo.interloper_rocket.name": "ティア8ロケット弾",
+  "abza.ammo.interloper_shell.name": "ティア8散弾",
+  "abza.attachment.legend_laser.name": "レーザーメス",
+  "abza.attachment.t8_mag.name": "移植コア",
+  "abza.attachment.t8_muzzle.name": "カニューレマズル",
+  "abza.attachment.t8_scope.name": "ルーペスコープ",
+  "abza.attachment.t8_stock.name": "添え木ストック",
+  "abza.gun.bonesaw.name": "Bonesaw",
+  "abza.gun.brood.name": "Brood",
+  "abza.gun.cautery.name": "Cautery",
+  "abza.gun.curette.name": "Curette",
+  "abza.gun.probe.name": "Probe",
+  "abza.gun.retractor.name": "Retractor",
+  "abza.gun.suture.name": "Suture",
+  "abza.gun.trocar.name": "Trocar"
+}

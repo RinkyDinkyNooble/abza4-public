@@ -11,19 +11,22 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x3 chunk building. Rare in Interloper's cities."
+      "text": "$(num)3x3$() chunk building. Rare in Interloper's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)5 creatures.$(li)An $(l:creatures/umarmed)Umarmer$().$(li)A $(l:creatures/hevoker)Hexenmeister$(), asleep."
+      "text": "$(li)$(num)5$() creatures.$(li)An $(l:creatures/umarmed)$(mob)Umarmer$().$(li)A $(l:creatures/hevoker)$(mob)Hexenmeister$(), asleep."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t8,abza:amber_vial,superbwarfare:virtual_blueprint_data_chip,spore:claw_fragment",
-      "link_recipe": false,
+      "type": "patchouli:icons_5",
       "title": "Notable loot",
-      "text": "Lots of medicine. Usually specimens, a health vial and an amber vial, and sometimes data chips."
+      "item1": "abza:health_vial_t8",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:virtual_blueprint_data_chip",
+      "item4": "spore:altered_spleen",
+      "item5": "lrtactical:consumable{ConsumableId:\"abza:regenerative_gel\"}",
+      "text": "Lots of $(item)medicine$(). Usually $(item)specimens$(), a $(item)health vial$() and an $(item)amber vial$(), and sometimes $(item)data chips$()."
     }
   ]
 }

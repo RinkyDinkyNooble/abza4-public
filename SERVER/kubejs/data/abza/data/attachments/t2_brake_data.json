@@ -1,0 +1,7 @@
+{
+  "weight": 0.3,
+  "recoil": {
+    "pitch": {"multiplier": 0.92}
+  },
+  "inaccuracy": {"multiplier": 1.08}
+}

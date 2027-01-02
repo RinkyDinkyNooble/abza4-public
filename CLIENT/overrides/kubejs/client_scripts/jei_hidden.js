@@ -5,16 +5,6 @@ JEIEvents.hideItems(event => {
   })
 })
 
-// Applied Armorer's melee gun, its melee ammo and four of its attachments hidden from JEI
-JEIEvents.hideItems(event => {
-  event.hide(Item.of('tacz:modern_kinetic_gun', '{GunId:"applied_armorer:special_melee_task_manager"}').weakNBT())
-  event.hide(Item.of('tacz:ammo', '{AmmoId:"applied_armorer:melee"}').weakNBT())
-  event.hide(Item.of('tacz:attachment', '{AttachmentId:"applied_armorer:si_zako_2403"}').weakNBT())
-  event.hide(Item.of('tacz:attachment', '{AttachmentId:"applied_armorer:muzzle_chip_tutorial_sword_mastery"}').weakNBT())
-  event.hide(Item.of('tacz:attachment', '{AttachmentId:"applied_armorer:muzzle_chip_toxic_sword"}').weakNBT())
-  event.hide(Item.of('tacz:attachment', '{AttachmentId:"applied_armorer:muzzle_chip_wither_sword"}').weakNBT())
-})
-
 // ParCool's guide, Superb Warfare's manual and Ad Astra's Astrodux hidden from JEI
 JEIEvents.hideItems(event => {
   ['parcool:parcool_guide', 'superbwarfare:superb_warfare_manual', 'ad_astra:astrodux'].forEach(book => {

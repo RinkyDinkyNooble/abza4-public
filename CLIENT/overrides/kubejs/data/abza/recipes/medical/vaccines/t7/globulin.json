@@ -1,0 +1,15 @@
+{
+  "type": "mekanism:compressing",
+  "itemInput": {
+    "ingredient": {
+      "item": "abza:purified_globulin"
+    }
+  },
+  "chemicalInput": {
+    "amount": 1,
+    "gas": "mekanism:osmium"
+  },
+  "output": {
+    "item": "abza:globulin"
+  }
+}

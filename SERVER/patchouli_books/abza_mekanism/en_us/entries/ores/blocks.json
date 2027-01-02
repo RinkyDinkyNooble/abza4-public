@@ -1,0 +1,38 @@
+{
+  "name": "Ore blocks",
+  "icon": "minecraft:diamond",
+  "category": "patchouli:ores",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:pairs_170174",
+      "title": "Ore blocks",
+      "item1": "minecraft:coal_ore,minecraft:deepslate_coal_ore,ad_astra:venus_coal_ore",
+      "item2": "minecraft:coal#2",
+      "text1": "Coal",
+      "item3": "minecraft:redstone_ore,minecraft:deepslate_redstone_ore",
+      "item4": "minecraft:redstone#12",
+      "text2": "Redstone Dust",
+      "item5": "minecraft:lapis_ore,minecraft:deepslate_lapis_ore",
+      "item6": "minecraft:lapis_lazuli#12",
+      "text3": "Lapis Lazuli",
+      "item7": "minecraft:diamond_ore,minecraft:deepslate_diamond_ore",
+      "item8": "minecraft:diamond#2",
+      "text4": "Diamond",
+      "item9": "minecraft:emerald_ore,minecraft:deepslate_emerald_ore",
+      "item10": "minecraft:emerald#2",
+      "text5": "Emerald",
+      "item11": "mekanism:fluorite_ore,mekanism:deepslate_fluorite_ore",
+      "item12": "mekanism:fluorite_gem#6",
+      "text6": "Fluorite",
+      "item13": "ad_astra:moon_ice_shard_ore",
+      "item14": "ad_astra:ice_shard#4",
+      "text7": "Ice Shard"
+    },
+    {
+      "type": "patchouli:words_7965e7",
+      "title": "Ore blocks",
+      "text1": "In the Enrichment Chamber. Only the Digital Miner brings ore blocks, set to silk touch."
+    }
+  ]
+}

@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 3,
     "Title": "Back to back",
-    "Text": "The door guard at Eden's camp wonders whether other houses here have a hole between them. Go into a pair of tall houses built back to back, in any of Eden's cities.",
+    "Text": "The door guard at Eden's camp wonders whether other houses here have a hole between them. Go into a pair of tall houses built back to back, in any of Eden's cities.
+
+Difficulty: Medium (Tier 6)",
     "CompleteText": "(They hear you out.) So there's a hole, and it's at the very bottom, in the well, and it wasn't them that made it. (They look over at the table.) We'd got a hammer, and somebody was hungry.",
     "CompleterNpc": "",
     "NextQuestId": -1,

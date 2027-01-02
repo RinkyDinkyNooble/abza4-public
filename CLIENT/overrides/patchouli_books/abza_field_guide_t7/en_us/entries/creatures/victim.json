@@ -10,17 +10,30 @@
       "scale": 0.734,
       "offset": 0.25,
       "name": "Victim",
-      "text": "A Tier 7 mini-boss. 1222 health, 12 armour."
+      "text": "A Tier 7 mini-boss. $(num)1222$() health, $(num)12$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)The $(l:mobs/dreadmind)Dreadmind$() can call one up in its fight."
+      "text": "$(li)The $(l:mobs/dreadmind)$(mob)Dreadmind$() can call one up in its fight."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Every 11 seconds it pulls you in from up to 15 blocks away. A second later it bursts, up to 7 blocks away.$(li)Kind: Armoured.$(li)Takes 75% more damage from rifles and sniper rifles.$(li)Takes 60% less damage from pistols, submachine guns, shotguns and melee."
+      "text": "$(li)Every $(num)11$() seconds it pulls you in from up to $(num)15$() blocks away. A second later it bursts, up to $(num)7$() blocks away.$(li)Kind: Armoured.$(li)Takes $(num)75%$() more damage from rifles and sniper rifles.$(li)Takes $(num)60%$() less damage from pistols, submachine guns, shotguns and melee."
+    },
+    {
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "phayriosisreborn:primordial_carapace_fragment",
+      "item2": "phayriosisreborn:converted_flesh",
+      "item3": "abza:health_vial_t7",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:umbra_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:umbra_rifle\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:umbra_shell\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:umbra_heavy\"}",
+      "text": "$(li)Every time: $(item)Primordial Carapace Fragment$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)Converted Flesh$().$(li)Sometimes: $(item)Tier 7 Health Vial$().$(li)Rarely: $(item)Amber Vial$()."
     }
   ]
 }

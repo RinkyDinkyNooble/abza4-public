@@ -1,0 +1,19 @@
+{
+  "abza.ammo.snow_heavy.name": "Тяжёлые патроны тира 2",
+  "abza.ammo.snow_pistol.name": "Пистолетные патроны тира 2",
+  "abza.ammo.snow_rifle.name": "Винтовочные патроны тира 2",
+  "abza.ammo.snow_rocket.name": "Ракета тира 2",
+  "abza.ammo.snow_shell.name": "Дробовые патроны тира 2",
+  "abza.attachment.legend_grip.name": "Рукоять первовосхождения",
+  "abza.attachment.t2_brake.name": "Дульный тормоз-ледобур",
+  "abza.attachment.t2_laser.name": "Лазер-налобник",
+  "abza.attachment.t2_scope.name": "Прицел из бинокля",
+  "abza.attachment.t2_stock.name": "Приклад-снегоступ",
+  "abza.gun.alpenstock.name": "Alpenstock",
+  "abza.gun.avalanche.name": "Avalanche",
+  "abza.gun.crampon.name": "Crampon",
+  "abza.gun.crosscut.name": "Crosscut",
+  "abza.gun.peavey.name": "Peavey",
+  "abza.gun.piton.name": "Piton",
+  "abza.gun.snowplough.name": "Snowplough"
+}

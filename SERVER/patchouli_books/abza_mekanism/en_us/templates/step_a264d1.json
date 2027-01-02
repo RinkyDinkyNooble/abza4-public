@@ -1,0 +1,256 @@
+{
+  "components": [
+    {
+      "type": "patchouli:header",
+      "text": "#title",
+      "x": -1,
+      "y": -1
+    },
+    {
+      "type": "patchouli:image",
+      "image": "abza:textures/book/mek_page.png",
+      "x": 0,
+      "y": 13,
+      "u": 0,
+      "v": 0,
+      "width": 18,
+      "height": 18,
+      "texture_width": 128,
+      "texture_height": 64
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#item1",
+      "x": 1,
+      "y": 14
+    },
+    {
+      "type": "patchouli:image",
+      "image": "abza:textures/book/mek_page.png",
+      "x": 18,
+      "y": 13,
+      "u": 0,
+      "v": 0,
+      "width": 18,
+      "height": 18,
+      "texture_width": 128,
+      "texture_height": 64
+    },
+    {
+      "type": "patchouli:image",
+      "image": "#image1",
+      "x": 19,
+      "y": 14,
+      "width": 32,
+      "height": 32,
+      "texture_width": 32,
+      "texture_height": 32,
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:image",
+      "image": "abza:textures/book/mek_page.png",
+      "x": 19,
+      "y": 25,
+      "u": 40,
+      "v": 0,
+      "width": 16,
+      "height": 5,
+      "texture_width": 128,
+      "texture_height": 64
+    },
+    {
+      "type": "patchouli:header",
+      "text": "#amount1",
+      "x": 30,
+      "y": 26,
+      "scale": 0.5,
+      "centered": false,
+      "color": "ffffff"
+    },
+    {
+      "type": "patchouli:tooltip",
+      "x": 19,
+      "y": 14,
+      "width": 16,
+      "height": 16,
+      "tooltip": [
+        "#tip1"
+      ]
+    },
+    {
+      "type": "patchouli:image",
+      "image": "abza:textures/book/mek_page.png",
+      "x": 36,
+      "y": 13,
+      "u": 0,
+      "v": 0,
+      "width": 18,
+      "height": 18,
+      "texture_width": 128,
+      "texture_height": 64
+    },
+    {
+      "type": "patchouli:image",
+      "image": "#image2",
+      "x": 37,
+      "y": 14,
+      "width": 32,
+      "height": 32,
+      "texture_width": 32,
+      "texture_height": 32,
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:image",
+      "image": "abza:textures/book/mek_page.png",
+      "x": 37,
+      "y": 25,
+      "u": 40,
+      "v": 0,
+      "width": 16,
+      "height": 5,
+      "texture_width": 128,
+      "texture_height": 64
+    },
+    {
+      "type": "patchouli:header",
+      "text": "#amount2",
+      "x": 44,
+      "y": 26,
+      "scale": 0.5,
+      "centered": false,
+      "color": "ffffff"
+    },
+    {
+      "type": "patchouli:tooltip",
+      "x": 37,
+      "y": 14,
+      "width": 16,
+      "height": 16,
+      "tooltip": [
+        "#tip2"
+      ]
+    },
+    {
+      "type": "patchouli:image",
+      "image": "abza:textures/book/mek_page.png",
+      "x": 55,
+      "y": 19,
+      "u": 62,
+      "v": 20,
+      "width": 2,
+      "height": 7,
+      "texture_width": 128,
+      "texture_height": 64
+    },
+    {
+      "type": "patchouli:image",
+      "image": "abza:textures/book/mek_page.png",
+      "x": 58,
+      "y": 13,
+      "u": 20,
+      "v": 0,
+      "width": 18,
+      "height": 18,
+      "texture_width": 128,
+      "texture_height": 64
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#item2",
+      "x": 59,
+      "y": 14
+    },
+    {
+      "type": "patchouli:image",
+      "image": "abza:textures/book/mek_page.png",
+      "x": 77,
+      "y": 19,
+      "u": 62,
+      "v": 20,
+      "width": 2,
+      "height": 7,
+      "texture_width": 128,
+      "texture_height": 64
+    },
+    {
+      "type": "patchouli:image",
+      "image": "abza:textures/book/mek_page.png",
+      "x": 80,
+      "y": 13,
+      "u": 0,
+      "v": 0,
+      "width": 18,
+      "height": 18,
+      "texture_width": 128,
+      "texture_height": 64
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#item3",
+      "x": 81,
+      "y": 14
+    },
+    {
+      "type": "patchouli:image",
+      "image": "abza:textures/book/mek_page.png",
+      "x": 98,
+      "y": 13,
+      "u": 0,
+      "v": 0,
+      "width": 18,
+      "height": 18,
+      "texture_width": 128,
+      "texture_height": 64
+    },
+    {
+      "type": "patchouli:image",
+      "image": "#image3",
+      "x": 99,
+      "y": 14,
+      "width": 32,
+      "height": 32,
+      "texture_width": 32,
+      "texture_height": 32,
+      "scale": 0.5
+    },
+    {
+      "type": "patchouli:image",
+      "image": "abza:textures/book/mek_page.png",
+      "x": 99,
+      "y": 25,
+      "u": 40,
+      "v": 0,
+      "width": 16,
+      "height": 5,
+      "texture_width": 128,
+      "texture_height": 64
+    },
+    {
+      "type": "patchouli:header",
+      "text": "#amount3",
+      "x": 106,
+      "y": 26,
+      "scale": 0.5,
+      "centered": false,
+      "color": "ffffff"
+    },
+    {
+      "type": "patchouli:tooltip",
+      "x": 99,
+      "y": 14,
+      "width": 16,
+      "height": 16,
+      "tooltip": [
+        "#tip3"
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#text1",
+      "x": 0,
+      "y": 35
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "slot": "abza:ammo/slot/plains_rocket",
+  "entity": {
+    "model": "abza:ammo_entity/plains_rocket",
+    "texture": "abza:ammo_entity/plains_rocket"
+  },
+  "particle": {
+    "name": "campfire_signal_smoke",
+    "delta": [
+      0,
+      0,
+      0
+    ],
+    "speed": 0.005,
+    "life_time": 100,
+    "count": 10
+  },
+  "tracer_color": "#FFB65E"
+}

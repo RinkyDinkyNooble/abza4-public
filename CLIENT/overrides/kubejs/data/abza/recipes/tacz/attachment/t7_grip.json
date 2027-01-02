@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PFP",
+    "RSR",
+    "MMM"
+  ],
+  "key": {
+    "P": {
+      "item": "superbwarfare:superb_material_pack"
+    },
+    "F": {
+      "item": "phayriosisreborn:dravarium_495_ingot"
+    },
+    "R": {
+      "item": "phayriosisreborn:bar_of_rubber"
+    },
+    "S": {
+      "item": "superbwarfare:crystal_spring"
+    },
+    "M": {
+      "item": "ad_astra:steel_rod"
+    }
+  },
+  "result": {
+    "item": "tacz:attachment",
+    "nbt": "{AttachmentId:\"abza:t7_grip\"}"
+  }
+}

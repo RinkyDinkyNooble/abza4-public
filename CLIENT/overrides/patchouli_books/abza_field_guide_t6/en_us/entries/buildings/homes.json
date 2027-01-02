@@ -1,6 +1,6 @@
 {
   "name": "Homes",
-  "icon": "the_flesh_that_hates:intestines",
+  "icon": "the_flesh_that_hates:spinal_cord",
   "category": "patchouli:buildings",
   "sortnum": 7,
   "pages": [
@@ -11,19 +11,19 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x2 chunk building. Common in Eden's cities."
+      "text": "$(num)2x2$() chunk building. Common in Eden's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)1 to 2 $(l:creatures/flesh_human)Flesh Humans$()."
+      "text": "$(li)$(num)1$() to $(num)2$() $(l:creatures/flesh_human)$(mob)Flesh Humans$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "the_flesh_that_hates:intestines",
-      "link_recipe": false,
+      "type": "patchouli:icons_2",
       "title": "Notable loot",
-      "text": "Lots of food. Sometimes specimens."
+      "item1": "the_flesh_that_hates:spinal_cord",
+      "item2": "minecraft:sweet_berries",
+      "text": "Lots of $(item)food$(). Sometimes $(item)specimens$()."
     }
   ]
 }

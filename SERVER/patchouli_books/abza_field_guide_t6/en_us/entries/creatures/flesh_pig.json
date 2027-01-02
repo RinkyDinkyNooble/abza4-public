@@ -10,12 +10,34 @@
       "scale": 0.619,
       "offset": -0.17,
       "name": "Flesh Pig",
-      "text": "A Tier 6 creature. 314 health, no armour."
+      "text": "A Tier 6 creature. $(num)314$() health, no armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)Spawns near you anywhere on Eden.$(li)One at a time, 2 at night.$(li)Sometimes in a $(l:buildings/granary)granary$()."
+      "text": "$(li)Spawns near you anywhere on Eden.$(li)One at a time, $(num)2$() at night.$(li)Sometimes in a $(l:buildings/granary)granary$()."
+    },
+    {
+      "type": "patchouli:icons_17",
+      "title": "Drops",
+      "item1": "the_flesh_that_hates:piece_of_flesh",
+      "item2": "the_flesh_that_hates:stomach",
+      "item3": "the_flesh_that_hates:intestines",
+      "item4": "the_flesh_that_hates:liver",
+      "item5": "the_flesh_that_hates:lungs",
+      "item6": "the_flesh_that_hates:spinal_cord",
+      "item7": "the_flesh_that_hates:rotten_eye",
+      "item8": "the_flesh_that_hates:rotten_jaw",
+      "item9": "the_flesh_that_hates:damned_flesh_eye",
+      "item10": "the_flesh_that_hates:nervous_system",
+      "item11": "the_flesh_that_hates:mutant_hand",
+      "item12": "abza:health_vial_t6",
+      "item13": "abza:amber_vial",
+      "item14": "tacz:ammo{AmmoId:\"abza:eden_pistol\"}",
+      "item15": "tacz:ammo{AmmoId:\"abza:eden_rifle\"}",
+      "item16": "tacz:ammo{AmmoId:\"abza:eden_shell\"}",
+      "item17": "tacz:ammo{AmmoId:\"abza:eden_heavy\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Piece of Flesh$().$(li)Sometimes: $(item)Flesh Stomach$().$(li)Rarely: $(item)Tier 6 Health Vial$(), $(item)Amber Vial$() and a specimen."
     }
   ]
 }

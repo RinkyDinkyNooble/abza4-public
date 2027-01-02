@@ -1,0 +1,15 @@
+{
+  "type": "mekanism:chemical_infusing",
+  "leftInput": {
+    "amount": 1,
+    "gas": "crafttweaker:putrid_vapour"
+  },
+  "rightInput": {
+    "amount": 1,
+    "gas": "mekanism:sulfuric_acid"
+  },
+  "output": {
+    "amount": 1,
+    "gas": "crafttweaker:endotoxin_solution"
+  }
+}

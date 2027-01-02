@@ -1,0 +1,7 @@
+{
+  "name": "abza.attachment.t3_bipod.name",
+  "display": "abza:t3_bipod_display",
+  "data": "abza:t3_bipod_data",
+  "type": "grip",
+  "sort": 30
+}

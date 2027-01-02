@@ -1,0 +1,6 @@
+{
+  "name": "Ores",
+  "description": "Each stage goes in front of the last one's machines. An ore block gives more than raw ore, but only the Digital Miner brings any, set to silk touch.",
+  "icon": "minecraft:raw_iron",
+  "sortnum": 3
+}

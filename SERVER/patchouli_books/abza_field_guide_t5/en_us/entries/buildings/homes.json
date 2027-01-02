@@ -11,17 +11,18 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x2 chunk building. Common in Cinder's cities."
+      "text": "$(num)2x2$() chunk building. Common in Cinder's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)1 to 4 creatures."
+      "text": "$(li)$(num)1$() to $(num)4$() creatures."
     },
     {
-      "type": "patchouli:text",
+      "type": "patchouli:icons_1",
       "title": "Notable loot",
-      "text": "Lots of food."
+      "item1": "minecraft:glow_berries",
+      "text": "Lots of $(item)food$()."
     }
   ]
 }

@@ -72,9 +72,6 @@
   "scalpel": {
     "redacted_block": true
   },
-  "corpse": {
-    "corpse": true
-  },
   "superbwarfare": {
     "catapult_controller": true,
     "dps_generator": true,

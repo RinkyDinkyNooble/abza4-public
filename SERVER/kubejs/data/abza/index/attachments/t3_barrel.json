@@ -1,0 +1,7 @@
+{
+  "name": "abza.attachment.t3_barrel.name",
+  "display": "abza:t3_barrel_display",
+  "data": "abza:t3_barrel_data",
+  "type": "muzzle",
+  "sort": 30
+}

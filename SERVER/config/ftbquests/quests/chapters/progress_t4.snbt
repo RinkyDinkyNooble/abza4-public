@@ -76,7 +76,11 @@
 				""
 				"&cOnly Eden has air.&r Flare guns and horde nights work only on Earth."
 				""
+				"Aircraft and drones fly only on &eEarth&r and &eEden&r."
+				""
 				"Each world needs its &eown power&r: energy doesn't cross between worlds until Tier 8. &cFreezing at night.&r"
+				""
+				"The Moon has no guns of its own: bring &eTier 3's&r."
 			]
 			icon: {
 				id: "ftbquests:custom_icon"
@@ -134,12 +138,12 @@
 				}
 			]
 			title: "The Moon's Ores"
-			x: 3.5d
+			x: 3.85d
 			y: -2.62d
 		}
 		{
 			description: [
-				"The Moon's power: no weather, and the cold helps."
+				"The Moon's power: no weather. It makes &cnothing at night&r, so store some."
 			]
 			icon: "mekanismgenerators:advanced_solar_generator"
 			id: "44C64F1D7C4CF158"
@@ -152,7 +156,7 @@
 				}
 			]
 			title: "Advanced Solar Generator"
-			x: 7.0d
+			x: 7.7d
 			y: -2.62d
 		}
 		{
@@ -170,7 +174,7 @@
 				}
 			]
 			title: "Oxygen Distributor"
-			x: 10.5d
+			x: 11.55d
 			y: -2.62d
 		}
 		{
@@ -185,22 +189,7 @@
 				}
 			]
 			title: "Ultimate Control Circuit"
-			x: 14.0d
-			y: -2.62d
-		}
-		{
-			icon: "mekanism:chemical_crystallizer"
-			id: "39FCF2D6345AAA9A"
-			shape: "gear"
-			tasks: [
-				{
-					id: "15DBC2B369C7C6B5"
-					item: "mekanism:chemical_crystallizer"
-					type: "item"
-				}
-			]
-			title: "Chemical Crystallizer"
-			x: 17.5d
+			x: 15.4d
 			y: -2.62d
 		}
 		{
@@ -221,7 +210,7 @@
 				}
 			]
 			title: "5× Ore"
-			x: 21.0d
+			x: 19.25d
 			y: -2.62d
 		}
 		{
@@ -247,13 +236,10 @@
 				}
 			]
 			title: "Crystals: Ore Stage 4"
-			x: 24.5d
+			x: 23.1d
 			y: -2.62d
 		}
 		{
-			dependencies: [
-				"39FCF2D6345AAA9A"
-			]
 			description: [
 				"The Level 2 Rocket's engine takes &e2&r."
 			]
@@ -268,7 +254,7 @@
 				}
 			]
 			title: "Desh Crystal"
-			x: 28.0d
+			x: 26.95d
 			y: -2.62d
 		}
 		{
@@ -293,7 +279,7 @@
 				}
 			]
 			title: "Bigger QIO Drives"
-			x: 31.5d
+			x: 30.8d
 			y: -2.62d
 		}
 		{
@@ -310,7 +296,7 @@
 				}
 			]
 			title: "Ultimate Energy Cube"
-			x: 35.0d
+			x: 34.65d
 			y: -2.62d
 		}
 		{
@@ -332,7 +318,7 @@
 				}
 			]
 			title: "The Moon's Station"
-			x: 3.85d
+			x: 3.5d
 			y: 2.62d
 		}
 		{
@@ -355,12 +341,12 @@
 				}
 			]
 			title: "Tier 4 Backpack"
-			x: 7.7d
+			x: 7.0d
 			y: 2.62d
 		}
 		{
 			description: [
-				"&eCompacting&r packs nuggets and ingots into blocks. &eAuto-Smelting&r smelts ore as it comes in."
+				"&eCompacting&r makes 2x2 recipes; the &eAdvanced&r one packs nuggets and ingots into blocks too. &eAuto-Smelting&r smelts ore as it comes in."
 			]
 			icon: "sophisticatedbackpacks:compacting_upgrade"
 			id: "50B41197CE1D2C55"
@@ -386,7 +372,7 @@
 				}
 			]
 			title: "Tier 4 Backpack Upgrades"
-			x: 11.55d
+			x: 10.5d
 			y: 2.62d
 		}
 		{
@@ -431,7 +417,27 @@
 				}
 			]
 			title: "Lunar Surgical Kit"
-			x: 15.4d
+			x: 14.0d
+			y: 2.62d
+		}
+		{
+			description: [
+				"A shield, which &ePaz&r sells. In your &emain hand&r it &estops a final boss's blast&r if you face it."
+			]
+			icon: "abza:bulkhead"
+			id: "411AD222381EB3D3"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "75D69BF33E63465C"
+					item: "abza:bulkhead"
+					type: "item"
+				}
+			]
+			title: "The Bulkhead"
+			x: 17.5d
 			y: 2.62d
 		}
 		{
@@ -465,7 +471,7 @@
 				}
 			]
 			title: "A Tier 4 Vehicle"
-			x: 19.25d
+			x: 21.0d
 			y: 2.62d
 		}
 		{
@@ -503,7 +509,7 @@
 				}
 			]
 			title: "Netherite Space Suit"
-			x: 23.1d
+			x: 24.5d
 			y: 2.62d
 		}
 		{
@@ -521,7 +527,7 @@
 				}
 			]
 			title: "Cryo Freezer"
-			x: 26.95d
+			x: 28.0d
 			y: 2.62d
 		}
 		{
@@ -539,12 +545,12 @@
 				}
 			]
 			title: "Cryo Fuel"
-			x: 30.8d
+			x: 31.5d
 			y: 2.62d
 		}
 		{
 			description: [
-				"&eInes&r, on Prospero, and &ePaz&r, on the Moon, each want something."
+				"&eInes&r and &eRuth&r, on Prospero, and &ePaz&r, on the Moon, each want something. Ruth's is worth &e+20 max health&r."
 			]
 			icon: "minecraft:writable_book"
 			id: "52557AAC6606D3C8"
@@ -573,16 +579,23 @@
 					title: "Paz's second"
 					type: "gamestage"
 				}
+				{
+					icon: "minecraft:writable_book"
+					id: "0AF320C647CC8ECC"
+					stage: "abza_q_order_ruth_t4"
+					title: "Ruth's order"
+					type: "gamestage"
+				}
 			]
 			title: "Work on the Moon"
-			x: 34.65d
+			x: 35.0d
 			y: 2.62d
 		}
 		{
 			description: [
 				"Reaches Cinder."
 				""
-				"Each rocket from here on takes &e2 Alien Navigation Cores&r. The Badlands' &eresearch sites&r hold them."
+				"Each rocket from here on takes &e2 Alien Navigation Cores&r. The Badlands' &eresearch sites&r hold them, behind a keycard from &ethe Moon's station&r."
 			]
 			icon: "ad_astra:tier_2_rocket"
 			id: "3B2E5082E9969AFF"

@@ -1,0 +1,19 @@
+{
+  "abza.ammo.badlands_heavy.name": "Ciężka amunicja Tier 3",
+  "abza.ammo.badlands_pistol.name": "Amunicja pistoletowa Tier 3",
+  "abza.ammo.badlands_rifle.name": "Amunicja karabinowa Tier 3",
+  "abza.ammo.badlands_rocket.name": "Rakieta Tier 3",
+  "abza.ammo.badlands_shell.name": "Amunicja śrutowa Tier 3",
+  "abza.attachment.legend_muzzle.name": "Tłumik z grzechotnika",
+  "abza.attachment.t3_barrel.name": "Lufa z kolca jeżozwierza",
+  "abza.attachment.t3_bipod.name": "Dwójnóg modliszki",
+  "abza.attachment.t3_mag.name": "Magazynek chomika",
+  "abza.attachment.t3_sight.name": "Zajęczy celownik",
+  "abza.gun.bighorn.name": "Bighorn",
+  "abza.gun.coyote.name": "Coyote",
+  "abza.gun.gila.name": "Gila",
+  "abza.gun.javelina.name": "Javelina",
+  "abza.gun.pronghorn.name": "Pronghorn",
+  "abza.gun.roadrunner.name": "Roadrunner",
+  "abza.gun.sidewinder.name": "Sidewinder"
+}

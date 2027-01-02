@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "The roof",
-    "Text": "The Corps can feed people on a rooftop, but can't land there. Build an AH-6 and bring Major Bello its crate.",
+    "Text": "The Corps can feed people on a rooftop, but can't land there. Build an AH-6 and bring Major Bello its crate.
+
+Difficulty: Hard (Tier 3)",
     "CompleteText": "(He signs for it as if it were any other crate.) Good. (He's already reaching for his jacket.)
 
 These are for you. I've been keeping them for somebody who'd use them.",
@@ -22,7 +24,7 @@ These are for you. I've been keeping them for somebody who'd use them.",
                 "id": "tacz:attachment",
                 "Count": 1b,
                 "tag": {
-                    "AttachmentId": "tacz:extended_mag_3"
+                    "AttachmentId": "abza:t3_mag"
                 }
             },
             {

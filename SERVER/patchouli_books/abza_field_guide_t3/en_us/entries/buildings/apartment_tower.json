@@ -11,17 +11,18 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x2 chunk building. Uncommon in Tier 3 cities."
+      "text": "$(num)2x2$() chunk building. Uncommon in Tier 3 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)8 to 12 creatures.$(li)Sometimes a $(l:creatures/celestial_carrion)Celestial Carrion$().$(br2)Sometimes a safe locked by a code."
+      "text": "$(li)$(num)8$() to $(num)12$() creatures.$(li)Sometimes a $(l:creatures/celestial_carrion)$(mob)Celestial Carrion$().$(br2)Sometimes a safe locked by a code."
     },
     {
-      "type": "patchouli:text",
+      "type": "patchouli:icons_1",
       "title": "Notable loot",
-      "text": "Lots of food."
+      "item1": "minecraft:glow_berries",
+      "text": "Lots of $(item)food$()."
     }
   ]
 }

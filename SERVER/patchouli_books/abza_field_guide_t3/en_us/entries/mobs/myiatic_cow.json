@@ -15,15 +15,28 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)3590 health, 8 armour.$(li)Takes only 10% damage from normal bullets. Bring grenades and charges.$(li)An $(l:buildings/cow_dome)agri-biotech dome$() usually has some."
+      "text": "$(li)$(num)3590$() health, $(num)8$() armour.$(li)Takes only $(num)10%$() damage from normal bullets. Bring $(item)grenades$() and $(item)charges$().$(li)Melee does $(num)50%$() of its damage. An $(l:buildings/cow_dome)agri-biotech dome$() usually has some.$(li)If you stand $(num)3.5$() blocks above it or $(num)24$() away, it roars, then blasts you. Any block between you stops the blast."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)If you stand 3.5 blocks above it or 24 away, it roars, then blasts you. Any block between you stops the blast.$(li)Paws the ground, then charges where you stood. Hitting a wall stuns it for 3 seconds.$(li)Under half health it charges more often and calls up pests."
+      "text": "$(li)A shield in your main hand stops the blast too, if you face it. It loses $(num)225$() durability, or breaks if it has less.$(li)Paws the ground, then $(item)charges$() where you stood. Hitting a wall stuns it for $(num)3$() seconds.$(li)Under half health it $(item)charges$() more often and calls up pests.$(li)The venom in its bite takes you down to $(num)1$() health, but never kills."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)The venom in its bite takes you down to 1 health, but never kills.$(li)Heals if you stop attacking it.$(li)Your first kill gives you 15 more max health."
+      "text": "$(li)Heals if you stop attacking it.$(li)Your first kill gives you $(num)15$() more max health."
+    },
+    {
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "entomophobia:milk_bucket",
+      "item2": "abza:brood_sac",
+      "item3": "entomophobia:bottled_corpsedew",
+      "item4": "entomophobia:lustrous_tissue",
+      "item5": "tacz:ammo{AmmoId:\"abza:badlands_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:badlands_rifle\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:badlands_shell\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:badlands_heavy\"}",
+      "text": "$(li)Every time: $(item)Milk Bucket...?$(), $(item)Brood Sac$(), $(item)Bottled Corpsedew$(), $(item)Lustrous Tissue$() and $(num)120$() to $(num)160$() rounds."
     }
   ]
 }

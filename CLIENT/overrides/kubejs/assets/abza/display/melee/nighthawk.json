@@ -1,0 +1,35 @@
+{
+  "model": "abza:melee/nighthawk_geo",
+  "animation": "abza:melee/nighthawk",
+  "state_machine": "lrtactical:default_melee_state_machine",
+  "texture": "abza:melee/nighthawk",
+  "slot_texture": "abza:melee/slot/nighthawk",
+  "sounds": {
+    "attack_left_hit": "minecraft:entity.player.attack.sweep",
+    "attack_right_hit": "minecraft:entity.player.attack.crit",
+    "kill": "minecraft:entity.iron_golem.attack",
+    "crit": "minecraft:entity.player.attack.crit"
+  },
+  "transforms": {
+    "thirdperson_righthand": {"rotation": [0, 0, 0], "translation": [0, -1.4, 0.6], "scale": [0.8, 0.8, 0.8]},
+    "thirdperson_lefthand": {"rotation": [0, 0, 0], "translation": [0, -1.4, 0.6], "scale": [0.8, 0.8, 0.8]},
+    "ground": {"rotation": [25, 0, 90], "scale": [0.5, 0.5, 0.5], "translation": [3.55, 1.73, 0.67]},
+    "fixed": {"rotation": [0, 90, 0], "scale": [0.46, 0.46, 0.46], "translation": [0.69, -3.27, -0.02]},
+    "head": {"translation": [0, 6, 0]}
+  },
+  "third_person_animation": {
+    "animation": "abza:melee/nighthawk",
+    "upper": {
+      "idle": "hold",
+      "walk": "walk",
+      "run": "walk",
+      "sprint": "run",
+      "sneak": "hold",
+      "sneak_walk": "walk",
+      "jump": "hold",
+      "fall": "hold",
+      "attack_left": ["sweep_back", "sweep"],
+      "attack_right": "split"
+    }
+  }
+}

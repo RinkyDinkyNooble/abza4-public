@@ -9,6 +9,7 @@
 // pieces  small things dealt to people, by the id of their line: for good, or for a day (fresh)
 // jobs    by name: the id of their first line and quest, who gives them, what a player must have
 // aloud   what is said aloud, by whom and when
+// watch   by place: who of it is asked first when the next horde comes, and the answers' lines
 ABZA_TALK.eden = {
     people: {
         eden_cook: { open: [160000], back: [160004, 160005, 160003], news: [160030, 160031, 160032, 160033], o: [160010, 160012, 160011, 160020], t: [160011, 160013, 160014, 160015, 160016, 160017, 160018, 160020], b: [160011, 160013, 160014, 160015, 160016, 160017, 160018, 160020], says: ["Twelve out, eleven back. I can wait.", "Who's had two spoons?"], suits: ["shop"], places: ["eden_camp"], title: "Cook", temper: "counter", deal: ["from", "before", "grudge", "fresh"], kept: 3 },
@@ -533,5 +534,6 @@ ABZA_TALK.eden = {
         { places: ["eden_camp"], lines: [[["eden_lamp"], "What's the time?"], [["eden_seats"], "You've got a clock."], [["eden_lamp"], "I've got that clock."]], when: [["lately", "job_eden_clock", 2]] },
         { places: ["eden_camp"], lines: [[["eden_cook"], "The only hole on the planet, and people leave their cups in it."]], when: [["lately", "job_eden_doors", 2]] },
     ],
-    alone: {"eden_camp": "Nobody's left in here. The lamp by the door is still lit. You leave it on the table, in the middle."}
+    alone: {"eden_camp": "Nobody's left in here. The lamp by the door is still lit. You leave it on the table, in the middle."},
+    watch: {}
 }

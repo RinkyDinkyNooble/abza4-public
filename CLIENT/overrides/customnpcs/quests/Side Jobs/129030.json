@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 3,
     "Title": "Be heavy",
-    "Text": "The grocer at Lena's camp believes the ice is coming back. Stand in the middle of one of the north's frozen rivers after dark, then come and say how it held.",
+    "Text": "The grocer at Lena's camp believes the ice is coming back. Stand in the middle of one of the north's frozen rivers after dark, then come and say how it held.
+
+Difficulty: Easy (Tier 2)",
     "CompleteText": "It held, then. (They don't need telling, your boots are dry.) With all that on your back! The last year we were open, it wouldn't take a waiter. (They're filling bowls without looking.) Eat. You've been out on it.",
     "CompleterNpc": "",
     "NextQuestId": -1,

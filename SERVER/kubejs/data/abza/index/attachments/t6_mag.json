@@ -1,0 +1,7 @@
+{
+  "name": "abza.attachment.t6_mag.name",
+  "display": "abza:t6_mag_display",
+  "data": "abza:t6_mag_data",
+  "type": "extended_mag",
+  "sort": 60
+}

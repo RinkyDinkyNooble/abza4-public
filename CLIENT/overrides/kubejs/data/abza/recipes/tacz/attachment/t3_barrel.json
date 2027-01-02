@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PRP",
+    "FTF",
+    "MMM"
+  ],
+  "key": {
+    "P": {
+      "item": "superbwarfare:epic_material_pack"
+    },
+    "R": {
+      "item": "superbwarfare:tungsten_rod"
+    },
+    "F": {
+      "item": "mekanism:ingot_steel"
+    },
+    "T": {
+      "item": "superbwarfare:netherite_barrel"
+    },
+    "M": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "item": "tacz:attachment",
+    "nbt": "{AttachmentId:\"abza:t3_barrel\"}"
+  }
+}

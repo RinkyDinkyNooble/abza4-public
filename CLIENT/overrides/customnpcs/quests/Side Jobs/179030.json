@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 3,
     "Title": "One dirty spoon",
-    "Text": "The cook at Umbra's camp wants a dirty spoon left in one of their homes: the tall bundles of black bars in Umbra's cities, with a room in each head. Fly up into one, then tell the cook.",
+    "Text": "The cook at Umbra's camp wants a dirty spoon left in one of their homes: the tall bundles of black bars in Umbra's cities, with a room in each head. Fly up into one, then tell the cook.
+
+Difficulty: Medium (Tier 7)",
     "CompleteText": "On the side? Good. So there's washing-up in there. (They turn round to the pot, and it's a while before they stir it.) Sit. You'll have whatever's hot.",
     "CompleterNpc": "",
     "NextQuestId": -1,

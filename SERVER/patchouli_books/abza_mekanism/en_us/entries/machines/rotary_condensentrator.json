@@ -1,0 +1,17 @@
+{
+  "name": "Rotary Condensentrator",
+  "icon": "mekanism:rotary_condensentrator",
+  "category": "patchouli:machines",
+  "sortnum": 6,
+  "extra_recipe_mappings": {
+    "mekanism:rotary_condensentrator": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_7e5de4",
+      "title": "Rotary Condensentrator",
+      "item1": "mekanism:rotary_condensentrator",
+      "text1": "Tier 1. Turns a gas into its liquid, or back.$(br2)$(l)In this book$() $(l:gases/water)Water$(), $(l:gases/gas_liquid)Gas and liquid$(), $(l:gases/sulfuric_acid)Sulfuric acid$(), $(l:space/level_1)Level 1 rocket fuel$(), $(l:space/level_4)Level 4 rocket fuel$(), $(l:space/suit)Oxygen for a suit$(), $(l:materials/plastic)Plastic$(), $(l:materials/lithium)Lithium Dust$()"
+    }
+  ]
+}

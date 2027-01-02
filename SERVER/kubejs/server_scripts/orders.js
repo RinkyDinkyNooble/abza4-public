@@ -21,7 +21,7 @@ const ABZA_ORDERS = {
     1001: 'ines', 1102: 'ruth', 1103: 'ruth_biscuits', 1202: 'teddy', 1203: 'teddy_launch', 1304: 'bram',
     2102: 'ruth_t2', 2301: 'dig_site', 2304: 'bram_t2', 2504: 'lena_t2',
     3102: 'ruth_t3', 3304: 'bram_t3', 3605: 'bello_t3',
-    4002: 'ines_t4', 4805: 'paz_weight', 4806: 'paz_rover',
+    4002: 'ines_t4', 4101: 'ruth_t4', 4805: 'paz_weight', 4806: 'paz_rover',
     5504: 'lena_t5', 5605: 'bello_t5',
     6301: 'bram_t6', 6504: 'lena_t6', 6601: 'bello_t6',
     7504: 'lena_t7', 7601: 'bello_t7',

@@ -1,0 +1,23 @@
+{
+  "name": "Bronze",
+  "icon": "mekanism:ingot_bronze",
+  "category": "patchouli:materials",
+  "sortnum": 4,
+  "extra_recipe_mappings": {
+    "mekanism:ingot_bronze": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:step_4c7e16",
+      "anchor": "ingot_bronze",
+      "title": "Bronze Ingot",
+      "item1": "minecraft:copper_ingot#3",
+      "image1": "abza:textures/book/mek_infuse_tin.png",
+      "amount1": "10",
+      "tip1": "10 mB Tin",
+      "item2": "mekanism:metallurgic_infuser",
+      "item3": "mekanism:ingot_bronze#4",
+      "text1": "$(l)Needs$() $(num)3x$() $(l:ores/two#glance)Copper Ingot$(), $(num)10 mB$() $(l:materials/infusing)Tin$()$(br)$(l)In$() the $(l:machines/metallurgic_infuser)Metallurgic Infuser$(), Tier 1$(br)$(l)Gives$() $(num)4x$() $(item)Bronze Ingot$()$(br2)Copper dust gives bronze dust the same way.$(br2)$(l)Used for$() pumps, propellers, Tier 2's rounds and some attachments"
+    }
+  ]
+}

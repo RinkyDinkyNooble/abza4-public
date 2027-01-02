@@ -10,21 +10,31 @@
       "scale": 0.435,
       "offset": 0.19,
       "name": "Braurei",
-      "text": "A Tier 8 mini-boss. 3800 health, 6 armour."
+      "text": "A Tier 8 mini-boss. $(num)3800$() health, $(num)6$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)A $(l:mobs/proto)Proto Hivemind$() or a $(l:creatures/hivetumor)Hivetumor$() grows them around whoever it fights."
+      "text": "$(li)A $(l:mobs/proto)$(mob)Proto Hivemind$() or a $(l:creatures/hivetumor)$(mob)Hivetumor$() grows them around whoever it fights."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Doesn't move. Throws potions up to 20 blocks.$(li)Every 15 seconds it strengthens the creatures within 32 blocks, or weakens you.$(li)Kind: Growth.$(li)Takes 75% more damage from machine guns and explosives."
+      "text": "$(li)Doesn't move. Throws potions up to $(num)20$() blocks.$(li)Every $(num)15$() seconds it strengthens the creatures within $(num)32$() blocks, or weakens you.$(li)Kind: Growth.$(li)Takes $(num)75%$() more damage from machine guns and $(item)explosives$().$(li)Takes $(num)60%$() less damage from pistols, submachine guns and sniper rifles."
     },
     {
-      "type": "patchouli:text",
-      "text": "$(li)Takes 60% less damage from pistols, submachine guns and sniper rifles."
+      "type": "patchouli:icons_9",
+      "title": "Drops",
+      "item1": "spore:armor_fragment",
+      "item2": "spore:cerebrum",
+      "item3": "spore:mutated_fiber",
+      "item4": "abza:health_vial_t8",
+      "item5": "abza:amber_vial",
+      "item6": "tacz:ammo{AmmoId:\"abza:interloper_pistol\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:interloper_heavy\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:interloper_rifle\"}",
+      "item9": "tacz:ammo{AmmoId:\"abza:interloper_shell\"}",
+      "text": "$(li)Every time: $(item)Armor Fragment$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)Mutated Fibre$().$(li)Sometimes: $(item)Cerebrum$() and $(item)Tier 8 Health Vial$().$(li)Rarely: $(item)Amber Vial$()."
     }
   ]
 }

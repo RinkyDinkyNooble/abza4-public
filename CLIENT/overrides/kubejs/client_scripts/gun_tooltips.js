@@ -4,6 +4,7 @@
 // HideFlags (its bits: description 1, ammo 2, base 4, extra 8, attachment tip 16, gun pack 32), keeping the
 // ammo part and Gun Durability's jam chance line. Runs after item_tooltips.js, so the spacer sits above the
 // tier lines. Labels and phrases are lang keys (tooltip.abza.gun.*), numbers their arguments.
+// An attachment only a final boss drops names that boss's tier under its name (own_guns_table.js, ABZA_LEGENDARY).
 const TimelessAPI = Java.loadClass('com.tacz.guns.api.TimelessAPI')
 const AttachmentDataUtils = Java.loadClass('com.tacz.guns.util.AttachmentDataUtils')
 const SyncConfig = Java.loadClass('com.tacz.guns.config.sync.SyncConfig')
@@ -29,6 +30,7 @@ const GUN_KEY_COLOURS = {
     'jams_below': 0xC98BD6
 }
 const GUN_TEXT = 'tooltip.abza.gun.'
+const GUN_TRAIT_COLOUR = 0xE3D8A0
 
 function trimmed(value) {
     return String(Math.round(value * 100) / 100)
@@ -70,7 +72,9 @@ ItemEvents.tooltip(event => {
         if (bullet.getBulletAmount() > 1) damage = Text.translate(GUN_TEXT + 'pellets', damage, String(bullet.getBulletAmount()))
         const damageParts = [['damage', damage]]
         const explosion = bullet.getExplosionData()
-        if (explosion && AttachmentDataUtils.isExplodeEnabled(item, data)) damageParts.push(['explosion', trimmed(explosion.getDamage())])
+        if (explosion && (explosion.isExplode() || AttachmentDataUtils.isExplodeEnabled(item, data))) {
+            damageParts.push(['explosion', trimmed(explosion.getDamage() * SyncConfig.DAMAGE_BASE_MULTIPLIER.get())])
+        }
         text.add(statLine(damageParts))
 
         // Headshot and armour piercing
@@ -90,6 +94,10 @@ ItemEvents.tooltip(event => {
         text.add(statLine(handling))
         if (bullet.getPierce() > 1) text.add(statLine([['pierces', Text.translate(GUN_TEXT + 'up_to_mobs', String(bullet.getPierce()))]]))
 
+        // What sets its tier's guns apart (own_guns_table.js)
+        const trait = (global.ABZA_GUN_TRAITS || {})[String(tag.getString('GunId'))]
+        if (trait) text.add(Text.translate(GUN_TEXT + 'trait_' + trait).color(GUN_TRAIT_COLOUR))
+
         // Movement: the weight slowdown times the gun's holding, aiming or reloading value
         const weightFactor = 1 - AttachmentDataUtils.getWightWithAttachment(item, data) * SyncConfig.WEIGHT_SPEED_MULTIPLIER.get()
         const move = data.getMoveSpeed()
@@ -106,5 +114,14 @@ ItemEvents.tooltip(event => {
             if (durability && durability.jam()) condition.push(['jams_below', Math.round(durability.jamThreshold() * 100) + '%'])
             text.add(statLine(condition))
         }
+    })
+
+    event.addAdvanced('tacz:attachment', (item, advanced, text) => {
+        const tag = item.nbt
+        const bosses = global.ABZA_LEGENDARY
+        if (!tag || !bosses) return
+        const attachment = String(tag.getString('AttachmentId'))
+        const tier = Object.keys(bosses).find(region => bosses[region] == attachment)
+        if (tier) text.add(1, Text.translate('tooltip.abza.attachment.final_boss', tier).color(GUN_TRAIT_COLOUR))
     })
 })

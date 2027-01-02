@@ -71,7 +71,9 @@ function abzaOpenMarket(player, page) {
     var mcNpc = $AbzaTradeUtil.getEditingNpc(player)
     if (mcNpc && page == 'stored') page = String(mcNpc.wrappedNPC.getStoreddata().get('abza_market'))
     if (!mcNpc || !global.ABZA_MARKETS[page]) return false
-    if (!mcNpc.role || mcNpc.role.getType() != ABZA_NPC_TRADER) {
+    // Somebody placed without a page of their own becomes a trader with their first one
+    if (!mcNpc.role || mcNpc.role.getType() == 0) mcNpc.advanced.setRole(ABZA_NPC_TRADER)
+    if (mcNpc.role.getType() != ABZA_NPC_TRADER) {
         console.warn(`trading.js: ${mcNpc.getName().getString()} isn't a trader, so page ${page} can't open`)
         return false
     }

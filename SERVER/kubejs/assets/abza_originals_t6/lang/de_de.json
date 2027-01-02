@@ -1,0 +1,19 @@
+{
+  "abza.ammo.eden_heavy.name": "Schwere Munition der Stufe 6",
+  "abza.ammo.eden_pistol.name": "Pistolenmunition der Stufe 6",
+  "abza.ammo.eden_rifle.name": "Gewehrmunition der Stufe 6",
+  "abza.ammo.eden_rocket.name": "Rakete der Stufe 6",
+  "abza.ammo.eden_shell.name": "Schrotmunition der Stufe 6",
+  "abza.attachment.legend_stock.name": "Leichenblumen-Schulterstütze",
+  "abza.attachment.t6_grip.name": "Efeugriff",
+  "abza.attachment.t6_mag.name": "Mohnkapsel-Magazin",
+  "abza.attachment.t6_scope.name": "Kannenpflanzen-Zielfernrohr",
+  "abza.attachment.t6_stock.name": "Eiben-Schulterstütze",
+  "abza.gun.bramble.name": "Bramble",
+  "abza.gun.foxglove.name": "Foxglove",
+  "abza.gun.hemlock.name": "Hemlock",
+  "abza.gun.hogweed.name": "Hogweed",
+  "abza.gun.mandrake.name": "Mandrake",
+  "abza.gun.nettle.name": "Nettle",
+  "abza.gun.wolfsbane.name": "Wolfsbane"
+}

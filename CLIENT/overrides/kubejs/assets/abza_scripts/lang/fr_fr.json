@@ -27,6 +27,7 @@
   "title.abza.boss_t2": "Ils l'ont senti",
   "title.abza.boss_t3": "Le troupeau est lâché",
   "tooltip.abza.armour.fall_damage": "+%s distance de chute sans danger",
+  "tooltip.abza.attachment.final_boss": "Lâché par le boss final de Tier %s",
   "tooltip.abza.gun.aiming": "en visée",
   "tooltip.abza.gun.any_range": "à toute distance",
   "tooltip.abza.gun.armour_piercing": "Pénétration d'armure",

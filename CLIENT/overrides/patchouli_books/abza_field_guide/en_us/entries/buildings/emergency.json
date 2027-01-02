@@ -11,19 +11,25 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x2 chunk building. Uncommon in Tier 1 cities and towns."
+      "text": "$(num)2x2$() chunk building. Uncommon in Tier 1 cities and towns."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)6 to 9 zombies.$(li)Sometimes a mini-boss.$(br2)One room is locked by a code."
+      "text": "$(li)$(num)6$() to $(num)9$() zombies.$(li)Sometimes a mini-boss.$(br2)One room is locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t1,abza:amber_vial,lrtactical:flash_shield,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},trol_armor:trauma_team_chestplate",
-      "link_recipe": false,
+      "type": "patchouli:icons_8",
       "title": "Notable loot",
-      "text": "Barricades and melee weapons, and lots of medicine. Sometimes a health vial, an amber vial, Trauma Team armour, a pickup truck, blood packs or a flash shield."
+      "item1": "abza:health_vial_t1",
+      "item2": "abza:amber_vial",
+      "item3": "lrtactical:flash_shield",
+      "item4": "lrtactical:consumable{ConsumableId:\"abza:blood_pack\"}",
+      "item5": "trol_armor:trauma_team_chestplate",
+      "item6": "infectious:wooden_barricades",
+      "item7": "lrtactical:melee{MeleeWeaponId:\"lrtactical:baseball_bat\"}",
+      "item8": "lrtactical:consumable{ConsumableId:\"abza:field_dressing\"}",
+      "text": "$(item)Barricades$() and $(item)melee weapons$(), and lots of $(item)medicine$(). Sometimes a $(item)health vial$(), an $(item)amber vial$(), $(item)Trauma Team armour$(), a $(item)pickup truck$(), $(item)blood packs$() or a $(item)flash shield$()."
     }
   ]
 }

@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Something green",
-    "Text": "The quartermaster at Lena's camp wants three spruce saplings, to make something like tea. Spruce trees drop them, all over the north.",
+    "Text": "The quartermaster at Lena's camp wants three spruce saplings, to make something like tea. Spruce trees drop them, all over the north.
+
+Difficulty: Easy (Tier 2)",
     "CompleteText": "(They pour two, and watch you over the rim.) Well? There you are, that's put some colour in the place. Don't sip. My gran always said, nobody ever got through it by sipping.",
     "CompleterNpc": "",
     "NextQuestId": -1,
@@ -15,7 +17,7 @@
                 "id": "tacz:attachment",
                 "Count": 1b,
                 "tag": {
-                    "AttachmentId": "tacz:light_extended_mag_1"
+                    "AttachmentId": "abza:t1_mag"
                 }
             },
             {

@@ -6,8 +6,8 @@ const $AbzaPlacing = Java.loadClass('net.minecraft.world.item.context.BlockPlace
 const $AbzaPlacedItem = Java.loadClass('net.minecraft.world.item.BlockItem')
 
 // start: every player's maximum at first, and where the game itself stops; vial: what one adds; seen: the maximum this
-// game was told
-global.ABZA_HUNGER = { start: 20, vial: 2, seen: 20 }
+// game was told; bite: ticks from one bite of a pie to the next on a full bar, as long as any food takes to eat
+global.ABZA_HUNGER = { start: 20, vial: 2, seen: 20, bite: 32 }
 
 function abzaMaxHunger(player) {
     if (player.level.isClientSide()) return global.ABZA_HUNGER.seen
@@ -65,6 +65,28 @@ function abzaBite(event, player, state, before, max) {
     event.setCanceled(true)
 }
 
+// A click on a cake or pie: under the maximum a bite past 20; at it a cake is refused, with Nourishment too, and a pie
+// gives one bite at a time
+function abzaClickFood(event, player, state, before, whenFull) {
+    var max = abzaMaxHunger(player)
+    if (before < max) {
+        if (max > global.ABZA_HUNGER.start) abzaBite(event, player, state, before, max)
+        return
+    }
+    if (!whenFull) {
+        if (player.canEat(false)) event.setUseBlock($AbzaClickPart.DENY)
+        return
+    }
+    var pie = state.getBlock().asItem(), waits = player.getCooldowns()
+    if (waits.isOnCooldown(pie)) {
+        event.setCancellationResult($AbzaClickResult.FAIL)
+        event.setCanceled(true)
+        return
+    }
+    abzaBite(event, player, state, before, max)
+    waits.addCooldown(pie, global.ABZA_HUNGER.bite)
+}
+
 ForgeEvents.onEvent('net.minecraftforge.event.entity.player.PlayerInteractEvent$RightClickBlock', event => {
     var player = event.getEntity()
     var before = player.getFoodData().getFoodLevel()
@@ -73,8 +95,7 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.player.PlayerInteractEvent$
     var whenFull = global.ABZA_FOOD.bites[String(state.getBlock().getId())]
     if (whenFull != undefined) {
         if (player.isSecondaryUseActive() && !(player.getMainHandItem().isEmpty() && player.getOffhandItem().isEmpty())) return
-        var max = abzaMaxHunger(player)
-        if (before < max ? max > global.ABZA_HUNGER.start : whenFull) abzaBite(event, player, state, before, max)
+        abzaClickFood(event, player, state, before, whenFull)
         return
     }
     // A crop eaten while looking at a block it can't be planted on

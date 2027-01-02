@@ -13,10 +13,10 @@ layout-meta {
 }
 
 menu_background {
-  instance_identifier = abza_menu_picture
+  instance_identifier = abza_world_picture
   background_type = image
   show_background = true
-  image_path = [source:local]/config/fancymenu/assets/abza/menu_background.jpg
+  image_path = [source:local]/config/fancymenu/assets/abza/world.jpg
   slide = false
   repeat_texture = false
   parallax = false

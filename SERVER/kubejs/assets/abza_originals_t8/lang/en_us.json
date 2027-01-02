@@ -1,0 +1,20 @@
+{
+  "abza.ammo.interloper_heavy.name": "Tier 8 Heavy Ammo",
+  "abza.ammo.interloper_pistol.name": "Tier 8 Pistol Ammo",
+  "abza.ammo.interloper_rifle.name": "Tier 8 Rifle Ammo",
+  "abza.ammo.interloper_rocket.name": "Tier 8 Rocket",
+  "abza.ammo.interloper_shell.name": "Tier 8 Shotgun Ammo",
+  "abza.attachment.legend_laser.name": "Laser Scalpel",
+  "abza.attachment.t8_mag.name": "Graft Core",
+  "abza.attachment.t8_muzzle.name": "Cannula Muzzle",
+  "abza.attachment.t8_scope.name": "Loupe Scope",
+  "abza.attachment.t8_stock.name": "Splint Stock",
+  "abza.gun.bonesaw.name": "Bonesaw",
+  "abza.gun.brood.name": "Brood",
+  "abza.gun.cautery.name": "Cautery",
+  "abza.gun.curette.name": "Curette",
+  "abza.gun.probe.name": "Probe",
+  "abza.gun.retractor.name": "Retractor",
+  "abza.gun.suture.name": "Suture",
+  "abza.gun.trocar.name": "Trocar"
+}

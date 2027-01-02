@@ -15,15 +15,30 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)23360 health, no armour.$(li)Takes four times the damage while it burns.$(li)Takes only 10% damage from normal bullets. Bring grenades and charges."
+      "text": "$(li)$(num)23360$() health, no armour.$(li)Takes four times the damage while it burns.$(li)Takes only $(num)10%$() damage from normal bullets. Bring $(item)grenades$() and $(item)charges$().$(li)Melee does $(num)60%$() of its damage.$(li)If you stand $(num)3$() blocks above it, or it hasn't hit anyone for $(num)12$() seconds, it roars, then blasts you. Any block between you stops the blast."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)If you stand 3 blocks above it, or it hasn't hit anyone for 12 seconds, it roars, then blasts you. Any block between you stops the blast.$(li)Mouths open in the floor, one at a time. An open one heals it and lets creatures out."
+      "text": "$(li)A shield in your main hand stops the blast too, if you face it. It loses $(num)900$() durability, or breaks if it has less.$(li)Mouths open in the floor, one at a time. An open one heals it and lets creatures out.$(li)Stand next to an open mouth and its lid closes in a few seconds, for good. Leave too early and it slides open again."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Stand next to an open mouth and its lid closes in a few seconds, for good. Leave too early and it slides open again.$(li)With every mouth closed it takes 50% more damage.$(li)Heals if you stop attacking it.$(li)Your first kill gives you 30 more max health."
+      "text": "$(li)With every mouth closed it takes $(num)50%$() more damage.$(li)Heals if you stop attacking it.$(li)Your first kill gives you $(num)30$() more max health."
+    },
+    {
+      "type": "patchouli:icons_10",
+      "title": "Drops",
+      "item1": "the_flesh_that_hates:brain",
+      "item2": "the_flesh_that_hates:flesh_heart",
+      "item3": "the_flesh_that_hates:mutated_flesh",
+      "item4": "the_flesh_that_hates:piece_of_flesh",
+      "item5": "abza:health_vial_t6",
+      "item6": "abza:amber_vial",
+      "item7": "tacz:ammo{AmmoId:\"abza:eden_pistol\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:eden_rifle\"}",
+      "item9": "tacz:ammo{AmmoId:\"abza:eden_shell\"}",
+      "item10": "tacz:ammo{AmmoId:\"abza:eden_heavy\"}",
+      "text": "$(li)Every time: $(item)Flesh Brain$(), $(item)Flesh Heart$(), $(item)Mutated Flesh$(), $(item)Piece of Flesh$(), $(item)Tier 6 Health Vial$() and $(num)120$() to $(num)160$() rounds.$(li)Usually: $(item)Amber Vial$()."
     }
   ]
 }

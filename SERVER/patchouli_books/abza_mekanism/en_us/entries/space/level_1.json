@@ -1,0 +1,58 @@
+{
+  "name": "Level 1 rocket fuel",
+  "icon": "abza:textures/book/mek_fluid_ethene.png",
+  "category": "patchouli:space",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:flow_b889aa",
+      "anchor": "glance",
+      "title": "Level 1 rocket fuel",
+      "item1": "minecraft:rotten_flesh",
+      "item2": "mekanism:crusher",
+      "item3": "mekanism:bio_fuel#2",
+      "text1": "$(l:machines/crusher)Crusher$(): $(l:power/bio_fuel#bio_fuel)Bio Fuel$()",
+      "item4": "mekanism:bio_fuel#2",
+      "image1": "abza:textures/book/mek_fluid_water.png",
+      "amount1": "10",
+      "tip1": "10 mB Water",
+      "image2": "abza:textures/book/mek_gas_hydrogen.png",
+      "amount2": "100",
+      "tip2": "100 mB Hydrogen",
+      "item5": "mekanism:pressurized_reaction_chamber",
+      "item6": "mekanism:substrate",
+      "image3": "abza:textures/book/mek_gas_ethene.png",
+      "amount3": "100",
+      "tip3": "100 mB Ethylene",
+      "text2": "$(l:machines/pressurized_reaction_chamber)Reaction Chamber$(): $(l:gases/ethylene#ethene)Ethylene$()",
+      "image4": "abza:textures/book/mek_gas_ethene.png",
+      "amount4": "100",
+      "tip4": "100 mB Ethylene",
+      "item7": "mekanism:rotary_condensentrator",
+      "image5": "abza:textures/book/mek_fluid_ethene.png",
+      "amount5": "100",
+      "tip5": "100 mB Liquid Ethylene",
+      "text3": "$(l:machines/rotary_condensentrator)Condensentrator$(): $(l:space/level_1#ethene)Liquid Ethylene$()",
+      "text4": "From Tier 1 on.$(br)A launch burns $(num)3$() buckets, made of $(num)60$() Bio Fuel. The rover burns it too."
+    },
+    {
+      "type": "patchouli:picture_649ea9",
+      "title": "Built as a line",
+      "picture1": "abza:textures/book/mek_ethene.png",
+      "text1": "The lower barrel holds Bio Fuel, the upper takes the Substrate left over. Hydrogen and water go into the chamber. Ethylene gas fills the first tank, and the liquid the last."
+    },
+    {
+      "type": "patchouli:step_f5e264",
+      "anchor": "ethene",
+      "title": "Liquid Ethylene",
+      "image1": "abza:textures/book/mek_gas_ethene.png",
+      "amount1": "1",
+      "tip1": "1 mB Ethylene",
+      "item1": "mekanism:rotary_condensentrator",
+      "image2": "abza:textures/book/mek_fluid_ethene.png",
+      "amount2": "1",
+      "tip2": "1 mB Liquid Ethylene",
+      "text1": "$(l)Needs$() $(num)1 mB$() $(l:gases/ethylene#ethene)Ethylene$()$(br)$(l)In$() the $(l:machines/rotary_condensentrator)Rotary Condensentrator$(), Tier 1$(br)$(l)Gives$() $(num)1 mB$() $(item)Liquid Ethylene$()$(br2)The rocket takes only the liquid.$(br2)$(l)Used for$() $(l:materials/plastic)Plastic$(), $(l:medicine/vaccine_t5)Tier 5 vaccine$()"
+    }
+  ]
+}

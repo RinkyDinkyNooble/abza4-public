@@ -1,0 +1,20 @@
+{
+  "type": "mekanism:reaction",
+  "duration": 100,
+  "itemInput": {
+    "ingredient": {
+      "item": "abza:clarified_fat"
+    }
+  },
+  "fluidInput": {
+    "amount": 100,
+    "tag": "minecraft:water"
+  },
+  "gasInput": {
+    "amount": 100,
+    "gas": "mekanism:hydrogen"
+  },
+  "itemOutput": {
+    "item": "abza:lipid_emulsion"
+  }
+}

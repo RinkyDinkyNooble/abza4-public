@@ -1,0 +1,14 @@
+{
+  "shaderscompanion.levels.applying": "適用中...",
+  "shaderscompanion.levels.button": "グラフィック品質：%s",
+  "shaderscompanion.levels.changed": "%s（変更あり）",
+  "shaderscompanion.levels.failed": "このレベルを適用できなかった。設定は元のまま。理由はログに記録されている。",
+  "shaderscompanion.levels.failed.not_copied": "設定をコピーできなかったため、何も変更されていない。",
+  "shaderscompanion.levels.failed.pack_missing": "シェーダーパックが見つからない。何も変更されていない。",
+  "shaderscompanion.levels.failed.title": "グラフィック品質は変更されていない",
+  "shaderscompanion.levels.my_settings": "自分の設定",
+  "shaderscompanion.levels.other": "その他の設定",
+  "shaderscompanion.levels.quality": "グラフィック品質：%s",
+  "shaderscompanion.levels.recommended.card": "このグラフィックカードへのおすすめ：%s",
+  "shaderscompanion.levels.step": "左クリック：1段階上げる\n右クリック：1段階下げる"
+}

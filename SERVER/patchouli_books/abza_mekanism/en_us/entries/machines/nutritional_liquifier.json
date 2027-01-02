@@ -1,0 +1,17 @@
+{
+  "name": "Nutritional Liquifier",
+  "icon": "mekanism:nutritional_liquifier",
+  "category": "patchouli:machines",
+  "sortnum": 10,
+  "extra_recipe_mappings": {
+    "mekanism:nutritional_liquifier": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_06eba4",
+      "title": "Nutritional Liquifier",
+      "item1": "mekanism:nutritional_liquifier",
+      "text1": "Tier 1. Turns food into Nutritional Paste.$(br2)$(l)In this book$() $(l:medicine/paste)Nutritional paste$()"
+    }
+  ]
+}

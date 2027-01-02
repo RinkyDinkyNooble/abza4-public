@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "D D",
+    "DGD",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "phayriosisreborn:dravarium_495_ingot"
+    },
+    "G": {
+      "item": "phayriosisreborn:bar_of_rubber"
+    }
+  },
+  "result": {
+    "item": "abza:barn_owl"
+  }
+}

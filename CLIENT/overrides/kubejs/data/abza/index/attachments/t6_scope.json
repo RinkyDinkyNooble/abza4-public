@@ -1,0 +1,7 @@
+{
+  "name": "abza.attachment.t6_scope.name",
+  "display": "abza:t6_scope_display",
+  "data": "abza:t6_scope_data",
+  "type": "scope",
+  "sort": 60
+}

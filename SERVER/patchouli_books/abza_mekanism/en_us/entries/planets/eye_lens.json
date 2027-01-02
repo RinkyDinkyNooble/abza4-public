@@ -1,0 +1,21 @@
+{
+  "name": "eYe Lens",
+  "icon": "abza:eye_lens",
+  "category": "patchouli:planets",
+  "sortnum": 6,
+  "extra_recipe_mappings": {
+    "abza:eye_lens": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:step_0e7d58",
+      "anchor": "eye_lens",
+      "title": "eYe Lens",
+      "item1": "minecraft:amethyst_shard",
+      "item2": "the_eyes_are_back:eye",
+      "item3": "mekanism:combiner",
+      "item4": "abza:eye_lens",
+      "text1": "$(l)Needs$() $(item)Amethyst Shard$() (mined in Tier 5), $(item)eYe$() (from Tier 5's creatures)$(br)$(l)In$() the $(l:machines/combiner)Combiner$(), Tier 5$(br)$(l)Gives$() $(item)eYe Lens$()$(br2)$(l)Used for$() sights and lasers from Tier 5 on, the Tier 5 Material Pack, and fusion's Laser Focus Matrix"
+    }
+  ]
+}

@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Research: the organs",
-    "Text": "Lena wants two lungs, two livers and two intestines from Eden's creatures.",
+    "Text": "Lena wants two lungs, two livers and two intestines from Eden's creatures.
+
+Difficulty: Hard (Tier 6)",
     "CompleteText": "Same tissue, every one. (She lines them up.) Notes.",
     "CompleterNpc": "Lena",
     "NextQuestId": 6503,

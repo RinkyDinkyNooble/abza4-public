@@ -1,0 +1,8 @@
+{
+  "weight": 0.3,
+  "extended_mag_level": 3,
+  "recoil": {
+    "pitch": {"multiplier": 1.03},
+    "yaw": {"multiplier": 1.03}
+  }
+}

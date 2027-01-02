@@ -1,0 +1,16 @@
+{
+  "name": "Placed food",
+  "icon": "farmersdelight:shepherds_pie_block",
+  "category": "patchouli:food",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:icons_3",
+      "title": "Placed food",
+      "item1": "farmersdelight:roast_chicken_block",
+      "item2": "farmersdelight:stuffed_pumpkin_block",
+      "item3": "farmersdelight:shepherds_pie_block",
+      "text": "Place one, then serve it with a bowl."
+    }
+  ]
+}

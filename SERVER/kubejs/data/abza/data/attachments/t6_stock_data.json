@@ -1,0 +1,7 @@
+{
+  "weight": 0.6,
+  "recoil": {
+    "pitch": {"multiplier": 0.92},
+    "yaw": {"multiplier": 0.92}
+  }
+}

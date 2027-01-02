@@ -1,0 +1,77 @@
+{
+  "name": "4x ore",
+  "icon": "mekanism:shard_iron",
+  "category": "patchouli:ores",
+  "sortnum": 2,
+  "extra_recipe_mappings": {
+    "mekanism:shard_iron": 2,
+    "mekanism:shard_copper": 2,
+    "mekanism:shard_gold": 2,
+    "mekanism:shard_tin": 2,
+    "mekanism:shard_osmium": 2,
+    "mekanism:shard_lead": 2,
+    "mekanism:shard_uranium": 2
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_833bef",
+      "anchor": "glance",
+      "title": "4x ore",
+      "item1": "minecraft:raw_iron#3,minecraft:raw_copper#3,minecraft:raw_gold#3,mekanism:raw_tin#3,mekanism:raw_osmium#3,mekanism:raw_lead#3,mekanism:raw_uranium#3",
+      "image1": "abza:textures/book/mek_gas_hydrogen_chloride.png",
+      "amount1": "200",
+      "tip1": "200 mB Hydrogen Chloride",
+      "item2": "mekanism:chemical_injection_chamber",
+      "item3": "mekanism:shard_iron#8,mekanism:shard_copper#8,mekanism:shard_gold#8,mekanism:shard_tin#8,mekanism:shard_osmium#8,mekanism:shard_lead#8,mekanism:shard_uranium#8",
+      "text1": "$(l:machines/chemical_injection_chamber)Injection Chamber$(): $(l:ores/four#shard)Shard$()",
+      "item4": "mekanism:shard_iron,mekanism:shard_copper,mekanism:shard_gold,mekanism:shard_tin,mekanism:shard_osmium,mekanism:shard_lead,mekanism:shard_uranium",
+      "image2": "abza:textures/book/mek_gas_oxygen.png",
+      "amount2": "200",
+      "tip2": "200 mB Oxygen",
+      "item5": "mekanism:purification_chamber",
+      "item6": "mekanism:clump_iron,mekanism:clump_copper,mekanism:clump_gold,mekanism:clump_tin,mekanism:clump_osmium,mekanism:clump_lead,mekanism:clump_uranium",
+      "text2": "$(l:machines/purification_chamber)Purification Chamber$(): $(l:ores/three#clump)Clump$()",
+      "item7": "mekanism:clump_iron,mekanism:clump_copper,mekanism:clump_gold,mekanism:clump_tin,mekanism:clump_osmium,mekanism:clump_lead,mekanism:clump_uranium",
+      "item8": "mekanism:crusher",
+      "item9": "mekanism:dirty_dust_iron,mekanism:dirty_dust_copper,mekanism:dirty_dust_gold,mekanism:dirty_dust_tin,mekanism:dirty_dust_osmium,mekanism:dirty_dust_lead,mekanism:dirty_dust_uranium",
+      "text3": "$(l:machines/crusher)Crusher$(): $(l:ores/three#dirty)Dirty Dust$()"
+    },
+    {
+      "type": "patchouli:flow_1107fb",
+      "title": "4x ore",
+      "item1": "mekanism:dirty_dust_iron,mekanism:dirty_dust_copper,mekanism:dirty_dust_gold,mekanism:dirty_dust_tin,mekanism:dirty_dust_osmium,mekanism:dirty_dust_lead,mekanism:dirty_dust_uranium",
+      "item2": "mekanism:enrichment_chamber",
+      "item3": "mekanism:dust_iron,mekanism:dust_copper,mekanism:dust_gold,mekanism:dust_tin,mekanism:dust_osmium,mekanism:dust_lead,mekanism:dust_uranium",
+      "text1": "$(l:machines/enrichment_chamber)Enrichment Chamber$(): $(l:ores/two#dust)Dust$()",
+      "item4": "mekanism:dust_iron,mekanism:dust_copper,mekanism:dust_gold,mekanism:dust_tin,mekanism:dust_osmium,mekanism:dust_lead,mekanism:dust_uranium",
+      "item5": "mekanism:energized_smelter",
+      "item6": "minecraft:iron_ingot,minecraft:copper_ingot,minecraft:gold_ingot,mekanism:ingot_tin,mekanism:ingot_osmium,mekanism:ingot_lead,mekanism:ingot_uranium",
+      "text2": "$(l:machines/energized_smelter)Smelter$(): $(l:ores/two#glance)Ingot$()",
+      "text3": "From Tier 3 on.$(br2)$(num)3$() raw ore give $(num)8$() ingots, an ore block $(num)4$()."
+    },
+    {
+      "type": "patchouli:step_9b16b6",
+      "anchor": "shard",
+      "title": "Shards",
+      "item1": "minecraft:raw_iron#3,minecraft:raw_copper#3,minecraft:raw_gold#3,mekanism:raw_tin#3,mekanism:raw_osmium#3,mekanism:raw_lead#3,mekanism:raw_uranium#3",
+      "image1": "abza:textures/book/mek_gas_hydrogen_chloride.png",
+      "amount1": "200",
+      "tip1": "200 mB Hydrogen Chloride",
+      "item2": "mekanism:chemical_injection_chamber",
+      "item3": "mekanism:shard_iron#8,mekanism:shard_copper#8,mekanism:shard_gold#8,mekanism:shard_tin#8,mekanism:shard_osmium#8,mekanism:shard_lead#8,mekanism:shard_uranium#8",
+      "text1": "$(l)Needs$() $(num)3x$() $(item)Raw Ore$(), $(num)200 mB$() $(l:gases/hydrogen_chloride#hydrogen_chloride)Hydrogen Chloride$()$(br)$(l)In$() the $(l:machines/chemical_injection_chamber)Chemical Injection Chamber$(), Tier 3$(br)$(l)Gives$() $(num)8x$() $(item)Shard$()$(br2)$(l)Used for$() $(l:ores/five)5x ore$()"
+    },
+    {
+      "type": "patchouli:step_9b16b6",
+      "anchor": "clump",
+      "title": "Clumps from shards",
+      "item1": "mekanism:shard_iron,mekanism:shard_copper,mekanism:shard_gold,mekanism:shard_tin,mekanism:shard_osmium,mekanism:shard_lead,mekanism:shard_uranium",
+      "image1": "abza:textures/book/mek_gas_oxygen.png",
+      "amount1": "200",
+      "tip1": "200 mB Oxygen",
+      "item2": "mekanism:purification_chamber",
+      "item3": "mekanism:clump_iron,mekanism:clump_copper,mekanism:clump_gold,mekanism:clump_tin,mekanism:clump_osmium,mekanism:clump_lead,mekanism:clump_uranium",
+      "text1": "$(l)Needs$() $(l:ores/four#shard)Shard$(), $(num)200 mB$() $(l:gases/oxygen#oxygen)Oxygen$()$(br)$(l)In$() the $(l:machines/purification_chamber)Purification Chamber$(), Tier 3$(br)$(l)Gives$() $(item)Clump$()$(br2)$(l)Used for$() $(l:ores/three)3x ore$(), $(l:ores/five)5x ore$()"
+    }
+  ]
+}

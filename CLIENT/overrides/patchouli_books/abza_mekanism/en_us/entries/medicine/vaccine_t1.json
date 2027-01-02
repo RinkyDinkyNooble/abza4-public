@@ -1,0 +1,70 @@
+{
+  "name": "Tier 1 vaccine",
+  "icon": "abza:vaccine_t1",
+  "category": "patchouli:medicine",
+  "sortnum": 0,
+  "extra_recipe_mappings": {
+    "abza:vaccine_t1": 0,
+    "abza:gland_pulp": 1,
+    "abza:viral_concentrate": 1,
+    "abza:antigen_t1": 1,
+    "abza:gelatin": 2,
+    "abza:calcium_phosphate": 3
+  },
+  "pages": [
+    {
+      "type": "patchouli:step_12993c",
+      "anchor": "vaccine",
+      "title": "Grave Fever Vaccine",
+      "item1": "abza:antigen_t1#2",
+      "item2": "abza:gelatin",
+      "item3": "phayriosisreborn:empty_syringe",
+      "item4": "abza:calcium_phosphate",
+      "item5": "minecraft:crafting_table",
+      "item6": "abza:vaccine_t1",
+      "text1": "$(l)On$() the Crafting Table, Tier 1$(br2)$(l)Antigen$() $(num)2x$() $(l:medicine/vaccine_t1#antigen)Grave Virus$(), from $(item)Infected Gland$(). Tier 1's mini-bosses drop it.$(br)$(l)Stabilizer$() $(l:medicine/vaccine_t1#stabilizer)Gelatin$(), from $(item)Rotten Flesh$().$(br)$(l)Adjuvant$() $(l:medicine/vaccine_t1#adjuvant)Calcium Phosphate$(), from $(item)Bone$(). Tier 1's zombies drop both."
+    },
+    {
+      "type": "patchouli:flow_34fe60",
+      "anchor": "antigen",
+      "title": "Grave Virus",
+      "item1": "abza:infected_gland",
+      "item2": "mekanism:crusher",
+      "item3": "abza:gland_pulp",
+      "text1": "$(l:machines/crusher)Crusher$(): $(item)Gland Pulp$()",
+      "item4": "abza:gland_pulp",
+      "item5": "mekanism:enrichment_chamber",
+      "item6": "abza:viral_concentrate",
+      "text2": "$(l:machines/enrichment_chamber)Enrichment Chamber$(): $(item)Viral Concentrate$()",
+      "item7": "abza:viral_concentrate",
+      "image1": "abza:textures/book/mek_infuse_carbon.png",
+      "amount1": "10",
+      "tip1": "10 mB Carbon",
+      "item8": "mekanism:metallurgic_infuser",
+      "item9": "abza:antigen_t1",
+      "text3": "$(l:machines/metallurgic_infuser)Metallurgic Infuser$(): $(item)Grave Virus$()"
+    },
+    {
+      "type": "patchouli:flow_b1c743",
+      "anchor": "stabilizer",
+      "title": "Gelatin",
+      "item1": "minecraft:rotten_flesh",
+      "item2": "mekanism:energized_smelter",
+      "item3": "minecraft:leather",
+      "text1": "$(l:machines/energized_smelter)Smelter$(): $(l:medicine/string#leather)Leather$()",
+      "item4": "minecraft:leather#4",
+      "item5": "mekanism:enrichment_chamber",
+      "item6": "abza:gelatin",
+      "text2": "$(l:machines/enrichment_chamber)Enrichment Chamber$(): $(item)Gelatin$()"
+    },
+    {
+      "type": "patchouli:flow_b894c8",
+      "anchor": "adjuvant",
+      "title": "Calcium Phosphate",
+      "item1": "minecraft:bone#4",
+      "item2": "mekanism:crusher",
+      "item3": "abza:calcium_phosphate",
+      "text1": "$(l:machines/crusher)Crusher$(): $(item)Calcium Phosphate$()"
+    }
+  ]
+}

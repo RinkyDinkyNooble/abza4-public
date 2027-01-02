@@ -1,0 +1,17 @@
+{
+  "type": "mekanism:dissolution",
+  "itemInput": {
+    "ingredient": {
+      "item": "abza:cerebral_pulp"
+    }
+  },
+  "gasInput": {
+    "amount": 1,
+    "gas": "mekanism:hydrofluoric_acid"
+  },
+  "output": {
+    "chemicalType": "slurry",
+    "amount": 200,
+    "slurry": "crafttweaker:dirty_spore"
+  }
+}

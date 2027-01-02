@@ -1,0 +1,79 @@
+{
+  "name": "3x ore",
+  "icon": "mekanism:clump_iron",
+  "category": "patchouli:ores",
+  "sortnum": 1,
+  "extra_recipe_mappings": {
+    "mekanism:clump_iron": 1,
+    "mekanism:clump_copper": 1,
+    "mekanism:clump_gold": 1,
+    "mekanism:clump_tin": 1,
+    "mekanism:clump_osmium": 1,
+    "mekanism:clump_lead": 1,
+    "mekanism:clump_uranium": 1,
+    "mekanism:dirty_dust_iron": 2,
+    "mekanism:dirty_dust_copper": 2,
+    "mekanism:dirty_dust_gold": 2,
+    "mekanism:dirty_dust_tin": 2,
+    "mekanism:dirty_dust_osmium": 2,
+    "mekanism:dirty_dust_lead": 2,
+    "mekanism:dirty_dust_uranium": 2
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_c2e259",
+      "anchor": "glance",
+      "title": "3x ore",
+      "item1": "minecraft:raw_iron,minecraft:raw_copper,minecraft:raw_gold,mekanism:raw_tin,mekanism:raw_osmium,mekanism:raw_lead,mekanism:raw_uranium",
+      "image1": "abza:textures/book/mek_gas_oxygen.png",
+      "amount1": "200",
+      "tip1": "200 mB Oxygen",
+      "item2": "mekanism:purification_chamber",
+      "item3": "mekanism:clump_iron#2,mekanism:clump_copper#2,mekanism:clump_gold#2,mekanism:clump_tin#2,mekanism:clump_osmium#2,mekanism:clump_lead#2,mekanism:clump_uranium#2",
+      "text1": "$(l:machines/purification_chamber)Purification Chamber$(): $(l:ores/three#clump)Clump$()",
+      "item4": "mekanism:clump_iron,mekanism:clump_copper,mekanism:clump_gold,mekanism:clump_tin,mekanism:clump_osmium,mekanism:clump_lead,mekanism:clump_uranium",
+      "item5": "mekanism:crusher",
+      "item6": "mekanism:dirty_dust_iron,mekanism:dirty_dust_copper,mekanism:dirty_dust_gold,mekanism:dirty_dust_tin,mekanism:dirty_dust_osmium,mekanism:dirty_dust_lead,mekanism:dirty_dust_uranium",
+      "text2": "$(l:machines/crusher)Crusher$(): $(l:ores/three#dirty)Dirty Dust$()",
+      "item7": "mekanism:dirty_dust_iron,mekanism:dirty_dust_copper,mekanism:dirty_dust_gold,mekanism:dirty_dust_tin,mekanism:dirty_dust_osmium,mekanism:dirty_dust_lead,mekanism:dirty_dust_uranium",
+      "item8": "mekanism:enrichment_chamber",
+      "item9": "mekanism:dust_iron,mekanism:dust_copper,mekanism:dust_gold,mekanism:dust_tin,mekanism:dust_osmium,mekanism:dust_lead,mekanism:dust_uranium",
+      "text3": "$(l:machines/enrichment_chamber)Enrichment Chamber$(): $(l:ores/two#dust)Dust$()",
+      "item10": "mekanism:dust_iron,mekanism:dust_copper,mekanism:dust_gold,mekanism:dust_tin,mekanism:dust_osmium,mekanism:dust_lead,mekanism:dust_uranium",
+      "item11": "mekanism:energized_smelter",
+      "item12": "minecraft:iron_ingot,minecraft:copper_ingot,minecraft:gold_ingot,mekanism:ingot_tin,mekanism:ingot_osmium,mekanism:ingot_lead,mekanism:ingot_uranium",
+      "text4": "$(l:machines/energized_smelter)Smelter$(): $(l:ores/two#glance)Ingot$()",
+      "text5": "Tier 2. $(num)3$() raw ore give $(num)6$() ingots, an ore block $(num)3$()."
+    },
+    {
+      "type": "patchouli:step_9b16b6",
+      "anchor": "clump",
+      "title": "Clumps",
+      "item1": "minecraft:raw_iron,minecraft:raw_copper,minecraft:raw_gold,mekanism:raw_tin,mekanism:raw_osmium,mekanism:raw_lead,mekanism:raw_uranium",
+      "image1": "abza:textures/book/mek_gas_oxygen.png",
+      "amount1": "200",
+      "tip1": "200 mB Oxygen",
+      "item2": "mekanism:purification_chamber",
+      "item3": "mekanism:clump_iron#2,mekanism:clump_copper#2,mekanism:clump_gold#2,mekanism:clump_tin#2,mekanism:clump_osmium#2,mekanism:clump_lead#2,mekanism:clump_uranium#2",
+      "text1": "$(l)Needs$() $(item)Raw Ore$(), $(num)200 mB$() $(l:gases/oxygen#oxygen)Oxygen$()$(br)$(l)In$() the $(l:machines/purification_chamber)Purification Chamber$(), Tier 2$(br)$(l)Gives$() $(num)2x$() $(item)Clump$()$(br2)$(l)Used for$() $(l:ores/four)4x ore$(), $(l:ores/five)5x ore$()"
+    },
+    {
+      "type": "patchouli:step_cde6b6",
+      "anchor": "dirty",
+      "title": "Dirty dust",
+      "item1": "mekanism:clump_iron,mekanism:clump_copper,mekanism:clump_gold,mekanism:clump_tin,mekanism:clump_osmium,mekanism:clump_lead,mekanism:clump_uranium",
+      "item2": "mekanism:crusher",
+      "item3": "mekanism:dirty_dust_iron,mekanism:dirty_dust_copper,mekanism:dirty_dust_gold,mekanism:dirty_dust_tin,mekanism:dirty_dust_osmium,mekanism:dirty_dust_lead,mekanism:dirty_dust_uranium",
+      "text1": "$(l)Needs$() $(l:ores/three#clump)Clump$()$(br)$(l)In$() the $(l:machines/crusher)Crusher$(), Tier 2$(br)$(l)Gives$() $(item)Dirty Dust$()$(br2)$(l)Used for$() $(l:ores/four)4x ore$(), $(l:ores/five)5x ore$()"
+    },
+    {
+      "type": "patchouli:step_cde6b6",
+      "anchor": "clean",
+      "title": "Clean dust",
+      "item1": "mekanism:dirty_dust_iron,mekanism:dirty_dust_copper,mekanism:dirty_dust_gold,mekanism:dirty_dust_tin,mekanism:dirty_dust_osmium,mekanism:dirty_dust_lead,mekanism:dirty_dust_uranium",
+      "item2": "mekanism:enrichment_chamber",
+      "item3": "mekanism:dust_iron,mekanism:dust_copper,mekanism:dust_gold,mekanism:dust_tin,mekanism:dust_osmium,mekanism:dust_lead,mekanism:dust_uranium",
+      "text1": "$(l)Needs$() $(l:ores/three#dirty)Dirty Dust$()$(br)$(l)In$() the $(l:machines/enrichment_chamber)Enrichment Chamber$(), Tier 2$(br)$(l)Gives$() $(item)Dust$()"
+    }
+  ]
+}

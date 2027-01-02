@@ -1,0 +1,86 @@
+{
+  "name": "Plutonium",
+  "icon": "mekanism:pellet_plutonium",
+  "category": "patchouli:nuclear",
+  "sortnum": 2,
+  "extra_recipe_mappings": {
+    "mekanism:pellet_plutonium": 3
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_eb41ef",
+      "anchor": "glance",
+      "title": "Plutonium Pellet",
+      "image1": "abza:textures/book/mek_gas_nuclear_waste.png",
+      "amount1": "10",
+      "tip1": "10 mB Nuclear Waste",
+      "item1": "mekanism:isotopic_centrifuge",
+      "image2": "abza:textures/book/mek_gas_plutonium.png",
+      "amount2": "1",
+      "tip2": "1 mB Plutonium",
+      "text1": "$(l:machines/isotopic_centrifuge)Centrifuge$(): $(l:nuclear/plutonium#plutonium)Plutonium$()",
+      "image3": "abza:textures/book/mek_gas_plutonium.png",
+      "amount3": "1,000",
+      "tip3": "1,000 mB Plutonium",
+      "item2": "mekanism:dust_fluorite",
+      "image4": "abza:textures/book/mek_fluid_water.png",
+      "amount4": "1,000",
+      "tip4": "1,000 mB Water",
+      "item3": "mekanism:pressurized_reaction_chamber",
+      "item4": "mekanism:pellet_plutonium",
+      "image5": "abza:textures/book/mek_gas_spent_nuclear_waste.png",
+      "amount5": "1,000",
+      "tip5": "1,000 mB Spent Nuclear Waste",
+      "text2": "$(l:machines/pressurized_reaction_chamber)Reaction Chamber$(): $(l:nuclear/plutonium#pellet_plutonium)Plutonium Pellet$(), $(l:nuclear/polonium#pellet_polonium)Spent Nuclear Waste$()",
+      "text3": "From Tier 3 on."
+    },
+    {
+      "type": "patchouli:step_aff51a",
+      "anchor": "plutonium",
+      "title": "Plutonium",
+      "image1": "abza:textures/book/mek_gas_nuclear_waste.png",
+      "amount1": "10",
+      "tip1": "10 mB Nuclear Waste",
+      "item1": "mekanism:isotopic_centrifuge",
+      "image2": "abza:textures/book/mek_gas_plutonium.png",
+      "amount2": "1",
+      "tip2": "1 mB Plutonium",
+      "text1": "$(l)Needs$() $(num)10 mB$() $(l:power/fission#sodium)Nuclear Waste$()$(br)$(l)In$() the $(l:machines/isotopic_centrifuge)Isotopic Centrifuge$(), Tier 3$(br)$(l)Gives$() $(num)1 mB$() $(item)Plutonium$()"
+    },
+    {
+      "type": "patchouli:picture_649ea9",
+      "title": "Built as a line",
+      "picture1": "abza:textures/book/mek_waste.png",
+      "text1": "The first tank collects the reactor's waste, the centrifuge spins it, and the last tank holds the plutonium."
+    },
+    {
+      "type": "patchouli:step_d7f93e",
+      "anchor": "pellet_plutonium",
+      "title": "Plutonium Pellet",
+      "item1": "mekanism:dust_fluorite",
+      "image1": "abza:textures/book/mek_fluid_water.png",
+      "amount1": "1,000",
+      "tip1": "1,000 mB Water",
+      "image2": "abza:textures/book/mek_gas_plutonium.png",
+      "amount2": "1,000",
+      "tip2": "1,000 mB Plutonium",
+      "item2": "mekanism:pressurized_reaction_chamber",
+      "item3": "mekanism:pellet_plutonium",
+      "image3": "abza:textures/book/mek_gas_spent_nuclear_waste.png",
+      "amount3": "1,000",
+      "tip3": "1,000 mB Spent Nuclear Waste",
+      "text1": "$(l)Needs$() $(item)Fluorite Dust$(), $(num)1,000 mB$() $(l:gases/water#water)Water$(), $(num)1,000 mB$() $(l:nuclear/plutonium#plutonium)Plutonium$()$(br)$(l)In$() the $(l:machines/pressurized_reaction_chamber)Pressurized Reaction Chamber$(), Tier 3$(br)$(l)Gives$() $(item)Plutonium Pellet$(), $(num)1,000 mB$() $(item)Spent Nuclear Waste$()$(br2)$(l)Used for$() the SPS, and $(l:power/fissile_fuel#plutonium)reactor fuel$()"
+    },
+    {
+      "type": "patchouli:step_f4710d",
+      "anchor": "raw",
+      "title": "Umbra's plutonium",
+      "item1": "phayriosisreborn:raw_plutonium",
+      "item2": "mekanism:chemical_oxidizer",
+      "image1": "abza:textures/book/mek_gas_plutonium.png",
+      "amount1": "250",
+      "tip1": "250 mB Plutonium",
+      "text1": "$(l)Needs$() $(item)Raw Plutonium-238$() (mined in Tier 7)$(br)$(l)In$() the $(l:machines/chemical_oxidizer)Chemical Oxidizer$(), Tier 7$(br)$(l)Gives$() $(num)250 mB$() $(item)Plutonium$()$(br2)Four of them make a pellet, without a reactor."
+    }
+  ]
+}

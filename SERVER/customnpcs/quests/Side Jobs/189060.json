@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Your own front door",
-    "Text": "The one by the stove at Interloper's camp is making a mat for your own front door. Bring two pieces of canvas for the back of it.",
+    "Text": "The one by the stove at Interloper's camp is making a mat for your own front door. Bring two pieces of canvas for the back of it.
+
+Difficulty: Easy (Tier 8)",
     "CompleteText": "That's the Major, that's the cook, and that black's off a good pair of boots, so don't say. And that's you, in the middle. I had it off your sleeve the day you came in.",
     "CompleterNpc": "",
     "NextQuestId": -1,

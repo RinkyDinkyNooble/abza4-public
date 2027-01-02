@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:activating",
+  "input": {
+    "amount": 1,
+    "gas": "crafttweaker:chitin_extract"
+  },
+  "output": {
+    "amount": 1,
+    "gas": "crafttweaker:cured_chitin"
+  }
+}

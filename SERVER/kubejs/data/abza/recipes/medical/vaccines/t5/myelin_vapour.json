@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:oxidizing",
+  "input": {
+    "ingredient": {
+      "item": "abza:crude_myelin"
+    }
+  },
+  "output": {
+    "amount": 200,
+    "gas": "crafttweaker:myelin_vapour"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "Museum",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:spr15hb\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"abza:trowel\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
   "category": "patchouli:buildings",
   "sortnum": 20,
   "pages": [
@@ -11,23 +11,29 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x3 chunk building. Rare in Tier 1 cities and towns."
+      "text": "$(num)3x3$() chunk building. Rare in Tier 1 cities and towns."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)23 to 28 zombies.$(li)8 mini-bosses every time.$(li)2 bosses every time.$(li)Tier 1's final boss, $(l:mobs/ancient_zombie_boss)the Ancient Zombie$().$(br2)One room needs a keycard. Another room needs the keycard $(l:mobs/ancient_zombie_boss)the Ancient Zombie$() drops."
+      "text": "$(li)$(num)23$() to $(num)28$() zombies.$(li)$(num)8$() mini-bosses every time.$(li)$(num)2$() bosses every time.$(li)Tier 1's final boss, $(l:mobs/ancient_zombie_boss)$(mob)the Ancient Zombie$().$(br2)One room needs a keycard. Another room needs the keycard $(l:mobs/ancient_zombie_boss)$(mob)the Ancient Zombie$() drops."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:spr15hb\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},abza:health_vial_t1,abza:amber_vial,tacz:ammo_box{Level:0},sophisticatedbackpacks:backpack,grapplemod:grapplinghook,dyairdrop:flaregun1,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:common_blueprint_data_chip,trol_armor:eods_chestplate",
-      "link_recipe": false,
+      "type": "patchouli:icons_12",
       "title": "Notable loot",
-      "text": "Attachments and explosives, and lots of ammo, parts and ingots. A gun and a health vial every time. One prize every time: an ammo box, a backpack, a grappling hook or a flare gun."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "Usually an amber vial, and sometimes blood packs, EOD armour or data chips."
+      "item1": "tacz:modern_kinetic_gun{GunId:\"abza:trowel\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+      "item2": "abza:health_vial_t1",
+      "item3": "abza:amber_vial",
+      "item4": "tacz:ammo_box{Level:0}",
+      "item5": "sophisticatedbackpacks:backpack",
+      "item6": "dyairdrop:flaregun1",
+      "item7": "grapplemod:grapplinghook",
+      "item8": "lrtactical:consumable{ConsumableId:\"abza:blood_pack\"}",
+      "item9": "superbwarfare:common_blueprint_data_chip",
+      "item10": "trol_armor:eods_chestplate",
+      "item11": "tacz:attachment{AttachmentId:\"abza:t1_grip\"}",
+      "item12": "lrtactical:throwable{ThrowableId:\"lrtactical:molotov\"}",
+      "text": "$(item)Attachments$() and $(item)explosives$(), and lots of $(item)ammo$(), $(item)parts$() and $(item)ingots$(). A $(item)gun$() and a $(item)health vial$() every time. One prize every time: an $(item)ammo box$(), a $(item)backpack$(), a $(item)flare gun$() or a $(item)grappling hook$(). Usually an $(item)amber vial$(), and sometimes $(item)blood packs$(), $(item)EOD armour$() or $(item)data chips$()."
     }
   ]
 }

@@ -14,8 +14,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 57.17d
-			x: 24.5d
+			width: 61.25d
+			x: 26.25d
 			y: -5.25d
 		}
 		{
@@ -25,8 +25,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 57.17d
-			x: 24.5d
+			width: 61.25d
+			x: 26.25d
 			y: 0.0d
 		}
 		{
@@ -36,8 +36,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 57.17d
-			x: 24.5d
+			width: 61.25d
+			x: 26.25d
 			y: 5.25d
 		}
 		{
@@ -59,7 +59,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 49.0d
+			x: 52.5d
 			y: 0.0d
 		}
 		{
@@ -67,7 +67,7 @@
 			image: "abza:textures/quests/ores_t2.png"
 			rotation: 0.0d
 			width: 8.0d
-			x: 24.5d
+			x: 26.25d
 			y: 11.36d
 		}
 	]
@@ -78,6 +78,8 @@
 		{
 			description: [
 				"Getting here takes &ecold protection 1&r and a way across the &ewater channel&r between regions."
+				""
+				"Its creatures drop only &eTier 2 rounds&r. &cA Tier 1 gun finds no ammo on them.&r"
 			]
 			icon: "minecraft:snow_block"
 			id: "33903A3651FF43C2"
@@ -115,7 +117,7 @@
 				}
 			]
 			title: "Lena's Camp"
-			x: 12.25d
+			x: 13.12d
 			y: -5.25d
 		}
 		{
@@ -137,12 +139,12 @@
 				}
 			]
 			title: "The Dig Site"
-			x: 24.5d
+			x: 26.25d
 			y: -5.25d
 		}
 		{
 			description: [
-				"&eRuth&r, &eBram&r and &eLena&r each want something. They ask when you talk to them."
+				"&eRuth&r asks once you've shown her the Snow's &eantigen&r, &eBram&r once his Tier 1 order is done, and &eLena&r once you've brought her first specimens."
 			]
 			icon: "minecraft:writable_book"
 			id: "62046D4534EAB6EB"
@@ -173,7 +175,7 @@
 				}
 			]
 			title: "Work in the Snow"
-			x: 36.75d
+			x: 39.38d
 			y: -5.25d
 		}
 		{
@@ -222,7 +224,7 @@
 				}
 			]
 			title: "The Snow's Ores"
-			x: 3.5d
+			x: 3.75d
 			y: 0.0d
 		}
 		{
@@ -237,7 +239,7 @@
 				}
 			]
 			title: "Electrolytic Separator"
-			x: 7.0d
+			x: 7.5d
 			y: 0.0d
 		}
 		{
@@ -255,7 +257,7 @@
 				}
 			]
 			title: "Pressurized Reaction Chamber"
-			x: 10.5d
+			x: 11.25d
 			y: 0.0d
 		}
 		{
@@ -270,7 +272,7 @@
 				}
 			]
 			title: "Reinforced Alloy"
-			x: 14.0d
+			x: 15.0d
 			y: 0.0d
 		}
 		{
@@ -291,7 +293,7 @@
 				}
 			]
 			title: "Gas-Burning Generator"
-			x: 17.5d
+			x: 18.75d
 			y: 0.0d
 		}
 		{
@@ -306,7 +308,7 @@
 				}
 			]
 			title: "Advanced Control Circuit"
-			x: 21.0d
+			x: 22.5d
 			y: 0.0d
 		}
 		{
@@ -329,7 +331,7 @@
 				}
 			]
 			title: "Wind Generator"
-			x: 24.5d
+			x: 26.25d
 			y: 0.0d
 		}
 		{
@@ -352,7 +354,7 @@
 				}
 			]
 			title: "Purification Chamber"
-			x: 28.0d
+			x: 30.0d
 			y: 0.0d
 		}
 		{
@@ -378,7 +380,7 @@
 				}
 			]
 			title: "Clumps: Ore Stage 2"
-			x: 31.5d
+			x: 33.75d
 			y: 0.0d
 		}
 		{
@@ -398,7 +400,7 @@
 				}
 			]
 			title: "Gas Upgrade"
-			x: 35.0d
+			x: 37.5d
 			y: 0.0d
 		}
 		{
@@ -415,12 +417,12 @@
 				}
 			]
 			title: "Advanced Energy Cube"
-			x: 38.5d
+			x: 41.25d
 			y: 0.0d
 		}
 		{
 			description: [
-				"Only the &eOsmium Compressor&r makes it. The Tier 3 Material Pack takes it."
+				"Only the &eOsmium Compressor&r makes it. &eTier 2's guns&r, the Ammo Box and the Tier 3 Material Pack take it."
 			]
 			icon: "superbwarfare:cemented_carbide_ingot"
 			id: "5CA660AA4D88BF56"
@@ -433,12 +435,12 @@
 				}
 			]
 			title: "Cemented Carbide"
-			x: 42.0d
+			x: 45.0d
 			y: 0.0d
 		}
 		{
 			description: [
-				"Every Tier 2 gun and vehicle needs some."
+				"Every Tier 2 gun needs some, and every attachment &etwo&r."
 			]
 			icon: "superbwarfare:rare_material_pack"
 			id: "35E1FF534EC93ABE"
@@ -451,7 +453,7 @@
 				}
 			]
 			title: "Tier 2 Material Pack"
-			x: 45.5d
+			x: 48.75d
 			y: 0.0d
 		}
 		{
@@ -474,7 +476,7 @@
 				}
 			]
 			title: "Tier 2 Backpack"
-			x: 4.45d
+			x: 3.5d
 			y: 5.25d
 		}
 		{
@@ -507,7 +509,7 @@
 				}
 			]
 			title: "Tier 2 Backpack Upgrades"
-			x: 8.91d
+			x: 7.0d
 			y: 5.25d
 		}
 		{
@@ -545,7 +547,7 @@
 				}
 			]
 			title: "Ammo Box"
-			x: 13.36d
+			x: 10.5d
 			y: 5.25d
 		}
 		{
@@ -592,25 +594,26 @@
 				}
 			]
 			title: "Cold-Weather Kit"
-			x: 17.82d
+			x: 14.0d
 			y: 5.25d
 		}
 		{
 			description: [
 				"The &eTier 2 Field Guide&r shows what does more and less damage to each creature here."
 				""
-				"&ePistols&r: .357 Rhino Revolver, Golden Deagle 357"
-				"&eSubmachine guns&r: P90 PDW"
-				"&eRifles&r: AKM, Type 81-1 Service Rifle, Sks Tactical Rifle, M16A1 Service Rifle, M4A1 Carbine"
-				"&eShotguns&r: AA12 Shotgun"
-				"&eSniper rifles&r: Mauser Kar98k Rifle"
-				"&eMachine guns&r: RPK"
+				"&ePistols&r: Piton"
+				"&eSubmachine guns&r: Crampon"
+				"&eRifles&r: Crosscut"
+				"&eShotguns&r: Peavey"
+				"&eSniper rifles&r: Alpenstock"
+				"&eMachine guns&r: Snowplough"
+				"&eLaunchers&r: Avalanche"
 			]
 			icon: {
 				id: "tacz:modern_kinetic_gun"
 				Count: 1b
 				tag: {
-					GunId: "tacz:ak47"
+					GunId: "abza:crosscut"
 				}
 			}
 			id: "4D40AB7874C3FC4A"
@@ -623,7 +626,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:rhino357"
+							GunId: "abza:piton"
 						}
 					}
 					id: "2A613990DA4D685A"
@@ -631,7 +634,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:rhino357\"})nbt(fuzzy:{GunId:\"tacz:deagle_golden\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:piton\"}))"
 						}
 					}
 					title: "A pistol"
@@ -642,7 +645,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:p90"
+							GunId: "abza:crampon"
 						}
 					}
 					id: "66515224F60A8A7D"
@@ -650,7 +653,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:p90\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:crampon\"}))"
 						}
 					}
 					title: "A submachine gun"
@@ -661,7 +664,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:ak47"
+							GunId: "abza:crosscut"
 						}
 					}
 					id: "0E18A222FD6B7228"
@@ -669,7 +672,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:ak47\"})nbt(fuzzy:{GunId:\"tacz:type_81\"})nbt(fuzzy:{GunId:\"tacz:sks_tactical\"})nbt(fuzzy:{GunId:\"tacz:m16a1\"})nbt(fuzzy:{GunId:\"tacz:m4a1\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:crosscut\"}))"
 						}
 					}
 					title: "A rifle"
@@ -680,7 +683,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:aa12"
+							GunId: "abza:peavey"
 						}
 					}
 					id: "6DB012D6E14912EB"
@@ -688,7 +691,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:aa12\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:peavey\"}))"
 						}
 					}
 					title: "A shotgun"
@@ -699,7 +702,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:kar98"
+							GunId: "abza:alpenstock"
 						}
 					}
 					id: "05082B769D7BBB69"
@@ -707,7 +710,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:kar98\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:alpenstock\"}))"
 						}
 					}
 					title: "A sniper rifle"
@@ -718,7 +721,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:rpk"
+							GunId: "abza:snowplough"
 						}
 					}
 					id: "14BB12EA079E7899"
@@ -726,18 +729,237 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:rpk\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:snowplough\"}))"
 						}
 					}
 					title: "A machine gun"
 					type: "item"
 				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "abza:avalanche"
+						}
+					}
+					id: "5B2D7B8BDE5917C0"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:avalanche\"}))"
+						}
+					}
+					title: "A launcher"
+					type: "item"
+				}
 			]
 			title: "Tier 2 Guns"
-			x: 22.27d
+			x: 17.5d
 			y: 5.25d
 		}
 		{
+			description: [
+				"Tier 2's rounds are made of it, and so are the fittings of Tier 1's and 2's attachments."
+			]
+			icon: "mekanism:ingot_bronze"
+			id: "53E3CD9D97FCBBBD"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "57D55CE57B22E241"
+					item: "mekanism:ingot_bronze"
+					type: "item"
+				}
+			]
+			title: "Bronze"
+			x: 21.0d
+			y: 5.25d
+		}
+		{
+			description: [
+				"Made of &ebronze&r and gunpowder."
+			]
+			icon: {
+				id: "tacz:ammo"
+				Count: 1b
+				tag: {
+					AmmoId: "abza:snow_rifle"
+				}
+			}
+			id: "46EADB55D96083F0"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "tacz:ammo"
+						Count: 1b
+						tag: {
+							AmmoId: "abza:snow_rifle"
+						}
+					}
+					id: "140632666EA3D9FD"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:ammo)or(nbt(fuzzy:{AmmoId:\"abza:snow_pistol\"})nbt(fuzzy:{AmmoId:\"abza:snow_rifle\"})nbt(fuzzy:{AmmoId:\"abza:snow_heavy\"})nbt(fuzzy:{AmmoId:\"abza:snow_shell\"})nbt(fuzzy:{AmmoId:\"abza:snow_rocket\"}))"
+						}
+					}
+					title: "Any Tier 2 round"
+					type: "item"
+				}
+			]
+			title: "Tier 2 Ammo"
+			x: 24.5d
+			y: 5.25d
+		}
+		{
+			description: [
+				"The trader at &eLena's camp&r who sells Tier 2's guns has them."
+			]
+			icon: {
+				id: "tacz:attachment"
+				Count: 1b
+				tag: {
+					AttachmentId: "abza:t2_scope"
+				}
+			}
+			id: "46690B3062E05C61"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t2_scope"
+						}
+					}
+					id: "3AAD33ED1573A4F6"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t2_scope\"}))"
+						}
+					}
+					title: "Field Glass Scope"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t2_brake"
+						}
+					}
+					id: "0923E20B264D2362"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t2_brake\"}))"
+						}
+					}
+					title: "Ice Screw Brake"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t2_stock"
+						}
+					}
+					id: "5B52ADD240CEC1F8"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t2_stock\"}))"
+						}
+					}
+					title: "Snowshoe Stock"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t2_laser"
+						}
+					}
+					id: "363DB206C82E572C"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t2_laser\"}))"
+						}
+					}
+					title: "Headlamp Laser"
+					type: "item"
+				}
+			]
+			title: "Tier 2 Attachments"
+			x: 28.0d
+			y: 5.25d
+		}
+		{
+			description: [
+				"The &eIce Axe&r is fast. The &eSplitting Maul&r is slow and hits everything in front of you."
+			]
+			icon: {
+				id: "lrtactical:melee"
+				Count: 1b
+				tag: {
+					MeleeWeaponId: "abza:splitting_maul"
+				}
+			}
+			id: "68834141980C6311"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "lrtactical:melee"
+						Count: 1b
+						tag: {
+							MeleeWeaponId: "abza:splitting_maul"
+						}
+					}
+					id: "68523FDDC9B04DA0"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(lrtactical:melee)or(nbt(fuzzy:{MeleeWeaponId:\"abza:ice_axe\"})nbt(fuzzy:{MeleeWeaponId:\"abza:splitting_maul\"}))"
+						}
+					}
+					title: "Either one"
+					type: "item"
+				}
+			]
+			title: "Tier 2 Melee"
+			x: 31.5d
+			y: 5.25d
+		}
+		{
+			description: [
+				"&eBram&r sells it. &cNobody can make one.&r"
+			]
 			icon: {
 				id: "grapplemod:grapplinghook"
 				Count: 1b
@@ -771,7 +993,7 @@
 				}
 			]
 			title: "A Dual Grappling Hook"
-			x: 26.73d
+			x: 35.0d
 			y: 5.25d
 		}
 		{
@@ -805,12 +1027,14 @@
 				}
 			]
 			title: "A Tier 2 Vehicle"
-			x: 31.18d
+			x: 38.5d
 			y: 5.25d
 		}
 		{
 			description: [
-				"The Snow's final boss: &e+10 max health&r for everyone who deals a tenth of its health."
+				"The Snow's final boss: &e+10 max health&r for everyone who deals a tenth of its health, and the &eFirst Ascent Grip&r, which &enobody sells or makes&r."
+				""
+				"It's in every &eHive's arena&r, one of the buildings of the Snow's cities."
 			]
 			icon: "prionmod:hive_spawn_egg"
 			id: "1DBF219C7434F248"
@@ -827,7 +1051,7 @@
 				}
 			]
 			title: "The Hive"
-			x: 35.64d
+			x: 42.0d
 			y: 5.25d
 		}
 		{
@@ -855,7 +1079,7 @@
 				}
 			]
 			title: "Small Shells"
-			x: 40.09d
+			x: 45.5d
 			y: 5.25d
 		}
 		{
@@ -893,12 +1117,18 @@
 				}
 			]
 			title: "Heat Gear"
-			x: 44.55d
+			x: 49.0d
 			y: 5.25d
 		}
 		{
 			description: [
 				"Ends &cWhispering Chill&r in the Snow for you, &afor good&r."
+				""
+				"&eWhisper Prion&r, the antigen: from Infected Fat, dropped by &emini-bosses&r"
+				"&eLipid Emulsion&r: from Infected Meat"
+				"&eMarrow Gelatin&r: from Infected Bone"
+				""
+				"&eRuth&r, on Prospero, wants to see the antigen before you use it."
 			]
 			icon: "abza:vaccine_t2"
 			id: "109D96944424023C"
@@ -912,7 +1142,7 @@
 				}
 			]
 			title: "Whispering Chill Vaccine"
-			x: 49.0d
+			x: 52.5d
 			y: 0.0d
 		}
 	]

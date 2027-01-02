@@ -11,19 +11,23 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "4x2 chunk building. Uncommon in Interloper's cities."
+      "text": "$(num)4x2$() chunk building. Uncommon in Interloper's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)5 creatures.$(li)An $(l:creatures/umarmed)Umarmer$().$(li)A $(l:creatures/hevoker)Hexenmeister$(), asleep."
+      "text": "$(li)$(num)5$() creatures.$(li)An $(l:creatures/umarmed)$(mob)Umarmer$().$(li)A $(l:creatures/hevoker)$(mob)Hexenmeister$(), asleep."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t8,abza:amber_vial,spore:organoid_membrane",
-      "link_recipe": false,
+      "type": "patchouli:icons_6",
       "title": "Notable loot",
-      "text": "Attachments, and lots of ammo and parts. Sometimes a health vial, specimens or an amber vial."
+      "item1": "abza:health_vial_t8",
+      "item2": "abza:amber_vial",
+      "item3": "spore:claw_fragment",
+      "item4": "tacz:attachment{AttachmentId:\"abza:t8_scope\"}",
+      "item5": "tacz:ammo{AmmoId:\"abza:interloper_pistol\"}",
+      "item6": "superbwarfare:crystal_barrel",
+      "text": "$(item)Attachments$(), and lots of $(item)ammo$() and $(item)parts$(). Sometimes a $(item)health vial$(), $(item)specimens$() or an $(item)amber vial$()."
     }
   ]
 }

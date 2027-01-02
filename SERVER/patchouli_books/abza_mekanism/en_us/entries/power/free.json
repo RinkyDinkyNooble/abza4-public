@@ -1,0 +1,13 @@
+{
+  "name": "Wind, sun and lava",
+  "icon": "mekanismgenerators:wind_generator",
+  "category": "patchouli:power",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:words_80efdf",
+      "title": "Without fuel",
+      "text1": "$(li)$(item)Wind Generator$(), Tier 2: $(num)24$() FE a tick low down, $(num)600$() at height $(num)256$(). It needs a world with air.$(li)$(item)Heat Generator$(), Tier 3: about $(num)80$() FE a tick for each side that touches lava.$(li)$(item)Solar Generator$(), Tier 3: $(num)100$() FE a tick at noon.$(li)$(item)Advanced Solar Generator$(), Tier 4: $(num)1,000$() at noon. Both give more in the cold and little in rain."
+    }
+  ]
+}

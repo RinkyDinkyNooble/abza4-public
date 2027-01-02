@@ -1,0 +1,16 @@
+{
+  "menu.abza.flash.off": "Couper : Muzzle Flash Lighting",
+  "menu.abza.flash.title": "Alerte épilepsie",
+  "menu.abza.flash.what": "Shaders : tirs avec flashs",
+  "menu.abza.graphics.high": "Élevée",
+  "menu.abza.graphics.highest": "Maximale",
+  "menu.abza.graphics.low": "Basse",
+  "menu.abza.graphics.lowest": "Minimale",
+  "menu.abza.graphics.medium": "Moyenne",
+  "menu.abza.graphics.off": "Sans shaders",
+  "menu.abza.lods": "Charger les LOD",
+  "menu.abza.lods.tip": "Charge les terres lointaines enregistrées dans ce monde, sur 256 chunks dans chaque direction autour de vous. Celles qui sont proches se chargent toutes seules.",
+  "menu.abza.minimap.off": "Mini-carte : désactivée",
+  "menu.abza.minimap.on": "Mini-carte : activée",
+  "menu.abza.minimap.tip": "Affiche une carte en haut à droite pendant le jeu. Coûte quelques FPS."
+}

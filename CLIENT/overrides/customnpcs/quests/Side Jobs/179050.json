@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Which way is down",
-    "Text": "The mechanic at Umbra's camp wants a lantern and four string, to hang under a flying rig, so that whoever wears it knows which way is down. Nobody's to know who made it.",
+    "Text": "The mechanic at Umbra's camp wants a lantern and four string, to hang under a flying rig, so that whoever wears it knows which way is down. Nobody's to know who made it.
+
+Difficulty: Easy (Tier 7)",
     "CompleteText": "(It takes about a minute.) Hangs off the boots. (They hold it up. It turns, and settles.) I'll put it in with the rig, when they're all at supper. You were never here. Nor was I.",
     "CompleterNpc": "",
     "NextQuestId": -1,

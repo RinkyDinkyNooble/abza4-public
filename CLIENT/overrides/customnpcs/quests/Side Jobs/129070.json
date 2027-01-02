@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 3,
     "Title": "The last one in",
-    "Text": "The guard for hire at Lena's camp worked at a mountain rescue station. Go to one, in the north's towns and cities, see if the landing pad on its roof is still lit, then tell them.",
+    "Text": "The guard for hire at Lena's camp worked at a mountain rescue station. Go to one, in the north's towns and cities, see if the landing pad on its roof is still lit, then tell them.
+
+Difficulty: Medium (Tier 2)",
     "CompleteText": "Still lit. Well, it would be, there's nobody up there to see to it. It's a terrible waste of electric. (It's a while before the rest comes.) Leave it on, though.",
     "CompleterNpc": "",
     "NextQuestId": -1,

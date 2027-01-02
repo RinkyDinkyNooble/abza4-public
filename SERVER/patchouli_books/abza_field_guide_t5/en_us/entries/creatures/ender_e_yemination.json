@@ -10,21 +10,30 @@
       "scale": 0.713,
       "offset": 0.13,
       "name": "Ender eYemination",
-      "text": "A Tier 5 mini-boss. 347 health, 8 armour."
+      "text": "A Tier 5 mini-boss. $(num)347$() health, $(num)8$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)The meteors of an $(l:creatures/eye_colony_stage_3)eYe Satellite$() sometimes bring one.$(li)You find it in every $(l:buildings/lens)lens house$()."
+      "text": "$(li)The meteors of an $(l:creatures/eye_colony_stage_3)$(mob)eYe Satellite$() sometimes bring one.$(li)You find it in every $(l:buildings/lens)lens house$()."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Every 12 seconds it pulls most creatures within 21 blocks to itself.$(li)Near it they're faster and take 20% less damage.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives."
+      "text": "$(li)Every $(num)12$() seconds it pulls most creatures within $(num)21$() blocks to itself.$(li)Near it they're faster and take $(num)20%$() less damage.$(li)Kind: Brute.$(li)Takes $(num)75%$() more damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)60%$() less damage from pistols, submachine guns and melee."
     },
     {
-      "type": "patchouli:text",
-      "text": "$(li)Takes 60% less damage from pistols, submachine guns and melee."
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_eyes_are_back:eye_soul",
+      "item2": "the_eyes_are_back:eye",
+      "item3": "abza:health_vial_t5",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:cinder_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:cinder_heavy\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:cinder_rifle\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:cinder_shell\"}",
+      "text": "$(li)Every time: $(item)eYe Soul Essence$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)eYe$().$(li)Sometimes: $(item)Tier 5 Health Vial$().$(li)Rarely: $(item)Amber Vial$()."
     }
   ]
 }

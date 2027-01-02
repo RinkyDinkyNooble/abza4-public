@@ -1,0 +1,17 @@
+{
+  "name": "Chemical Crystallizer",
+  "icon": "mekanism:chemical_crystallizer",
+  "category": "patchouli:machines",
+  "sortnum": 18,
+  "extra_recipe_mappings": {
+    "mekanism:chemical_crystallizer": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_06eba4",
+      "title": "Chemical Crystallizer",
+      "item1": "mekanism:chemical_crystallizer",
+      "text1": "Tier 3. Turns slurry, and some gases, into a solid.$(br2)$(l)In this book$() $(l:gases/brine)Brine and salt$(), $(l:ores/five)5x ore$(), $(l:planets/desh)Desh$(), $(l:planets/ostrum)Ostrum$(), $(l:planets/calorite)Calorite$(), $(l:planets/dravarium)Dravarium-495$(), $(l:materials/lithium)Lithium Dust$(), $(l:nuclear/antimatter)Antimatter$(), $(l:medicine)medicine and vaccines$()"
+    }
+  ]
+}

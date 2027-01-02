@@ -1,0 +1,19 @@
+{
+  "abza.ammo.eden_heavy.name": "6티어 대구경탄",
+  "abza.ammo.eden_pistol.name": "6티어 권총탄",
+  "abza.ammo.eden_rifle.name": "6티어 소총탄",
+  "abza.ammo.eden_rocket.name": "6티어 로켓탄",
+  "abza.ammo.eden_shell.name": "6티어 산탄",
+  "abza.attachment.legend_stock.name": "시체꽃 개머리판",
+  "abza.attachment.t6_grip.name": "담쟁이 그립",
+  "abza.attachment.t6_mag.name": "양귀비 열매 탄창",
+  "abza.attachment.t6_scope.name": "벌레잡이풀 스코프",
+  "abza.attachment.t6_stock.name": "주목 개머리판",
+  "abza.gun.bramble.name": "Bramble",
+  "abza.gun.foxglove.name": "Foxglove",
+  "abza.gun.hemlock.name": "Hemlock",
+  "abza.gun.hogweed.name": "Hogweed",
+  "abza.gun.mandrake.name": "Mandrake",
+  "abza.gun.nettle.name": "Nettle",
+  "abza.gun.wolfsbane.name": "Wolfsbane"
+}

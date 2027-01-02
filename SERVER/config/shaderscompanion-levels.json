@@ -1,0 +1,86 @@
+// The graphics levels of the title screen, from the lowest to the highest. The first start picks one by the graphics card's score
+{
+  "mainMenuButton": true,
+  "unknownCard": "lowest",
+  "levels": [
+    {
+      "id": "off", "minScore": 0, "shaders": false,
+      "name": {"en_us": "No Shaders", "de_de": "Ohne Shader", "es_es": "Sin shaders", "es_mx": "Sin shaders", "fr_fr": "Sans shaders", "ja_jp": "シェーダーなし", "ko_kr": "셰이더 없음", "pl_pl": "Bez shaderów", "pt_br": "Sem shaders", "ru_ru": "Без шейдеров", "tr_tr": "Shader Yok", "zh_cn": "无光影"}
+    },
+    {
+      "id": "lowest", "minScore": 28, "needsGl43": true, "pack": "ABZA Shader.zip",
+      "name": {"en_us": "Lowest", "de_de": "Minimal", "es_es": "Mínima", "es_mx": "Mínima", "fr_fr": "Minimale", "ja_jp": "最低", "ko_kr": "최저", "pl_pl": "Minimalna", "pt_br": "Mínima", "ru_ru": "Минимальное", "tr_tr": "En Düşük", "zh_cn": "最低"},
+      "options": {
+        "ABZA_MODPACK": "true", "STEADY_NIGHT_LIFT": "0.25",
+        "shadowMapResolution": "512", "SHADOW_ENTITIES": "false", "SHADOW_BLOCK_ENTITIES": "false", "TRANSPARENT_SHADOW": "false", "CLOUD_SHADOW": "false",
+        "REFLECTION_FILTER": "0", "ROUGH_REFLECTION_RATE": "4", "FULL_REFLECTION": "false", "COMPANION_REFLECTIONS_ONLY": "true",
+        "COMPANION_MIRROR": "false", "COMPANION_MIRROR_PLANES": "1", "COMPANION_MIRROR_DETAIL": "32",
+        "COMPANION_MATERIALS": "false", "COMPANION_ENTITY_MATERIALS": "false", "COMPANION_HELD_ITEMS": "false",
+        "COMPANION_HELD_LIGHT": "false", "COMPANION_LAMPS_SUN": "false", "VOLUMETRIC_LIGHT": "false",
+        "VOLUMETRIC_FOG": "false", "ATMOSPHERE_SCATTERING_FOG": "false", "PLANET_FOG": "false", "COMPANION_FOG": "false", "COMPANION_FOG_FLOW": "false", "COMPANION_HEAT": "false",
+        "CLOUD_QUALITY": "0", "COMPANION_CLOUDS": "false",
+        "COMPANION_FLUIDS": "false", "WATER_CAUSTIC": "false", "LENS_DROPS": "false"
+      }
+    },
+    {
+      "id": "low", "minScore": 58, "needsGl43": true, "pack": "ABZA Shader.zip",
+      "name": {"en_us": "Low", "de_de": "Niedrig", "es_es": "Baja", "es_mx": "Baja", "fr_fr": "Basse", "ja_jp": "低", "ko_kr": "낮음", "pl_pl": "Niska", "pt_br": "Baixa", "ru_ru": "Низкое", "tr_tr": "Düşük", "zh_cn": "低"},
+      "options": {
+        "ABZA_MODPACK": "true", "STEADY_NIGHT_LIFT": "0.25",
+        "shadowMapResolution": "1024", "SHADOW_ENTITIES": "false", "SHADOW_BLOCK_ENTITIES": "false", "TRANSPARENT_SHADOW": "true", "CLOUD_SHADOW": "true",
+        "REFLECTION_FILTER": "0", "ROUGH_REFLECTION_RATE": "4", "FULL_REFLECTION": "false", "COMPANION_REFLECTIONS_ONLY": "true",
+        "COMPANION_MIRROR": "false", "COMPANION_MIRROR_PLANES": "1", "COMPANION_MIRROR_DETAIL": "32",
+        "COMPANION_MATERIALS": "false", "COMPANION_ENTITY_MATERIALS": "false", "COMPANION_HELD_ITEMS": "false",
+        "COMPANION_HELD_LIGHT": "false", "COMPANION_LAMPS_SUN": "false", "VOLUMETRIC_LIGHT": "true",
+        "VOLUMETRIC_FOG": "true", "ATMOSPHERE_SCATTERING_FOG": "true", "PLANET_FOG": "true", "COMPANION_FOG": "false", "COMPANION_FOG_FLOW": "false", "COMPANION_HEAT": "true",
+        "CLOUD_QUALITY": "1", "COMPANION_CLOUDS": "false",
+        "COMPANION_FLUIDS": "true", "WATER_CAUSTIC": "true", "LENS_DROPS": "true"
+      }
+    },
+    {
+      "id": "medium", "minScore": 88, "needsGl43": true, "pack": "ABZA Shader.zip",
+      "name": {"en_us": "Medium", "de_de": "Mittel", "es_es": "Media", "es_mx": "Media", "fr_fr": "Moyenne", "ja_jp": "中", "ko_kr": "중간", "pl_pl": "Średnia", "pt_br": "Média", "ru_ru": "Среднее", "tr_tr": "Orta", "zh_cn": "中"},
+      "options": {
+        "ABZA_MODPACK": "true", "STEADY_NIGHT_LIFT": "0.25",
+        "shadowMapResolution": "2048", "SHADOW_ENTITIES": "true", "SHADOW_BLOCK_ENTITIES": "false", "TRANSPARENT_SHADOW": "true", "CLOUD_SHADOW": "true",
+        "REFLECTION_FILTER": "1", "ROUGH_REFLECTION_RATE": "4", "FULL_REFLECTION": "false", "COMPANION_REFLECTIONS_ONLY": "true",
+        "COMPANION_MIRROR": "false", "COMPANION_MIRROR_PLANES": "1", "COMPANION_MIRROR_DETAIL": "32",
+        "COMPANION_MATERIALS": "false", "COMPANION_ENTITY_MATERIALS": "false", "COMPANION_HELD_ITEMS": "false",
+        "COMPANION_HELD_LIGHT": "false", "COMPANION_LAMPS_SUN": "false", "VOLUMETRIC_LIGHT": "true",
+        "VOLUMETRIC_FOG": "true", "ATMOSPHERE_SCATTERING_FOG": "true", "PLANET_FOG": "true", "COMPANION_FOG": "true", "COMPANION_FOG_FLOW": "true", "COMPANION_HEAT": "true",
+        "CLOUD_QUALITY": "2", "COMPANION_CLOUDS": "true",
+        "COMPANION_FLUIDS": "true", "WATER_CAUSTIC": "true", "LENS_DROPS": "true"
+      }
+    },
+    {
+      "id": "high", "minScore": 125, "needsGl43": true, "pack": "ABZA Shader.zip",
+      "name": {"en_us": "High", "de_de": "Hoch", "es_es": "Alta", "es_mx": "Alta", "fr_fr": "Élevée", "ja_jp": "高", "ko_kr": "높음", "pl_pl": "Wysoka", "pt_br": "Alta", "ru_ru": "Высокое", "tr_tr": "Yüksek", "zh_cn": "高"},
+      "options": {
+        "ABZA_MODPACK": "true", "STEADY_NIGHT_LIFT": "0.25",
+        "shadowMapResolution": "4096", "SHADOW_ENTITIES": "true", "SHADOW_BLOCK_ENTITIES": "true", "TRANSPARENT_SHADOW": "true", "CLOUD_SHADOW": "true",
+        "REFLECTION_FILTER": "2", "ROUGH_REFLECTION_RATE": "4", "FULL_REFLECTION": "false", "COMPANION_REFLECTIONS_ONLY": "true",
+        "COMPANION_MIRROR": "true", "COMPANION_MIRROR_PLANES": "1", "COMPANION_MIRROR_DETAIL": "32",
+        "COMPANION_MATERIALS": "true", "COMPANION_ENTITY_MATERIALS": "false", "COMPANION_HELD_ITEMS": "false",
+        "COMPANION_HELD_LIGHT": "false", "COMPANION_LAMPS_SUN": "false", "VOLUMETRIC_LIGHT": "true",
+        "VOLUMETRIC_FOG": "true", "ATMOSPHERE_SCATTERING_FOG": "true", "PLANET_FOG": "true", "COMPANION_FOG": "true", "COMPANION_FOG_FLOW": "true", "COMPANION_HEAT": "true",
+        "CLOUD_QUALITY": "3", "COMPANION_CLOUDS": "true",
+        "COMPANION_FLUIDS": "true", "WATER_CAUSTIC": "true", "LENS_DROPS": "true"
+      }
+    },
+    {
+      "id": "highest", "automatic": false, "needsGl43": true, "pack": "ABZA Shader.zip",
+      "name": {"en_us": "Highest", "de_de": "Maximal", "es_es": "Máxima", "es_mx": "Máxima", "fr_fr": "Maximale", "ja_jp": "最高", "ko_kr": "최고", "pl_pl": "Maksymalna", "pt_br": "Máxima", "ru_ru": "Максимальное", "tr_tr": "En Yüksek", "zh_cn": "最高"},
+      "options": {
+        "ABZA_MODPACK": "true", "STEADY_NIGHT_LIFT": "0.25",
+        "shadowMapResolution": "4096", "SHADOW_ENTITIES": "true", "SHADOW_BLOCK_ENTITIES": "true", "TRANSPARENT_SHADOW": "true", "CLOUD_SHADOW": "true",
+        "REFLECTION_FILTER": "2", "ROUGH_REFLECTION_RATE": "1", "FULL_REFLECTION": "true", "COMPANION_REFLECTIONS_ONLY": "true",
+        "COMPANION_MIRROR": "true", "COMPANION_MIRROR_PLANES": "4", "COMPANION_MIRROR_DETAIL": "128",
+        "COMPANION_MATERIALS": "true", "COMPANION_ENTITY_MATERIALS": "true", "COMPANION_HELD_ITEMS": "true",
+        "COMPANION_HELD_LIGHT": "true", "COMPANION_LAMPS_SUN": "true", "VOLUMETRIC_LIGHT": "true",
+        "VOLUMETRIC_FOG": "true", "ATMOSPHERE_SCATTERING_FOG": "true", "PLANET_FOG": "true", "COMPANION_FOG": "true", "COMPANION_FOG_FLOW": "true", "COMPANION_HEAT": "true",
+        "CLOUD_QUALITY": "4", "COMPANION_CLOUDS": "true",
+        "COMPANION_FLUIDS": "true", "WATER_CAUSTIC": "true", "LENS_DROPS": "true"
+      }
+    }
+  ]
+}

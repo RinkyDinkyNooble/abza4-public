@@ -146,18 +146,16 @@ redact any minecraft:slime_ball
 redact any minecraft:slime_block
 redact any minecraft:honey_block
 
-# Leads, eggs, milk and the smoker
+# Leads and milk buckets
 redact any minecraft:lead
-redact any minecraft:egg
 redact any minecraft:milk_bucket
-hide any minecraft:smoker
 
 # Redstone machines, rails and minecarts
 redact any minecraft:piston
 redact any minecraft:sticky_piston
 redact any minecraft:dispenser
 redact any minecraft:dropper
-redact any minecraft:hopper
+remove recipe minecraft:hopper
 redact any minecraft:observer
 redact any minecraft:target
 redact any minecraft:tripwire_hook
@@ -170,6 +168,10 @@ redact any minecraft:chest_minecart
 redact any minecraft:furnace_minecart
 redact any minecraft:hopper_minecart
 redact any minecraft:tnt_minecart
+
+# TNT
+hide any minecraft:tnt
+remove recipe minecraft:tnt
 
 # Fishing
 redact any minecraft:fishing_rod

@@ -1,0 +1,16 @@
+{
+  "menu.abza.flash.off": "Desligar: Muzzle Flash Lighting",
+  "menu.abza.flash.title": "Aviso de epilepsia",
+  "menu.abza.flash.what": "Com shaders, tiros piscam.",
+  "menu.abza.graphics.high": "Alta",
+  "menu.abza.graphics.highest": "Máxima",
+  "menu.abza.graphics.low": "Baixa",
+  "menu.abza.graphics.lowest": "Mínima",
+  "menu.abza.graphics.medium": "Média",
+  "menu.abza.graphics.off": "Sem shaders",
+  "menu.abza.lods": "Carregar LODs",
+  "menu.abza.lods.tip": "Carrega o terreno distante que este mundo tem salvo, 256 chunks em cada direção a partir de você. O terreno perto de você carrega sozinho.",
+  "menu.abza.minimap.off": "Minimapa: desligado",
+  "menu.abza.minimap.on": "Minimapa: ligado",
+  "menu.abza.minimap.tip": "Mostra um mapa no canto superior direito enquanto você joga. Custa alguns FPS."
+}

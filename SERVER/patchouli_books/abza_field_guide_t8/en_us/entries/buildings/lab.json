@@ -11,19 +11,25 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x2 chunk lot. One in each world. Lena knows the way."
+      "text": "$(num)2x2$() chunk lot. One in each world. Lena knows the way."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)3 creatures."
+      "text": "$(li)$(num)3$() creatures."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t8,abza:amber_vial,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:virtual_blueprint_data_chip,spore:organoid_membrane,spore:frozen_tumor",
-      "link_recipe": false,
+      "type": "patchouli:icons_8",
       "title": "Notable loot",
-      "text": "Lots of money, medicine and parts. Data chips every time. Usually frozen tumors and specimens, and sometimes blood packs, a health vial or an amber vial."
+      "item1": "abza:health_vial_t8",
+      "item2": "abza:amber_vial",
+      "item3": "lrtactical:consumable{ConsumableId:\"abza:blood_pack\"}",
+      "item4": "superbwarfare:virtual_blueprint_data_chip",
+      "item5": "spore:claw_fragment",
+      "item6": "spore:frozen_tumor",
+      "item7": "lrtactical:consumable{ConsumableId:\"abza:regenerative_gel\"}",
+      "item8": "mekanism:energy_tablet",
+      "text": "Lots of $(item)money$(), $(item)medicine$() and $(item)parts$(). $(item)Data chips$() every time. Usually $(item)frozen tumors$() and $(item)specimens$(), and sometimes $(item)blood packs$(), a $(item)health vial$() or an $(item)amber vial$()."
     }
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "name": "Sulfur",
+  "icon": "mekanism:dust_sulfur",
+  "category": "patchouli:gases",
+  "sortnum": 6,
+  "extra_recipe_mappings": {
+    "mekanism:dust_sulfur": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:step_ee5a71",
+      "anchor": "dust_sulfur",
+      "title": "Sulfur Dust",
+      "item1": "minecraft:coal,minecraft:charcoal",
+      "image1": "abza:textures/book/mek_fluid_water.png",
+      "amount1": "100",
+      "tip1": "100 mB Water",
+      "image2": "abza:textures/book/mek_gas_oxygen.png",
+      "amount2": "100",
+      "tip2": "100 mB Oxygen",
+      "item2": "mekanism:pressurized_reaction_chamber",
+      "item3": "mekanism:dust_sulfur",
+      "image3": "abza:textures/book/mek_gas_hydrogen.png",
+      "amount3": "100",
+      "tip3": "100 mB Hydrogen",
+      "text1": "$(l)Needs$() $(item)Coal or Charcoal$(), $(num)100 mB$() $(l:gases/water#water)Water$(), $(num)100 mB$() $(l:gases/oxygen#oxygen)Oxygen$()$(br)$(l)In$() the $(l:machines/pressurized_reaction_chamber)Pressurized Reaction Chamber$(), Tier 1$(br)$(l)Gives$() $(item)Sulfur Dust$(), $(num)100 mB$() $(item)Hydrogen$()$(br2)Keep the hydrogen: ethylene takes it.$(br2)$(l)Used for$() $(l:gases/sulfuric_acid)Sulfuric acid$(), $(l:materials/rubber)Rubber$(), $(l:ammo/gunpowder)Gunpowder$()"
+    }
+  ]
+}

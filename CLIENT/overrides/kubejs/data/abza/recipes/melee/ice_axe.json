@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CS",
+    " R",
+    " G"
+  ],
+  "key": {
+    "C": {
+      "item": "superbwarfare:cemented_carbide_ingot"
+    },
+    "S": {
+      "item": "mekanism:ingot_steel"
+    },
+    "R": {
+      "item": "ad_astra:steel_rod"
+    },
+    "G": {
+      "item": "phayriosisreborn:bar_of_rubber"
+    }
+  },
+  "result": {
+    "item": "lrtactical:melee",
+    "nbt": "{MeleeWeaponId:\"abza:ice_axe\"}"
+  }
+}

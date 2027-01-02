@@ -10,7 +10,7 @@
       "scale": 0.529,
       "offset": 0.32,
       "name": "S.W.A.T. Zombie",
-      "text": "A Tier 1 mini-boss. 48 health, 12 armour."
+      "text": "A Tier 1 mini-boss. $(num)48$() health, $(num)12$() armour."
     },
     {
       "type": "patchouli:text",
@@ -20,7 +20,18 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Kind: $(l:weapons/kinds)Armoured$().$(li)Takes 75% more damage from rifles and sniper rifles.$(li)Takes 60% less damage from pistols, submachine guns, shotguns and melee."
+      "text": "$(li)Kind: $(l:weapons/kinds)Armoured$().$(li)Takes $(num)75%$() more damage from rifles and sniper rifles.$(li)Takes $(num)60%$() less damage from pistols, submachine guns, shotguns and melee."
+    },
+    {
+      "type": "patchouli:icons_6",
+      "title": "Drops",
+      "item1": "abza:infected_gland",
+      "item2": "minecraft:rotten_flesh",
+      "item3": "tacz:ammo{AmmoId:\"abza:plains_pistol\"}",
+      "item4": "tacz:ammo{AmmoId:\"abza:plains_heavy\"}",
+      "item5": "tacz:ammo{AmmoId:\"abza:plains_rifle\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:plains_shell\"}",
+      "text": "$(li)Every time: $(item)Infected Gland$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)Rotten Flesh$()."
     }
   ]
 }

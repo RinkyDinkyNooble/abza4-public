@@ -1,0 +1,7 @@
+{
+  "name": "abza.gun.pronghorn.name",
+  "display": "abza:pronghorn_display",
+  "data": "abza:pronghorn_data",
+  "type": "sniper",
+  "sort": 10
+}

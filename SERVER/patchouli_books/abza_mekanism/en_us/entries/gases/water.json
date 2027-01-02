@@ -1,0 +1,37 @@
+{
+  "name": "Water",
+  "icon": "abza:textures/book/mek_fluid_water.png",
+  "category": "patchouli:gases",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:step_c3c295",
+      "anchor": "water",
+      "title": "Water",
+      "item1": "mekanism:electric_pump",
+      "image1": "abza:textures/book/mek_fluid_water.png",
+      "tip1": "Water",
+      "text1": "$(l)In$() the $(l:machines/electric_pump)Electric Pump$(), Tier 1$(br)$(l)Gives$() $(item)Water$()$(br2)One source block under it lasts for good."
+    },
+    {
+      "type": "patchouli:flow_1dc573",
+      "anchor": "glance",
+      "title": "Water from ice",
+      "item1": "ad_astra:ice_shard",
+      "item2": "mekanism:chemical_oxidizer",
+      "image1": "abza:textures/book/mek_gas_water_vapor.png",
+      "amount1": "1,000",
+      "tip1": "1,000 mB Water Vapor",
+      "text1": "$(l:machines/chemical_oxidizer)Oxidizer$(): $(l:gases/sulfuric_acid#water_vapor)Water Vapor$()",
+      "image2": "abza:textures/book/mek_gas_water_vapor.png",
+      "amount2": "1,000",
+      "tip2": "1,000 mB Water Vapor",
+      "item3": "mekanism:rotary_condensentrator",
+      "image3": "abza:textures/book/mek_fluid_water.png",
+      "amount3": "1,000",
+      "tip3": "1,000 mB Water",
+      "text2": "$(l:machines/rotary_condensentrator)Condensentrator$(): $(l:gases/water#water)Water$()",
+      "text3": "From Tier 4 on.$(br2)For the Moon, which has no water."
+    }
+  ]
+}

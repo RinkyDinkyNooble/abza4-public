@@ -10,17 +10,30 @@
       "scale": 0.241,
       "offset": 0.69,
       "name": "Primal Tank",
-      "text": "A Tier 7 mini-boss. 1222 health, 12 armour."
+      "text": "A Tier 7 mini-boss. $(num)1222$() health, $(num)12$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)A $(l:creatures/nestbeacon_stage_3)Dreadbeacon$() calls them up.$(li)An $(l:creatures/infester)Infester$() near a $(l:creatures/nucleus)Nucleus$() can turn into one if your Threat is over 50."
+      "text": "$(li)A $(l:creatures/nestbeacon_stage_3)$(mob)Dreadbeacon$() calls them up.$(li)An $(l:creatures/infester)$(mob)Infester$() near a $(l:creatures/nucleus)$(mob)Nucleus$() can turn into one if your Threat is over $(num)50$()."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Kind: Armoured.$(li)Takes 75% more damage from rifles and sniper rifles.$(li)Takes 60% less damage from pistols, submachine guns, shotguns and melee."
+      "text": "$(li)Kind: Armoured.$(li)Takes $(num)75%$() more damage from rifles and sniper rifles.$(li)Takes $(num)60%$() less damage from pistols, submachine guns, shotguns and melee."
+    },
+    {
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "phayriosisreborn:primordial_carapace_fragment",
+      "item2": "phayriosisreborn:converted_flesh",
+      "item3": "abza:health_vial_t7",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:umbra_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:umbra_rifle\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:umbra_shell\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:umbra_heavy\"}",
+      "text": "$(li)Every time: $(item)Primordial Carapace Fragment$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)Converted Flesh$().$(li)Sometimes: $(item)Tier 7 Health Vial$().$(li)Rarely: $(item)Amber Vial$()."
     }
   ]
 }

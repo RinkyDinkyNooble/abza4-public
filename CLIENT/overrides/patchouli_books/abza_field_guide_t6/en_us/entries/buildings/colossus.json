@@ -11,19 +11,23 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "5x5 chunk lot. One in each world. Lena knows the way."
+      "text": "$(num)5x5$() chunk lot. One in each world. Lena knows the way."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)A $(l:creatures/flesh_servant)Flesh Servant$().$(li)A $(l:creatures/bruteplaquecreatureone)Flesh Brute One$().$(li)Tier 6's final boss, $(l:mobs/flesh_community)the Flesh Community$()."
+      "text": "$(li)A $(l:creatures/flesh_servant)$(mob)Flesh Servant$().$(li)A $(l:creatures/bruteplaquecreatureone)$(mob)Flesh Brute One$().$(li)Tier 6's final boss, $(l:mobs/flesh_community)$(mob)the Flesh Community$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t6,abza:amber_vial,superbwarfare:legendary_blueprint_data_chip,the_flesh_that_hates:rotten_eye",
-      "link_recipe": false,
+      "type": "patchouli:icons_6",
       "title": "Notable loot",
-      "text": "Lots of money, ingots and gems. A health vial and specimens every time. Usually an amber vial, and sometimes data chips."
+      "item1": "abza:health_vial_t6",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:legendary_blueprint_data_chip",
+      "item4": "the_flesh_that_hates:spinal_cord",
+      "item5": "minecraft:gold_ingot",
+      "item6": "ad_astra:calorite_ingot",
+      "text": "Lots of $(item)money$(), $(item)ingots$() and $(item)calorite$(). A $(item)health vial$() and $(item)specimens$() every time. Usually an $(item)amber vial$(), and sometimes $(item)data chips$()."
     }
   ]
 }

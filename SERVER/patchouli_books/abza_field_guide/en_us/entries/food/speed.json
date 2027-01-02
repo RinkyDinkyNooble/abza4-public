@@ -1,0 +1,18 @@
+{
+  "name": "Speed",
+  "icon": "farmersdelight:chicken_sandwich",
+  "category": "patchouli:food",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:icons_5",
+      "title": "Speed for 3 minutes",
+      "item1": "farmersdelight:chicken_sandwich",
+      "item2": "farmersdelight:bacon_sandwich",
+      "item3": "farmersdelight:hamburger",
+      "item4": "farmersdelight:mutton_wrap",
+      "item5": "farmersdelight:smoked_ham",
+      "text": "One you crafted gives it for a third of the time."
+    }
+  ]
+}

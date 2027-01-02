@@ -87,6 +87,16 @@
         "autoOpOther": false,
         "ignoredSlots": []
       },
+      "net.mcreator.dyairdrop.world.inventory.AirdropGUIMenu": {
+        "className": "net.mcreator.dyairdrop.world.inventory.AirdropGUIMenu",
+        "offsetFromSlot": false,
+        "sortPolicy": "NONE",
+        "stackFillPolicy": "NONE",
+        "matchTransferPolicy": "NONE",
+        "transferPolicy": "NONE",
+        "autoOpOther": false,
+        "ignoredSlots": []
+      },
       "net.minecraft.world.CompoundContainer": {
         "className": "net.minecraft.world.CompoundContainer",
         "offsetFromSlot": false,

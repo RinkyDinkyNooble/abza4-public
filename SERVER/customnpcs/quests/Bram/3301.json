@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "The reply",
-    "Text": "Bram wants to know what Everwell's research sites did with the cores. Bring him their memo.",
+    "Text": "Bram wants to know what Everwell's research sites did with the cores. Bring him their memo.
+
+Difficulty: Hard (Tier 3)",
     "CompleteText": "'Head Office has authorised a reply.' (He reads it twice.) To a map from the ice. They wrote back.",
     "CompleterNpc": "Bram",
     "NextQuestId": -1,

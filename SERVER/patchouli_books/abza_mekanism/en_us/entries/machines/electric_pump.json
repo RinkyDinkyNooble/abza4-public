@@ -1,0 +1,17 @@
+{
+  "name": "Electric Pump",
+  "icon": "mekanism:electric_pump",
+  "category": "patchouli:machines",
+  "sortnum": 9,
+  "extra_recipe_mappings": {
+    "mekanism:electric_pump": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_06eba4",
+      "title": "Electric Pump",
+      "item1": "mekanism:electric_pump",
+      "text1": "Tier 1. Draws the liquid under it. With a Filter Upgrade it draws heavy water.$(br2)$(l)In this book$() $(l:gases/water)Water$(), $(l:power/fusion_fuel)Fusion fuel$()"
+    }
+  ]
+}

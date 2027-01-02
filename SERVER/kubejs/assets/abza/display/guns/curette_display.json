@@ -1,0 +1,27 @@
+{
+  "model": "abza:gun/curette_geo",
+  "texture": "abza:gun/uv/curette",
+  "lod": {"model": "abza:gun/lod/curette", "texture": "abza:gun/lod/curette"},
+  "hud": "abza:gun/hud/curette",
+  "slot": "abza:gun/slot/curette",
+  "animation": "abza:curette",
+  "use_default_animation": "pistol",
+  "third_person_animation": "default",
+  "state_machine": "tacz:default_state_machine",
+  "iron_zoom": 1.2,
+  "transform": {
+    "scale": {"thirdperson": [0.6, 0.6, 0.6], "ground": [0.6, 0.6, 0.6], "fixed": [1.2, 1.2, 1.2]}
+  },
+  "muzzle_flash": {"texture": "tacz:flash/common_muzzle_flash", "scale": 0.55},
+  "sounds": {
+    "shoot": "tacz:deagle/deagle_shoot",
+    "shoot_3p": "tacz:deagle/deagle_shoot_3p",
+    "silence": "tacz:deagle/deagle_silence",
+    "silence_3p": "tacz:deagle/deagle_silence_3p",
+    "melee_push": "tacz:melee_stock/melee_stock_02"
+  },
+  "offhand_show": {"pos": [4, 13, -1], "rotate": [-90, -35, 90], "scale": [0.5, 0.5, 0.5]},
+  "hotbar_show": {
+    "0": {"pos": [-5, 13, -1], "rotate": [-90, -35, 90], "scale": [0.5, 0.5, 0.5]}
+  }
+}

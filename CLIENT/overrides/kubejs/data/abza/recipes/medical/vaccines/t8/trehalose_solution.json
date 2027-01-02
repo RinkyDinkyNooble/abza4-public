@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:centrifuging",
+  "input": {
+    "amount": 1,
+    "gas": "crafttweaker:tumor_solution"
+  },
+  "output": {
+    "amount": 1,
+    "gas": "crafttweaker:trehalose_solution"
+  }
+}

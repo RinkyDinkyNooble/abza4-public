@@ -1,29 +1,27 @@
 {
   "name": "Garrison soldiers",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:hk_g3\"}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"abza:coyote\"}",
   "category": "patchouli:people",
   "sortnum": 0,
   "pages": [
     {
-      "type": "patchouli:spotlight",
-      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:m700\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},tacz:modern_kinetic_gun{GunId:\"tacz:timeless50\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},tacz:modern_kinetic_gun{GunId:\"tacz:hk_g3\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},tacz:modern_kinetic_gun{GunId:\"tacz:ak47\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
-      "link_recipe": false,
+      "type": "patchouli:icons_4",
       "title": "Garrison soldiers",
+      "item1": "tacz:modern_kinetic_gun{GunId:\"abza:pronghorn\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+      "item2": "tacz:modern_kinetic_gun{GunId:\"abza:sidewinder\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+      "item3": "tacz:modern_kinetic_gun{GunId:\"abza:coyote\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+      "item4": "tacz:modern_kinetic_gun{GunId:\"abza:crosscut\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
       "text": "The only enemies in Tier 4. They attack on sight. Each building's page says how many it has."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find them",
-      "text": "$(li)In every $(l:buildings/company_tower)company tower$(), $(l:buildings/keep)keep$(), $(l:buildings/lab)laboratory$(), $(l:buildings/port)port$() and $(l:buildings/residences)residence tower$().$(li)Some are in the $(l:buildings/station)Moon station$().$(li)A $(l:buildings/keep)keep$() has the most, 12 of them."
+      "text": "$(li)In every $(l:buildings/company_tower)company tower$(), $(l:buildings/keep)keep$(), $(l:buildings/lab)laboratory$(), $(l:buildings/port)port$() and $(l:buildings/residences)residence tower$().$(li)Some are in the $(l:buildings/station)Moon station$().$(li)A $(l:buildings/keep)keep$() has the most, $(num)12$() of them."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting them",
-      "text": "$(li)197 to 247 health. A leader has 493.$(li)See you from 64 blocks away.$(li)Heal once the fight stops.$(li)Leave cash, and often ammo. A leader leaves five times as much cash."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(li)Each one you kill raises your standing with the Free Air Corps and Station Crew."
+      "text": "$(li)$(num)197$() to $(num)247$() health. A leader has $(num)493$().$(li)See you from $(num)64$() blocks away.$(li)Heal once the fight stops.$(li)Leave cash, and often $(item)ammo$(). A leader leaves five times as much cash.$(li)Each one you kill raises your standing with the Free Air Corps and Station Crew."
     }
   ]
 }

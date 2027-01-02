@@ -11,7 +11,7 @@
   "icon": {
     "type": "texture",
     "data": {
-      "texture": "tacz:textures/gun/slot/glock_17.png"
+      "texture": "abza:textures/gun/slot/trowel.png"
     }
   },
   "background": {

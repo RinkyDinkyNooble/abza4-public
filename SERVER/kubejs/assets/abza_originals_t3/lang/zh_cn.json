@@ -1,0 +1,19 @@
+{
+  "abza.ammo.badlands_heavy.name": "T3重型弹",
+  "abza.ammo.badlands_pistol.name": "T3手枪弹",
+  "abza.ammo.badlands_rifle.name": "T3步枪弹",
+  "abza.ammo.badlands_rocket.name": "T3火箭弹",
+  "abza.ammo.badlands_shell.name": "T3霰弹",
+  "abza.attachment.legend_muzzle.name": "菱斑响尾蛇消音器",
+  "abza.attachment.t3_barrel.name": "豪猪刺枪管",
+  "abza.attachment.t3_bipod.name": "螳螂两脚架",
+  "abza.attachment.t3_mag.name": "林鼠弹匣",
+  "abza.attachment.t3_sight.name": "长耳兔瞄具",
+  "abza.gun.bighorn.name": "Bighorn",
+  "abza.gun.coyote.name": "Coyote",
+  "abza.gun.gila.name": "Gila",
+  "abza.gun.javelina.name": "Javelina",
+  "abza.gun.pronghorn.name": "Pronghorn",
+  "abza.gun.roadrunner.name": "Roadrunner",
+  "abza.gun.sidewinder.name": "Sidewinder"
+}

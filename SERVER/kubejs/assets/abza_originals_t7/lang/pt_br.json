@@ -1,0 +1,16 @@
+{
+  "abza.ammo.umbra_heavy.name": "Munição Pesada Tier 7",
+  "abza.ammo.umbra_pistol.name": "Munição de Pistola Tier 7",
+  "abza.ammo.umbra_rifle.name": "Munição de Fuzil Tier 7",
+  "abza.ammo.umbra_rocket.name": "Foguete Tier 7",
+  "abza.ammo.umbra_shell.name": "Munição de Escopeta Tier 7",
+  "abza.attachment.legend_scope.name": "Luneta de Coruja-Cinzenta",
+  "abza.attachment.t7_grip.name": "Empunhadura de Poleiro",
+  "abza.attachment.t7_laser.name": "Laser de Brilho Ocular",
+  "abza.attachment.t7_scope.name": "Luneta Olho de Coruja",
+  "abza.attachment.t7_silencer.name": "Silenciador Sorrateiro",
+  "abza.gun.eagle_owl.name": "Eagle Owl",
+  "abza.gun.elf_owl.name": "Elf Owl",
+  "abza.gun.night_heron.name": "Night Heron",
+  "abza.gun.potoo.name": "Potoo"
+}

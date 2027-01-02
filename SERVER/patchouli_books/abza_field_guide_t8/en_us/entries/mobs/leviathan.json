@@ -15,16 +15,26 @@
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)Rarely, a $(l:creatures/reconstructor)Womb$() grows into one."
+      "text": "$(li)Rarely, a $(l:creatures/reconstructor)$(mob)Womb$() grows into one."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)24960 health, 12 armour.$(li)Its head takes half the damage, but twice as much while it spits.$(li)Kind: Armoured.$(li)Takes twice the damage from rifles and sniper rifles.$(li)Takes 75% less damage from pistols, submachine guns, shotguns and melee."
+      "text": "$(li)$(num)24960$() health, $(num)12$() armour.$(li)Its head takes half the damage, but twice as much while it spits.$(li)Kind: Armoured.$(li)Takes twice the damage from rifles and sniper rifles.$(li)Takes $(num)60%$() less damage from melee.$(li)Takes $(num)75%$() less damage from pistols, submachine guns and shotguns.$(li)Heals if you stop attacking it."
     },
     {
-      "type": "patchouli:text",
-      "text": "$(li)Heals if you stop attacking it."
+      "type": "patchouli:icons_9",
+      "title": "Drops",
+      "item1": "spore:mutated_heart",
+      "item2": "spore:armor_fragment",
+      "item3": "spore:cerebrum",
+      "item4": "abza:health_vial_t8",
+      "item5": "abza:amber_vial",
+      "item6": "tacz:ammo{AmmoId:\"abza:interloper_pistol\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:interloper_heavy\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:interloper_rifle\"}",
+      "item9": "tacz:ammo{AmmoId:\"abza:interloper_shell\"}",
+      "text": "$(li)Every time: $(item)Mutated Heart$(), $(item)Armor Fragment$(), $(item)Tier 8 Health Vial$() and $(num)40$() to $(num)60$() rounds.$(li)Usually: $(item)Cerebrum$() and $(item)Amber Vial$()."
     }
   ]
 }

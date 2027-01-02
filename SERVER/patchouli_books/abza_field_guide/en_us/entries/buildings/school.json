@@ -11,17 +11,20 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x2 chunk building. Uncommon in Tier 1 towns."
+      "text": "$(num)3x2$() chunk building. Uncommon in Tier 1 towns."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)6 to 11 zombies.$(li)Sometimes a mini-boss."
+      "text": "$(li)$(num)6$() to $(num)11$() zombies.$(li)Sometimes a mini-boss."
     },
     {
-      "type": "patchouli:text",
+      "type": "patchouli:icons_3",
       "title": "Notable loot",
-      "text": "Parts, and lots of medicine and ingots."
+      "item1": "mekanism:alloy_infused",
+      "item2": "lrtactical:consumable{ConsumableId:\"abza:field_dressing\"}",
+      "item3": "mekanism:ingot_steel",
+      "text": "$(item)Parts$(), and lots of $(item)medicine$() and $(item)ingots$()."
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "type": "mekanism:dissolution",
+  "itemInput": {
+    "ingredient": {
+      "item": "abza:fibre_pulp"
+    }
+  },
+  "gasInput": {
+    "amount": 1,
+    "gas": "mekanism:sulfuric_acid"
+  },
+  "output": {
+    "chemicalType": "gas",
+    "amount": 200,
+    "gas": "crafttweaker:glucan_solution"
+  }
+}

@@ -11,19 +11,23 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x2 chunk building. Uncommon in Tier 2 cities and towns."
+      "text": "$(num)3x2$() chunk building. Uncommon in Tier 2 cities and towns."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)9 to 14 creatures.$(li)Up to 2 mini-bosses.$(br2)One room is locked by a code."
+      "text": "$(li)$(num)9$() to $(num)14$() creatures.$(li)Up to $(num)2$() mini-bosses.$(br2)One room is locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t2,abza:amber_vial,grapplemod:grapplinghook,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},trol_armor:trauma_team_chestplate",
-      "link_recipe": false,
+      "type": "patchouli:icons_6",
       "title": "Notable loot",
-      "text": "Lots of medicine. Sometimes a health vial, Trauma Team armour, an amber vial, blood packs, an AH-6 helicopter or a grappling hook."
+      "item1": "abza:health_vial_t2",
+      "item2": "abza:amber_vial",
+      "item3": "grapplemod:grapplinghook",
+      "item4": "lrtactical:consumable{ConsumableId:\"abza:blood_pack\"}",
+      "item5": "trol_armor:trauma_team_chestplate",
+      "item6": "lrtactical:consumable{ConsumableId:\"abza:cold_weather_kit\"}",
+      "text": "Lots of $(item)medicine$(). Sometimes a $(item)health vial$(), $(item)Trauma Team armour$(), an $(item)amber vial$(), $(item)blood packs$(), an $(item)AH-6 helicopter$() or a $(item)grappling hook$()."
     }
   ]
 }

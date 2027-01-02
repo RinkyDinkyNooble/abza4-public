@@ -1,13 +1,13 @@
 {
-  "type": "mekanism:purifying",
+  "type": "mekanism:metallurgic_infusing",
   "itemInput": {
     "ingredient": {
-      "item": "prionmod:fat"
+      "item": "abza:pressed_prion"
     }
   },
   "chemicalInput": {
-    "amount": 1,
-    "gas": "mekanism:oxygen"
+    "amount": 10,
+    "tag": "mekanism:carbon"
   },
   "output": {
     "item": "abza:antigen_t2"

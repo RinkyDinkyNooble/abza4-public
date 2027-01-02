@@ -1,0 +1,35 @@
+{
+  "model": "abza:melee/scythe_geo",
+  "animation": "abza:melee/scythe",
+  "state_machine": "lrtactical:default_melee_state_machine",
+  "texture": "abza:melee/scythe",
+  "slot_texture": "abza:melee/slot/scythe",
+  "sounds": {
+    "attack_left_hit": "minecraft:entity.player.attack.sweep",
+    "attack_right_hit": "minecraft:entity.player.attack.strong",
+    "kill": "minecraft:entity.player.attack.strong",
+    "crit": "minecraft:entity.player.attack.crit"
+  },
+  "transforms": {
+    "thirdperson_righthand": {"rotation": [0, 0, 0], "translation": [0, -3.4, 0.6], "scale": [0.88, 0.88, 0.88]},
+    "thirdperson_lefthand": {"rotation": [0, 0, 0], "translation": [0, -3.4, 0.6], "scale": [0.88, 0.88, 0.88]},
+    "ground": {"rotation": [25, 0, 90], "scale": [0.62, 0.62, 0.62], "translation": [2.17, 0.56, 3.37]},
+    "fixed": {"rotation": [0, 90, 0], "scale": [0.62, 0.62, 0.62], "translation": [3.81, -2.17, 0]},
+    "head": {"translation": [0, 6, 0]}
+  },
+  "third_person_animation": {
+    "animation": "abza:melee/scythe",
+    "upper": {
+      "idle": "hold",
+      "walk": "walk",
+      "run": "walk",
+      "sprint": "run",
+      "sneak": "hold",
+      "sneak_walk": "walk",
+      "jump": "hold",
+      "fall": "hold",
+      "attack_left": ["sweep_back", "sweep"],
+      "attack_right": "split"
+    }
+  }
+}

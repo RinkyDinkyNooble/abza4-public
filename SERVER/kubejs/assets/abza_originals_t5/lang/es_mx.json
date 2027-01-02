@@ -1,0 +1,20 @@
+{
+  "abza.ammo.cinder_heavy.name": "Munición pesada de nivel 5",
+  "abza.ammo.cinder_pistol.name": "Munición de pistola de nivel 5",
+  "abza.ammo.cinder_rifle.name": "Munición de fusil de nivel 5",
+  "abza.ammo.cinder_rocket.name": "Cohete de nivel 5",
+  "abza.ammo.cinder_shell.name": "Munición de escopeta de nivel 5",
+  "abza.attachment.legend_mag.name": "Cámara magmática",
+  "abza.attachment.t5_laser.name": "Láser de llama piloto",
+  "abza.attachment.t5_muzzle.name": "Soplete de corte",
+  "abza.attachment.t5_scope.name": "Mira de mirilla",
+  "abza.attachment.t5_stock.name": "Culata de herradura",
+  "abza.gun.bellows.name": "Bellows",
+  "abza.gun.caldera.name": "Caldera",
+  "abza.gun.crucible.name": "Crucible",
+  "abza.gun.ember.name": "Ember",
+  "abza.gun.firebrand.name": "Firebrand",
+  "abza.gun.flashpoint.name": "Flashpoint",
+  "abza.gun.kiln.name": "Kiln",
+  "abza.gun.tinder.name": "Tinder"
+}

@@ -1,0 +1,18 @@
+{
+  "abza.ammo.plains_heavy.name": "Тяжёлые патроны тира 1",
+  "abza.ammo.plains_pistol.name": "Пистолетные патроны тира 1",
+  "abza.ammo.plains_rifle.name": "Винтовочные патроны тира 1",
+  "abza.ammo.plains_rocket.name": "Ракета тира 1",
+  "abza.ammo.plains_shell.name": "Дробовые патроны тира 1",
+  "abza.attachment.t1_grip.name": "Рукоять рашпиля",
+  "abza.attachment.t1_mag.name": "Длинная жестянка",
+  "abza.attachment.t1_sight.name": "Прицел из банки",
+  "abza.attachment.t1_silencer.name": "Масляный фильтр",
+  "abza.gun.flail.name": "Flail",
+  "abza.gun.harrow.name": "Harrow",
+  "abza.gun.mattock.name": "Mattock",
+  "abza.gun.pitchfork.name": "Pitchfork",
+  "abza.gun.post_driver.name": "Post Driver",
+  "abza.gun.sickle.name": "Sickle",
+  "abza.gun.trowel.name": "Trowel"
+}

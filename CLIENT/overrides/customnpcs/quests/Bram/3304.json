@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "A better sextant",
-    "Text": "Bram wants to track the light in the sky. Build a seeker, a monitor and two Elite Control Circuits and bring them to him.",
+    "Text": "Bram wants to track the light in the sky. Build a seeker, a monitor and two Elite Control Circuits and bring them to him.
+
+Difficulty: Medium (Tier 3)",
     "CompleteText": "(He watches the number for a full minute.) Rocks don't slow down. That one does. Every time it's over us.
 
 Have the glass off my old rifle. I'll be looking at that instead.",
@@ -27,7 +29,7 @@ Have the glass off my old rifle. I'll be looking at that instead.",
                 "id": "tacz:attachment",
                 "Count": 1b,
                 "tag": {
-                    "AttachmentId": "tacz:scope_standard_8x"
+                    "AttachmentId": "abza:t3_sight"
                 }
             }
         ]

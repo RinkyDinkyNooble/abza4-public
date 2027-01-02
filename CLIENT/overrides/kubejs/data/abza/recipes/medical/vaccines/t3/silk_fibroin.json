@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crystallizing",
+  "chemicalType": "gas",
+  "input": {
+    "amount": 200,
+    "gas": "crafttweaker:silk_solution"
+  },
+  "output": {
+    "item": "abza:silk_fibroin"
+  }
+}

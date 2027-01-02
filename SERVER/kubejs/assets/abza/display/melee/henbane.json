@@ -1,0 +1,20 @@
+{
+  "model": "abza:melee/henbane_geo",
+  "animation": "abza:melee/henbane",
+  "state_machine": "lrtactical:default_melee_state_machine",
+  "texture": "abza:melee/henbane",
+  "slot_texture": "abza:melee/slot/henbane",
+  "sounds": {
+    "attack_left_hit": "minecraft:item.trident.hit",
+    "attack_right_hit": "minecraft:item.trident.hit",
+    "kill": "minecraft:item.trident.hit",
+    "crit": "minecraft:entity.player.attack.crit"
+  },
+  "transforms": {
+    "thirdperson_righthand": {"rotation": [28, 0, 0], "translation": [0, 0.3, 0.4], "scale": [0.82, 0.82, 0.82]},
+    "thirdperson_lefthand": {"rotation": [28, 0, 0], "translation": [0, 0.3, 0.4], "scale": [0.82, 0.82, 0.82]},
+    "ground": {"rotation": [25, 0, 90], "scale": [0.7, 0.7, 0.7], "translation": [4.12, 1.26, 2.17]},
+    "fixed": {"rotation": [0, 90, 0], "scale": [0.8, 0.8, 0.8], "translation": [2.81, -4.71, -0.13]},
+    "head": {"translation": [0, 6, 0]}
+  }
+}

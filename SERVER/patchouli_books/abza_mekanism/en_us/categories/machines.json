@@ -1,0 +1,6 @@
+{
+  "name": "Machines",
+  "description": "What each machine does, and which pages of this book use it. With the book in your hand, sneak and right-click a machine to open its page.",
+  "icon": "mekanism:steel_casing",
+  "sortnum": 9
+}

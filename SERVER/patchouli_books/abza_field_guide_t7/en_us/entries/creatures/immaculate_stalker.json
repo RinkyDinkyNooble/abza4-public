@@ -10,17 +10,30 @@
       "scale": 0.264,
       "offset": 0.16,
       "name": "Immaculate Stalker",
-      "text": "A Tier 7 mini-boss. 1152 health, 10 armour."
+      "text": "A Tier 7 mini-boss. $(num)1152$() health, $(num)10$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)Hatches from an egg that can grow out of a dead $(l:creatures/phayrector)Phayrector$()'s mound.$(li)A $(l:creatures/nestbeacon_stage_3)Dreadbeacon$() calls them up."
+      "text": "$(li)Hatches from an egg that can grow out of a dead $(l:creatures/phayrector)$(mob)Phayrector$()'s mound.$(li)A $(l:creatures/nestbeacon_stage_3)$(mob)Dreadbeacon$() calls them up."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)You can't see it until you hurt it.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives.$(li)Takes 60% less damage from pistols, submachine guns and melee."
+      "text": "$(li)You can't see it until you hurt it.$(li)Kind: Brute.$(li)Takes $(num)75%$() more damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)60%$() less damage from pistols, submachine guns and melee."
+    },
+    {
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "phayriosisreborn:primordial_carapace_fragment",
+      "item2": "phayriosisreborn:converted_flesh",
+      "item3": "abza:health_vial_t7",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:umbra_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:umbra_rifle\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:umbra_shell\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:umbra_heavy\"}",
+      "text": "$(li)Every time: $(item)Primordial Carapace Fragment$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)Converted Flesh$().$(li)Sometimes: $(item)Tier 7 Health Vial$().$(li)Rarely: $(item)Amber Vial$()."
     }
   ]
 }

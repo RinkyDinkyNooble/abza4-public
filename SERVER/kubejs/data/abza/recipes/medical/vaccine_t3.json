@@ -1,13 +1,24 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "item": "phayriosisreborn:empty_syringe"
-    },
-    {
-      "item": "abza:antigen_t3"
-    }
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "BSC",
+    " A "
   ],
+  "key": {
+    "A": {
+      "item": "abza:antigen_t3"
+    },
+    "B": {
+      "item": "abza:silk_fibroin"
+    },
+    "C": {
+      "item": "abza:chitosan"
+    },
+    "S": {
+      "item": "phayriosisreborn:empty_syringe"
+    }
+  },
   "result": {
     "item": "abza:vaccine_t3"
   }

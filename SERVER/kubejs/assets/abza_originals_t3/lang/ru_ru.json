@@ -1,0 +1,19 @@
+{
+  "abza.ammo.badlands_heavy.name": "Тяжёлые патроны тира 3",
+  "abza.ammo.badlands_pistol.name": "Пистолетные патроны тира 3",
+  "abza.ammo.badlands_rifle.name": "Винтовочные патроны тира 3",
+  "abza.ammo.badlands_rocket.name": "Ракета тира 3",
+  "abza.ammo.badlands_shell.name": "Дробовые патроны тира 3",
+  "abza.attachment.legend_muzzle.name": "Глушитель-гремучник",
+  "abza.attachment.t3_barrel.name": "Ствол-игла",
+  "abza.attachment.t3_bipod.name": "Сошки богомола",
+  "abza.attachment.t3_mag.name": "Магазин-хомяк",
+  "abza.attachment.t3_sight.name": "Заячий прицел",
+  "abza.gun.bighorn.name": "Bighorn",
+  "abza.gun.coyote.name": "Coyote",
+  "abza.gun.gila.name": "Gila",
+  "abza.gun.javelina.name": "Javelina",
+  "abza.gun.pronghorn.name": "Pronghorn",
+  "abza.gun.roadrunner.name": "Roadrunner",
+  "abza.gun.sidewinder.name": "Sidewinder"
+}

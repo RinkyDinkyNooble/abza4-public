@@ -11,7 +11,7 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Common in Tier 2 towns."
+      "text": "$(num)1x1$() chunk building. Common in Tier 2 towns."
     },
     {
       "type": "patchouli:text",

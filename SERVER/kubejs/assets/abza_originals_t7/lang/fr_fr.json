@@ -1,0 +1,16 @@
+{
+  "abza.ammo.umbra_heavy.name": "Munitions lourdes de Tier 7",
+  "abza.ammo.umbra_pistol.name": "Munitions de pistolet de Tier 7",
+  "abza.ammo.umbra_rifle.name": "Munitions de fusil de Tier 7",
+  "abza.ammo.umbra_rocket.name": "Roquette de Tier 7",
+  "abza.ammo.umbra_shell.name": "Munitions de fusil à pompe de Tier 7",
+  "abza.attachment.legend_scope.name": "Lunette chouette lapone",
+  "abza.attachment.t7_grip.name": "Poignée perchoir",
+  "abza.attachment.t7_laser.name": "Laser œil luisant",
+  "abza.attachment.t7_scope.name": "Lunette œil de hibou",
+  "abza.attachment.t7_silencer.name": "Silencieux feutré",
+  "abza.gun.eagle_owl.name": "Eagle Owl",
+  "abza.gun.elf_owl.name": "Elf Owl",
+  "abza.gun.night_heron.name": "Night Heron",
+  "abza.gun.potoo.name": "Potoo"
+}

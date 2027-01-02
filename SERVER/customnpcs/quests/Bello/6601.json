@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "The treeline",
-    "Text": "Eden's jungle is closing on the camp. Build a Laser Tower and bring Major Bello its crate.",
+    "Text": "Eden's jungle is closing on the camp. Build a Laser Tower and bring Major Bello its crate.
+
+Difficulty: Hard (Tier 6)",
     "CompleteText": "(Somewhere past the fence, a lot of leaves decide to be elsewhere.) Six metres. (He has the fence moved.) We'll have those.",
     "CompleterNpc": "Bello",
     "NextQuestId": -1,
@@ -20,7 +22,7 @@
                 "id": "tacz:attachment",
                 "Count": 1b,
                 "tag": {
-                    "AttachmentId": "tacz:ammo_mod_hp"
+                    "AttachmentId": "abza:t6_mag"
                 }
             },
             {

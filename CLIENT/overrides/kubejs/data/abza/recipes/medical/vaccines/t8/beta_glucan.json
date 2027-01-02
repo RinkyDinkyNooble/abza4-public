@@ -1,0 +1,15 @@
+{
+  "type": "mekanism:compressing",
+  "itemInput": {
+    "ingredient": {
+      "item": "abza:glucan_gel"
+    }
+  },
+  "chemicalInput": {
+    "amount": 1,
+    "gas": "mekanism:osmium"
+  },
+  "output": {
+    "item": "abza:beta_glucan"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "Agri-biotech dome",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:rpg7\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"abza:bighorn\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
   "category": "patchouli:buildings",
   "sortnum": 0,
   "pages": [
@@ -11,23 +11,33 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "4x4 chunk building. Uncommon in Tier 3 cities."
+      "text": "$(num)4x4$() chunk building. Uncommon in Tier 3 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)24 to 28 creatures.$(li)3 $(l:creatures/celestial_carrion)Celestial Carrions$() every time.$(li)Tier 3's final boss, $(l:mobs/myiatic_cow)the Myiatic Cow$().$(br2)One room needs a keycard. Another room needs the keycard $(l:mobs/myiatic_cow)the Myiatic Cow$() drops."
+      "text": "$(li)$(num)24$() to $(num)28$() creatures.$(li)$(num)3$() $(l:creatures/celestial_carrion)$(mob)Celestial Carrions$() every time.$(li)Tier 3's final boss, $(l:mobs/myiatic_cow)$(mob)the Myiatic Cow$().$(br2)One room needs a keycard. Another room needs the keycard $(l:mobs/myiatic_cow)$(mob)the Myiatic Cow$() drops."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:rpg7\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},abza:health_vial_t3,abza:amber_vial,sophisticatedbackpacks:backpack,tacz:ammo_box{Level:0},superbwarfare:drone,grapplemod:grapplinghook,dyairdrop:flaregun3,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:epic_blueprint_data_chip,trol_armor:rigmk_1_chestplate",
-      "link_recipe": false,
+      "type": "patchouli:icons_12",
       "title": "Notable loot",
-      "text": "Attachments, explosives and seeds, and lots of money, ammo and medicine. A gun and a health vial every time. One prize every time: a backpack, an ammo box, a drone, a grappling hook or a flare gun."
+      "item1": "tacz:modern_kinetic_gun{GunId:\"abza:bighorn\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
+      "item2": "abza:health_vial_t3",
+      "item3": "abza:amber_vial",
+      "item4": "sophisticatedbackpacks:backpack",
+      "item5": "tacz:ammo_box{Level:0}",
+      "item6": "superbwarfare:drone",
+      "item7": "grapplemod:grapplinghook",
+      "item8": "dyairdrop:flaregun3",
+      "item9": "lrtactical:consumable{ConsumableId:\"abza:blood_pack\"}",
+      "item10": "superbwarfare:rare_blueprint_data_chip",
+      "item11": "trol_armor:rigmk_1_chestplate",
+      "item12": "tacz:attachment{AttachmentId:\"abza:t3_sight\"}",
+      "text": "$(item)Attachments$(), $(item)explosives$() and $(item)seeds$(), and lots of $(item)money$(), $(item)ammo$() and $(item)medicine$(). A $(item)gun$() and a $(item)health vial$() every time. One prize every time: a $(item)backpack$(), an $(item)ammo box$(), a $(item)drone$(), a $(item)grappling hook$() or a $(item)flare gun$()."
     },
     {
       "type": "patchouli:text",
-      "text": "Usually data chips and an amber vial, and sometimes blood packs or RIG Hazard armour."
+      "text": "Usually $(item)data chips$() and an $(item)amber vial$(), and sometimes $(item)blood packs$() or $(item)RIG Hazard armour$()."
     }
   ]
 }

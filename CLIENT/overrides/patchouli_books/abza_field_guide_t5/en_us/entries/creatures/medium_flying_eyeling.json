@@ -10,17 +10,30 @@
       "scale": 0.504,
       "offset": 0.0,
       "name": "Medium Flying eYe Ling",
-      "text": "A Tier 5 creature. 78 health, 0.5 armour."
+      "text": "A Tier 5 creature. $(num)78$() health, $(num)0.5$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)An $(l:creatures/eye_tree_stage_3)eYe Tree$() sends one out now and then.$(li)The meteors of an $(l:creatures/eye_colony_stage_3)eYe Satellite$() bring some."
+      "text": "$(li)An $(l:creatures/eye_tree_stage_3)$(mob)eYe Tree$() sends one out now and then.$(li)The meteors of an $(l:creatures/eye_colony_stage_3)$(mob)eYe Satellite$() bring some."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Shoots poison from up to 12 blocks away.$(li)Kind: Flyer.$(li)Takes 50% more damage from shotguns and machine guns.$(li)Takes 40% less damage from sniper rifles and explosives."
+      "text": "$(li)Shoots poison from up to $(num)12$() blocks away.$(li)Kind: Flyer.$(li)Takes $(num)50%$() more damage from shotguns and machine guns.$(li)Takes $(num)40%$() less damage from sniper rifles and $(item)explosives$()."
+    },
+    {
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_eyes_are_back:eye",
+      "item2": "the_eyes_are_back:eye_string",
+      "item3": "abza:health_vial_t5",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:cinder_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:cinder_heavy\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:cinder_rifle\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:cinder_shell\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)eYe$().$(li)Sometimes: $(item)Nerve String$().$(li)Rarely: $(item)Tier 5 Health Vial$() and $(item)Amber Vial$()."
     }
   ]
 }

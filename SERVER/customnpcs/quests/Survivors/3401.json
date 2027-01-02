@@ -3,9 +3,11 @@
     "ModRev": 18,
     "Type": 2,
     "Title": "The water road",
-    "Text": "The Garrison holds the desert's water road. Kill five of them.",
-    "CompleteText": "",
-    "CompleterNpc": "",
+    "Text": "The Garrison holds the desert's water road. Kill five of them, then tell any Survivor in the desert.
+
+Difficulty: Medium (Tier 3)",
+    "CompleteText": "Then the cans go out at noon, while it's too hot for flies. (They tip some notes out of a tin.) Have some water before you go.",
+    "CompleterNpc": "a Survivor",
     "NextQuestId": -1,
     "RewardExp": 0,
     "Rewards": {
@@ -24,8 +26,8 @@
     },
     "QuestCommand": "",
     "RandomReward": 0b,
-    "QuestCompletion": 1,
-    "QuestRepeat": 1,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
     "QuestFactionPoints": {
         "OptionFactions1": 1,
         "OptionFaction1Points": 50,

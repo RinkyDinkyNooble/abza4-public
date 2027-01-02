@@ -10,21 +10,27 @@
       "scale": 0.846,
       "offset": -0.0,
       "name": "Breacher",
-      "text": "A Tier 2 boss."
-    },
-    {
-      "type": "patchouli:text",
-      "title": "Where to find it",
-      "text": "$(li)In a $(l:buildings/hive_arena)Hive's arena$().$(li)Rarely in the streets, and on later horde nights."
+      "text": "A Tier 2 boss. You find it in a $(l:buildings/hive_arena)Hive's arena$(), rarely in the streets, and on later horde nights."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)450 health, 10 armour.$(li)Its hit stops your melee from doing damage for 2.5 seconds. Guns still work.$(li)Can leave $(l:creatures/lure)Lures$() behind when it dies.$(li)Kind: Brute.$(li)Takes twice the damage from sniper rifles and explosives."
+      "text": "$(li)$(num)450$() health, $(num)10$() armour.$(li)Its hit stops your melee from doing damage for $(num)2.5$() seconds. Guns still work.$(li)Can leave $(l:creatures/lure)$(mob)Lures$() behind when it dies.$(li)Kind: Brute.$(li)Takes twice the damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)50%$() less damage from melee."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Takes 75% less damage from pistols, submachine guns and melee.$(li)Heals if you stop attacking it."
+      "text": "$(li)Takes $(num)75%$() less damage from pistols and submachine guns.$(li)Heals if you stop attacking it."
+    },
+    {
+      "type": "patchouli:icons_6",
+      "title": "Drops",
+      "item1": "prionmod:brain",
+      "item2": "prionmod:fat",
+      "item3": "tacz:ammo{AmmoId:\"abza:snow_pistol\"}",
+      "item4": "tacz:ammo{AmmoId:\"abza:snow_rifle\"}",
+      "item5": "tacz:ammo{AmmoId:\"abza:snow_shell\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:snow_heavy\"}",
+      "text": "$(li)Every time: $(item)Infected Brain$(), $(item)Infected Fat$() and $(num)40$() to $(num)60$() rounds."
     }
   ]
 }

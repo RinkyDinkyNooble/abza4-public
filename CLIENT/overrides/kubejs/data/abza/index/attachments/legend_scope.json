@@ -1,0 +1,7 @@
+{
+  "name": "abza.attachment.legend_scope.name",
+  "display": "abza:legend_scope_display",
+  "data": "abza:legend_scope_data",
+  "type": "scope",
+  "sort": 75
+}

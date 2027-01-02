@@ -1,0 +1,17 @@
+{
+  "name": "Plain food",
+  "icon": "minecraft:mushroom_stew",
+  "category": "patchouli:food",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:icons_4",
+      "title": "Plain food",
+      "item1": "minecraft:mushroom_stew",
+      "item2": "minecraft:beetroot_soup",
+      "item3": "farmersdelight:hot_cocoa",
+      "item4": "minecraft:rabbit_stew",
+      "text": "Fills your hunger bar and warms you up."
+    }
+  ]
+}

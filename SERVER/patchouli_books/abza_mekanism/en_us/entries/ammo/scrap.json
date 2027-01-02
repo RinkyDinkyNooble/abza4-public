@@ -1,0 +1,30 @@
+{
+  "name": "Ammo Scrap",
+  "icon": "abza:ammo_scrap",
+  "category": "patchouli:ammo",
+  "sortnum": 2,
+  "extra_recipe_mappings": {
+    "abza:ammo_scrap": 0,
+    "abza:refined_ammo_scrap": 1
+  },
+  "pages": [
+    {
+      "type": "patchouli:step_cde6b6",
+      "anchor": "ammo_scrap",
+      "title": "Ammo Scrap",
+      "item1": "tacz:ammo#10{AmmoId:\"abza:plains_rifle\"}",
+      "item2": "mekanism:crusher",
+      "item3": "abza:ammo_scrap",
+      "text1": "$(l)Needs$() $(num)10x$() $(item)Tier 1 Rifle Ammo$()$(br)$(l)In$() the $(l:machines/crusher)Crusher$(), Tier 1$(br)$(l)Gives$() $(item)Ammo Scrap$()$(br2)Any of Earth's rounds work, and a higher tier's give more. At the crafting table, scrap, one round and its metal make a batch of that round.$(br2)$(l)Used for$() $(item)Refined Ammo Scrap$()"
+    },
+    {
+      "type": "patchouli:step_cde6b6",
+      "anchor": "refined_ammo_scrap",
+      "title": "Refined Ammo Scrap",
+      "item1": "abza:ammo_scrap#20",
+      "item2": "mekanism:enrichment_chamber",
+      "item3": "abza:refined_ammo_scrap",
+      "text1": "$(l)Needs$() $(num)20x$() $(l:ammo/scrap#ammo_scrap)Ammo Scrap$()$(br)$(l)In$() the $(l:machines/enrichment_chamber)Enrichment Chamber$(), Tier 1$(br)$(l)Gives$() $(item)Refined Ammo Scrap$()$(br2)For the planets' rounds. Those rounds crush straight into it."
+    }
+  ]
+}

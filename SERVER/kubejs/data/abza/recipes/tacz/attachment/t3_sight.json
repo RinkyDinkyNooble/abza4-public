@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PMP",
+    "LTL",
+    "FSF"
+  ],
+  "key": {
+    "P": {
+      "item": "superbwarfare:epic_material_pack"
+    },
+    "M": {
+      "item": "mekanism:block_steel"
+    },
+    "L": {
+      "item": "mekanism:fluorite_gem"
+    },
+    "T": {
+      "item": "superbwarfare:netherite_barrel"
+    },
+    "F": {
+      "item": "mekanism:ingot_steel"
+    },
+    "S": {
+      "item": "superbwarfare:netherite_spring"
+    }
+  },
+  "result": {
+    "item": "tacz:attachment",
+    "nbt": "{AttachmentId:\"abza:t3_sight\"}"
+  }
+}

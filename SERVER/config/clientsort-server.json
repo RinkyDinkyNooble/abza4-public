@@ -30,6 +30,12 @@
         "stackFillEnabled": false,
         "transferEnabled": false
       },
+      "net.mcreator.dyairdrop.world.inventory.AirdropGUIMenu": {
+        "className": "net.mcreator.dyairdrop.world.inventory.AirdropGUIMenu",
+        "sortEnabled": false,
+        "stackFillEnabled": false,
+        "transferEnabled": false
+      },
       "net.p3pp3rf1y.sophisticatedcore.common.gui.StorageContainerMenuBase": {
         "className": "net.p3pp3rf1y.sophisticatedcore.common.gui.StorageContainerMenuBase",
         "sortEnabled": false,

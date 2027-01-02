@@ -1,0 +1,20 @@
+{
+  "abza.ammo.interloper_heavy.name": "Kademe 8 Ağır Mermi",
+  "abza.ammo.interloper_pistol.name": "Kademe 8 Tabanca Mermisi",
+  "abza.ammo.interloper_rifle.name": "Kademe 8 Tüfek Mermisi",
+  "abza.ammo.interloper_rocket.name": "Kademe 8 Roket",
+  "abza.ammo.interloper_shell.name": "Kademe 8 Av Fişeği",
+  "abza.attachment.legend_laser.name": "Lazer Neşter",
+  "abza.attachment.t8_mag.name": "Greft Çekirdeği",
+  "abza.attachment.t8_muzzle.name": "Kanül Namlu Ucu",
+  "abza.attachment.t8_scope.name": "Büyüteç Dürbünü",
+  "abza.attachment.t8_stock.name": "Atel Dipçiği",
+  "abza.gun.bonesaw.name": "Bonesaw",
+  "abza.gun.brood.name": "Brood",
+  "abza.gun.cautery.name": "Cautery",
+  "abza.gun.curette.name": "Curette",
+  "abza.gun.probe.name": "Probe",
+  "abza.gun.retractor.name": "Retractor",
+  "abza.gun.suture.name": "Suture",
+  "abza.gun.trocar.name": "Trocar"
+}

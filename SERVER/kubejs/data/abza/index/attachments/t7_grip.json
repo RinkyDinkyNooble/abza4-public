@@ -1,0 +1,7 @@
+{
+  "name": "abza.attachment.t7_grip.name",
+  "display": "abza:t7_grip_display",
+  "data": "abza:t7_grip_data",
+  "type": "grip",
+  "sort": 70
+}

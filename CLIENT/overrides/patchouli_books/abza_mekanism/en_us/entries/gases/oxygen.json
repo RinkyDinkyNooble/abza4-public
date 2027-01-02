@@ -1,0 +1,53 @@
+{
+  "name": "Hydrogen and oxygen",
+  "icon": "abza:textures/book/mek_gas_oxygen.png",
+  "category": "patchouli:gases",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:step_7399fe",
+      "anchor": "oxygen",
+      "title": "Hydrogen and Oxygen",
+      "image1": "abza:textures/book/mek_fluid_water.png",
+      "amount1": "2",
+      "tip1": "2 mB Water",
+      "item1": "mekanism:electrolytic_separator",
+      "image2": "abza:textures/book/mek_gas_hydrogen.png",
+      "amount2": "2",
+      "tip2": "2 mB Hydrogen",
+      "image3": "abza:textures/book/mek_gas_oxygen.png",
+      "amount3": "1",
+      "tip3": "1 mB Oxygen",
+      "text1": "$(l)Needs$() $(num)2 mB$() $(l:gases/water#water)Water$()$(br)$(l)In$() the $(l:machines/electrolytic_separator)Electrolytic Separator$(), Tier 1$(br)$(l)Gives$() $(num)2 mB$() $(item)Hydrogen$(), $(num)1 mB$() $(item)Oxygen$()$(br2)It stops when either tank is full. Set the one you don't need to Dumping Excess."
+    },
+    {
+      "type": "patchouli:words_7965e7",
+      "title": "Used for",
+      "text1": "$(l:gases/gas_liquid)Gas and liquid$(), $(l:gases/hydrogen_chloride)Hydrogen chloride$(), $(l:gases/sulfur)Sulfur$(), $(l:gases/sulfuric_acid)Sulfuric acid$(), $(l:gases/ethylene)Ethylene$(), $(l:space/level_1)Level 1 rocket fuel$(), $(l:space/suit)Oxygen for a suit$(), $(l:ores/three)3x ore$(), $(l:ores/four)4x ore$(), $(l:ores/five)5x ore$(), $(l:planets/desh)Desh$(), $(l:planets/ostrum)Ostrum$(), $(l:planets/calorite)Calorite$(), $(l:planets/dravarium)Dravarium-495$(), $(l:planets/ice_canister)Ice Canister$(), $(l:materials/plastic)Plastic$(), $(l:ammo/gunpowder)Gunpowder$(), $(l:nuclear/living_core)Living Core$(), $(l:medicine)medicine and vaccines$()"
+    },
+    {
+      "type": "patchouli:picture_649ea9",
+      "title": "Built as a line",
+      "picture1": "abza:textures/book/mek_electrolysis.png",
+      "text1": "Two separators on one water pipe. The tank between them takes the oxygen of both, the one at the left their hydrogen."
+    },
+    {
+      "type": "patchouli:step_ee5a71",
+      "anchor": "wood",
+      "title": "Hydrogen from wood",
+      "item1": "minecraft:oak_log#4,minecraft:oak_wood#4,minecraft:birch_log#4,minecraft:acacia_log#4,minecraft:birch_wood#4,minecraft:cherry_log#4,minecraft:jungle_log#4,minecraft:spruce_log#4,minecraft:acacia_wood#4,minecraft:cherry_wood#4,minecraft:jungle_wood#4,minecraft:spruce_wood#4",
+      "image1": "abza:textures/book/mek_fluid_water.png",
+      "amount1": "400",
+      "tip1": "400 mB Water",
+      "image2": "abza:textures/book/mek_gas_oxygen.png",
+      "amount2": "400",
+      "tip2": "400 mB Oxygen",
+      "item2": "mekanism:pressurized_reaction_chamber",
+      "item3": "mekanism:dust_charcoal",
+      "image3": "abza:textures/book/mek_gas_hydrogen.png",
+      "amount3": "400",
+      "tip3": "400 mB Hydrogen",
+      "text1": "$(l)Needs$() $(num)4x$() $(item)Logs$(), $(num)400 mB$() $(l:gases/water#water)Water$(), $(num)400 mB$() $(l:gases/oxygen#oxygen)Oxygen$()$(br)$(l)In$() the $(l:machines/pressurized_reaction_chamber)Pressurized Reaction Chamber$(), Tier 1$(br)$(l)Gives$() $(item)Charcoal Dust$(), $(num)400 mB$() $(item)Hydrogen$()$(br2)Planks, slabs, stairs, sticks and sawdust work too."
+    }
+  ]
+}

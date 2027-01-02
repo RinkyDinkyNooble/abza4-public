@@ -1,0 +1,16 @@
+{
+  "abza.ammo.umbra_heavy.name": "Schwere Munition der Stufe 7",
+  "abza.ammo.umbra_pistol.name": "Pistolenmunition der Stufe 7",
+  "abza.ammo.umbra_rifle.name": "Gewehrmunition der Stufe 7",
+  "abza.ammo.umbra_rocket.name": "Rakete der Stufe 7",
+  "abza.ammo.umbra_shell.name": "Schrotmunition der Stufe 7",
+  "abza.attachment.legend_scope.name": "Bartkauz-Zielfernrohr",
+  "abza.attachment.t7_grip.name": "Sitzstangengriff",
+  "abza.attachment.t7_laser.name": "Augenleuchten-Laser",
+  "abza.attachment.t7_scope.name": "Eulenaugen-Zielfernrohr",
+  "abza.attachment.t7_silencer.name": "Flüster-Schalldämpfer",
+  "abza.gun.eagle_owl.name": "Eagle Owl",
+  "abza.gun.elf_owl.name": "Elf Owl",
+  "abza.gun.night_heron.name": "Night Heron",
+  "abza.gun.potoo.name": "Potoo"
+}

@@ -1,0 +1,20 @@
+{
+  "abza.ammo.cinder_heavy.name": "Kademe 5 Ağır Mermi",
+  "abza.ammo.cinder_pistol.name": "Kademe 5 Tabanca Mermisi",
+  "abza.ammo.cinder_rifle.name": "Kademe 5 Tüfek Mermisi",
+  "abza.ammo.cinder_rocket.name": "Kademe 5 Roket",
+  "abza.ammo.cinder_shell.name": "Kademe 5 Av Fişeği",
+  "abza.attachment.legend_mag.name": "Magma Odası",
+  "abza.attachment.t5_laser.name": "Pilot Alev Lazeri",
+  "abza.attachment.t5_muzzle.name": "Kesme Şaloması",
+  "abza.attachment.t5_scope.name": "Gözetleme Deliği Dürbünü",
+  "abza.attachment.t5_stock.name": "At Nalı Dipçiği",
+  "abza.gun.bellows.name": "Bellows",
+  "abza.gun.caldera.name": "Caldera",
+  "abza.gun.crucible.name": "Crucible",
+  "abza.gun.ember.name": "Ember",
+  "abza.gun.firebrand.name": "Firebrand",
+  "abza.gun.flashpoint.name": "Flashpoint",
+  "abza.gun.kiln.name": "Kiln",
+  "abza.gun.tinder.name": "Tinder"
+}

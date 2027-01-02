@@ -1,6 +1,6 @@
 {
   "name": "Tier 1 mini-bosses",
-  "description": "Where each one turns up.",
+  "description": "Where each one turns up. The Tier 1 vaccine is made from the Infected Gland they drop.",
   "icon": "infectious:screamer_spawn_egg",
   "sortnum": 2
 }

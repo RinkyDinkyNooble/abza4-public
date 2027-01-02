@@ -11,12 +11,12 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Rare outside Tier 1 cities."
+      "text": "$(num)1x1$() chunk building. Rare outside Tier 1 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)Up to 2 zombies."
+      "text": "$(li)Up to $(num)2$() zombies."
     }
   ]
 }

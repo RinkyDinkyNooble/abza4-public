@@ -1,0 +1,16 @@
+{
+  "abza.ammo.umbra_heavy.name": "Тяжёлые патроны тира 7",
+  "abza.ammo.umbra_pistol.name": "Пистолетные патроны тира 7",
+  "abza.ammo.umbra_rifle.name": "Винтовочные патроны тира 7",
+  "abza.ammo.umbra_rocket.name": "Ракета тира 7",
+  "abza.ammo.umbra_shell.name": "Дробовые патроны тира 7",
+  "abza.attachment.legend_scope.name": "Прицел бородатой неясыти",
+  "abza.attachment.t7_grip.name": "Рукоять-насест",
+  "abza.attachment.t7_laser.name": "Лазер «Блеск глаз»",
+  "abza.attachment.t7_scope.name": "Прицел «Совиный глаз»",
+  "abza.attachment.t7_silencer.name": "Бесшумный глушитель",
+  "abza.gun.eagle_owl.name": "Eagle Owl",
+  "abza.gun.elf_owl.name": "Elf Owl",
+  "abza.gun.night_heron.name": "Night Heron",
+  "abza.gun.potoo.name": "Potoo"
+}

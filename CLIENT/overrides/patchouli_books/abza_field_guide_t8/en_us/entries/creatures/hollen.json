@@ -10,21 +10,38 @@
       "scale": 0.333,
       "offset": -0.35,
       "name": "Hollenhund",
-      "text": "A Tier 8 creature. 2304 health, 7 armour. Hits hard."
+      "text": "A Tier 8 creature. $(num)2304$() health, $(num)7$() armour. Hits hard."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)A $(l:creatures/jagd)Jagdhund$() that has killed seven times turns into one after 10 minutes.$(li)A $(l:creatures/vigil)Vigil$() or a $(l:creatures/verva)Verwahrung$() can bring one."
+      "text": "$(li)A $(l:creatures/jagd)$(mob)Jagdhund$() that has killed seven times turns into one after $(num)10$() minutes.$(li)A $(l:creatures/vigil)$(mob)Vigil$() or a $(l:creatures/verva)$(mob)Verwahrung$() can bring one."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Goes underground and comes up next to you. Bullets can't hurt it down there.$(li)One hit in four pushes you down into the ground.$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives."
+      "text": "$(li)Goes underground and comes up next to you. Bullets can't hurt it down there.$(li)One hit in four pushes you down into the ground.$(li)Kind: $(mob)Brute$().$(li)Takes $(num)50%$() more damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)40%$() less damage from pistols, submachine guns and melee."
     },
     {
-      "type": "patchouli:text",
-      "text": "$(li)Takes 40% less damage from pistols, submachine guns and melee."
+      "type": "patchouli:icons_16",
+      "title": "Drops",
+      "item1": "spore:mutated_fiber",
+      "item2": "spore:tumor",
+      "item3": "spore:altered_spleen",
+      "item4": "spore:claw_fragment",
+      "item5": "spore:corrosive_sack",
+      "item6": "spore:fang",
+      "item7": "spore:hyperbolized_liver",
+      "item8": "spore:innards",
+      "item9": "spore:organoid_membrane",
+      "item10": "spore:vigil_eye",
+      "item11": "abza:health_vial_t8",
+      "item12": "abza:amber_vial",
+      "item13": "tacz:ammo{AmmoId:\"abza:interloper_pistol\"}",
+      "item14": "tacz:ammo{AmmoId:\"abza:interloper_heavy\"}",
+      "item15": "tacz:ammo{AmmoId:\"abza:interloper_rifle\"}",
+      "item16": "tacz:ammo{AmmoId:\"abza:interloper_shell\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Mutated Fibre$().$(li)Sometimes: $(mob)Tumor$().$(li)Rarely: $(item)Tier 8 Health Vial$(), $(item)Amber Vial$() and a specimen."
     }
   ]
 }

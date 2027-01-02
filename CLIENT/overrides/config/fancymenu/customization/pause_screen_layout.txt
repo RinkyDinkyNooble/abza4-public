@@ -1,0 +1,121 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = pause_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1795302407896
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:pause_screen_layout] = [groups:][instances:pause_screen_layout_0;pause_screen_layout_1;]
+  [loading_requirement:fancymenu_loading_requirement_is_singpleplayer][requirement_mode:if][req_id:pause_screen_layout_0] = 
+  [loading_requirement:fancymenu_loading_requirement_is_mod_loaded][requirement_mode:if][req_id:pause_screen_layout_1] = shaderscompanion
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+layout_action_executable_blocks {
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 398348
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = element
+  x = 0
+  y = -24
+  width = 98
+  height = 20
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 398348_req
+  [loading_requirement_container_meta:398348_req] = [groups:][instances:]
+  anchor_point_element = pause_disconnect_button
+  enable_parallax = false
+  invert_parallax = false
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+  should_be_affected_by_decoration_overlays = true
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  button_element_executable_block_identifier = v_398348_actions
+  [executable_block:v_398348_actions][type:generic] = [executables:]
+  widget_active_state_requirement_container_identifier = v_398348_active
+  [loading_requirement_container_meta:v_398348_active] = [groups:][instances:]
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  is_template = false
+  label_scale = 1.0
+  label_shadow = true
+  automated_button_clicks = 0
+  is_hidden = false
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = abza_load_lods
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = element
+  x = 106
+  y = -24
+  width = 98
+  height = 20
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = abza_load_lods_req
+  [loading_requirement_container_meta:abza_load_lods_req] = [groups:][instances:]
+  anchor_point_element = pause_disconnect_button
+  enable_parallax = false
+  invert_parallax = false
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+  should_be_affected_by_decoration_overlays = true
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  label = {"placeholder":"local","values":{"key":"menu.abza.lods"}}
+  button_element_executable_block_identifier = abza_load_lods_actions
+  [executable_block:abza_load_lods_actions][type:generic] = [executables:abza_load_lods_actions_0;abza_load_lods_actions_1;]
+  [executable_action_instance:abza_load_lods_actions_0][action_type:sendmessage] = /shaderscompanion lod import
+  [executable_action_instance:abza_load_lods_actions_1][action_type:closegui] = 
+  widget_active_state_requirement_container_identifier = abza_load_lods_active
+  [loading_requirement_container_meta:abza_load_lods_active] = [groups:][instances:]
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  is_template = false
+  label_scale = 1.0
+  label_shadow = true
+  description = {"placeholder":"local","values":{"key":"menu.abza.lods.tip"}}
+}

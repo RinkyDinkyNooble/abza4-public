@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PRP",
+    "FTF",
+    "MMM"
+  ],
+  "key": {
+    "P": {
+      "item": "superbwarfare:legendary_material_pack"
+    },
+    "R": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "F": {
+      "item": "ad_astra:ostrum_nugget"
+    },
+    "T": {
+      "item": "ad_astra:ostrum_plate"
+    },
+    "M": {
+      "item": "ad_astra:ostrum_ingot"
+    }
+  },
+  "result": {
+    "item": "tacz:attachment",
+    "nbt": "{AttachmentId:\"abza:t5_muzzle\"}"
+  }
+}

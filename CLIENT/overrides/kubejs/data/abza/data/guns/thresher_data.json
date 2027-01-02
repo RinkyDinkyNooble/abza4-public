@@ -1,5 +1,5 @@
 {
-  "ammo": "tacz:9mm",
+  "ammo": "abza:plains_rifle",
   "rpm": 480,
   "bullet": {
     "life": 0.8,

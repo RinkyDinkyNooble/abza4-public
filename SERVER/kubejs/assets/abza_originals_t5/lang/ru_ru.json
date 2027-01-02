@@ -1,0 +1,20 @@
+{
+  "abza.ammo.cinder_heavy.name": "Тяжёлые патроны тира 5",
+  "abza.ammo.cinder_pistol.name": "Пистолетные патроны тира 5",
+  "abza.ammo.cinder_rifle.name": "Винтовочные патроны тира 5",
+  "abza.ammo.cinder_rocket.name": "Ракета тира 5",
+  "abza.ammo.cinder_shell.name": "Дробовые патроны тира 5",
+  "abza.attachment.legend_mag.name": "Магматическая камера",
+  "abza.attachment.t5_laser.name": "Лазер-запальник",
+  "abza.attachment.t5_muzzle.name": "Газовый резак",
+  "abza.attachment.t5_scope.name": "Прицел-глазок",
+  "abza.attachment.t5_stock.name": "Приклад-подкова",
+  "abza.gun.bellows.name": "Bellows",
+  "abza.gun.caldera.name": "Caldera",
+  "abza.gun.crucible.name": "Crucible",
+  "abza.gun.ember.name": "Ember",
+  "abza.gun.firebrand.name": "Firebrand",
+  "abza.gun.flashpoint.name": "Flashpoint",
+  "abza.gun.kiln.name": "Kiln",
+  "abza.gun.tinder.name": "Tinder"
+}

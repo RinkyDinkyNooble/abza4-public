@@ -5,5 +5,10 @@
   "model": "patchouli:book_gray",
   "show_progress": false,
   "i18n": false,
-  "book_texture": "patchouli:textures/gui/book_gray.png"
+  "book_texture": "patchouli:textures/gui/book_gray.png",
+  "macros": {
+    "$(item)": "$(#268000)",
+    "$(mob)": "$(#a80014)",
+    "$(num)": "$(#bf13bf)"
+  }
 }

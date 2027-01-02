@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PLP",
+    "ECE",
+    "FMF"
+  ],
+  "key": {
+    "P": {
+      "item": "superbwarfare:rare_material_pack"
+    },
+    "L": {
+      "item": "minecraft:glass"
+    },
+    "E": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "mekanism:advanced_control_circuit"
+    },
+    "F": {
+      "item": "mekanism:ingot_bronze"
+    },
+    "M": {
+      "item": "superbwarfare:tungsten_ingot"
+    }
+  },
+  "result": {
+    "item": "tacz:attachment",
+    "nbt": "{AttachmentId:\"abza:t2_laser\"}"
+  }
+}

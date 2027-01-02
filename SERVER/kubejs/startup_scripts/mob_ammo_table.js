@@ -3,149 +3,124 @@
 global.ABZA_AMMO = {
     "1": {
         "guns": {
-            "tacz:taurus943": "tacz:22wmr",
-            "tacz:glock_17": "tacz:9mm",
-            "tacz:cz75": "tacz:9mm",
-            "tacz:m1911": "tacz:45acp",
-            "tacz:uzi": "tacz:9mm",
-            "tacz:m870": "tacz:12g",
-            "tacz:db_short": "tacz:12g",
-            "tacz:springfield1873": "tacz:45_70",
-            "tacz:spr15hb": "tacz:22wmr",
-            "abza:thresher": "tacz:9mm"
+            "abza:trowel": "abza:plains_pistol",
+            "abza:sickle": "abza:plains_heavy",
+            "abza:flail": "abza:plains_pistol",
+            "abza:harrow": "abza:plains_rifle",
+            "abza:mattock": "abza:plains_shell",
+            "abza:pitchfork": "abza:plains_heavy",
+            "abza:thresher": "abza:plains_rifle",
+            "abza:post_driver": "abza:plains_rocket"
         },
         "ammo": [
-            "tacz:22wmr",
-            "tacz:9mm",
-            "tacz:45acp",
-            "tacz:12g",
-            "tacz:45_70"
+            "abza:plains_pistol",
+            "abza:plains_heavy",
+            "abza:plains_rifle",
+            "abza:plains_shell"
         ]
     },
     "2": {
         "guns": {
-            "tacz:rhino357": "tacz:357mag",
-            "tacz:deagle_golden": "tacz:357mag",
-            "tacz:p90": "tacz:57x28",
-            "tacz:ak47": "tacz:762x39",
-            "tacz:type_81": "tacz:762x39",
-            "tacz:sks_tactical": "tacz:762x39",
-            "tacz:rpk": "tacz:762x39",
-            "tacz:m16a1": "tacz:556x45",
-            "tacz:m4a1": "tacz:556x45",
-            "tacz:kar98": "tacz:792x57",
-            "tacz:aa12": "tacz:12g"
+            "abza:piton": "abza:snow_pistol",
+            "abza:crampon": "abza:snow_pistol",
+            "abza:crosscut": "abza:snow_rifle",
+            "abza:peavey": "abza:snow_shell",
+            "abza:alpenstock": "abza:snow_heavy",
+            "abza:snowplough": "abza:snow_rifle",
+            "abza:avalanche": "abza:snow_rocket"
         },
         "ammo": [
-            "tacz:357mag",
-            "tacz:57x28",
-            "tacz:762x39",
-            "tacz:556x45",
-            "tacz:792x57",
-            "tacz:12g"
+            "abza:snow_pistol",
+            "abza:snow_rifle",
+            "abza:snow_shell",
+            "abza:snow_heavy"
         ]
     },
     "3": {
         "guns": {
-            "tacz:timeless50": "tacz:50ae",
-            "tacz:fn_fal": "tacz:308",
-            "tacz:hk_g3": "tacz:308",
-            "tacz:mk14": "tacz:308",
-            "tacz:m700": "tacz:308",
-            "tacz:fn_evolys": "tacz:308",
-            "tacz:m1014": "abza:12g_magnum",
-            "tacz:m320": "tacz:40mm",
-            "tacz:rpg7": "tacz:rpg_rocket",
-            "tacz:b93r": "tacz:9mm",
-            "tacz:m16a4": "tacz:556x45",
-            "tacz:hk_mk23": "tacz:50ae",
-            "tacz:hk_mp5a5": "tacz:9mm"
+            "abza:sidewinder": "abza:badlands_pistol",
+            "abza:roadrunner": "abza:badlands_pistol",
+            "abza:coyote": "abza:badlands_rifle",
+            "abza:javelina": "abza:badlands_shell",
+            "abza:pronghorn": "abza:badlands_heavy",
+            "abza:bighorn": "abza:badlands_rifle",
+            "abza:gila": "abza:badlands_rocket"
         },
         "ammo": [
-            "tacz:50ae",
-            "tacz:308",
-            "abza:12g_magnum",
-            "tacz:40mm",
-            "tacz:rpg_rocket",
-            "tacz:9mm",
-            "tacz:556x45"
+            "abza:badlands_pistol",
+            "abza:badlands_rifle",
+            "abza:badlands_shell",
+            "abza:badlands_heavy"
         ]
     },
     "5": {
         "guns": {
-            "tacz:m9a4": "abza:cinder_pistol",
-            "tacz:ump45": "abza:cinder_pistol",
-            "tacz:db_long": "abza:cinder_shell",
-            "tacz:qbz_95": "abza:cinder_rifle",
-            "tacz:scar_l": "abza:cinder_rifle",
-            "tacz:m249": "abza:cinder_rifle",
-            "tacz:taurus500": "abza:cinder_heavy",
-            "tacz:scar_h": "abza:cinder_heavy",
-            "tacz:ai_awp": "abza:cinder_heavy"
+            "abza:ember": "abza:cinder_pistol",
+            "abza:firebrand": "abza:cinder_heavy",
+            "abza:tinder": "abza:cinder_pistol",
+            "abza:kiln": "abza:cinder_rifle",
+            "abza:caldera": "abza:cinder_shell",
+            "abza:flashpoint": "abza:cinder_heavy",
+            "abza:bellows": "abza:cinder_rifle",
+            "abza:crucible": "abza:cinder_rocket"
         },
         "ammo": [
             "abza:cinder_pistol",
-            "abza:cinder_shell",
+            "abza:cinder_heavy",
             "abza:cinder_rifle",
-            "abza:cinder_heavy"
+            "abza:cinder_shell"
         ]
     },
     "6": {
         "guns": {
-            "tacz:p320": "abza:eden_pistol",
-            "tacz:lonetrail": "abza:eden_heavy",
-            "tacz:spas_12": "abza:eden_shell",
-            "tacz:aug": "abza:eden_rifle",
-            "tacz:g36k": "abza:eden_rifle",
-            "tacz:hk416d": "abza:eden_rifle",
-            "tacz:m95": "abza:eden_heavy",
-            "tacz:vector45": "abza:eden_pistol",
-            "tacz:minigun": "abza:eden_heavy"
+            "abza:nettle": "abza:eden_pistol",
+            "abza:bramble": "abza:eden_pistol",
+            "abza:foxglove": "abza:eden_rifle",
+            "abza:hogweed": "abza:eden_shell",
+            "abza:hemlock": "abza:eden_heavy",
+            "abza:wolfsbane": "abza:eden_rifle",
+            "abza:mandrake": "abza:eden_rocket"
         },
         "ammo": [
             "abza:eden_pistol",
-            "abza:eden_heavy",
+            "abza:eden_rifle",
             "abza:eden_shell",
-            "abza:eden_rifle"
+            "abza:eden_heavy"
         ]
     },
     "7": {
         "guns": {
-            "tacz:deagle": "abza:umbra_heavy",
+            "abza:elf_owl": "abza:umbra_pistol",
             "abza:nightjar": "abza:umbra_pistol",
+            "abza:night_heron": "abza:umbra_rifle",
             "abza:frogmouth": "abza:umbra_shell",
+            "abza:potoo": "abza:umbra_heavy",
             "abza:bittern": "abza:umbra_rifle",
-            "tacz:qbz_191": "abza:umbra_rifle",
-            "tacz:m107": "abza:umbra_heavy"
+            "abza:eagle_owl": "abza:umbra_rocket"
         },
         "ammo": [
-            "abza:umbra_heavy",
             "abza:umbra_pistol",
+            "abza:umbra_rifle",
             "abza:umbra_shell",
-            "abza:umbra_rifle"
+            "abza:umbra_heavy"
         ]
     },
     "8": {
         "guns": {
-            "applied_armorer:niklas_pistol_semi_right": "applied_armorer:etched_quartz_bullet",
-            "applied_armorer:niklas_pistol_semi_pride": "applied_armorer:etched_quartz_bullet",
-            "applied_armorer:niklas_pistol_double_win_win": "applied_armorer:etched_quartz_bullet",
-            "applied_armorer:niklas_pistol_semi_union": "applied_armorer:etched_quartz_bullet",
-            "applied_armorer:niklas_smg_freedom": "applied_armorer:etched_quartz_bullet",
-            "applied_armorer:moritz_shotgun_sg914": "applied_armorer:cluster_quartz_bullet",
-            "applied_armorer:niklas_lever_vigenere": "applied_armorer:hard_core_quartz_bullet",
-            "applied_armorer:moritz_rifle_ar77": "applied_armorer:etched_quartz_bullet",
-            "applied_armorer:moritz_sniper_semi_k30": "applied_armorer:hard_core_quartz_bullet",
-            "applied_armorer:moritz_mg_emg_prototype": "applied_armorer:fluix_battery",
-            "applied_armorer:moritz_mg_hmg22": "applied_armorer:fluix_battery",
-            "applied_armorer:moritz_gernade_gl3": "applied_armorer:fluix_infused_grenade"
+            "abza:curette": "abza:interloper_pistol",
+            "abza:trocar": "abza:interloper_heavy",
+            "abza:suture": "abza:interloper_pistol",
+            "abza:bonesaw": "abza:interloper_rifle",
+            "abza:retractor": "abza:interloper_shell",
+            "abza:probe": "abza:interloper_heavy",
+            "abza:cautery": "abza:interloper_rifle",
+            "abza:brood": "abza:interloper_rocket"
         },
         "ammo": [
-            "applied_armorer:etched_quartz_bullet",
-            "applied_armorer:cluster_quartz_bullet",
-            "applied_armorer:hard_core_quartz_bullet",
-            "applied_armorer:fluix_battery",
-            "applied_armorer:fluix_infused_grenade"
+            "abza:interloper_pistol",
+            "abza:interloper_heavy",
+            "abza:interloper_rifle",
+            "abza:interloper_shell"
         ]
     }
 }

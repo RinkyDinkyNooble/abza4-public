@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Anything with a bottom",
-    "Text": "A bucket for the cook at Cinder's camp, whose good pot stands out in the yard over the lamp. Any bucket.",
+    "Text": "A bucket for the cook at Cinder's camp, whose good pot stands out in the yard over the lamp. Any bucket.
+
+Difficulty: Easy (Tier 5)",
     "CompleteText": "That's a nice bucket. (They look out through the lock, at the lamp, and whoever's sat round it.) No. You can't swap a thing like that, can you? Not while it's being sat round. I'll cook in this.",
     "CompleterNpc": "",
     "NextQuestId": -1,

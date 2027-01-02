@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Food",
-    "Text": "Station Crew eat what the residents leave. Paz needs four buckets of nutritional paste.",
+    "Text": "Station Crew eat what the residents leave. Paz needs four buckets of nutritional paste.
+
+Difficulty: Medium (Tier 4)",
     "CompleteText": "Paste. Grey, honest paste. (She almost smiles.) The wing eats fruit. We'll get there.",
     "CompleterNpc": "Paz",
     "NextQuestId": -1,

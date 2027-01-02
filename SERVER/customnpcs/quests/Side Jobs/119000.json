@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 3,
     "Title": "The clinic's front door",
-    "Text": "The doorman aboard Prospero never looked to see whether a clinic had locked, that night. They're all on one clock: go into any Everwell clinic, and see whether the door opens.",
+    "Text": "The doorman aboard Prospero never looked to see whether a clinic had locked, that night. They're all on one clock: go into any Everwell clinic, and see whether the door opens.
+
+Difficulty: Easy (Tier 1)",
     "CompleteText": "It opens. So they could all walk out. (They stop.) No, hang on. So anybody could have walked in. I sent people home from that door for months, and not one of them ever tried the handle. Here. Take something for the walk.",
     "CompleterNpc": "",
     "NextQuestId": -1,

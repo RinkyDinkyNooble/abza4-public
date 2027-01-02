@@ -1,0 +1,26 @@
+{
+  "model": "abza:gun/mandrake_geo",
+  "texture": "abza:gun/uv/mandrake",
+  "lod": {"model": "abza:gun/lod/mandrake", "texture": "abza:gun/lod/mandrake"},
+  "hud": "abza:gun/hud/mandrake",
+  "slot": "abza:gun/slot/mandrake",
+  "animation": "abza:mandrake",
+  "use_default_animation": "rifle",
+  "third_person_animation": "default",
+  "state_machine": "abza:mandrake_state_machine",
+  "iron_zoom": 1.25,
+  "transform": {
+    "scale": {"thirdperson": [0.6, 0.6, 0.6], "ground": [0.6, 0.6, 0.6], "fixed": [1.2, 1.2, 1.2]}
+  },
+  "muzzle_flash": {"texture": "tacz:flash/common_muzzle_flash", "scale": 1.4},
+  "sounds": {
+    "shoot": "tacz:m320/m320_shoot",
+    "shoot_3p": "tacz:m320/m320_shoot",
+    "melee_push": "tacz:melee_stock/melee_stock_02",
+    "melee_stock": "tacz:melee_stock/melee_stock_03"
+  },
+  "offhand_show": {"pos": [1, 19, 4.8], "rotate": [0, 0, 60], "scale": [0.5, 0.5, 0.5]},
+  "hotbar_show": {
+    "0": {"pos": [-1, 19, 4.3], "rotate": [-180, 0, 120], "scale": [0.5, 0.5, 0.5]}
+  }
+}

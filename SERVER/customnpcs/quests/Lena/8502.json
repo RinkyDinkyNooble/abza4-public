@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "The heart",
-    "Text": "Lena wants to see the Amalgamated Heart, carried by the Howitzer, Interloper's final boss.",
+    "Text": "Lena wants to see the Amalgamated Heart, carried by the Howitzer, Interloper's final boss.
+
+Difficulty: Extreme (Tier 8)",
     "CompleteText": "(She holds it in both hands.) It's still beating. It's listening.",
     "CompleterNpc": "Lena",
     "NextQuestId": -1,

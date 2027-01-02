@@ -1,0 +1,20 @@
+{
+  "abza.ammo.cinder_heavy.name": "Ciężka amunicja Tier 5",
+  "abza.ammo.cinder_pistol.name": "Amunicja pistoletowa Tier 5",
+  "abza.ammo.cinder_rifle.name": "Amunicja karabinowa Tier 5",
+  "abza.ammo.cinder_rocket.name": "Rakieta Tier 5",
+  "abza.ammo.cinder_shell.name": "Amunicja śrutowa Tier 5",
+  "abza.attachment.legend_mag.name": "Komora magmowa",
+  "abza.attachment.t5_laser.name": "Laser z płomykiem",
+  "abza.attachment.t5_muzzle.name": "Palnik do cięcia",
+  "abza.attachment.t5_scope.name": "Luneta ze wziernika",
+  "abza.attachment.t5_stock.name": "Kolba z podkowy",
+  "abza.gun.bellows.name": "Bellows",
+  "abza.gun.caldera.name": "Caldera",
+  "abza.gun.crucible.name": "Crucible",
+  "abza.gun.ember.name": "Ember",
+  "abza.gun.firebrand.name": "Firebrand",
+  "abza.gun.flashpoint.name": "Flashpoint",
+  "abza.gun.kiln.name": "Kiln",
+  "abza.gun.tinder.name": "Tinder"
+}

@@ -1,6 +1,6 @@
 {
   "name": "Solar tower",
-  "icon": "superbwarfare:rare_blueprint_data_chip",
+  "icon": "superbwarfare:epic_blueprint_data_chip",
   "category": "patchouli:buildings",
   "sortnum": 13,
   "pages": [
@@ -11,19 +11,18 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x3 chunk building. Uncommon in Tier 3 deserts."
+      "text": "$(num)3x3$() chunk building. Uncommon in Tier 3 deserts."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)3 to 4 creatures.$(li)Sometimes a $(l:creatures/celestial_carrion)Celestial Carrion$()."
+      "text": "$(li)$(num)3$() to $(num)4$() creatures.$(li)Sometimes a $(l:creatures/celestial_carrion)$(mob)Celestial Carrion$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "superbwarfare:rare_blueprint_data_chip",
-      "link_recipe": false,
+      "type": "patchouli:icons_1",
       "title": "Notable loot",
-      "text": "Sometimes data chips."
+      "item1": "superbwarfare:epic_blueprint_data_chip",
+      "text": "Sometimes $(item)data chips$()."
     }
   ]
 }

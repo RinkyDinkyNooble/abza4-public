@@ -20,19 +20,30 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)29184 health, 10 armour.$(li)Takes only 10% damage from normal bullets. Bring grenades and charges.$(li)Doesn't move. Calls up a creature every 5 seconds, and more at once as its health falls."
+      "text": "$(li)$(num)29184$() health, $(num)10$() armour.$(li)Takes only $(num)10%$() damage from normal bullets. Bring $(item)grenades$() and $(item)charges$().$(li)Melee does $(num)50%$() of its damage.$(li)Doesn't move. Calls up a creature every $(num)5$() seconds, and more at once as its health falls."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)One of the rings in its room lights up. Hover within 3 blocks of that ring's middle: the Dreadmind can't call or blast then, and takes twice the damage. Its health bar turns blue while you do."
+      "text": "$(li)One of the rings in its room lights up. Hover within $(num)3$() blocks of that ring's middle: the $(mob)Dreadmind$() can't call or blast then, and takes twice the damage. Its health bar turns blue while you do.$(li)The ring goes out after $(num)12$() seconds of that. Another one lights up $(num)5$() seconds later.$(li)If you stand $(num)3$() blocks above it or $(num)12$() away, it roars, then blasts you. Any block between you stops the blast."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)The ring goes out after 12 seconds of that. Another one lights up 5 seconds later.$(li)If you stand 3 blocks above it or 12 away, it roars, then blasts you. Any block between you stops the blast."
+      "text": "$(li)A shield in your main hand stops the blast too, if you face it. It loses $(num)1100$() durability, or breaks if it has less.$(li)The way in shuts behind you. It opens when the $(mob)Dreadmind$() is dead, or everyone in the room is.$(li)Heals if you stop attacking it.$(li)Your first kill gives you $(num)35$() more max health."
     },
     {
-      "type": "patchouli:text",
-      "text": "$(li)The way in shuts behind you. It opens when the Dreadmind is dead, or everyone in the room is.$(li)Heals if you stop attacking it.$(li)Your first kill gives you 35 more max health."
+      "type": "patchouli:icons_10",
+      "title": "Drops",
+      "item1": "phayriosisreborn:mindshell_fragment",
+      "item2": "phayriosisreborn:primordial_mindtissue",
+      "item3": "phayriosisreborn:primordial_carapace_fragment",
+      "item4": "phayriosisreborn:converted_flesh",
+      "item5": "abza:health_vial_t7",
+      "item6": "abza:amber_vial",
+      "item7": "tacz:ammo{AmmoId:\"abza:umbra_pistol\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:umbra_rifle\"}",
+      "item9": "tacz:ammo{AmmoId:\"abza:umbra_shell\"}",
+      "item10": "tacz:ammo{AmmoId:\"abza:umbra_heavy\"}",
+      "text": "$(li)Every time: $(item)Mindshell Fragment$(), $(item)Primordial Mindtissue$(), $(item)Primordial Carapace Fragment$(), $(item)Converted Flesh$(), $(item)Tier 7 Health Vial$() and $(num)120$() to $(num)160$() rounds.$(li)Usually: $(item)Amber Vial$()."
     }
   ]
 }

@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "The Hive's heart",
-    "Text": "Lena wants Element 120, the core of the Hive, the Snow's final boss.",
+    "Text": "Lena wants Element 120, the core of the Hive, the Snow's final boss.
+
+Difficulty: Extreme (Tier 2)",
     "CompleteText": "The Hive wasn't many things. It was one thing, in many rooms. (She doesn't put it down.) I need to think.",
     "CompleterNpc": "Lena",
     "NextQuestId": -1,

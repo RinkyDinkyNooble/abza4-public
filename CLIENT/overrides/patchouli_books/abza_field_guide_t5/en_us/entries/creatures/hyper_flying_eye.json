@@ -10,17 +10,30 @@
       "scale": 0.185,
       "offset": -0.32,
       "name": "Hyper Flying eYe",
-      "text": "A Tier 5 mini-boss. 442 health, 2 armour."
+      "text": "A Tier 5 mini-boss. $(num)442$() health, $(num)2$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)An $(l:creatures/eye_tree_stage_3)eYe Tree$() sends one out about every 55 seconds while you're near it.$(li)Two $(l:creatures/flying_eye_ling)Small Flying eYe Lings$() turn into one when they touch. A single one does after two kills."
+      "text": "$(li)An $(l:creatures/eye_tree_stage_3)$(mob)eYe Tree$() sends one out about every $(num)55$() seconds while you're near it.$(li)Two $(l:creatures/flying_eye_ling)$(mob)Small Flying eYe Lings$() turn into one when they touch. A single one does after two kills."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Flies, and breaks glass and other soft blocks to reach you. Stone and wood hold.$(li)Kind: Flyer.$(li)Takes 75% more damage from shotguns and machine guns.$(li)Takes 60% less damage from sniper rifles and explosives."
+      "text": "$(li)Flies, and breaks glass and other soft blocks to reach you. Stone and wood hold.$(li)Kind: Flyer.$(li)Takes $(num)75%$() more damage from shotguns and machine guns.$(li)Takes $(num)60%$() less damage from sniper rifles and $(item)explosives$()."
+    },
+    {
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_eyes_are_back:eye_soul",
+      "item2": "the_eyes_are_back:eye",
+      "item3": "abza:health_vial_t5",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:cinder_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:cinder_heavy\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:cinder_rifle\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:cinder_shell\"}",
+      "text": "$(li)Every time: $(item)eYe Soul Essence$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)eYe$().$(li)Sometimes: $(item)Tier 5 Health Vial$().$(li)Rarely: $(item)Amber Vial$()."
     }
   ]
 }

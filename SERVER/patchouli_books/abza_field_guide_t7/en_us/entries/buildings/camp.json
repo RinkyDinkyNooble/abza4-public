@@ -11,12 +11,12 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x2 chunk lot. One in each world. A radio call tells you where."
+      "text": "$(num)2x2$() chunk lot. One in each world. A radio call tells you where."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)Lena, a cook, a scientist and a guard for hire, all Survivors.$(li)Major Bello, a quartermaster who repairs gear, a guard for hire and 2 guards, all from the Free Air Corps.$(li)A trader and a crew member, all Station Crew."
+      "text": "$(li)Lena, a cook, a scientist and a guard for hire, all Survivors.$(li)Major Bello, a quartermaster who repairs gear, a guard for hire and $(num)2$() guards, all from the Free Air Corps.$(li)A trader and a crew member, all Station Crew."
     }
   ]
 }

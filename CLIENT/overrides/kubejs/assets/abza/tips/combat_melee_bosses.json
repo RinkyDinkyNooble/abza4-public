@@ -1,0 +1,11 @@
+{
+  "title": {
+    "translate": "abza_tips.title.combat",
+    "color": "#A3B1FF",
+    "bold": true
+  },
+  "tip": {
+    "translate": "abza_tips.tip.combat_melee_bosses"
+  },
+  "cycleTime": 6000
+}

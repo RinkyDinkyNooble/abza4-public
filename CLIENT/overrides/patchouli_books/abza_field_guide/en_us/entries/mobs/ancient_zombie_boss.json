@@ -10,16 +10,28 @@
       "scale": 1.053,
       "offset": -0.66,
       "name": "Ancient Zombie",
-      "text": "Tier 1's final boss. You find it in every $(l:buildings/museum)museum$(). It rides a Zombified Rex."
+      "text": "Tier 1's final boss. You find it in every $(l:buildings/museum)museum$(). It rides a $(mob)Zombified Rex$()."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)720 health, 10 armour.$(li)Takes only 10% damage from normal bullets. Bring grenades and charges.$(li)A $(l:buildings/museum)museum$() usually has some."
+      "text": "$(li)$(num)720$() health, $(num)10$() armour.$(li)Takes only $(num)10%$() damage from normal bullets. Bring $(item)grenades$() and $(item)charges$().$(li)Melee does $(num)50%$() of its damage. A $(l:buildings/museum)museum$() usually has some.$(li)If you stand $(num)3$() blocks above it or $(num)12$() away, it roars, then blasts you. Any block between you stops the blast."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)If you stand 3 blocks above it or 12 away, it roars, then blasts you. Any block between you stops the blast.$(li)Heals if you stop attacking it.$(li)Your first kill gives you 5 more max health."
+      "text": "$(li)A shield in your main hand stops the blast too, if you face it. It loses $(num)110$() durability, or breaks if it has less.$(li)Heals if you stop attacking it.$(li)Your first kill gives you $(num)5$() more max health."
+    },
+    {
+      "type": "patchouli:icons_7",
+      "title": "Drops",
+      "item1": "abza:abomination_heart",
+      "item2": "abza:infected_gland",
+      "item3": "minecraft:rotten_flesh",
+      "item4": "tacz:ammo{AmmoId:\"abza:plains_pistol\"}",
+      "item5": "tacz:ammo{AmmoId:\"abza:plains_heavy\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:plains_rifle\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:plains_shell\"}",
+      "text": "$(li)Every time: $(item)Abomination Heart$(), $(item)Infected Gland$(), $(item)Rotten Flesh$() and $(num)120$() to $(num)160$() rounds."
     }
   ]
 }

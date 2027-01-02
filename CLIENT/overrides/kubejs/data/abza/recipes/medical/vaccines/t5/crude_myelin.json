@@ -1,0 +1,21 @@
+{
+  "type": "mekanism:reaction",
+  "duration": 100,
+  "itemInput": {
+    "ingredient": {
+      "item": "the_eyes_are_back:eye_string"
+    },
+    "amount": 2
+  },
+  "fluidInput": {
+    "amount": 100,
+    "tag": "forge:ethene"
+  },
+  "gasInput": {
+    "amount": 100,
+    "gas": "mekanism:hydrogen"
+  },
+  "itemOutput": {
+    "item": "abza:crude_myelin"
+  }
+}

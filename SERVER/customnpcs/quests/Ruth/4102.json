@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "A rock for Ruth",
-    "Text": "Ruth asked for a rock from the Moon. A good-looking one: polished, if you're being nice.",
+    "Text": "Ruth asked for a rock from the Moon. A good-looking one: polished, if you're being nice.
+
+Difficulty: Easy (Tier 4)",
     "CompleteText": "(She turns it over. She puts it by the window, where the patients can see it.) Four thousand people, and nobody ever brought me a rock.",
     "CompleterNpc": "Ruth",
     "NextQuestId": -1,

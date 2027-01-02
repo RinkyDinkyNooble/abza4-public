@@ -11,19 +11,23 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x5 chunk building. Rare in Eden's cities."
+      "text": "$(num)3x5$() chunk building. Rare in Eden's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)A $(l:creatures/plaquecreaturetwo)Flesh Hunter One$().$(li)A $(l:mobs/flesh_hunter_three)Flesh Unseen$()."
+      "text": "$(li)A $(l:creatures/plaquecreaturetwo)$(mob)Flesh Hunter One$().$(li)A $(l:mobs/flesh_hunter_three)$(mob)Flesh Unseen$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t6,abza:amber_vial,the_flesh_that_hates:lungs",
-      "link_recipe": false,
+      "type": "patchouli:icons_6",
       "title": "Notable loot",
-      "text": "Lots of ingots, calorite and gems. Usually a health vial and an amber vial, and sometimes specimens."
+      "item1": "abza:health_vial_t6",
+      "item2": "abza:amber_vial",
+      "item3": "the_flesh_that_hates:nervous_system",
+      "item4": "minecraft:gold_ingot",
+      "item5": "ad_astra:calorite_ingot",
+      "item6": "minecraft:diamond",
+      "text": "Lots of $(item)ingots$(), $(item)calorite$() and $(item)gems$(). Usually a $(item)health vial$() and an $(item)amber vial$(), and sometimes $(item)specimens$()."
     }
   ]
 }

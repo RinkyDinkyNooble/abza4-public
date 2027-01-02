@@ -16,7 +16,7 @@ menu_background {
   instance_identifier = abza_slideshow
   background_type = slideshow
   show_background = true
-  slideshow_name = abza_night
+  slideshow_name = abza_title
 }
 
 decoration_overlay {
@@ -815,6 +815,10 @@ vanilla_button {
   label_shadow = true
   automated_button_clicks = 0
   is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/abza/language.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/abza/language_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/abza/language_inactive.png
+  description = {"placeholder":"local","values":{"key":"narrator.button.language"}}
 }
 
 vanilla_button {
@@ -862,6 +866,10 @@ vanilla_button {
   label_shadow = true
   automated_button_clicks = 0
   is_hidden = false
+  backgroundnormal = [source:local]/config/fancymenu/assets/abza/accessibility.png
+  backgroundhovered = [source:local]/config/fancymenu/assets/abza/accessibility_hover.png
+  background_texture_inactive = [source:local]/config/fancymenu/assets/abza/accessibility_inactive.png
+  description = {"placeholder":"local","values":{"key":"narrator.button.accessibility"}}
 }
 
 vanilla_button {
@@ -989,7 +997,7 @@ element {
   layer_hidden_in_editor = false
   animated_offset_x = 0
   animated_offset_y = 0
-  source = %#98A5B3%ABZA 10.0.0-alpha%#%   %#647386%Minecraft 1.20.1   {"placeholder":"loadedmods"} mods%#%
+  source = %#98A5B3%ABZA 10.1.0%#%   %#647386%Minecraft 1.20.1%#%
   source_mode = direct
   shadow = true
   enable_scrolling = false
@@ -998,6 +1006,277 @@ element {
   parse_markdown = true
   interactable = false
   base_color = #E6ECF1FF
+  scale = 1.0
+  text_border = 2
+  line_spacing = 2
+}
+
+element {
+  element_type = image
+  instance_identifier = abza_settings
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-right
+  x = -186
+  y = 21
+  width = 170
+  height = 117
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = abza_settings_req
+  [loading_requirement_container_meta:abza_settings_req] = [groups:][instances:abza_settings_req_0;]
+  [loading_requirement:fancymenu_loading_requirement_is_mod_loaded][requirement_mode:if][req_id:abza_settings_req_0] = shaderscompanion
+  enable_parallax = false
+  invert_parallax = false
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+  should_be_affected_by_decoration_overlays = false
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  source = [source:local]/config/fancymenu/assets/abza/card.png
+  repeat_texture = false
+  nine_slice_texture = true
+  nine_slice_texture_border_x = 2
+  nine_slice_texture_border_y = 2
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+element {
+  element_type = image
+  instance_identifier = abza_settings_short
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-right
+  x = -186
+  y = 45
+  width = 170
+  height = 56
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = abza_settings_short_req
+  [loading_requirement_container_meta:abza_settings_short_req] = [groups:][instances:abza_settings_short_req_0;]
+  [loading_requirement:fancymenu_loading_requirement_is_mod_loaded][requirement_mode:if_not][req_id:abza_settings_short_req_0] = shaderscompanion
+  enable_parallax = false
+  invert_parallax = false
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+  should_be_affected_by_decoration_overlays = false
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  source = [source:local]/config/fancymenu/assets/abza/card.png
+  repeat_texture = false
+  nine_slice_texture = true
+  nine_slice_texture_border_x = 2
+  nine_slice_texture_border_y = 2
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+}
+
+vanilla_button {
+  element_type = vanilla_button
+  instance_identifier = 44
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-right
+  x = -180
+  y = 27
+  width = 158
+  height = 20
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = 44_req
+  [loading_requirement_container_meta:44_req] = [groups:][instances:]
+  enable_parallax = false
+  invert_parallax = false
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+  should_be_affected_by_decoration_overlays = true
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  button_element_executable_block_identifier = v_44_actions
+  [executable_block:v_44_actions][type:generic] = [executables:]
+  widget_active_state_requirement_container_identifier = v_44_active
+  [loading_requirement_container_meta:v_44_active] = [groups:][instances:]
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  is_template = false
+  label_scale = 1.0
+  label_shadow = true
+  automated_button_clicks = 0
+  is_hidden = false
+}
+
+element {
+  element_type = slider_v2
+  instance_identifier = abza_music
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-right
+  x = -180
+  y = 51
+  width = 158
+  height = 20
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = abza_music_req
+  [loading_requirement_container_meta:abza_music_req] = [groups:][instances:]
+  enable_parallax = false
+  invert_parallax = false
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+  should_be_affected_by_decoration_overlays = true
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  slider_type = decimal_range
+  min_range_value = 0.0
+  max_range_value = 1.0
+  rounding_decimal_place = 2
+  pre_selected_value = {"placeholder":"minecraft_option_value","values":{"name":"soundCategory_music"}}
+  slider_label = {"translate":"options.percent_value","with":[{"translate":"soundCategory.music"},"{"placeholder":"calc","values":{"decimal":"false","expression":"$$value*100"}}"]}
+  slider_element_executable_block_identifier = abza_music_actions
+  [executable_block:abza_music_actions][type:generic] = [executables:abza_music_actions_0;]
+  [executable_action_instance:abza_music_actions_0][action_type:edit_minecraft_option] = soundCategory_music:$$value
+  widget_active_state_requirement_container_identifier = abza_music_active
+  [loading_requirement_container_meta:abza_music_active] = [groups:][instances:]
+  navigatable = true
+  label_scale = 1.0
+  label_shadow = true
+}
+
+element {
+  element_type = custom_button
+  instance_identifier = abza_minimap_switch
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-right
+  x = -180
+  y = 75
+  width = 158
+  height = 20
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = abza_minimap_switch_req
+  [loading_requirement_container_meta:abza_minimap_switch_req] = [groups:][instances:abza_minimap_switch_req_0;]
+  [loading_requirement:fancymenu_visibility_requirement_is_text][requirement_mode:if][req_id:abza_minimap_switch_req_0] = ["mode":"contains","text":"on off","compare_with":"{"placeholder":"abza_minimap"}"]$
+  enable_parallax = false
+  invert_parallax = false
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+  should_be_affected_by_decoration_overlays = true
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  label = {"placeholder":"local","values":{"key":"menu.abza.minimap.{"placeholder":"abza_minimap"}"}}
+  button_element_executable_block_identifier = abza_minimap_switch_actions
+  [executable_block:abza_minimap_switch_actions][type:generic] = [executables:abza_minimap_switch_actions_0;]
+  [executable_action_instance:abza_minimap_switch_actions_0][action_type:abza_minimap] = 
+  widget_active_state_requirement_container_identifier = abza_minimap_switch_active
+  [loading_requirement_container_meta:abza_minimap_switch_active] = [groups:][instances:]
+  underline_label_on_hover = false
+  transparent_background = false
+  restartbackgroundanimations = true
+  nine_slice_custom_background = false
+  navigatable = true
+  is_template = false
+  label_scale = 1.0
+  label_shadow = true
+  description = {"placeholder":"local","values":{"key":"menu.abza.minimap.tip"}}
+}
+
+element {
+  element_type = text_v2
+  instance_identifier = abza_flash
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = top-right
+  x = -183
+  y = 98
+  width = 164
+  height = 38
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = abza_flash_req
+  [loading_requirement_container_meta:abza_flash_req] = [groups:][instances:abza_flash_req_0;]
+  [loading_requirement:fancymenu_loading_requirement_is_mod_loaded][requirement_mode:if][req_id:abza_flash_req_0] = shaderscompanion
+  enable_parallax = false
+  invert_parallax = false
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+  should_be_affected_by_decoration_overlays = false
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  source = %#E6ECF1%{"placeholder":"local","values":{"key":"menu.abza.flash.title"}}%#%%n%{"placeholder":"local","values":{"key":"menu.abza.flash.what"}}%n%{"placeholder":"local","values":{"key":"menu.abza.flash.off"}}
+  source_mode = direct
+  shadow = true
+  enable_scrolling = false
+  auto_line_wrapping = false
+  remove_html_breaks = true
+  parse_markdown = true
+  interactable = false
+  base_color = #98A5B3FF
   scale = 1.0
   text_border = 2
   line_spacing = 2
@@ -1015,9 +1294,9 @@ element {
   auto_sizing = false
   sticky_anchor = false
   anchor_point = bottom-right
-  x = -166
+  x = -186
   y = -76
-  width = 150
+  width = 170
   height = 58
   stay_on_screen = false
   element_loading_requirement_container_identifier = abza_card_req
@@ -1056,9 +1335,9 @@ element {
   auto_sizing = false
   sticky_anchor = false
   anchor_point = bottom-right
-  x = -163
+  x = -183
   y = -73
-  width = 144
+  width = 164
   height = 27
   stay_on_screen = false
   element_loading_requirement_container_identifier = abza_card_text_req
@@ -1102,9 +1381,9 @@ element {
   auto_sizing = false
   sticky_anchor = false
   anchor_point = bottom-right
-  x = -160
+  x = -180
   y = -44
-  width = 138
+  width = 158
   height = 20
   stay_on_screen = true
   element_loading_requirement_container_identifier = abza_continue_req

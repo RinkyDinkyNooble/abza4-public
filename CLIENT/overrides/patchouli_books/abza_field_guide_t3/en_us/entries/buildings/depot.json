@@ -11,19 +11,22 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "4x3 chunk building. Uncommon in Tier 3 cities and towns."
+      "text": "$(num)4x3$() chunk building. Uncommon in Tier 3 cities and towns."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)13 to 18 creatures.$(li)A $(l:creatures/celestial_carrion)Celestial Carrion$(), sometimes two.$(br2)One room is locked by a code."
+      "text": "$(li)$(num)13$() to $(num)18$() creatures.$(li)A $(l:creatures/celestial_carrion)$(mob)Celestial Carrion$(), sometimes two.$(br2)One room is locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "lrtactical:throwable{ThrowableId:\"lrtactical:c4\"},trol_armor:rigmk_1_chestplate",
-      "link_recipe": false,
+      "type": "patchouli:icons_5",
       "title": "Notable loot",
-      "text": "Munitions, and lots of ingots and barricades. Usually C4 charges, and sometimes a LAV-150, a Bradley, RIG Hazard armour or a pickup truck. The LAV-150's and Bradley's batteries are empty."
+      "item1": "lrtactical:throwable{ThrowableId:\"lrtactical:c4\"}",
+      "item2": "trol_armor:rigmk_1_chestplate",
+      "item3": "superbwarfare:heavy_ammo",
+      "item4": "mekanism:ingot_refined_glowstone",
+      "item5": "infectious:wooden_barricades",
+      "text": "$(item)Munitions$(), and lots of $(item)ingots$() and $(item)barricades$(). Usually $(item)C4 charges$(), and sometimes a $(item)LAV-150$(), a $(item)Bradley$(), $(item)RIG Hazard armour$() or a $(item)pickup truck$(). The $(item)LAV-150$()'s and $(item)Bradley$()'s batteries are empty."
     }
   ]
 }

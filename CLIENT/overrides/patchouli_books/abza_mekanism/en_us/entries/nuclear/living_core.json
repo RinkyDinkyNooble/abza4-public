@@ -1,0 +1,49 @@
+{
+  "name": "Living Core",
+  "icon": "spore:living_core",
+  "category": "patchouli:nuclear",
+  "sortnum": 5,
+  "extra_recipe_mappings": {
+    "spore:living_core": 1,
+    "abza:dormant_core": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_7e124a",
+      "anchor": "glance",
+      "title": "Living Core",
+      "item1": "spore:armor_fragment#4",
+      "item2": "spore:mutated_fiber#4",
+      "item3": "spore:mutated_heart",
+      "item4": "minecraft:crafting_table",
+      "item5": "abza:dormant_core",
+      "text1": "Crafting Table: $(item)Dormant Core$()",
+      "item6": "abza:dormant_core",
+      "image1": "abza:textures/book/mek_fluid_nutritional_paste.png",
+      "amount1": "1,000",
+      "tip1": "1,000 mB Nutritional Paste",
+      "image2": "abza:textures/book/mek_gas_oxygen.png",
+      "amount2": "500",
+      "tip2": "500 mB Oxygen",
+      "item7": "mekanism:pressurized_reaction_chamber",
+      "item8": "spore:living_core",
+      "text2": "$(l:machines/pressurized_reaction_chamber)Reaction Chamber$(): $(l:nuclear/living_core#living_core)Living Core$()",
+      "text3": "From Tier 8 on.$(br2)Tier 8's bosses drop the Mutated Heart."
+    },
+    {
+      "type": "patchouli:step_3e693a",
+      "anchor": "living_core",
+      "title": "Living Core",
+      "item1": "abza:dormant_core",
+      "image1": "abza:textures/book/mek_fluid_nutritional_paste.png",
+      "amount1": "1,000",
+      "tip1": "1,000 mB Nutritional Paste",
+      "image2": "abza:textures/book/mek_gas_oxygen.png",
+      "amount2": "500",
+      "tip2": "500 mB Oxygen",
+      "item2": "mekanism:pressurized_reaction_chamber",
+      "item3": "spore:living_core",
+      "text1": "$(l)Needs$() $(l:nuclear/living_core#glance)Dormant Core$(), $(num)1,000 mB$() $(l:medicine/paste#paste)Nutritional Paste$(), $(num)500 mB$() $(l:gases/oxygen#oxygen)Oxygen$()$(br)$(l)In$() the $(l:machines/pressurized_reaction_chamber)Pressurized Reaction Chamber$(), Tier 8$(br)$(l)Gives$() $(item)Living Core$()$(br2)$(l)Used for$() Tier 8's guns, teleporters and the SPS"
+    }
+  ]
+}

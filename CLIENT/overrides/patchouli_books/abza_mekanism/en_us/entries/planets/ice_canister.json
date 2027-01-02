@@ -1,0 +1,26 @@
+{
+  "name": "Ice Canister",
+  "icon": "spore:ice_canister",
+  "category": "patchouli:planets",
+  "sortnum": 8,
+  "extra_recipe_mappings": {
+    "spore:ice_canister": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:step_896498",
+      "anchor": "ice_canister",
+      "title": "Ice Canister",
+      "item1": "ad_astra:steel_plate",
+      "image1": "abza:textures/book/mek_fluid_cryo_fuel.png",
+      "amount1": "100",
+      "tip1": "100 mB Cryo Fuel",
+      "image2": "abza:textures/book/mek_gas_oxygen.png",
+      "amount2": "100",
+      "tip2": "100 mB Oxygen",
+      "item2": "mekanism:pressurized_reaction_chamber",
+      "item3": "spore:ice_canister",
+      "text1": "$(l)Needs$() $(item)Steel Plate$(), $(num)100 mB$() $(l:space/level_2#cryo_fuel)Cryo Fuel$(), $(num)100 mB$() $(l:gases/oxygen#oxygen)Oxygen$()$(br)$(l)In$() the $(l:machines/pressurized_reaction_chamber)Pressurized Reaction Chamber$(), Tier 4$(br)$(l)Gives$() $(item)Ice Canister$()$(br2)$(l)Used for$() the $(item)C.D.U.$(), which runs on them, and $(item)Frozen Tumor$()s"
+    }
+  ]
+}

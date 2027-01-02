@@ -1,0 +1,19 @@
+{
+  "slot": "abza:ammo/slot/cinder_rocket",
+  "entity": {
+    "model": "abza:ammo_entity/cinder_rocket",
+    "texture": "abza:ammo_entity/cinder_rocket"
+  },
+  "particle": {
+    "name": "campfire_cosy_smoke",
+    "delta": [
+      0.05,
+      0.05,
+      0.05
+    ],
+    "speed": 0.01,
+    "life_time": 40,
+    "count": 4
+  },
+  "tracer_color": "#FF9C2A"
+}

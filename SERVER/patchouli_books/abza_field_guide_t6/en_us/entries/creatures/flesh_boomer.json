@@ -10,21 +10,39 @@
       "scale": 0.679,
       "offset": 0.32,
       "name": "Flesh Boomer",
-      "text": "A Tier 6 creature. 285 health, no armour."
+      "text": "A Tier 6 creature. $(num)285$() health, no armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)A grown $(l:creatures/plaqueincubatorone)Flesh Incubator$() sends them out.$(li)A creature that has killed something can merge with two others into a Flesh Boomer."
+      "text": "$(li)A grown $(l:creatures/plaqueincubatorone)$(mob)Flesh Incubator$() sends them out.$(li)A creature that has killed something can merge with two others into a $(mob)Flesh Boomer$()."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Bursts when it gets within 3 blocks of you, and when you kill it.$(li)The burst gives everyone within 11 blocks Decomposition, which hurts for 8 seconds. Shoot it from farther away.$(li)Kind: Volatile.$(li)Takes 50% more damage from pistols and rifles."
+      "text": "$(li)Bursts when it gets within $(num)3$() blocks of you, and when you kill it.$(li)The burst gives everyone within $(num)11$() blocks Decomposition, which hurts for $(num)8$() seconds. Shoot it from farther away.$(li)Kind: Volatile.$(li)Takes $(num)50%$() more damage from pistols and rifles.$(li)Takes $(num)40%$() less damage from shotguns and melee."
     },
     {
-      "type": "patchouli:text",
-      "text": "$(li)Takes 40% less damage from shotguns and melee."
+      "type": "patchouli:icons_17",
+      "title": "Drops",
+      "item1": "the_flesh_that_hates:piece_of_flesh",
+      "item2": "the_flesh_that_hates:stomach",
+      "item3": "the_flesh_that_hates:intestines",
+      "item4": "the_flesh_that_hates:liver",
+      "item5": "the_flesh_that_hates:lungs",
+      "item6": "the_flesh_that_hates:spinal_cord",
+      "item7": "the_flesh_that_hates:rotten_eye",
+      "item8": "the_flesh_that_hates:rotten_jaw",
+      "item9": "the_flesh_that_hates:damned_flesh_eye",
+      "item10": "the_flesh_that_hates:nervous_system",
+      "item11": "the_flesh_that_hates:mutant_hand",
+      "item12": "abza:health_vial_t6",
+      "item13": "abza:amber_vial",
+      "item14": "tacz:ammo{AmmoId:\"abza:eden_pistol\"}",
+      "item15": "tacz:ammo{AmmoId:\"abza:eden_rifle\"}",
+      "item16": "tacz:ammo{AmmoId:\"abza:eden_shell\"}",
+      "item17": "tacz:ammo{AmmoId:\"abza:eden_heavy\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Piece of Flesh$().$(li)Sometimes: $(item)Flesh Stomach$().$(li)Rarely: $(item)Tier 6 Health Vial$(), $(item)Amber Vial$() and a specimen."
     }
   ]
 }

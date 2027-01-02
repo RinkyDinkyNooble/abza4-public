@@ -1,0 +1,18 @@
+{
+  "abza.ammo.plains_heavy.name": "Tier 1 Heavy Ammo",
+  "abza.ammo.plains_pistol.name": "Tier 1 Pistol Ammo",
+  "abza.ammo.plains_rifle.name": "Tier 1 Rifle Ammo",
+  "abza.ammo.plains_rocket.name": "Tier 1 Rocket",
+  "abza.ammo.plains_shell.name": "Tier 1 Shotgun Ammo",
+  "abza.attachment.t1_grip.name": "Rasp Handle",
+  "abza.attachment.t1_mag.name": "Long Tin",
+  "abza.attachment.t1_sight.name": "Jar Sight",
+  "abza.attachment.t1_silencer.name": "Oil Filter",
+  "abza.gun.flail.name": "Flail",
+  "abza.gun.harrow.name": "Harrow",
+  "abza.gun.mattock.name": "Mattock",
+  "abza.gun.pitchfork.name": "Pitchfork",
+  "abza.gun.post_driver.name": "Post Driver",
+  "abza.gun.sickle.name": "Sickle",
+  "abza.gun.trowel.name": "Trowel"
+}

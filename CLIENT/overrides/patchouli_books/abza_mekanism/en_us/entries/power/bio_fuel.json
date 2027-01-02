@@ -1,0 +1,32 @@
+{
+  "name": "Bio Fuel",
+  "icon": "mekanism:bio_fuel",
+  "category": "patchouli:power",
+  "sortnum": 1,
+  "extra_recipe_mappings": {
+    "mekanism:bio_fuel": 0,
+    "mekanismgenerators:bio_generator": 1
+  },
+  "pages": [
+    {
+      "type": "patchouli:step_cde6b6",
+      "anchor": "bio_fuel",
+      "title": "Bio Fuel",
+      "item1": "minecraft:rotten_flesh",
+      "item2": "mekanism:crusher",
+      "item3": "mekanism:bio_fuel#2",
+      "text1": "$(l)Needs$() $(item)Rotten Flesh$() (from Tier 1's zombies)$(br)$(l)In$() the $(l:machines/crusher)Crusher$(), Tier 1$(br)$(l)Gives$() $(num)2x$() $(item)Bio Fuel$()$(br2)Any food, plant or creature's meat works. Bread gives $(num)7$(), wheat $(num)5$(), leaves and saplings $(num)2$().$(br2)$(l)Used for$() $(l:gases/ethylene)Ethylene$(), $(l:space/level_1)Level 1 rocket fuel$(), $(l:materials/plastic)Plastic$()"
+    },
+    {
+      "type": "patchouli:step_f4710d",
+      "anchor": "generator",
+      "title": "Bio-Generator",
+      "item1": "mekanism:bio_fuel",
+      "item2": "mekanismgenerators:bio_generator",
+      "image1": "abza:textures/book/mek_energy.png",
+      "amount1": "28k",
+      "tip1": "28,000 FE",
+      "text1": "$(l)Needs$() $(l:power/bio_fuel#bio_fuel)Bio Fuel$()$(br)$(l)In$() the Bio-Generator, Tier 1$(br)$(l)Gives$() $(num)28,000 FE$()$(br2)It makes $(num)140$() FE a tick."
+    }
+  ]
+}

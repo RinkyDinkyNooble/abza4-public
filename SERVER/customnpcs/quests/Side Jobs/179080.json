@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Not a cent",
-    "Text": "The quartermaster at Umbra's camp wants one dandelion, and won't give a cent for it. They grow wild in the grass at home.",
+    "Text": "The quartermaster at Umbra's camp wants one dandelion, and won't give a cent for it. They grow wild in the grass at home.
+
+Difficulty: Easy (Tier 7)",
     "CompleteText": "(They turn it over, as they would anything you'd brought in.) There's a petal gone. (They put it in the good mug, all the same.) Not a cent, mind. This box is nothing to do with it. This box was in my way.",
     "CompleterNpc": "",
     "NextQuestId": -1,

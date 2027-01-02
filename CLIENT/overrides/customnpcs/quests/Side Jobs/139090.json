@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 3,
     "Title": "Try the bed",
-    "Text": "A guard at the airfield wants to know what it's like to sleep in the crew quarters: the round towers of dark glass, a white ribbon winding up them, in the desert's cities. Go inside one, then tell them what you heard.",
+    "Text": "A guard at the airfield wants to know what it's like to sleep in the crew quarters: the round towers of dark glass, a white ribbon winding up them, in the desert's cities. Go inside one, then tell them what you heard.
+
+Difficulty: Easy (Tier 3)",
     "CompleteText": "And what did you hear? (They wait. They go on waiting.) Nothing. Not a boot, not a cough, nobody wanting to know who's had their socks. (They put eleven slips of paper back in their pocket.) What would I do with that? Who'd I swap with? No. A deal's a deal. Here.",
     "CompleterNpc": "",
     "NextQuestId": -1,

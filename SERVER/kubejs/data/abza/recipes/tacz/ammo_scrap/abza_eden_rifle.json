@@ -1,0 +1,17 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "amount": 5,
+    "ingredient": {
+      "type": "forge:partial_nbt",
+      "item": "tacz:ammo",
+      "nbt": {
+        "AmmoId": "abza:eden_rifle"
+      }
+    }
+  },
+  "output": {
+    "item": "abza:refined_ammo_scrap",
+    "count": 1
+  }
+}

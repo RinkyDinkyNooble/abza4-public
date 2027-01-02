@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 3,
     "Title": "On loan",
-    "Text": "The quartermaster at Interloper's camp lent Davi a spirit level, and wants it back. Go to the forward lab. Lena knows the way.",
+    "Text": "The quartermaster at Interloper's camp lent Davi a spirit level, and wants it back. Go to the forward lab. Lena knows the way.
+
+Difficulty: Unknown (Tier 8)",
     "CompleteText": "(They look at your hands, and then they don't.) No. (They find the page without having to look for it. 'Back Thursday' goes out. 'Kept' goes in.) He'd have brought it himself, if he could. He was good about that.",
     "CompleterNpc": "",
     "NextQuestId": -1,

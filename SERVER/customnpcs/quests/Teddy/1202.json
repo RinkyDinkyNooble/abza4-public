@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 5,
     "Title": "Bags for the crew",
-    "Text": "The crew wants to start going ashore. Bring Teddy three Tier 1 Backpacks and a Tier 2 Backpack, all empty.",
+    "Text": "The crew wants to start going ashore. Bring Teddy three Tier 1 Backpacks and a Tier 2 Backpack, all empty.
+
+Difficulty: Hard (Tier 1)",
     "CompleteText": "Look at them. They'll want wages next.
 
 My last drop wasn't a bank. It was a hatch in a grove, with a code so I needn't knock. I never stopped the van. Here's the sheet. Nobody's expecting you.",
@@ -27,7 +29,7 @@ My last drop wasn't a bank. It was a hatch in a grove, with a code so I needn't 
                 "id": "tacz:attachment",
                 "Count": 1b,
                 "tag": {
-                    "AttachmentId": "tacz:grip_vertical_ranger"
+                    "AttachmentId": "abza:t1_grip"
                 }
             },
             {

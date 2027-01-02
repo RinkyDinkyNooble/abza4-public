@@ -1,0 +1,18 @@
+{
+  "name": "Other effects",
+  "icon": "farmersdelight:fruit_salad",
+  "category": "patchouli:food",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:icons_5",
+      "title": "Other effects",
+      "item1": "farmersdelight:fruit_salad",
+      "item2": "farmersdelight:mixed_salad",
+      "item3": "farmersdelight:apple_cider",
+      "item4": "farmersdelight:melon_juice",
+      "item5": "farmersdelight:glow_berry_custard",
+      "text": "$(li)$(item)Fruit Salad$() and $(item)Mixed Salad$(): Regeneration for $(num)5$() seconds.$(li)$(item)Apple Cider$(): Absorption for $(num)1$() minute.$(li)$(item)Melon Juice$(): heals $(num)2$() health.$(li)$(item)Glow Berry Custard$(): Glowing for $(num)5$() seconds."
+    }
+  ]
+}

@@ -10,21 +10,30 @@
       "scale": 0.385,
       "offset": 0.3,
       "name": "Gory Beast",
-      "text": "A Tier 7 mini-boss. 1222 health, 10 armour."
+      "text": "A Tier 7 mini-boss. $(num)1222$() health, $(num)10$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)A $(l:creatures/gory_mass)Gory Mass$() grows into one when it eats ten converted creatures.$(li)A dead $(l:mobs/gory_titan)Gory Titan$() leaves two."
+      "text": "$(li)A $(l:creatures/gory_mass)$(mob)Gory Mass$() grows into one when it eats ten converted creatures.$(li)A dead $(l:mobs/gory_titan)$(mob)Gory Titan$() leaves two."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)If 15 converted creatures are within 25 blocks of it, it eats ten and grows into a $(l:mobs/gory_titan)Gory Titan$().$(li)Leaves two $(l:creatures/gory_mass)Gory Masses$() when it dies.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives."
+      "text": "$(li)If $(num)15$() converted creatures are within $(num)25$() blocks of it, it eats ten and grows into a $(l:mobs/gory_titan)$(mob)Gory Titan$().$(li)Leaves two $(l:creatures/gory_mass)$(mob)Gory Masses$() when it dies.$(li)Kind: Brute.$(li)Takes $(num)75%$() more damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)60%$() less damage from pistols, submachine guns and melee."
     },
     {
-      "type": "patchouli:text",
-      "text": "$(li)Takes 60% less damage from pistols, submachine guns and melee."
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "phayriosisreborn:primordial_carapace_fragment",
+      "item2": "phayriosisreborn:converted_flesh",
+      "item3": "abza:health_vial_t7",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:umbra_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:umbra_rifle\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:umbra_shell\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:umbra_heavy\"}",
+      "text": "$(li)Every time: $(item)Primordial Carapace Fragment$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)Converted Flesh$().$(li)Sometimes: $(item)Tier 7 Health Vial$().$(li)Rarely: $(item)Amber Vial$()."
     }
   ]
 }

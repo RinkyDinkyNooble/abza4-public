@@ -1,0 +1,16 @@
+{
+  "abza.ammo.umbra_heavy.name": "Ciężka amunicja Tier 7",
+  "abza.ammo.umbra_pistol.name": "Amunicja pistoletowa Tier 7",
+  "abza.ammo.umbra_rifle.name": "Amunicja karabinowa Tier 7",
+  "abza.ammo.umbra_rocket.name": "Rakieta Tier 7",
+  "abza.ammo.umbra_shell.name": "Amunicja śrutowa Tier 7",
+  "abza.attachment.legend_scope.name": "Luneta puszczyka mszarnego",
+  "abza.attachment.t7_grip.name": "Chwyt z żerdzi",
+  "abza.attachment.t7_laser.name": "Laser świecącego oka",
+  "abza.attachment.t7_scope.name": "Luneta z sowiego oka",
+  "abza.attachment.t7_silencer.name": "Bezszelestny tłumik",
+  "abza.gun.eagle_owl.name": "Eagle Owl",
+  "abza.gun.elf_owl.name": "Elf Owl",
+  "abza.gun.night_heron.name": "Night Heron",
+  "abza.gun.potoo.name": "Potoo"
+}

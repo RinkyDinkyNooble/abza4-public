@@ -15,11 +15,25 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)6720 health, 10 armour.$(li)Takes only 10% damage from normal bullets. Bring grenades and charges.$(li)Flies, and digs through most blocks to reach you. Obsidian holds."
+      "text": "$(li)$(num)6720$() health, $(num)10$() armour.$(li)Takes only $(num)10%$() damage from normal bullets. Bring $(item)grenades$() and $(item)charges$().$(li)Melee does $(num)40%$() of its damage.$(li)Flies, and digs through most blocks to reach you. Obsidian holds.$(li)If it hasn't hit anyone for $(num)8$() seconds, it roars, then blasts you. Any block between you stops the blast."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)If it hasn't hit anyone for 8 seconds, it roars, then blasts you. Any block between you stops the blast.$(li)Sends out $(l:creatures/eye_squiggle)eYe Squiggles$(), which explode.$(li)Heals if you stop attacking it.$(li)Your first kill gives you 25 more max health."
+      "text": "$(li)A shield in your main hand stops the blast too, if you face it. It loses $(num)450$() durability, or breaks if it has less.$(li)Sends out $(l:creatures/eye_squiggle)$(mob)eYe Squiggles$(), which explode.$(li)Heals if you stop attacking it.$(li)Your first kill gives you $(num)25$() more max health."
+    },
+    {
+      "type": "patchouli:icons_9",
+      "title": "Drops",
+      "item1": "the_eyes_are_back:eye_core",
+      "item2": "the_eyes_are_back:eye_soul",
+      "item3": "the_eyes_are_back:eye",
+      "item4": "abza:health_vial_t5",
+      "item5": "abza:amber_vial",
+      "item6": "tacz:ammo{AmmoId:\"abza:cinder_pistol\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:cinder_heavy\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:cinder_rifle\"}",
+      "item9": "tacz:ammo{AmmoId:\"abza:cinder_shell\"}",
+      "text": "$(li)Every time: $(l:buildings/hive_core)Eye Core$(), $(item)eYe Soul Essence$(), $(item)eYe$(), $(item)Tier 5 Health Vial$() and $(num)120$() to $(num)160$() rounds.$(li)Usually: $(item)Amber Vial$()."
     }
   ]
 }

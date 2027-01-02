@@ -1,0 +1,8 @@
+{
+  "slot": "abza:ammo/slot/badlands_shell",
+  "shell": {
+    "model": "abza:shell/badlands_shell",
+    "texture": "abza:shell/badlands_shell"
+  },
+  "tracer_color": "#F4E85A"
+}

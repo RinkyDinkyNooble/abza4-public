@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "ad_astra:ostrum_ingot"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "ad_astra:ostrum_nugget"
+    },
+    {
+      "item": "ad_astra:ostrum_nugget"
+    },
+    {
+      "item": "ad_astra:ostrum_nugget"
+    },
+    {
+      "item": "ad_astra:ostrum_nugget"
+    }
+  ],
+  "result": {
+    "item": "tacz:ammo",
+    "count": 2,
+    "nbt": "{AmmoId:\"abza:cinder_rocket\"}"
+  }
+}

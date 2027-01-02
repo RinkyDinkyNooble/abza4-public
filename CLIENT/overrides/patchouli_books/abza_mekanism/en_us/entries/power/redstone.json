@@ -1,0 +1,23 @@
+{
+  "name": "Redstone",
+  "icon": "minecraft:redstone",
+  "category": "patchouli:power",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:pairs_277d87",
+      "title": "Power from redstone",
+      "item1": "minecraft:redstone",
+      "image1": "abza:textures/book/mek_energy.png",
+      "amount1": "4,000",
+      "tip1": "4,000 FE",
+      "text1": "Redstone Dust",
+      "item2": "minecraft:redstone_block",
+      "image2": "abza:textures/book/mek_energy.png",
+      "amount2": "36k",
+      "tip2": "36,000 FE",
+      "text2": "Block of Redstone",
+      "text3": "Put it in a machine's power slot. No generator needed."
+    }
+  ]
+}

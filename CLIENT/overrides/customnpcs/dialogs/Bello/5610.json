@@ -74,9 +74,9 @@
         {
             "OptionSlot": 5,
             "Option": {
-                "OptionType": 0,
-                "Title": "[Leave.]",
-                "Dialog": -1,
+                "OptionType": 1,
+                "Title": "Let's trade.",
+                "Dialog": 5630,
                 "DialogCommand": "",
                 "DialogColor": 14737632
             }

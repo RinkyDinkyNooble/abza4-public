@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "ingredient": {
+      "item": "abza:gland_pulp"
+    }
+  },
+  "output": {
+    "item": "abza:viral_concentrate"
+  }
+}

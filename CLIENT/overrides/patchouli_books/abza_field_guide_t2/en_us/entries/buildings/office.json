@@ -11,19 +11,20 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x3 chunk building. Uncommon in Tier 2 cities."
+      "text": "$(num)3x3$() chunk building. Uncommon in Tier 2 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)13 to 22 creatures.$(li)Sometimes a mini-boss.$(br2)Sometimes a safe locked by a code."
+      "text": "$(li)$(num)13$() to $(num)22$() creatures.$(li)Sometimes a mini-boss.$(br2)Sometimes a safe locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "superbwarfare:common_blueprint_data_chip",
-      "link_recipe": false,
+      "type": "patchouli:icons_3",
       "title": "Notable loot",
-      "text": "Lots of parts and ingots. Sometimes data chips."
+      "item1": "superbwarfare:common_blueprint_data_chip",
+      "item2": "mekanism:alloy_infused",
+      "item3": "minecraft:gold_ingot",
+      "text": "Lots of $(item)parts$() and $(item)ingots$(). Sometimes $(item)data chips$()."
     }
   ]
 }

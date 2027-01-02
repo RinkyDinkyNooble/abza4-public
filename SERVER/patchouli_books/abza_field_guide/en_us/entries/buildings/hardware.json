@@ -11,19 +11,23 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x2 chunk building. Uncommon in Tier 1 towns."
+      "text": "$(num)3x2$() chunk building. Uncommon in Tier 1 towns."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)1 to 5 zombies.$(br2)Sometimes a safe locked by a code."
+      "text": "$(li)$(num)1$() to $(num)5$() zombies.$(br2)Sometimes a safe locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "grapplemod:grapplinghook",
-      "link_recipe": false,
+      "type": "patchouli:icons_6",
       "title": "Notable loot",
-      "text": "Seeds and barricades, and lots of parts and ingots. Sometimes a grappling hook."
+      "item1": "grapplemod:grapplinghook",
+      "item2": "minecraft:lava_bucket",
+      "item3": "minecraft:melon_seeds",
+      "item4": "infectious:wooden_barricades",
+      "item5": "mekanism:alloy_infused",
+      "item6": "mekanism:ingot_steel",
+      "text": "$(item)Seeds$() and $(item)barricades$(), and lots of $(item)parts$() and $(item)ingots$(). Sometimes a $(item)lava bucket$() or a $(item)grappling hook$()."
     }
   ]
 }

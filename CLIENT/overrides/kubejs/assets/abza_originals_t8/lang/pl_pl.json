@@ -1,0 +1,20 @@
+{
+  "abza.ammo.interloper_heavy.name": "Ciężka amunicja Tier 8",
+  "abza.ammo.interloper_pistol.name": "Amunicja pistoletowa Tier 8",
+  "abza.ammo.interloper_rifle.name": "Amunicja karabinowa Tier 8",
+  "abza.ammo.interloper_rocket.name": "Rakieta Tier 8",
+  "abza.ammo.interloper_shell.name": "Amunicja śrutowa Tier 8",
+  "abza.attachment.legend_laser.name": "Skalpel laserowy",
+  "abza.attachment.t8_mag.name": "Przeszczepiony rdzeń",
+  "abza.attachment.t8_muzzle.name": "Kaniula wylotowa",
+  "abza.attachment.t8_scope.name": "Luneta z lupy",
+  "abza.attachment.t8_stock.name": "Kolba z łubków",
+  "abza.gun.bonesaw.name": "Bonesaw",
+  "abza.gun.brood.name": "Brood",
+  "abza.gun.cautery.name": "Cautery",
+  "abza.gun.curette.name": "Curette",
+  "abza.gun.probe.name": "Probe",
+  "abza.gun.retractor.name": "Retractor",
+  "abza.gun.suture.name": "Suture",
+  "abza.gun.trocar.name": "Trocar"
+}

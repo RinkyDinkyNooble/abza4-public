@@ -1,0 +1,43 @@
+{
+  "components": [
+    {
+      "type": "patchouli:header",
+      "text": "#title",
+      "x": -1,
+      "y": -1
+    },
+    {
+      "type": "patchouli:image",
+      "image": "abza:textures/book/slots.png",
+      "x": 28,
+      "y": 11,
+      "width": 60,
+      "height": 22,
+      "texture_width": 128,
+      "texture_height": 32
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#item1",
+      "x": 31,
+      "y": 14
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#item2",
+      "x": 50,
+      "y": 14
+    },
+    {
+      "type": "patchouli:item",
+      "item": "#item3",
+      "x": 69,
+      "y": 14
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#text",
+      "y": 37
+    }
+  ]
+}

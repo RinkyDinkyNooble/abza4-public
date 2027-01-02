@@ -2,6 +2,7 @@
 // its value here changes
 const ABZA_GAMERULES = {
     // Vanilla
+    keepInventory: true,
     commandBlockOutput: false,
     announceAdvancements: false,
     lavaSourceConversion: true,

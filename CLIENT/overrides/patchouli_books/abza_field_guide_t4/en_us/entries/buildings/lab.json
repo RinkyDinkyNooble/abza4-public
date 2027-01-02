@@ -11,19 +11,23 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x2 chunk building. Common in the Moon's bases."
+      "text": "$(num)2x2$() chunk building. Common in the Moon's bases."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)6 $(l:people/garrison)Garrison soldiers$(), one of them their leader. They attack on sight.$(br2)One room is locked by a code."
+      "text": "$(li)$(num)6$() $(l:people/garrison)Garrison soldiers$(), one of them their leader. They attack on sight.$(br2)One room is locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t3,abza:amber_vial,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:rare_blueprint_data_chip",
-      "link_recipe": false,
+      "type": "patchouli:icons_6",
       "title": "Notable loot",
-      "text": "Lots of medicine and desh. Usually data chips and a health vial, and sometimes an amber vial or blood packs."
+      "item1": "abza:health_vial_t3",
+      "item2": "abza:amber_vial",
+      "item3": "lrtactical:consumable{ConsumableId:\"abza:blood_pack\"}",
+      "item4": "superbwarfare:legendary_blueprint_data_chip",
+      "item5": "lrtactical:consumable{ConsumableId:\"abza:lunar_surgical_kit\"}",
+      "item6": "ad_astra:desh_plate",
+      "text": "Lots of $(item)medicine$() and $(item)desh$(). Usually a $(item)health vial$() and $(item)data chips$(), and sometimes an $(item)amber vial$() or $(item)blood packs$()."
     }
   ]
 }

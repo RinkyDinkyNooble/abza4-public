@@ -1,0 +1,13 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "amount": 20,
+    "ingredient": {
+      "item": "abza:ammo_scrap"
+    }
+  },
+  "output": {
+    "item": "abza:refined_ammo_scrap",
+    "count": 1
+  }
+}

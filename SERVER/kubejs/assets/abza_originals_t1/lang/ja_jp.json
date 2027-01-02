@@ -1,0 +1,18 @@
+{
+  "abza.ammo.plains_heavy.name": "ティア1大口径弾",
+  "abza.ammo.plains_pistol.name": "ティア1拳銃弾",
+  "abza.ammo.plains_rifle.name": "ティア1ライフル弾",
+  "abza.ammo.plains_rocket.name": "ティア1ロケット弾",
+  "abza.ammo.plains_shell.name": "ティア1散弾",
+  "abza.attachment.t1_grip.name": "木工やすりの柄",
+  "abza.attachment.t1_mag.name": "長いブリキ缶",
+  "abza.attachment.t1_sight.name": "ガラス瓶サイト",
+  "abza.attachment.t1_silencer.name": "オイルフィルター",
+  "abza.gun.flail.name": "Flail",
+  "abza.gun.harrow.name": "Harrow",
+  "abza.gun.mattock.name": "Mattock",
+  "abza.gun.pitchfork.name": "Pitchfork",
+  "abza.gun.post_driver.name": "Post Driver",
+  "abza.gun.sickle.name": "Sickle",
+  "abza.gun.trowel.name": "Trowel"
+}

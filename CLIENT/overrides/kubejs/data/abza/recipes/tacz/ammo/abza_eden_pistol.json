@@ -3,7 +3,7 @@
   "category": "equipment",
   "ingredients": [
     {
-      "item": "minecraft:copper_ingot"
+      "item": "ad_astra:calorite_ingot"
     },
     {
       "item": "minecraft:gunpowder"

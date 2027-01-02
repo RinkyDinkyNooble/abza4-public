@@ -10,7 +10,7 @@
       "scale": 0.634,
       "offset": 0.41,
       "name": "The Heavy",
-      "text": "A Tier 1 mini-boss. 82 health, 8 armour."
+      "text": "A Tier 1 mini-boss. $(num)82$() health, $(num)8$() armour."
     },
     {
       "type": "patchouli:text",
@@ -20,7 +20,18 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Kind: $(l:weapons/kinds)Brute$().$(li)Takes 75% more damage from sniper rifles and explosives.$(li)Takes 60% less damage from pistols, submachine guns and melee."
+      "text": "$(li)Kind: $(l:weapons/kinds)Brute$().$(li)Takes $(num)75%$() more damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)60%$() less damage from pistols, submachine guns and melee."
+    },
+    {
+      "type": "patchouli:icons_6",
+      "title": "Drops",
+      "item1": "abza:infected_gland",
+      "item2": "minecraft:rotten_flesh",
+      "item3": "tacz:ammo{AmmoId:\"abza:plains_pistol\"}",
+      "item4": "tacz:ammo{AmmoId:\"abza:plains_heavy\"}",
+      "item5": "tacz:ammo{AmmoId:\"abza:plains_rifle\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:plains_shell\"}",
+      "text": "$(li)Every time: $(item)Infected Gland$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)Rotten Flesh$()."
     }
   ]
 }

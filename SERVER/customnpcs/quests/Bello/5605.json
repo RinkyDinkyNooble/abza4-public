@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Eight shells",
-    "Text": "Earth's shells do nothing to Cinder's creatures. Make Major Bello eight Cinder Medium HE Shells for the camp's gun.",
+    "Text": "Earth's shells do nothing to Cinder's creatures. Make Major Bello eight Cinder Medium HE Shells for the camp's gun.
+
+Difficulty: Medium (Tier 5)",
     "CompleteText": "(The gun fires, once, somewhere behind him. He waits.) Nothing bounced. (He writes it down.) Seven left. That's seven quiet nights.",
     "CompleterNpc": "Bello",
     "NextQuestId": -1,
@@ -20,7 +22,7 @@
                 "id": "tacz:attachment",
                 "Count": 1b,
                 "tag": {
-                    "AttachmentId": "tacz:ammo_mod_slug"
+                    "AttachmentId": "abza:t5_muzzle"
                 }
             }
         ]

@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "A proper look",
-    "Text": "Bram wants a laser unit on his bench, so he can hate it properly. Build him one.",
+    "Text": "Bram wants a laser unit on his bench, so he can hate it properly. Build him one.
+
+Difficulty: Easy (Tier 6)",
     "CompleteText": "(It's been in pieces for an hour. He hasn't said a word.) One moving part. One. (He puts it down very gently.) Damn.
 
 Have the glass. I was going to put it on something. I've gone off the idea.",
@@ -22,7 +24,7 @@ Have the glass. I was going to put it on something. I've gone off the idea.",
                 "id": "tacz:attachment",
                 "Count": 1b,
                 "tag": {
-                    "AttachmentId": "tacz:scope_mk5hd"
+                    "AttachmentId": "abza:t6_scope"
                 }
             }
         ]

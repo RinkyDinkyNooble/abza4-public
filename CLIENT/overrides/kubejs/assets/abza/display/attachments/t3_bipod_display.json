@@ -1,0 +1,10 @@
+{
+  "slot": "abza:attachment/slot/t3_bipod",
+  "model": "abza:attachment/t3_bipod_geo",
+  "texture": "abza:attachment/uv/t3_bipod",
+  "lod": {"model": "abza:attachment/lod/t3_bipod", "texture": "abza:attachment/lod/t3_bipod"},
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_b",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

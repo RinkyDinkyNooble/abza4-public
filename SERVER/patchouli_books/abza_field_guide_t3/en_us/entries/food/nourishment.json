@@ -1,0 +1,14 @@
+{
+  "name": "Nourishment",
+  "icon": "farmersdelight:gleaming_salad",
+  "category": "patchouli:food",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:icons_1",
+      "title": "Nourishment",
+      "item1": "farmersdelight:gleaming_salad",
+      "text": "You lose no hunger while it lasts.$(li)$(num)5$() minutes: $(item)Bowl of Gleaming Salad$()."
+    }
+  ]
+}

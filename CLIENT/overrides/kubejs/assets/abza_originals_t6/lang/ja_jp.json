@@ -1,0 +1,19 @@
+{
+  "abza.ammo.eden_heavy.name": "ティア6大口径弾",
+  "abza.ammo.eden_pistol.name": "ティア6拳銃弾",
+  "abza.ammo.eden_rifle.name": "ティア6ライフル弾",
+  "abza.ammo.eden_rocket.name": "ティア6ロケット弾",
+  "abza.ammo.eden_shell.name": "ティア6散弾",
+  "abza.attachment.legend_stock.name": "死体花ストック",
+  "abza.attachment.t6_grip.name": "アイビーグリップ",
+  "abza.attachment.t6_mag.name": "ケシ坊主マガジン",
+  "abza.attachment.t6_scope.name": "ウツボカズラスコープ",
+  "abza.attachment.t6_stock.name": "イチイストック",
+  "abza.gun.bramble.name": "Bramble",
+  "abza.gun.foxglove.name": "Foxglove",
+  "abza.gun.hemlock.name": "Hemlock",
+  "abza.gun.hogweed.name": "Hogweed",
+  "abza.gun.mandrake.name": "Mandrake",
+  "abza.gun.nettle.name": "Nettle",
+  "abza.gun.wolfsbane.name": "Wolfsbane"
+}

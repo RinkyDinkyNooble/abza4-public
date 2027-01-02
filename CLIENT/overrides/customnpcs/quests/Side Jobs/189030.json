@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "In tune",
-    "Text": "The one who mends the lamps at Interloper's camp wants two amethyst shards to tune them by. Cinder has geodes of it, and Interloper's cities hold some.",
+    "Text": "The one who mends the lamps at Interloper's camp wants two amethyst shards to tune them by. Cinder has geodes of it, and Interloper's cities hold some.
+
+Difficulty: Easy (Tier 8)",
     "CompleteText": "(They tap it, and hold it up to one lamp after another, all the way round the hall.) That one's right. That one's right. They're all right. (They sit down.) It's me. I've been flat since the Moon. Here, have these. They work.",
     "CompleterNpc": "",
     "NextQuestId": -1,

@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "ingredient": {
+      "item": "abza:detoxified_endotoxin"
+    }
+  },
+  "output": {
+    "item": "abza:lipid_a"
+  }
+}

@@ -15,11 +15,24 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)6892 health, 10 armour.$(li)Only notices you when you stand on flesh, or when you hurt it.$(li)Climbs walls to reach you, and breaks glass, dirt and sand on its way.$(li)Kind: Brute."
+      "text": "$(li)$(num)6892$() health, $(num)10$() armour.$(li)Only notices you when you stand on flesh, or when you hurt it.$(li)Climbs walls to reach you, and breaks glass, dirt and sand on its way.$(li)Kind: Brute.$(li)Takes twice the damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)50%$() less damage from melee."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Takes twice the damage from sniper rifles and explosives.$(li)Takes 75% less damage from pistols, submachine guns and melee.$(li)Heals if you stop attacking it."
+      "text": "$(li)Takes $(num)75%$() less damage from pistols and submachine guns.$(li)Heals if you stop attacking it."
+    },
+    {
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_flesh_that_hates:flesh_heart",
+      "item2": "the_flesh_that_hates:mutated_flesh",
+      "item3": "abza:health_vial_t6",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:eden_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:eden_rifle\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:eden_shell\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:eden_heavy\"}",
+      "text": "$(li)Every time: $(item)Flesh Heart$(), $(item)Mutated Flesh$(), $(item)Tier 6 Health Vial$() and $(num)40$() to $(num)60$() rounds.$(li)Usually: $(item)Amber Vial$()."
     }
   ]
 }

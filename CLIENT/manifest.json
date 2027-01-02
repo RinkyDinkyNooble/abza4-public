@@ -13,7 +13,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "Apocalypse Begins",
-  "version": "10.0.0-alpha",
+  "version": "10.1.0",
   "author": "RinkyNooble",
   "overrides": "overrides",
   "files": [
@@ -200,12 +200,6 @@
     {
       "projectID": 686911,
       "fileID": 8348481,
-      "required": true,
-      "isLocked": true
-    },
-    {
-      "projectID": 1138130,
-      "fileID": 7088113,
       "required": true,
       "isLocked": true
     },
@@ -511,7 +505,7 @@
     },
     {
       "projectID": 1745261,
-      "fileID": 10612710,
+      "fileID": 10756888,
       "required": true,
       "isLocked": true
     },
@@ -536,12 +530,6 @@
     {
       "projectID": 1079896,
       "fileID": 8108237,
-      "required": true,
-      "isLocked": true
-    },
-    {
-      "projectID": 316582,
-      "fileID": 7018272,
       "required": true,
       "isLocked": true
     },
@@ -672,12 +660,6 @@
       "isLocked": true
     },
     {
-      "projectID": 912469,
-      "fileID": 7922527,
-      "required": true,
-      "isLocked": true
-    },
-    {
       "projectID": 1089952,
       "fileID": 8054951,
       "required": true,
@@ -727,7 +709,7 @@
     },
     {
       "projectID": 1600434,
-      "fileID": 9187041,
+      "fileID": 10743609,
       "required": true,
       "isLocked": true
     },
@@ -1003,7 +985,7 @@
     },
     {
       "projectID": 1704237,
-      "fileID": 9575764,
+      "fileID": 10271639,
       "required": true,
       "isLocked": true
     },
@@ -1140,12 +1122,6 @@
       "isLocked": true
     },
     {
-      "projectID": 1264423,
-      "fileID": 8887462,
-      "required": true,
-      "isLocked": true
-    },
-    {
       "projectID": 411045,
       "fileID": 4578649,
       "required": true,
@@ -1237,13 +1213,13 @@
     },
     {
       "projectID": 1738158,
-      "fileID": 10680320,
+      "fileID": 10800874,
       "required": true,
       "isLocked": true
     },
     {
       "projectID": 1799525,
-      "fileID": 10680313,
+      "fileID": 10800821,
       "required": true,
       "isLocked": true
     },
@@ -1273,7 +1249,7 @@
     },
     {
       "projectID": 1870730,
-      "fileID": 10256103,
+      "fileID": 10752062,
       "required": true,
       "isLocked": true
     },
@@ -1286,6 +1262,18 @@
     {
       "projectID": 1904574,
       "fileID": 10612592,
+      "required": true,
+      "isLocked": true
+    },
+    {
+      "projectID": 1448575,
+      "fileID": 9110061,
+      "required": true,
+      "isLocked": true
+    },
+    {
+      "projectID": 1871394,
+      "fileID": 10267368,
       "required": true,
       "isLocked": true
     }

@@ -1,0 +1,19 @@
+{
+  "abza.ammo.badlands_heavy.name": "ティア3大口径弾",
+  "abza.ammo.badlands_pistol.name": "ティア3拳銃弾",
+  "abza.ammo.badlands_rifle.name": "ティア3ライフル弾",
+  "abza.ammo.badlands_rocket.name": "ティア3ロケット弾",
+  "abza.ammo.badlands_shell.name": "ティア3散弾",
+  "abza.attachment.legend_muzzle.name": "ガラガラヘビサイレンサー",
+  "abza.attachment.t3_barrel.name": "ヤマアラシバレル",
+  "abza.attachment.t3_bipod.name": "カマキリバイポッド",
+  "abza.attachment.t3_mag.name": "モリネズミマガジン",
+  "abza.attachment.t3_sight.name": "ジャックウサギサイト",
+  "abza.gun.bighorn.name": "Bighorn",
+  "abza.gun.coyote.name": "Coyote",
+  "abza.gun.gila.name": "Gila",
+  "abza.gun.javelina.name": "Javelina",
+  "abza.gun.pronghorn.name": "Pronghorn",
+  "abza.gun.roadrunner.name": "Roadrunner",
+  "abza.gun.sidewinder.name": "Sidewinder"
+}

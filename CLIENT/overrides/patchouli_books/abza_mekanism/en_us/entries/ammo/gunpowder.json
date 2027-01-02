@@ -1,0 +1,70 @@
+{
+  "name": "Gunpowder",
+  "icon": "minecraft:gunpowder",
+  "category": "patchouli:ammo",
+  "sortnum": 0,
+  "extra_recipe_mappings": {
+    "minecraft:gunpowder": 1
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_ca90f9",
+      "anchor": "glance",
+      "title": "Gunpowder from sulfur",
+      "item1": "minecraft:coal,minecraft:charcoal",
+      "image1": "abza:textures/book/mek_fluid_water.png",
+      "amount1": "100",
+      "tip1": "100 mB Water",
+      "image2": "abza:textures/book/mek_gas_oxygen.png",
+      "amount2": "100",
+      "tip2": "100 mB Oxygen",
+      "item2": "mekanism:pressurized_reaction_chamber",
+      "item3": "mekanism:dust_sulfur",
+      "image3": "abza:textures/book/mek_gas_hydrogen.png",
+      "amount3": "100",
+      "tip3": "100 mB Hydrogen",
+      "text1": "$(l:machines/pressurized_reaction_chamber)Reaction Chamber$(): $(l:gases/sulfur#dust_sulfur)Sulfur Dust$()",
+      "item4": "mekanism:dust_sulfur",
+      "image4": "abza:textures/book/mek_infuse_carbon.png",
+      "amount4": "10",
+      "tip4": "10 mB Carbon",
+      "item5": "mekanism:metallurgic_infuser",
+      "item6": "minecraft:gunpowder#16",
+      "text2": "$(l:machines/metallurgic_infuser)Metallurgic Infuser$(): $(l:ammo/gunpowder#sulfur)Gunpowder$()",
+      "text3": "From Tier 1 on.$(br2)$(num)16$() times what flint gives."
+    },
+    {
+      "type": "patchouli:step_4c7e16",
+      "anchor": "sulfur",
+      "title": "Gunpowder",
+      "item1": "mekanism:dust_sulfur",
+      "image1": "abza:textures/book/mek_infuse_carbon.png",
+      "amount1": "10",
+      "tip1": "10 mB Carbon",
+      "item2": "mekanism:metallurgic_infuser",
+      "item3": "minecraft:gunpowder#16",
+      "text1": "$(l)Needs$() $(l:gases/sulfur#dust_sulfur)Sulfur Dust$(), $(num)10 mB$() $(l:materials/infusing)Carbon$()$(br)$(l)In$() the $(l:machines/metallurgic_infuser)Metallurgic Infuser$(), Tier 1$(br)$(l)Gives$() $(num)16x$() $(item)Gunpowder$()"
+    },
+    {
+      "type": "patchouli:flow_d61428",
+      "anchor": "flint",
+      "title": "Gunpowder from flint",
+      "item1": "minecraft:cobblestone",
+      "item2": "mekanism:crusher",
+      "item3": "minecraft:gravel",
+      "text1": "$(l:machines/crusher)Crusher$(): $(item)Gravel$()",
+      "item4": "minecraft:gravel",
+      "item5": "mekanism:enrichment_chamber",
+      "item6": "minecraft:flint",
+      "text2": "$(l:machines/enrichment_chamber)Enrichment Chamber$(): $(item)Flint$()",
+      "item7": "minecraft:flint",
+      "image1": "abza:textures/book/mek_infuse_carbon.png",
+      "amount1": "10",
+      "tip1": "10 mB Carbon",
+      "item8": "mekanism:metallurgic_infuser",
+      "item9": "minecraft:gunpowder",
+      "text3": "$(l:machines/metallurgic_infuser)Metallurgic Infuser$(): $(l:ammo/gunpowder#sulfur)Gunpowder$()",
+      "text4": "From Tier 1 on.$(br2)Cobblestone is enough to start with."
+    }
+  ]
+}

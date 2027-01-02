@@ -11,17 +11,20 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x2 chunk building. Uncommon in Tier 1 cities and towns."
+      "text": "$(num)3x2$() chunk building. Uncommon in Tier 1 cities and towns."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)2 to 7 zombies.$(li)Sometimes a mini-boss."
+      "text": "$(li)$(num)2$() to $(num)7$() zombies.$(li)Sometimes a mini-boss."
     },
     {
-      "type": "patchouli:text",
+      "type": "patchouli:icons_3",
       "title": "Notable loot",
-      "text": "Parts and barricades, and lots of ingots. Sometimes a pickup truck."
+      "item1": "mekanism:basic_control_circuit",
+      "item2": "infectious:wooden_barricades",
+      "item3": "mekanism:ingot_steel",
+      "text": "$(item)Parts$() and $(item)barricades$(), and lots of $(item)ingots$(). Sometimes a $(item)pickup truck$()."
     }
   ]
 }

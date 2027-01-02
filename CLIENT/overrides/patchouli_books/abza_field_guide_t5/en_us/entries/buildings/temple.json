@@ -11,19 +11,22 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x4 chunk building. Rare in Cinder's cities."
+      "text": "$(num)3x4$() chunk building. Rare in Cinder's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)1 to 3 $(l:creatures/eye_humanoid)eYe People$().$(li)An $(l:creatures/eye_protector)eYe Protector$()."
+      "text": "$(li)$(num)1$() to $(num)3$() $(l:creatures/eye_humanoid)$(mob)eYe People$().$(li)An $(l:creatures/eye_protector)$(mob)eYe Protector$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t5,abza:amber_vial",
-      "link_recipe": false,
+      "type": "patchouli:icons_5",
       "title": "Notable loot",
-      "text": "Lots of ingots, amethyst and eYe Lenses. Usually a health vial, and sometimes an amber vial."
+      "item1": "abza:health_vial_t5",
+      "item2": "abza:amber_vial",
+      "item3": "minecraft:gold_ingot",
+      "item4": "minecraft:amethyst_shard",
+      "item5": "abza:eye_lens",
+      "text": "Lots of $(item)ingots$(), $(item)amethyst$() and $(item)eYe Lenses$(). Usually a $(item)health vial$(), and sometimes an $(item)amber vial$()."
     }
   ]
 }

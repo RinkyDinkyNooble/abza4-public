@@ -20,8 +20,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 53.08d
-			x: 22.75d
+			width: 65.33d
+			x: 28.0d
 			y: -2.62d
 		}
 		{
@@ -31,8 +31,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 53.08d
-			x: 22.75d
+			width: 65.33d
+			x: 28.0d
 			y: 2.62d
 		}
 		{
@@ -54,7 +54,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 45.5d
+			x: 56.0d
 			y: 0.0d
 		}
 		{
@@ -62,7 +62,7 @@
 			image: "abza:textures/quests/ores_t5.png"
 			rotation: 0.0d
 			width: 3.85d
-			x: 22.75d
+			x: 28.0d
 			y: 8.18d
 		}
 	]
@@ -74,7 +74,7 @@
 			description: [
 				"{image:abza:textures/environment/cinder.png width:48 height:48}"
 				""
-				"&cHot (2), no air, always night.&r No sun: &eHeat Generators&r on lava give the most here."
+				"&cHot (2), no air, always night.&r No sun: &eHeat Generators&r run on its lava."
 			]
 			icon: {
 				id: "ftbquests:custom_icon"
@@ -107,6 +107,8 @@
 		}
 		{
 			description: [
+				"&aTake a stock of amethyst with you.&r Every gun from here on needs it, and only Cinder has it."
+				""
 				"&6&lOstrum&r: y -40 to 64"
 				"&eAmethyst&r: in geodes"
 				""
@@ -130,7 +132,7 @@
 				}
 			]
 			title: "Cinder's Ores"
-			x: 9.1d
+			x: 11.2d
 			y: -2.62d
 		}
 		{
@@ -150,12 +152,12 @@
 				}
 			]
 			title: "Ostrum Crystal"
-			x: 18.2d
+			x: 22.4d
 			y: -2.62d
 		}
 		{
 			description: [
-				"The Tier 5 Material Pack and every laser weapon take it. &aKeep one&r for &efusion&r."
+				"The Tier 5 Material Pack and every laser weapon take it. &aKeep some&r for &efusion&r and for later tiers' sights and lasers."
 			]
 			icon: "abza:eye_lens"
 			id: "27FFB9B14C8B6F34"
@@ -168,7 +170,7 @@
 				}
 			]
 			title: "eYe Lens"
-			x: 27.3d
+			x: 33.6d
 			y: -2.62d
 		}
 		{
@@ -189,7 +191,7 @@
 				}
 			]
 			title: "Tier 5 Material Pack"
-			x: 36.4d
+			x: 44.8d
 			y: -2.62d
 		}
 		{
@@ -239,7 +241,7 @@
 		}
 		{
 			description: [
-				"&eDeposit&r empties the pack into the container you open."
+				"&aSneak and right-click&r a container with the pack in hand: &eDeposit&r empties the pack into it."
 			]
 			icon: "sophisticatedbackpacks:deposit_upgrade"
 			id: "478E802AA7C0F470"
@@ -311,16 +313,17 @@
 			description: [
 				"&ePistols&r: Ember, Firebrand"
 				"&eSubmachine guns&r: Tinder"
-				"&eRifles&r: Pyre, Kiln, Crucible"
+				"&eRifles&r: Kiln"
 				"&eShotguns&r: Caldera"
 				"&eSniper rifles&r: Flashpoint"
 				"&eMachine guns&r: Bellows"
+				"&eLaunchers&r: Crucible"
 			]
 			icon: {
 				id: "tacz:modern_kinetic_gun"
 				Count: 1b
 				tag: {
-					GunId: "tacz:qbz_95"
+					GunId: "abza:kiln"
 				}
 			}
 			id: "4DC152D7CCEE2CA4"
@@ -333,7 +336,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:m9a4"
+							GunId: "abza:ember"
 						}
 					}
 					id: "0CB28408108B44D4"
@@ -341,7 +344,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m9a4\"})nbt(fuzzy:{GunId:\"tacz:taurus500\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:ember\"})nbt(fuzzy:{GunId:\"abza:firebrand\"}))"
 						}
 					}
 					title: "A pistol"
@@ -352,7 +355,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:ump45"
+							GunId: "abza:tinder"
 						}
 					}
 					id: "7F683F2C3083A351"
@@ -360,7 +363,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:ump45\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:tinder\"}))"
 						}
 					}
 					title: "A submachine gun"
@@ -371,7 +374,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:qbz_95"
+							GunId: "abza:kiln"
 						}
 					}
 					id: "7CB4F8B43DC72F09"
@@ -379,7 +382,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:qbz_95\"})nbt(fuzzy:{GunId:\"tacz:scar_l\"})nbt(fuzzy:{GunId:\"tacz:scar_h\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:kiln\"}))"
 						}
 					}
 					title: "A rifle"
@@ -390,7 +393,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:db_long"
+							GunId: "abza:caldera"
 						}
 					}
 					id: "2DE6817D0BBCB18A"
@@ -398,7 +401,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:db_long\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:caldera\"}))"
 						}
 					}
 					title: "A shotgun"
@@ -409,7 +412,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:ai_awp"
+							GunId: "abza:flashpoint"
 						}
 					}
 					id: "382EBCB387828A7D"
@@ -417,7 +420,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:ai_awp\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:flashpoint\"}))"
 						}
 					}
 					title: "A sniper rifle"
@@ -428,7 +431,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:m249"
+							GunId: "abza:bellows"
 						}
 					}
 					id: "36367AC6957F932F"
@@ -436,10 +439,29 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m249\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:bellows\"}))"
 						}
 					}
 					title: "A machine gun"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "abza:crucible"
+						}
+					}
+					id: "73231367DA86EFF0"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:crucible\"}))"
+						}
+					}
+					title: "A launcher"
 					type: "item"
 				}
 			]
@@ -449,7 +471,184 @@
 		}
 		{
 			description: [
-				"A shell or missile and a world's metal in Mekanism's &eCombiner&r: harder-hitting rounds for the planets' vehicles."
+				"Made of &eostrum&r and gunpowder."
+			]
+			icon: {
+				id: "tacz:ammo"
+				Count: 1b
+				tag: {
+					AmmoId: "abza:cinder_rifle"
+				}
+			}
+			id: "6DEF03CBF431A20B"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "tacz:ammo"
+						Count: 1b
+						tag: {
+							AmmoId: "abza:cinder_rifle"
+						}
+					}
+					id: "0FDF91568FC279AE"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:ammo)or(nbt(fuzzy:{AmmoId:\"abza:cinder_pistol\"})nbt(fuzzy:{AmmoId:\"abza:cinder_rifle\"})nbt(fuzzy:{AmmoId:\"abza:cinder_heavy\"})nbt(fuzzy:{AmmoId:\"abza:cinder_shell\"})nbt(fuzzy:{AmmoId:\"abza:cinder_rocket\"}))"
+						}
+					}
+					title: "Any Tier 5 round"
+					type: "item"
+				}
+			]
+			title: "Tier 5 Ammo"
+			x: 21.0d
+			y: 2.62d
+		}
+		{
+			description: [
+				"A trader at the camp sells them."
+			]
+			icon: {
+				id: "tacz:attachment"
+				Count: 1b
+				tag: {
+					AttachmentId: "abza:t5_scope"
+				}
+			}
+			id: "6734D25ED6CB4E33"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t5_scope"
+						}
+					}
+					id: "27B12B87C6D35BFE"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t5_scope\"}))"
+						}
+					}
+					title: "Peephole Scope"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t5_stock"
+						}
+					}
+					id: "05ED685FFD52F7B1"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t5_stock\"}))"
+						}
+					}
+					title: "Horseshoe Stock"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t5_laser"
+						}
+					}
+					id: "5F855179C2E51C11"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t5_laser\"}))"
+						}
+					}
+					title: "Pilot Light Laser"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t5_muzzle"
+						}
+					}
+					id: "30CF0824C982F304"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t5_muzzle\"}))"
+						}
+					}
+					title: "Cutting Torch"
+					type: "item"
+				}
+			]
+			title: "Tier 5 Attachments"
+			x: 24.5d
+			y: 2.62d
+		}
+		{
+			description: [
+				"The &eFlint&r is fast. The &eStoker&r is slow and hits everything in front of you."
+			]
+			icon: {
+				id: "lrtactical:melee"
+				Count: 1b
+				tag: {
+					MeleeWeaponId: "abza:stoker"
+				}
+			}
+			id: "545E733B3D222CA5"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "lrtactical:melee"
+						Count: 1b
+						tag: {
+							MeleeWeaponId: "abza:stoker"
+						}
+					}
+					id: "4BEA4F4F643EBB40"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(lrtactical:melee)or(nbt(fuzzy:{MeleeWeaponId:\"abza:flint\"})nbt(fuzzy:{MeleeWeaponId:\"abza:stoker\"}))"
+						}
+					}
+					title: "Either one"
+					type: "item"
+				}
+			]
+			title: "Tier 5 Melee"
+			x: 28.0d
+			y: 2.62d
+		}
+		{
+			description: [
+				"A shell or missile and a world's metal in Mekanism's &eCombiner&r. The vehicles you have fire them, and each world's hit &etwice as hard&r as the last one's."
 			]
 			icon: "abza:cinder_large_ap_shell"
 			id: "274E0A79A1525D39"
@@ -464,7 +663,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "or(item(abza:cinder_small_he_shell)item(abza:cinder_medium_he_shell)item(abza:cinder_large_ap_shell)item(abza:cinder_medium_aa_missile)item(abza:cinder_small_bomb)item(abza:cinder_medium_bomb))"
+							"ftbfiltersystem:filter": "or(item(abza:cinder_small_ap_shell)item(abza:cinder_small_he_shell)item(abza:cinder_small_aa_shell)item(abza:cinder_medium_ap_shell)item(abza:cinder_medium_he_shell)item(abza:cinder_large_ap_shell)item(abza:cinder_large_he_shell)item(abza:cinder_small_rocket)item(abza:cinder_medium_aa_missile)item(abza:cinder_medium_ag_missile)item(abza:cinder_large_ag_missile)item(abza:cinder_small_bomb)item(abza:cinder_medium_bomb)item(abza:cinder_large_bomb)item(abza:eden_small_ap_shell)item(abza:eden_small_he_shell)item(abza:eden_small_aa_shell)item(abza:eden_medium_ap_shell)item(abza:eden_medium_he_shell)item(abza:eden_large_ap_shell)item(abza:eden_large_he_shell)item(abza:eden_small_rocket)item(abza:eden_medium_aa_missile)item(abza:eden_medium_ag_missile)item(abza:eden_large_ag_missile)item(abza:eden_small_bomb)item(abza:eden_medium_bomb)item(abza:eden_large_bomb)item(abza:umbra_small_ap_shell)item(abza:umbra_small_he_shell)item(abza:umbra_small_aa_shell)item(abza:umbra_medium_ap_shell)item(abza:umbra_medium_he_shell)item(abza:umbra_large_ap_shell)item(abza:umbra_large_he_shell)item(abza:umbra_small_rocket)item(abza:umbra_medium_aa_missile)item(abza:umbra_medium_ag_missile)item(abza:umbra_large_ag_missile)item(abza:umbra_small_bomb)item(abza:umbra_medium_bomb)item(abza:umbra_large_bomb)item(abza:interloper_small_ap_shell)item(abza:interloper_small_he_shell)item(abza:interloper_small_aa_shell)item(abza:interloper_medium_ap_shell)item(abza:interloper_medium_he_shell)item(abza:interloper_large_ap_shell)item(abza:interloper_large_he_shell)item(abza:interloper_small_rocket)item(abza:interloper_medium_aa_missile)item(abza:interloper_medium_ag_missile)item(abza:interloper_large_ag_missile)item(abza:interloper_small_bomb)item(abza:interloper_medium_bomb)item(abza:interloper_large_bomb))"
 						}
 					}
 					title: "Any planet shell"
@@ -472,7 +671,7 @@
 				}
 			]
 			title: "Planet Shells"
-			x: 21.0d
+			x: 31.5d
 			y: 2.62d
 		}
 		{
@@ -506,14 +705,16 @@
 				}
 			]
 			title: "A Tier 5 Vehicle"
-			x: 24.5d
+			x: 35.0d
 			y: 2.62d
 		}
 		{
 			description: [
-				"Cinder's final boss: &e+25 max health&r for everyone who deals a tenth of its health."
+				"Cinder's final boss: &e+25 max health&r for everyone who deals a tenth of its health, and the &eMagma Chamber&r, which &enobody sells or makes&r."
 				""
 				"&eLena&r, at the camp, tells you where it is once you bring the first specimens she asks for."
+				""
+				"A shield in your &emain hand&r &estops its blast&r if you face it."
 			]
 			icon: "the_eyes_are_back:destroyer_spawn_egg"
 			id: "5550F549DC9A84EA"
@@ -530,12 +731,12 @@
 				}
 			]
 			title: "The Destroyer"
-			x: 28.0d
+			x: 38.5d
 			y: 2.62d
 		}
 		{
 			description: [
-				"Holds oxygen, like the space suits."
+				"For &eEden&r: heat protection 1, and it holds oxygen like the space suits. &cOn Cinder you overheat in it&r, so keep the Netherite Space Suit on here."
 			]
 			icon: "trol_armor:mk_1_chestplate"
 			id: "4BCD6E22E75B9545"
@@ -568,7 +769,7 @@
 				}
 			]
 			title: "Super Earth Armour"
-			x: 31.5d
+			x: 42.0d
 			y: 2.62d
 		}
 		{
@@ -587,7 +788,7 @@
 				}
 			]
 			title: "Level 3 Rocket"
-			x: 35.0d
+			x: 45.5d
 			y: 2.62d
 		}
 		{
@@ -605,7 +806,7 @@
 				}
 			]
 			title: "Lithium Fuel"
-			x: 38.5d
+			x: 49.0d
 			y: 2.62d
 		}
 		{
@@ -634,12 +835,16 @@
 				}
 			]
 			title: "Work on Cinder"
-			x: 42.0d
+			x: 52.5d
 			y: 2.62d
 		}
 		{
 			description: [
 				"Ends &cAshen Gaze&r in Cinder for you, &afor good&r."
+				""
+				"&eeYe Virus&r, the antigen: from eYe Soul Essence, dropped by &emini-bosses&r"
+				"&eCrystallin&r: from eYe"
+				"&eMyelin&r: from Nerve String"
 			]
 			icon: "abza:vaccine_t5"
 			id: "2835C840EE1EF73C"
@@ -653,7 +858,7 @@
 				}
 			]
 			title: "Ashen Gaze Vaccine"
-			x: 45.5d
+			x: 56.0d
 			y: 0.0d
 		}
 	]

@@ -11,19 +11,22 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x2 chunk building. Uncommon in Eden's cities."
+      "text": "$(num)3x2$() chunk building. Uncommon in Eden's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)A $(l:creatures/flesh_howler)Flesh Howler$().$(li)A $(l:creatures/flesh_hunter_two)Flesh Hunter Two$()."
+      "text": "$(li)A $(l:creatures/flesh_howler)$(mob)Flesh Howler$().$(li)A $(l:creatures/flesh_hunter_two)$(mob)Flesh Hunter Two$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t6,abza:amber_vial,superbwarfare:legendary_blueprint_data_chip,the_flesh_that_hates:spinal_cord",
-      "link_recipe": false,
+      "type": "patchouli:icons_5",
       "title": "Notable loot",
-      "text": "Lots of calorite. Sometimes a health vial, an amber vial, specimens or data chips."
+      "item1": "abza:health_vial_t6",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:legendary_blueprint_data_chip",
+      "item4": "the_flesh_that_hates:mutant_hand",
+      "item5": "ad_astra:calorite_ingot",
+      "text": "Lots of $(item)calorite$(). Sometimes a $(item)health vial$(), an $(item)amber vial$(), $(item)specimens$() or $(item)data chips$()."
     }
   ]
 }

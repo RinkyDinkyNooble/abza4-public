@@ -1,0 +1,14 @@
+{
+  "name": "Other effects",
+  "icon": "minecraft:honey_bottle",
+  "category": "patchouli:food",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:icons_1",
+      "title": "Other effects",
+      "item1": "minecraft:honey_bottle",
+      "text": "$(li)$(item)Honey Bottle$(): clears Poison."
+    }
+  ]
+}

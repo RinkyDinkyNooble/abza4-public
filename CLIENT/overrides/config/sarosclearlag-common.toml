@@ -4,9 +4,9 @@
 	autoCleanEnabled = true
 	#Interval in seconds between automatic clears (default: 300 = 5 minutes)
 	#Range: 30 ~ 3600
-	autoCleanInterval = 900
+	autoCleanInterval = 1200
 	#Show warning messages before clearing entities
-	showWarnings = true
+	showWarnings = false
 	#Time in seconds before clear to show warnings (default: 30)
 	#Range: 5 ~ 120
 	warningTime = 10
@@ -45,11 +45,11 @@
 	protectLeashedEntities = true
 	#Radius around players where entities are protected (0 to disable)
 	#Range: 0 ~ 128
-	protectionRadiusPlayers = 4
+	protectionRadiusPlayers = 16
 
 [Messages]
 	#Broadcast a message to all players when entities are cleared
-	broadcastClearMessage = true
+	broadcastClearMessage = false
 	#Message shown after clearing entities. Use {count} for entity count.
 	clearMessage = "§a[Clearlag] Cleared {count} entities!"
 	#Warning message shown before clearing. Use {time} for seconds remaining.

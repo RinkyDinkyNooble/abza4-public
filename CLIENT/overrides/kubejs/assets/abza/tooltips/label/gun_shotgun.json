@@ -9,35 +9,31 @@
     "terms": [
       {
         "type": "obscure_tooltips:nbt",
+        "nbt": "{GunId:\"abza:caldera\"}"
+      },
+      {
+        "type": "obscure_tooltips:nbt",
         "nbt": "{GunId:\"abza:frogmouth\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"applied_armorer:moritz_shotgun_sg914\"}"
+        "nbt": "{GunId:\"abza:hogweed\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:aa12\"}"
+        "nbt": "{GunId:\"abza:javelina\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:db_long\"}"
+        "nbt": "{GunId:\"abza:mattock\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:db_short\"}"
+        "nbt": "{GunId:\"abza:peavey\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:m1014\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:m870\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:spas_12\"}"
+        "nbt": "{GunId:\"abza:retractor\"}"
       }
     ]
   }

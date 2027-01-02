@@ -1,0 +1,8 @@
+{
+  "weight": 0.3,
+  "recoil": {
+    "pitch": {"multiplier": 1.05},
+    "yaw": {"multiplier": 1.05}
+  },
+  "head_shot": {"addend": 0.15}
+}

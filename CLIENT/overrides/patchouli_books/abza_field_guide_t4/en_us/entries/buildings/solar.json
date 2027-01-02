@@ -11,12 +11,13 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Common in the Moon's bases."
+      "text": "$(num)1x1$() chunk building. Common in the Moon's bases."
     },
     {
-      "type": "patchouli:text",
+      "type": "patchouli:icons_1",
       "title": "Notable loot",
-      "text": "Parts."
+      "item1": "mekanism:energy_tablet",
+      "text": "$(item)Parts$()."
     }
   ]
 }

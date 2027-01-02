@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "mode": "IN_PROGRESS",
+  "anchor": "TOP_LEFT",
+  "offsetX": 4,
+  "offsetY": 4,
+  "scalePercent": 75,
+  "maxQuests": 3,
+  "bgAlphaPercent": 40,
+  "hideCompletedTasks": true,
+  "showIcons": true,
+  "showUnclaimedRewards": false,
+  "hiddenQuestIds": [],
+  "hiddenChapterIds": []
+}

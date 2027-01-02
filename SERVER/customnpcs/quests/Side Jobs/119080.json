@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Three dressings",
-    "Text": "The quiet one aboard Prospero was sent ashore for dressings once, with four others, and came back without. Bring three field dressings, so that they can hand them in.",
+    "Text": "The quiet one aboard Prospero was sent ashore for dressings once, with four others, and came back without. Bring three field dressings, so that they can hand them in.
+
+Difficulty: Easy (Tier 1)",
     "CompleteText": "Three. (They look at each one, and put it under their arm.) Right. I'll take them to her. (They get as far as the door.) I said we'd be an hour. This is for you. It was for whoever got them.",
     "CompleterNpc": "",
     "NextQuestId": -1,

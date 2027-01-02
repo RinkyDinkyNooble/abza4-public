@@ -10,17 +10,34 @@
       "scale": 1.026,
       "offset": -0.47,
       "name": "Deathworm",
-      "text": "A Tier 2 creature. 20 health, no armour."
+      "text": "A Tier 2 creature. $(num)20$() health, no armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)Spawns across Tier 2's land, day or night, within 64 blocks of you.$(li)Comes alone or in pairs.$(li)Can turn up in any building.$(li)Sometimes in the streets."
+      "text": "$(li)Spawns across Tier 2's land, day or night, within $(num)64$() blocks of you.$(li)Comes alone or in pairs.$(li)Can turn up in any building.$(li)Sometimes in the streets."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Turns into a $(l:creatures/vile)Vile Entity$() after 40 seconds.$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+      "text": "$(li)Turns into a $(l:creatures/vile)$(mob)Vile Entity$() after $(num)40$() seconds.$(li)Kind: Small.$(li)Takes $(num)50%$() more damage from shotguns and melee.$(li)Takes $(num)40%$() less damage from sniper rifles."
+    },
+    {
+      "type": "patchouli:icons_12",
+      "title": "Drops",
+      "item1": "prionmod:meat",
+      "item2": "prionmod:infbone",
+      "item3": "prionmod:liver",
+      "item4": "prionmod:heart",
+      "item5": "prionmod:intestines",
+      "item6": "prionmod:stomach",
+      "item7": "prionmod:organ_mixture",
+      "item8": "prionmod:preservedbone",
+      "item9": "tacz:ammo{AmmoId:\"abza:snow_pistol\"}",
+      "item10": "tacz:ammo{AmmoId:\"abza:snow_rifle\"}",
+      "item11": "tacz:ammo{AmmoId:\"abza:snow_shell\"}",
+      "item12": "tacz:ammo{AmmoId:\"abza:snow_heavy\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Infected Meat$().$(li)Sometimes: $(item)Infected Bone$().$(li)Rarely: a specimen."
     }
   ]
 }

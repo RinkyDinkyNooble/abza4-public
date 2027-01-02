@@ -14,8 +14,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 65.33d
-			x: 28.0d
+			width: 69.42d
+			x: 29.75d
 			y: -5.25d
 		}
 		{
@@ -25,8 +25,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 65.33d
-			x: 28.0d
+			width: 69.42d
+			x: 29.75d
 			y: 0.0d
 		}
 		{
@@ -36,8 +36,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 65.33d
-			x: 28.0d
+			width: 69.42d
+			x: 29.75d
 			y: 5.25d
 		}
 		{
@@ -59,7 +59,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 56.0d
+			x: 59.5d
 			y: 0.0d
 		}
 		{
@@ -67,7 +67,7 @@
 			image: "abza:textures/quests/ores_t1.png"
 			rotation: 0.0d
 			width: 10.0d
-			x: 28.0d
+			x: 29.75d
 			y: 10.74d
 		}
 	]
@@ -81,12 +81,10 @@
 				""
 				"&cEvery 4th night&r of your play time, at midnight, a horde comes for you. &cThe first is tonight.&r Light won't stop it. &aWalls will.&r"
 				""
-				"Final bosses and &eHealth Vials&r raise your max health for good. Each death costs &c5%&r of what you've earned, never below half; &eBlood Packs&r give it back."
+				"Final bosses and &eHealth Vials&r raise your max health for good. Each death costs &c5%&r of what you've earned, never below half; &eBlood Packs&r give it back. &aYou keep what you carry when you die.&r"
 				""
 				"&7No starter kit? Run &e/sk choose&7."
 				"{@pagebreak}"
-				"An &eAmmo Box&r holds one round type. &aRight-click rounds&r with it to fill it, an &aempty slot&r to take rounds out."
-				""
 				"A &eNutritional Liquifier&r turns any food into paste for a &eCanteen&r."
 				""
 				"A destroyed vehicle &ckills everyone aboard&r. Helicopters take damage landing faster than &e8 m/s&r."
@@ -137,14 +135,14 @@
 				}
 			]
 			title: "Come Aboard"
-			x: 4.0d
+			x: 4.25d
 			y: -5.25d
 		}
 		{
 			description: [
-				"Every container holds &eyour own loot&r: it &cnever refills&r, and &can explosion destroys it&r."
+				"Every player finds &etheir own loot&r in a chest. What's in furniture goes to &ewhoever opens it first&r."
 				""
-				"&cNo recipe makes food.&r Find it, buy it, or farm it and eat it raw."
+				"Nothing &crefills&r, and &can explosion can destroy furniture&r with everything in it."
 			]
 			icon: "minecraft:chest"
 			id: "27D7FD0DABD66696"
@@ -154,26 +152,26 @@
 					icon: "minecraft:chest"
 					id: "410B804C93B04B3E"
 					stat: "lootr:looted_stat"
-					title: "Open 10 containers"
+					title: "Open 10 chests"
 					type: "stat"
 					value: 10
 				}
 			]
 			title: "Scavenge"
-			x: 8.0d
+			x: 8.5d
 			y: -5.25d
 		}
 		{
 			description: [
 				"Headshots do &e2×&r damage. A gun one tier behind needs &e2×&r the shots."
 				""
-				"Creatures drop rounds for &eyour gun&r first. &cExplosion kills drop nothing.&r"
+				"Creatures drop &etheir own tier's rounds&r, your gun's first. &cCommon creatures killed by an explosion drop nothing.&r"
 			]
 			icon: {
 				id: "tacz:modern_kinetic_gun"
 				Count: 1b
 				tag: {
-					GunId: "tacz:glock_17"
+					GunId: "abza:trowel"
 				}
 			}
 			id: "0B17A9EB822A9ADF"
@@ -184,7 +182,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:glock_17"
+							GunId: "abza:trowel"
 						}
 					}
 					id: "6F54E8389AC14523"
@@ -194,7 +192,7 @@
 				}
 			]
 			title: "First Blood"
-			x: 12.0d
+			x: 12.75d
 			y: -5.25d
 		}
 		{
@@ -226,7 +224,7 @@
 				}
 			]
 			title: "Patch Up"
-			x: 16.0d
+			x: 17.0d
 			y: -5.25d
 		}
 		{
@@ -244,7 +242,7 @@
 				}
 			]
 			title: "The Hearth"
-			x: 20.0d
+			x: 21.25d
 			y: -5.25d
 		}
 		{
@@ -272,12 +270,12 @@
 				}
 			]
 			title: "Barbed Wire and Traps"
-			x: 24.0d
+			x: 25.5d
 			y: -5.25d
 		}
 		{
 			description: [
-				"The next comes &e4 nights&r later, and each one in a region is &cbigger&r than the last."
+				"The next comes &e4 nights&r later, and each one in a region is &charder&r than the last. &eInes&r knows when it comes."
 				""
 				"Your &e10th&r, &e25th&r, &e50th&r and &e100th&r are &cfar worse&r."
 			]
@@ -295,7 +293,7 @@
 				}
 			]
 			title: "Hold the Night"
-			x: 28.0d
+			x: 29.75d
 			y: -5.25d
 		}
 		{
@@ -321,7 +319,7 @@
 				}
 			]
 			title: "Dollars"
-			x: 32.0d
+			x: 34.0d
 			y: -5.25d
 		}
 		{
@@ -341,7 +339,7 @@
 				}
 			]
 			title: "First Trade"
-			x: 36.0d
+			x: 38.25d
 			y: -5.25d
 		}
 		{
@@ -354,7 +352,7 @@
 				id: "tacz:attachment"
 				Count: 1b
 				tag: {
-					AttachmentId: "tacz:laser_nightstick"
+					AttachmentId: "abza:t2_laser"
 				}
 			}
 			id: "658057CDC55B0AF3"
@@ -367,7 +365,7 @@
 						id: "tacz:attachment"
 						Count: 1b
 						tag: {
-							AttachmentId: "tacz:laser_nightstick"
+							AttachmentId: "abza:t2_laser"
 						}
 					}
 					id: "265EB122F240D1AE"
@@ -380,7 +378,7 @@
 						id: "tacz:attachment"
 						Count: 1b
 						tag: {
-							AttachmentId: "tacz:laser_nightstick"
+							AttachmentId: "abza:t2_laser"
 						}
 					}
 					id: "439BAA80BAED4BF3"
@@ -393,7 +391,7 @@
 						id: "tacz:attachment"
 						Count: 1b
 						tag: {
-							AttachmentId: "tacz:laser_nightstick"
+							AttachmentId: "abza:t2_laser"
 						}
 					}
 					id: "7CDEFF993467A34B"
@@ -406,7 +404,7 @@
 						id: "tacz:attachment"
 						Count: 1b
 						tag: {
-							AttachmentId: "tacz:laser_nightstick"
+							AttachmentId: "abza:t2_laser"
 						}
 					}
 					id: "1F5F09F0E680E671"
@@ -419,7 +417,7 @@
 						id: "tacz:attachment"
 						Count: 1b
 						tag: {
-							AttachmentId: "tacz:laser_nightstick"
+							AttachmentId: "abza:t2_laser"
 						}
 					}
 					id: "725158D7C33CB88D"
@@ -432,7 +430,7 @@
 						id: "tacz:attachment"
 						Count: 1b
 						tag: {
-							AttachmentId: "tacz:laser_nightstick"
+							AttachmentId: "abza:t2_laser"
 						}
 					}
 					id: "4F9C326DB2A85049"
@@ -442,16 +440,16 @@
 				}
 			]
 			title: "The Crew's Orders"
-			x: 40.0d
+			x: 42.5d
 			y: -5.25d
 		}
 		{
 			description: [
-				"A keypad's code is written down &esomewhere in the same building&r. Every building and every world has its own codes."
+				"A keypad's code is usually written down &esomewhere in the same building&r. Every building and every world has its own codes."
 				""
 				"Safes and drug stores can hold a &eHealth Vial&r, or an &eAmber Vial&r, which raises max hunger."
 				""
-				"A keycard reader takes its level &eor higher&r; its keycard lies in its building."
+				"A keycard opens only &eits own lock&r, and usually lies in the same building."
 			]
 			icon: "securitycraft:keypad_chest"
 			id: "3813309949AD75DA"
@@ -468,7 +466,7 @@
 				}
 			]
 			title: "Locked Doors"
-			x: 44.0d
+			x: 46.75d
 			y: -5.25d
 		}
 		{
@@ -490,7 +488,7 @@
 				}
 			]
 			title: "Air Drops"
-			x: 48.0d
+			x: 51.0d
 			y: -5.25d
 		}
 		{
@@ -499,7 +497,7 @@
 				""
 				"&eBram&r, on Prospero, knows where the nearest one is."
 				""
-				"&cFinal bosses take 10% from plain bullets.&r Use &earmour-piercing rounds&r, &eexplosives&r or &evehicle weapons&r. Bosses &cheal&r when left alone."
+				"&cFinal bosses take 10% from plain bullets.&r Use &eexplosives&r or &evehicle weapons&r; melee does about half. Bosses &cheal&r when left alone."
 			]
 			icon: "minecraft:zombie_head"
 			id: "7D8E75D64CE6664E"
@@ -516,7 +514,7 @@
 				}
 			]
 			title: "The Museum"
-			x: 52.0d
+			x: 55.25d
 			y: -5.25d
 		}
 		{
@@ -610,6 +608,46 @@
 			y: 0.0d
 		}
 		{
+			description: [
+				"&eTeddy&r, on Prospero, sells it. It shows how every machine, gas and vaccine is made, step by step."
+			]
+			icon: {
+				id: "patchouli:guide_book"
+				Count: 1b
+				tag: {
+					"patchouli:book": "patchouli:abza_mekanism"
+				}
+			}
+			id: "1741E7D0DED86D00"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "patchouli:guide_book"
+						Count: 1b
+						tag: {
+							"patchouli:book": "patchouli:abza_mekanism"
+						}
+					}
+					id: "550E9650D875215B"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(patchouli:guide_book)nbt(fuzzy:{\"patchouli:book\":\"patchouli:abza_mekanism\"})"
+						}
+					}
+					title: "The Mekanism Handbook"
+					type: "item"
+				}
+			]
+			title: "The Mekanism Handbook"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
 			dependencies: [
 				"325D8F8FE18948C0"
 			]
@@ -624,7 +662,7 @@
 				}
 			]
 			title: "Metallurgic Infuser"
-			x: 10.5d
+			x: 14.0d
 			y: 0.0d
 		}
 		{
@@ -639,7 +677,7 @@
 				}
 			]
 			title: "Infused Alloy"
-			x: 14.0d
+			x: 17.5d
 			y: 0.0d
 		}
 		{
@@ -654,7 +692,7 @@
 				}
 			]
 			title: "Steel"
-			x: 17.5d
+			x: 21.0d
 			y: 0.0d
 		}
 		{
@@ -669,7 +707,7 @@
 				}
 			]
 			title: "Basic Control Circuit"
-			x: 21.0d
+			x: 24.5d
 			y: 0.0d
 		}
 		{
@@ -692,7 +730,7 @@
 				}
 			]
 			title: "Crusher and Smelter"
-			x: 24.5d
+			x: 28.0d
 			y: 0.0d
 		}
 		{
@@ -714,7 +752,7 @@
 				}
 			]
 			title: "Bio-Generator"
-			x: 28.0d
+			x: 31.5d
 			y: 0.0d
 		}
 		{
@@ -729,7 +767,7 @@
 				}
 			]
 			title: "Cables and Storage"
-			x: 31.5d
+			x: 35.0d
 			y: 0.0d
 		}
 		{
@@ -752,7 +790,7 @@
 				}
 			]
 			title: "Enrichment Chamber"
-			x: 35.0d
+			x: 38.5d
 			y: 0.0d
 		}
 		{
@@ -778,7 +816,7 @@
 				}
 			]
 			title: "Dust: Ore Stage 1"
-			x: 38.5d
+			x: 42.0d
 			y: 0.0d
 		}
 		{
@@ -806,7 +844,7 @@
 				}
 			]
 			title: "Speed and Energy Upgrades"
-			x: 42.0d
+			x: 45.5d
 			y: 0.0d
 		}
 		{
@@ -826,7 +864,7 @@
 				}
 			]
 			title: "Factories"
-			x: 45.5d
+			x: 49.0d
 			y: 0.0d
 		}
 		{
@@ -844,12 +882,12 @@
 				}
 			]
 			title: "Configurator"
-			x: 49.0d
+			x: 52.5d
 			y: 0.0d
 		}
 		{
 			description: [
-				"Every Tier 1 gun but the &eThresher&r needs some, and every vehicle."
+				"Every Tier 1 gun but the &eThresher&r needs some, and every attachment &etwo&r."
 			]
 			icon: "superbwarfare:common_material_pack"
 			id: "4E3FE1396CE556F0"
@@ -862,7 +900,7 @@
 				}
 			]
 			title: "Tier 1 Material Pack"
-			x: 52.5d
+			x: 56.0d
 			y: 0.0d
 		}
 		{
@@ -888,7 +926,7 @@
 				}
 			]
 			title: "A Backpack"
-			x: 3.73d
+			x: 3.5d
 			y: 5.25d
 		}
 		{
@@ -913,27 +951,28 @@
 				}
 			]
 			title: "Backpack Upgrades"
-			x: 7.47d
+			x: 7.0d
 			y: 5.25d
 		}
 		{
 			description: [
-				"&eRifles&r and &esniper rifles&r do more damage to armoured creatures, &eshotguns&r and &esubmachine guns&r to fast ones, &emachine guns&r to ones that fly or never move, and &epistols&r to ones that burst."
+				"&eRifles&r and &esniper rifles&r do more damage to armoured creatures, &eshotguns&r and &esubmachine guns&r to fast ones, &emachine guns&r to ones that fly or never move, &epistols&r to ones that burst, and &elaunchers&r to big ones and ones that never move."
 				""
 				"The &eField Guide&r shows what does more and less damage to each creature."
 				""
-				"&ePistols&r: .22 Model 943 Revolver, Glock 17, CZ 75, M1911"
-				"&eSubmachine guns&r: UZI"
+				"&ePistols&r: Trowel, Sickle"
+				"&eSubmachine guns&r: Flail"
 				"&eRifles&r: Harrow"
-				"&eShotguns&r: M870, DB-2 Durin"
-				"&eSniper rifles&r: Springfield 1873 Trapdoor Rifle"
+				"&eShotguns&r: Mattock"
+				"&eSniper rifles&r: Pitchfork"
 				"&eMachine guns&r: Thresher"
+				"&eLaunchers&r: Post Driver"
 			]
 			icon: {
 				id: "tacz:modern_kinetic_gun"
 				Count: 1b
 				tag: {
-					GunId: "tacz:spr15hb"
+					GunId: "abza:harrow"
 				}
 			}
 			id: "1062E1DE43358FFF"
@@ -946,26 +985,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:taurus943"
-						}
-					}
-					id: "353A42A7BAE85426"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						Count: 1b
-						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:taurus943\"})nbt(fuzzy:{GunId:\"tacz:glock_17\"})nbt(fuzzy:{GunId:\"tacz:cz75\"})nbt(fuzzy:{GunId:\"tacz:m1911\"}))"
-						}
-					}
-					title: "A pistol"
-					type: "item"
-				}
-				{
-					icon: {
-						id: "tacz:modern_kinetic_gun"
-						Count: 1b
-						tag: {
-							GunId: "tacz:uzi"
+							GunId: "abza:flail"
 						}
 					}
 					id: "65880E399F8D8CF6"
@@ -973,7 +993,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:uzi\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:flail\"}))"
 						}
 					}
 					title: "A submachine gun"
@@ -984,7 +1004,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:spr15hb"
+							GunId: "abza:harrow"
 						}
 					}
 					id: "2FD75CF6C8824814"
@@ -992,7 +1012,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:spr15hb\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:harrow\"}))"
 						}
 					}
 					title: "A rifle"
@@ -1003,7 +1023,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:m870"
+							GunId: "abza:mattock"
 						}
 					}
 					id: "16524D5D47F91C68"
@@ -1011,7 +1031,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m870\"})nbt(fuzzy:{GunId:\"tacz:db_short\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:mattock\"}))"
 						}
 					}
 					title: "A shotgun"
@@ -1022,7 +1042,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:springfield1873"
+							GunId: "abza:pitchfork"
 						}
 					}
 					id: "0A2168E2A7DD57BF"
@@ -1030,7 +1050,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:springfield1873\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:pitchfork\"}))"
 						}
 					}
 					title: "A sniper rifle"
@@ -1055,14 +1075,33 @@
 					title: "A machine gun"
 					type: "item"
 				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "abza:post_driver"
+						}
+					}
+					id: "0DD44C6C7D7EDEC2"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:post_driver\"}))"
+						}
+					}
+					title: "A launcher"
+					type: "item"
+				}
 			]
 			title: "Tier 1 Guns"
-			x: 11.2d
+			x: 10.5d
 			y: 5.25d
 		}
 		{
 			description: [
-				"&aPress P.&r Each kind of gun has a &eskill tree&r of 60 points, and grows as you kill with it. Each region's creatures are worth &etwice&r the last one's."
+				"&aPress P.&r Each kind of gun but launchers has a &eskill tree&r of 60 points, and grows as you kill with it. Each region's creatures are worth &etwice&r the last one's."
 				""
 				"&cKills by vehicles, guards and explosions don't count.&r Death costs a tree nothing."
 				""
@@ -1095,13 +1134,149 @@
 				}
 			]
 			title: "Gun Skills"
-			x: 14.93d
+			x: 14.0d
+			y: 5.25d
+		}
+		{
+			description: [
+				"Every round takes it. The &eMetallurgic Infuser&r makes &e1&r from flint, or &e16&r from sulfur."
+			]
+			icon: "minecraft:gunpowder"
+			id: "431C09345B50C6C6"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "30F984C0EA138239"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+			]
+			title: "Gunpowder"
+			x: 17.5d
+			y: 5.25d
+		}
+		{
+			description: [
+				"Made of &ecopper&r and gunpowder."
+			]
+			icon: {
+				id: "tacz:ammo"
+				Count: 1b
+				tag: {
+					AmmoId: "abza:plains_rifle"
+				}
+			}
+			id: "3B379E18DAD89A85"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "tacz:ammo"
+						Count: 1b
+						tag: {
+							AmmoId: "abza:plains_pistol"
+						}
+					}
+					id: "227ADAC5F26AB852"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:ammo)or(nbt(fuzzy:{AmmoId:\"abza:plains_pistol\"}))"
+						}
+					}
+					title: "Tier 1 Pistol Ammo"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:ammo"
+						Count: 1b
+						tag: {
+							AmmoId: "abza:plains_rifle"
+						}
+					}
+					id: "7F7594FD59BD4C4D"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:ammo)or(nbt(fuzzy:{AmmoId:\"abza:plains_rifle\"}))"
+						}
+					}
+					title: "Tier 1 Rifle Ammo"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:ammo"
+						Count: 1b
+						tag: {
+							AmmoId: "abza:plains_heavy"
+						}
+					}
+					id: "744B32CE8855B878"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:ammo)or(nbt(fuzzy:{AmmoId:\"abza:plains_heavy\"}))"
+						}
+					}
+					title: "Tier 1 Heavy Ammo"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:ammo"
+						Count: 1b
+						tag: {
+							AmmoId: "abza:plains_shell"
+						}
+					}
+					id: "2A6F98E7EFE55C4E"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:ammo)or(nbt(fuzzy:{AmmoId:\"abza:plains_shell\"}))"
+						}
+					}
+					title: "Tier 1 Shotgun Ammo"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:ammo"
+						Count: 1b
+						tag: {
+							AmmoId: "abza:plains_rocket"
+						}
+					}
+					id: "443D8D4ED275D38E"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:ammo)or(nbt(fuzzy:{AmmoId:\"abza:plains_rocket\"}))"
+						}
+					}
+					title: "Tier 1 Rocket"
+					type: "item"
+				}
+			]
+			title: "Tier 1 Ammo"
+			x: 21.0d
 			y: 5.25d
 		}
 		{
 			description: [
 				"Holds &e3 stacks&r of one round type."
-				"&aRight-click rounds&r with it to fill it. Bigger boxes come with Tiers 2 and 3."
+				"&aRight-click rounds&r with it to fill it, an &aempty slot&r to take rounds out. Bigger boxes come with Tiers 2 and 3."
 			]
 			icon: {
 				id: "tacz:ammo_box"
@@ -1134,12 +1309,12 @@
 				}
 			]
 			title: "Ammo Can"
-			x: 18.67d
+			x: 24.5d
 			y: 5.25d
 		}
 		{
 			description: [
-				"The &eCrusher&r turns rounds you don't use into scrap. Scrap and one round of the kind you want make more of it."
+				"The &eCrusher&r turns rounds you don't use into scrap. Scrap and one round of the kind you want make more of it. The planets' rounds make &eRefined Ammo Scrap&r, and so does Earth's scrap in an &eEnrichment Chamber&r."
 			]
 			icon: "abza:ammo_scrap"
 			id: "24535F4C17814B0B"
@@ -1154,20 +1329,22 @@
 				}
 			]
 			title: "Ammo Scrap"
-			x: 22.4d
+			x: 28.0d
 			y: 5.25d
 		}
 		{
 			description: [
-				"Six kinds fit guns: &esights&r, &emuzzles&r, &egrips&r, &elasers&r, &estocks&r and &emagazines&r. They change damage, recoil, armour piercing and weight."
+				"A &esight&r zooms, a &esilencer&r quiets the gun, a &emagazine&r holds more rounds and a &egrip&r steadies it. &eStocks&r and &elasers&r come with Tier 2. An attachment fits &eany gun&r with its slot, of any tier."
 				""
-				"Found in &eweapon air drops&r and &epolice armouries&r. On Prospero, &eInes&r sells sights, scopes and lasers, &eTeddy&r grips and stocks, &eBram&r muzzles and magazines. They're the dearest trades in the pack."
+				"Found in &eweapon air drops&r and &epolice armouries&r. &eBram&r sells Tier 1's, and whoever sells a later tier's guns, or a trader at the same camp, sells that tier's."
+				""
+				"Or make one from two of its tier's &eMaterial Packs&r."
 			]
 			icon: {
 				id: "tacz:attachment"
 				Count: 1b
 				tag: {
-					AttachmentId: "tacz:sight_t1"
+					AttachmentId: "abza:t1_sight"
 				}
 			}
 			id: "6E2D02159253414C"
@@ -1180,7 +1357,7 @@
 						id: "tacz:attachment"
 						Count: 1b
 						tag: {
-							AttachmentId: "tacz:scope_1873_6x"
+							AttachmentId: "abza:t1_sight"
 						}
 					}
 					id: "618D5B20933A9213"
@@ -1188,10 +1365,10 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"tacz:scope_1873_6x\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_98k\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_acog_ta31\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_aug_default\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_contender\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_elcan_4x\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_hamr\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_lpvo_1_6\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_mk5hd\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_qmk152\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_retro_2x\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_standard_8x\"})nbt(fuzzy:{AttachmentId:\"tacz:scope_vudu\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_552\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_acro_pistol\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_acro_rifle\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_coyote\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_deltapoint_pistol\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_deltapoint_rifle\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_exp3\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_fastfire_pistol\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_fastfire_rifle\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_okp7\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_p90\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_pk06_pistol\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_pk06_rifle\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_rmr_dot\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_sro_dot\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_srs_02\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_t1\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_t2\"})nbt(fuzzy:{AttachmentId:\"tacz:sight_uh1\"}))"
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t1_sight\"}))"
 						}
 					}
-					title: "A sight"
+					title: "Jar Sight"
 					type: "item"
 				}
 				{
@@ -1199,7 +1376,7 @@
 						id: "tacz:attachment"
 						Count: 1b
 						tag: {
-							AttachmentId: "tacz:bayonet_6h3"
+							AttachmentId: "abza:t1_silencer"
 						}
 					}
 					id: "674255E8AE780359"
@@ -1207,10 +1384,10 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"tacz:bayonet_6h3\"})nbt(fuzzy:{AttachmentId:\"tacz:bayonet_m9\"})nbt(fuzzy:{AttachmentId:\"tacz:deagle_golden_long_barrel\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_brake_cthulhu\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_brake_cyclone_d2\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_brake_mastiff_sg\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_brake_pioneer\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_brake_timeless50\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_brake_trex\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_choke_sg\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_compensator_trident\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_silencer_knight_qd\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_silencer_mirage\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_silencer_phantom_s1\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_silencer_ptilopsis\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_silencer_sg\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_silencer_ursus\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_silencer_vulture\"})nbt(fuzzy:{AttachmentId:\"tacz:muzzle_silencer_wraith\"}))"
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t1_silencer\"}))"
 						}
 					}
-					title: "A muzzle"
+					title: "Oil Filter"
 					type: "item"
 				}
 				{
@@ -1218,7 +1395,7 @@
 						id: "tacz:attachment"
 						Count: 1b
 						tag: {
-							AttachmentId: "tacz:grip_cobra"
+							AttachmentId: "abza:t1_mag"
 						}
 					}
 					id: "53ED0FB93B7ECB39"
@@ -1226,10 +1403,10 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"tacz:grip_cobra\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_cqr\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_magpul_afg_2\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_osovets_black\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_rk0\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_rk1_b25u\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_rk6\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_se_5\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_td\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_vertical_military\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_vertical_ranger\"})nbt(fuzzy:{AttachmentId:\"tacz:grip_vertical_talon\"}))"
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t1_mag\"}))"
 						}
 					}
-					title: "A grip"
+					title: "Long Tin"
 					type: "item"
 				}
 				{
@@ -1237,7 +1414,7 @@
 						id: "tacz:attachment"
 						Count: 1b
 						tag: {
-							AttachmentId: "tacz:laser_compact"
+							AttachmentId: "abza:t1_grip"
 						}
 					}
 					id: "0295FD413B9DC0E2"
@@ -1245,53 +1422,15 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"tacz:laser_compact\"})nbt(fuzzy:{AttachmentId:\"tacz:laser_lopro\"})nbt(fuzzy:{AttachmentId:\"tacz:laser_nightstick\"})nbt(fuzzy:{AttachmentId:\"tacz:laser_peq15\"})nbt(fuzzy:{AttachmentId:\"tacz:laser_peq6\"}))"
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t1_grip\"}))"
 						}
 					}
-					title: "A laser"
-					type: "item"
-				}
-				{
-					icon: {
-						id: "tacz:attachment"
-						Count: 1b
-						tag: {
-							AttachmentId: "tacz:oem_stock_heavy"
-						}
-					}
-					id: "61B69FA8F1F17A46"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						Count: 1b
-						tag: {
-							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"tacz:oem_stock_heavy\"})nbt(fuzzy:{AttachmentId:\"tacz:oem_stock_light\"})nbt(fuzzy:{AttachmentId:\"tacz:oem_stock_tactical\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_ak12\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_carbon_bone_c5\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_heavy_spas_12\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_hk_slim_line\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_m4ss\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_militech_b5\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_moe\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_ripstock\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_sba3\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_tactical_ar\"})nbt(fuzzy:{AttachmentId:\"tacz:stock_tactical_spas_12\"}))"
-						}
-					}
-					title: "A stock"
-					type: "item"
-				}
-				{
-					icon: {
-						id: "tacz:attachment"
-						Count: 1b
-						tag: {
-							AttachmentId: "tacz:ammo_mod_fmj"
-						}
-					}
-					id: "76A5A99E01DA9162"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						Count: 1b
-						tag: {
-							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"tacz:ammo_mod_fmj\"})nbt(fuzzy:{AttachmentId:\"tacz:ammo_mod_he\"})nbt(fuzzy:{AttachmentId:\"tacz:ammo_mod_hp\"})nbt(fuzzy:{AttachmentId:\"tacz:ammo_mod_i\"})nbt(fuzzy:{AttachmentId:\"tacz:ammo_mod_slug\"})nbt(fuzzy:{AttachmentId:\"tacz:extended_mag_1\"})nbt(fuzzy:{AttachmentId:\"tacz:extended_mag_2\"})nbt(fuzzy:{AttachmentId:\"tacz:extended_mag_3\"})nbt(fuzzy:{AttachmentId:\"tacz:light_extended_mag_1\"})nbt(fuzzy:{AttachmentId:\"tacz:light_extended_mag_2\"})nbt(fuzzy:{AttachmentId:\"tacz:light_extended_mag_3\"})nbt(fuzzy:{AttachmentId:\"tacz:shotgun_extended_mag_1\"})nbt(fuzzy:{AttachmentId:\"tacz:shotgun_extended_mag_2\"})nbt(fuzzy:{AttachmentId:\"tacz:shotgun_extended_mag_3\"})nbt(fuzzy:{AttachmentId:\"tacz:sniper_extended_mag_1\"})nbt(fuzzy:{AttachmentId:\"tacz:sniper_extended_mag_2\"})nbt(fuzzy:{AttachmentId:\"tacz:sniper_extended_mag_3\"}))"
-						}
-					}
-					title: "A magazine"
+					title: "Rasp Handle"
 					type: "item"
 				}
 			]
-			title: "Gun Attachments"
-			x: 26.13d
+			title: "Tier 1 Attachments"
+			x: 31.5d
 			y: 5.25d
 		}
 		{
@@ -1311,14 +1450,14 @@
 				}
 			]
 			title: "Parachute"
-			x: 29.87d
+			x: 35.0d
 			y: 5.25d
 		}
 		{
 			description: [
-				"The &eMonitor&r flies it; it needs no energy. It carries a &emortar shell&r, an &eRPG rocket&r or a mine as a kamikaze charge, or drops grenades and mines."
+				"The &eMonitor&r flies it; it needs no energy. It carries a &emortar shell&r, an &eRPG rocket&r or a mine as a kamikaze charge, or drops &e40mm grenades&r and mines."
 				""
-				"Found from Tier 1, crafted from Tier 3."
+				"Found from Tier 1, crafted from Tier 2."
 			]
 			icon: "superbwarfare:drone"
 			id: "003AE6772B2D9179"
@@ -1338,7 +1477,7 @@
 				}
 			]
 			title: "Drone"
-			x: 33.6d
+			x: 38.5d
 			y: 5.25d
 		}
 		{
@@ -1360,7 +1499,7 @@
 				}
 			]
 			title: "Artillery Indicator"
-			x: 37.33d
+			x: 42.0d
 			y: 5.25d
 		}
 		{
@@ -1388,7 +1527,7 @@
 				}
 			]
 			title: "Mortar Shells"
-			x: 41.07d
+			x: 45.5d
 			y: 5.25d
 		}
 		{
@@ -1423,7 +1562,7 @@
 				}
 			]
 			title: "A Tier 1 Vehicle"
-			x: 44.8d
+			x: 49.0d
 			y: 5.25d
 		}
 		{
@@ -1450,7 +1589,7 @@
 				}
 			]
 			title: "Crowbar and Repair Tool"
-			x: 48.53d
+			x: 52.5d
 			y: 5.25d
 		}
 		{
@@ -1490,16 +1629,20 @@
 				}
 			]
 			title: "Cold Gear"
-			x: 52.27d
+			x: 56.0d
 			y: 5.25d
 		}
 		{
 			description: [
 				"Ends &cGrave Fever&r in the Plains for you, &afor good&r."
 				""
-				"Vaccinated, you heal by &aresting with 18+ food&r there. Its antigen comes from the region's &emini-bosses&r."
+				"&eGrave Virus&r, the antigen: from Infected Gland, dropped by &emini-bosses&r"
+				"&eGelatin&r: from Rotten Flesh"
+				"&eCalcium Phosphate&r: from Bone"
 				""
-				"&eRuth&r on Prospero wants to see one."
+				"Vaccinated, you heal by &aresting with 18+ food&r there."
+				""
+				"&eRuth&r, on Prospero, wants to see the antigen before you use it."
 			]
 			icon: "abza:vaccine_t1"
 			id: "6DD232F1C9634D89"
@@ -1513,7 +1656,7 @@
 				}
 			]
 			title: "Grave Fever Vaccine"
-			x: 56.0d
+			x: 59.5d
 			y: 0.0d
 		}
 	]

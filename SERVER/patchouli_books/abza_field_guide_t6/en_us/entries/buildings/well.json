@@ -11,19 +11,21 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x3 chunk building. Uncommon in Eden's cities."
+      "text": "$(num)3x3$() chunk building. Uncommon in Eden's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)A $(l:creatures/flesh_suffer)Flesh Suffer$()."
+      "text": "$(li)A $(l:creatures/flesh_suffer)$(mob)Flesh Suffer$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t6,abza:amber_vial,the_flesh_that_hates:rotten_jaw",
-      "link_recipe": false,
+      "type": "patchouli:icons_4",
       "title": "Notable loot",
-      "text": "Lots of medicine. Sometimes a health vial, specimens or an amber vial."
+      "item1": "abza:health_vial_t6",
+      "item2": "abza:amber_vial",
+      "item3": "the_flesh_that_hates:mutant_hand",
+      "item4": "lrtactical:consumable{ConsumableId:\"abza:flesh_graft\"}",
+      "text": "Lots of $(item)medicine$(). Sometimes a $(item)health vial$(), $(item)specimens$() or an $(item)amber vial$()."
     }
   ]
 }

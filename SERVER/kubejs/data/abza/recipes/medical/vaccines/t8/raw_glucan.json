@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crystallizing",
+  "chemicalType": "gas",
+  "input": {
+    "amount": 200,
+    "gas": "crafttweaker:spun_glucan"
+  },
+  "output": {
+    "item": "abza:raw_glucan"
+  }
+}

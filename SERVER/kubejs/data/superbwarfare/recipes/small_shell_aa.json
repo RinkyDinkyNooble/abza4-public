@@ -6,17 +6,20 @@
       "tag": "forge:ingots/lead"
     },
     "b": {
-      "tag": "forge:ingots/copper"
+      "tag": "forge:ingots/bronze"
     },
     "c": {
       "item": "minecraft:gunpowder"
     },
     "d": {
       "item": "superbwarfare:primer"
+    },
+    "u": {
+      "item": "minecraft:redstone"
     }
   },
   "pattern": [
-    " a ",
+    "ua ",
     "bcb",
     " d "
   ],

@@ -1,4 +1,4 @@
-// Medical items: each region's affliction, the antigens and vaccines, and what happens when a medicine is used.
+// Medical items: each region's affliction, the vaccines and what they are made of, and what happens when a medicine is used.
 // The numbers are in medical_table.js; afflictions, resting and vaccinating run in server_scripts/medical.js.
 
 // Afflictions: a named effect with no effect of its own (no natural healing while it lasts)
@@ -9,19 +9,12 @@ StartupEvents.registry('mob_effect', event => {
     })
 })
 
-// Reagents (each tier's drops, processed, for its medicine), antigens (a region's mini-boss drop, processed) and
-// vaccines (an antigen in a syringe, injected)
+// The materials of medicines and vaccines (reagents, antigens, the parts of the vaccines' chains), and the vaccines
+// (syringes, injected)
 StartupEvents.registry('item', event => {
     var medical = global.ABZA_MEDICAL
-    Object.keys(medical.reagents).forEach(id => {
-        var row = medical.reagents[id]
-        event.create(id).displayName(row.name).texture('layer0', 'minecraft:item/potion_overlay')
-            .texture('layer1', 'minecraft:item/potion').color(0, row.colour)
-    })
-    Object.keys(medical.antigens).forEach(id => {
-        var row = medical.antigens[id]
-        event.create(id).displayName(row.name).texture('layer0', 'minecraft:item/potion_overlay')
-            .texture('layer1', 'minecraft:item/potion').color(0, row.colour)
+    Object.keys(medical.materials).forEach(id => {
+        event.create(id).displayName(medical.materials[id]).texture(id.replace(':', ':item/'))
     })
     Object.keys(medical.vaccines).forEach(id => {
         var row = medical.vaccines[id]

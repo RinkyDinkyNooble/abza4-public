@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 1,
     "Title": "Who ate the biscuits?",
-    "Text": "Somebody on Prospero is eating Ruth's biscuits. Ask around, starting with Teddy, and bring her a name.",
+    "Text": "Somebody on Prospero is eating Ruth's biscuits. Ask around, starting with Teddy, and bring her a name.
+
+Difficulty: Easy (Tier 1)",
     "CompleteText": "",
     "CompleterNpc": "Ruth",
     "NextQuestId": -1,

@@ -20,8 +20,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 40.83d
-			x: 17.5d
+			width: 44.92d
+			x: 19.25d
 			y: -5.25d
 		}
 		{
@@ -31,8 +31,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 40.83d
-			x: 17.5d
+			width: 44.92d
+			x: 19.25d
 			y: 0.0d
 		}
 		{
@@ -42,8 +42,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 40.83d
-			x: 17.5d
+			width: 44.92d
+			x: 19.25d
 			y: 5.25d
 		}
 		{
@@ -65,7 +65,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 35.0d
+			x: 38.5d
 			y: 0.0d
 		}
 		{
@@ -73,7 +73,7 @@
 			image: "abza:textures/quests/ores_t7.png"
 			rotation: 0.0d
 			width: 7.0d
-			x: 17.5d
+			x: 19.25d
 			y: 10.8d
 		}
 	]
@@ -158,7 +158,7 @@
 				}
 			]
 			title: "Umbral Stimulants"
-			x: 8.75d
+			x: 9.62d
 			y: -5.25d
 		}
 		{
@@ -187,7 +187,7 @@
 				}
 			]
 			title: "Threat"
-			x: 17.5d
+			x: 19.25d
 			y: -5.25d
 		}
 		{
@@ -207,7 +207,7 @@
 				}
 			]
 			title: "Primordial Reactor"
-			x: 26.25d
+			x: 28.88d
 			y: -5.25d
 		}
 		{
@@ -256,7 +256,7 @@
 				}
 			]
 			title: "Umbra's Ores"
-			x: 3.5d
+			x: 3.85d
 			y: 0.0d
 		}
 		{
@@ -274,12 +274,12 @@
 				}
 			]
 			title: "Plutonium Fuel"
-			x: 7.0d
+			x: 7.7d
 			y: 0.0d
 		}
 		{
 			description: [
-				"Refined as uranium is, through the &ecentrifuge&r."
+				"Refined as uranium is, through the &ecentrifuge&r. It takes &efluorite&r, which Umbra doesn't have: &abring some from the Badlands.&r"
 			]
 			icon: "abza:dravarium_crystal"
 			id: "7F30064306C1B392"
@@ -292,7 +292,7 @@
 				}
 			]
 			title: "Dravarium Crystal"
-			x: 10.5d
+			x: 11.55d
 			y: 0.0d
 		}
 		{
@@ -310,12 +310,12 @@
 				}
 			]
 			title: "Dravarium-495 Ingot"
-			x: 14.0d
+			x: 15.4d
 			y: 0.0d
 		}
 		{
 			description: [
-				"&eE-X I&r and the &eWave-Force Tower&r run on it."
+				"&eE-X I&r and the &eWave-Force Tower&r are built with it."
 			]
 			icon: "phayriosisreborn:plasma_battery"
 			id: "6E2E550E0173E4B8"
@@ -328,7 +328,7 @@
 				}
 			]
 			title: "Plasma Battery"
-			x: 17.5d
+			x: 19.25d
 			y: 0.0d
 		}
 		{
@@ -349,7 +349,7 @@
 				}
 			]
 			title: "Fusion Reactor"
-			x: 21.0d
+			x: 23.1d
 			y: 0.0d
 		}
 		{
@@ -369,7 +369,7 @@
 				}
 			]
 			title: "Fusion Fuel"
-			x: 24.5d
+			x: 26.95d
 			y: 0.0d
 		}
 		{
@@ -397,7 +397,7 @@
 				}
 			]
 			title: "Ignition"
-			x: 28.0d
+			x: 30.8d
 			y: 0.0d
 		}
 		{
@@ -415,7 +415,7 @@
 				}
 			]
 			title: "Tier 7 Material Pack"
-			x: 31.5d
+			x: 34.65d
 			y: 0.0d
 		}
 		{
@@ -437,7 +437,7 @@
 				}
 			]
 			title: "Umbra's Camp"
-			x: 5.0d
+			x: 3.5d
 			y: 5.25d
 		}
 		{
@@ -471,12 +471,12 @@
 				}
 			]
 			title: "A Tier 7 Vehicle"
-			x: 10.0d
+			x: 7.0d
 			y: 5.25d
 		}
 		{
 			description: [
-				"Umbra's final boss: &e+35 max health&r for everyone who deals a tenth of its health."
+				"Umbra's final boss: &e+35 max health&r for everyone who deals a tenth of its health, and the &eGreat Grey Scope&r, which &enobody sells or makes&r."
 				""
 				"&eLena&r, at the camp, tells you where it is once you bring the first specimens she asks for."
 			]
@@ -495,12 +495,12 @@
 				}
 			]
 			title: "The Dreadmind"
-			x: 15.0d
+			x: 10.5d
 			y: 5.25d
 		}
 		{
 			description: [
-				"Flies on energy, like the Jet Suit. Holds oxygen."
+				"Flies on energy, like the Jet Suit. Holds oxygen, and keeps out &eInterloper's&r heat and cold."
 			]
 			icon: "trol_armor:lowexo_chestplate"
 			id: "1B4E227F743AAE08"
@@ -533,23 +533,24 @@
 				}
 			]
 			title: "E-X I"
-			x: 20.0d
+			x: 14.0d
 			y: 5.25d
 		}
 		{
 			description: [
-				"&ePistols&r: Eagle Owl"
+				"&ePistols&r: Elf Owl"
 				"&eSubmachine guns&r: Nightjar"
 				"&eRifles&r: Night Heron"
 				"&eShotguns&r: Frogmouth"
-				"&eSniper rifles&r: Snowy Owl"
+				"&eSniper rifles&r: Potoo"
 				"&eMachine guns&r: Bittern"
+				"&eLaunchers&r: Eagle Owl"
 			]
 			icon: {
 				id: "tacz:modern_kinetic_gun"
 				Count: 1b
 				tag: {
-					GunId: "tacz:qbz_191"
+					GunId: "abza:night_heron"
 				}
 			}
 			id: "79B919CADA138BCD"
@@ -562,7 +563,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:deagle"
+							GunId: "abza:elf_owl"
 						}
 					}
 					id: "61E3AC1F74FCFA9A"
@@ -570,7 +571,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:deagle\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:elf_owl\"}))"
 						}
 					}
 					title: "A pistol"
@@ -600,7 +601,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:qbz_191"
+							GunId: "abza:night_heron"
 						}
 					}
 					id: "2FBFFA00BAD1755C"
@@ -608,7 +609,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:qbz_191\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:night_heron\"}))"
 						}
 					}
 					title: "A rifle"
@@ -638,7 +639,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:m107"
+							GunId: "abza:potoo"
 						}
 					}
 					id: "59E81F2B8F136DB2"
@@ -646,7 +647,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m107\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:potoo\"}))"
 						}
 					}
 					title: "A sniper rifle"
@@ -671,9 +672,225 @@
 					title: "A machine gun"
 					type: "item"
 				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "abza:eagle_owl"
+						}
+					}
+					id: "623C33266B3F2C1E"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:eagle_owl\"}))"
+						}
+					}
+					title: "A launcher"
+					type: "item"
+				}
 			]
 			title: "Tier 7 Guns"
-			x: 25.0d
+			x: 17.5d
+			y: 5.25d
+		}
+		{
+			description: [
+				"Made of &eplutonium&r and gunpowder."
+			]
+			icon: {
+				id: "tacz:ammo"
+				Count: 1b
+				tag: {
+					AmmoId: "abza:umbra_rifle"
+				}
+			}
+			id: "07CACD699D2314A3"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "tacz:ammo"
+						Count: 1b
+						tag: {
+							AmmoId: "abza:umbra_rifle"
+						}
+					}
+					id: "59D5128CDFB892C2"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:ammo)or(nbt(fuzzy:{AmmoId:\"abza:umbra_pistol\"})nbt(fuzzy:{AmmoId:\"abza:umbra_rifle\"})nbt(fuzzy:{AmmoId:\"abza:umbra_heavy\"})nbt(fuzzy:{AmmoId:\"abza:umbra_shell\"})nbt(fuzzy:{AmmoId:\"abza:umbra_rocket\"}))"
+						}
+					}
+					title: "Any Tier 7 round"
+					type: "item"
+				}
+			]
+			title: "Tier 7 Ammo"
+			x: 21.0d
+			y: 5.25d
+		}
+		{
+			description: [
+				"A trader at the camp sells them."
+			]
+			icon: {
+				id: "tacz:attachment"
+				Count: 1b
+				tag: {
+					AttachmentId: "abza:t7_scope"
+				}
+			}
+			id: "2EEBE645EFAE08E8"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t7_scope"
+						}
+					}
+					id: "6B75963983BFE192"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t7_scope\"}))"
+						}
+					}
+					title: "Owl Eye Scope"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t7_silencer"
+						}
+					}
+					id: "2BD8C6A27DCE3C2A"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t7_silencer\"}))"
+						}
+					}
+					title: "Hush Silencer"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t7_grip"
+						}
+					}
+					id: "25D0D26C7D3797CD"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t7_grip\"}))"
+						}
+					}
+					title: "Perch Grip"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t7_laser"
+						}
+					}
+					id: "1BD2611D18789FF2"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t7_laser\"}))"
+						}
+					}
+					title: "Eyeshine Laser"
+					type: "item"
+				}
+			]
+			title: "Tier 7 Attachments"
+			x: 24.5d
+			y: 5.25d
+		}
+		{
+			description: [
+				"The &eSaw-whet&r is fast. The &eNighthawk&r is slow and hits everything in front of you."
+			]
+			icon: {
+				id: "lrtactical:melee"
+				Count: 1b
+				tag: {
+					MeleeWeaponId: "abza:nighthawk"
+				}
+			}
+			id: "3D2D5F47465CFB69"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "lrtactical:melee"
+						Count: 1b
+						tag: {
+							MeleeWeaponId: "abza:nighthawk"
+						}
+					}
+					id: "05042B1B69958556"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(lrtactical:melee)or(nbt(fuzzy:{MeleeWeaponId:\"abza:saw_whet\"})nbt(fuzzy:{MeleeWeaponId:\"abza:nighthawk\"}))"
+						}
+					}
+					title: "Either one"
+					type: "item"
+				}
+			]
+			title: "Tier 7 Melee"
+			x: 28.0d
+			y: 5.25d
+		}
+		{
+			description: [
+				"Tier 7's shield. The camp sells it."
+			]
+			icon: "abza:barn_owl"
+			id: "3DB1FEA6C66CBCEC"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					id: "501295334530DF97"
+					item: "abza:barn_owl"
+					type: "item"
+				}
+			]
+			title: "The Barn Owl"
+			x: 31.5d
 			y: 5.25d
 		}
 		{
@@ -702,12 +919,16 @@
 				}
 			]
 			title: "Work on Umbra"
-			x: 30.0d
+			x: 35.0d
 			y: 5.25d
 		}
 		{
 			description: [
 				"Ends &cUmbral Blight&r in Umbra for you, &afor good&r."
+				""
+				"&ePhayriosis Parasite&r, the antigen: from Primordial Carapace Fragment, dropped by &emini-bosses&r"
+				"&eGlobulin&r: from Converted Flesh"
+				"&eLipid A&r: from Putrid Glob"
 			]
 			icon: "abza:vaccine_t7"
 			id: "665492608AFCEB10"
@@ -721,7 +942,7 @@
 				}
 			]
 			title: "Umbral Blight Vaccine"
-			x: 35.0d
+			x: 38.5d
 			y: 0.0d
 		}
 	]

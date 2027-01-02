@@ -1,6 +1,6 @@
 {
   "name": "Tier 4 enemies",
   "description": "Where to find them and how to fight them.",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:hk_g3\"}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"abza:coyote\"}",
   "sortnum": 0
 }

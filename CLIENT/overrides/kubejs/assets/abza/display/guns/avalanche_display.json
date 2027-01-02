@@ -1,0 +1,24 @@
+{
+  "model": "abza:gun/avalanche_geo",
+  "texture": "abza:gun/uv/avalanche",
+  "lod": {"model": "abza:gun/lod/avalanche", "texture": "abza:gun/lod/avalanche"},
+  "hud": "abza:gun/hud/avalanche",
+  "slot": "abza:gun/slot/avalanche",
+  "animation": "abza:avalanche",
+  "use_default_animation": "rifle",
+  "third_person_animation": "default",
+  "state_machine": "tacz:default_state_machine",
+  "iron_zoom": 1.25,
+  "transform": {
+    "scale": {"thirdperson": [0.6, 0.6, 0.6], "ground": [0.6, 0.6, 0.6], "fixed": [1.2, 1.2, 1.2]}
+  },
+  "sounds": {
+    "shoot": "tacz:spas_12/spas12_silence",
+    "shoot_3p": "tacz:spas_12/spas12_silence_3p",
+    "melee_stock": "tacz:melee_stock/melee_stock_03"
+  },
+  "offhand_show": {"pos": [0, 20, 5], "rotate": [-20, 0, 30], "scale": [0.5, 0.5, 0.5]},
+  "hotbar_show": {
+    "0": {"pos": [-4, 24, 5.7], "rotate": [-90, -5, -90], "scale": [0.5, 0.5, 0.5]}
+  }
+}

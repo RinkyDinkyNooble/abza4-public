@@ -1,0 +1,19 @@
+{
+  "abza.ammo.snow_heavy.name": "Munición pesada de nivel 2",
+  "abza.ammo.snow_pistol.name": "Munición de pistola de nivel 2",
+  "abza.ammo.snow_rifle.name": "Munición de fusil de nivel 2",
+  "abza.ammo.snow_rocket.name": "Cohete de nivel 2",
+  "abza.ammo.snow_shell.name": "Munición de escopeta de nivel 2",
+  "abza.attachment.legend_grip.name": "Empuñadura de la primera ascensión",
+  "abza.attachment.t2_brake.name": "Freno de tornillo de hielo",
+  "abza.attachment.t2_laser.name": "Láser de linterna frontal",
+  "abza.attachment.t2_scope.name": "Mira de binoculares",
+  "abza.attachment.t2_stock.name": "Culata de raqueta de nieve",
+  "abza.gun.alpenstock.name": "Alpenstock",
+  "abza.gun.avalanche.name": "Avalanche",
+  "abza.gun.crampon.name": "Crampon",
+  "abza.gun.crosscut.name": "Crosscut",
+  "abza.gun.peavey.name": "Peavey",
+  "abza.gun.piton.name": "Piton",
+  "abza.gun.snowplough.name": "Snowplough"
+}

@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "The stove",
-    "Text": "Umbra's camp can't keep warm. Build two Hearths and two Ultimate Energy Cubes and bring them to Major Bello.",
+    "Text": "Umbra's camp can't keep warm. Build two Hearths and two Ultimate Energy Cubes and bring them to Major Bello.
+
+Difficulty: Medium (Tier 7)",
     "CompleteText": "(He holds his hands over it for a while.) If it knocks tonight, it can wait outside like everybody else.",
     "CompleterNpc": "Bello",
     "NextQuestId": -1,
@@ -20,7 +22,7 @@
                 "id": "tacz:attachment",
                 "Count": 1b,
                 "tag": {
-                    "AttachmentId": "tacz:ammo_mod_he"
+                    "AttachmentId": "abza:t7_silencer"
                 }
             },
             {

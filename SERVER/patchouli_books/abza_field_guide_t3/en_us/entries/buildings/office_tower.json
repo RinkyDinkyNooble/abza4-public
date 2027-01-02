@@ -11,19 +11,21 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x2 chunk building. Uncommon in Tier 3 cities."
+      "text": "$(num)2x2$() chunk building. Uncommon in Tier 3 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)9 Garrison soldiers, one of them their leader. They attack on sight.$(br2)One room is locked by a code."
+      "text": "$(li)$(num)9$() Garrison soldiers, one of them their leader. They attack on sight.$(br2)One room is locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t3,abza:amber_vial,superbwarfare:epic_blueprint_data_chip,trol_armor:rigmk_1_chestplate",
-      "link_recipe": false,
+      "type": "patchouli:icons_4",
       "title": "Notable loot",
-      "text": "Lots of money. Usually data chips, and sometimes RIG Hazard armour, a health vial or an amber vial."
+      "item1": "abza:health_vial_t3",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:rare_blueprint_data_chip",
+      "item4": "trol_armor:rigmk_1_chestplate",
+      "text": "Lots of $(item)money$(). Usually $(item)data chips$(), and sometimes $(item)RIG Hazard armour$(), a $(item)health vial$() or an $(item)amber vial$()."
     }
   ]
 }

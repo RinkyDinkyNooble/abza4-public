@@ -1,0 +1,59 @@
+{
+  "name": "Netherite",
+  "icon": "minecraft:netherite_ingot",
+  "category": "patchouli:ores",
+  "sortnum": 4,
+  "extra_recipe_mappings": {
+    "mekanism:dirty_netherite_scrap": 1,
+    "mekanism:dust_netherite": 2,
+    "minecraft:netherite_scrap": 0,
+    "minecraft:netherite_ingot": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_d08539",
+      "anchor": "glance",
+      "title": "Netherite Ingot",
+      "item1": "minecraft:ancient_debris",
+      "item2": "mekanism:crusher",
+      "item3": "mekanism:dirty_netherite_scrap#3",
+      "text1": "$(l:machines/crusher)Crusher$(): $(l:ores/netherite#dirty_netherite_scrap)Dirty Netherite Scrap$()",
+      "item4": "mekanism:dirty_netherite_scrap",
+      "item5": "mekanism:enrichment_chamber",
+      "item6": "minecraft:netherite_scrap",
+      "text2": "$(l:machines/enrichment_chamber)Enrichment Chamber$(): $(item)Netherite Scrap$()",
+      "item7": "minecraft:netherite_scrap",
+      "image1": "abza:textures/book/mek_infuse_gold.png",
+      "amount1": "40",
+      "tip1": "40 mB Gold",
+      "item8": "mekanism:metallurgic_infuser",
+      "item9": "mekanism:dust_netherite",
+      "text3": "$(l:machines/metallurgic_infuser)Metallurgic Infuser$(): $(l:ores/netherite#dust_netherite)Netherite Dust$()",
+      "item10": "mekanism:dust_netherite",
+      "item11": "mekanism:energized_smelter",
+      "item12": "minecraft:netherite_ingot",
+      "text4": "$(l:machines/energized_smelter)Smelter$(): $(item)Netherite Ingot$()"
+    },
+    {
+      "type": "patchouli:step_cde6b6",
+      "anchor": "dirty_netherite_scrap",
+      "title": "Dirty Netherite Scrap",
+      "item1": "minecraft:ancient_debris",
+      "item2": "mekanism:crusher",
+      "item3": "mekanism:dirty_netherite_scrap#3",
+      "text1": "$(l)Needs$() $(item)Ancient Debris$() (mined in Tier 3)$(br)$(l)In$() the $(l:machines/crusher)Crusher$(), Tier 3$(br)$(l)Gives$() $(num)3x$() $(item)Dirty Netherite Scrap$()$(br2)Smelted in a furnace, Ancient Debris gives one scrap. The Enrichment Chamber gives $(num)2$()."
+    },
+    {
+      "type": "patchouli:step_4c7e16",
+      "anchor": "dust_netherite",
+      "title": "Netherite Dust",
+      "item1": "minecraft:netherite_scrap",
+      "image1": "abza:textures/book/mek_infuse_gold.png",
+      "amount1": "40",
+      "tip1": "40 mB Gold",
+      "item2": "mekanism:metallurgic_infuser",
+      "item3": "mekanism:dust_netherite",
+      "text1": "$(l)Needs$() $(l:ores/netherite#glance)Netherite Scrap$(), $(num)40 mB$() $(l:materials/infusing)Gold$()$(br)$(l)In$() the $(l:machines/metallurgic_infuser)Metallurgic Infuser$(), Tier 3$(br)$(l)Gives$() $(item)Netherite Dust$()$(br2)The only way to Netherite Ingots: one scrap, one ingot."
+    }
+  ]
+}

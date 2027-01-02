@@ -1,0 +1,32 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = connect_screen
+  render_custom_elements_behind_vanilla = true
+  last_edited_time = 1795302407896
+  is_enabled = true
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:connect_screen_layout] = [groups:][instances:]
+}
+
+menu_background {
+  instance_identifier = abza_world_picture
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/abza/world.jpg
+  slide = false
+  repeat_texture = false
+  parallax = false
+  restart_animated_on_menu_load = false
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = true
+}
+
+layout_action_executable_blocks {
+}

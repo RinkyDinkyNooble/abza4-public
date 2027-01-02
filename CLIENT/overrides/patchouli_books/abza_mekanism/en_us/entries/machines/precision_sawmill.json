@@ -1,0 +1,17 @@
+{
+  "name": "Precision Sawmill",
+  "icon": "mekanism:precision_sawmill",
+  "category": "patchouli:machines",
+  "sortnum": 11,
+  "extra_recipe_mappings": {
+    "mekanism:precision_sawmill": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_06eba4",
+      "title": "Precision Sawmill",
+      "item1": "mekanism:precision_sawmill",
+      "text1": "Tier 1. Saws a log into six planks, and some sawdust. Doors, beds and other wooden things come apart in it."
+    }
+  ]
+}

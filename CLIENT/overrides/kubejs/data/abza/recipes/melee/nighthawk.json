@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "DDR",
+    "DR ",
+    "G  "
+  ],
+  "key": {
+    "D": {
+      "item": "phayriosisreborn:dravarium_495_ingot"
+    },
+    "R": {
+      "item": "ad_astra:steel_rod"
+    },
+    "G": {
+      "item": "phayriosisreborn:bar_of_rubber"
+    }
+  },
+  "result": {
+    "item": "lrtactical:melee",
+    "nbt": "{MeleeWeaponId:\"abza:nighthawk\"}"
+  }
+}

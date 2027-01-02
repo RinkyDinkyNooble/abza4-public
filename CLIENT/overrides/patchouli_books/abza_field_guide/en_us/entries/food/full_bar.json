@@ -1,0 +1,13 @@
+{
+  "name": "A full hunger bar",
+  "icon": "abza:amber_vial",
+  "category": "patchouli:food",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "A full hunger bar",
+      "text": "$(li)You can't eat plain $(item)food$() on a full hunger bar.$(li)$(item)Food$() that gives you an effect, warms you up or cools you down can be eaten at any time.$(li)Eating more of the same starts its time again. It doesn't add up.$(li)An $(item)Amber Vial$() adds $(num)2$() to your hunger bar for good. Only $(item)food$() fills the part above $(num)20$()."
+    }
+  ]
+}

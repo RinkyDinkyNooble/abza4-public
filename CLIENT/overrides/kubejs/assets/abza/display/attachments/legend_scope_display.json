@@ -1,0 +1,12 @@
+{
+  "slot": "abza:attachment/slot/legend_scope",
+  "model": "abza:attachment/legend_scope_geo",
+  "texture": "abza:attachment/uv/legend_scope",
+  "lod": {"model": "abza:attachment/lod/legend_scope", "texture": "abza:attachment/lod/legend_scope"},
+  "zoom": [6.0, 1.25],
+  "views": [1, 1],
+  "views_fov": [23.5, 37.5],
+  "scope": true,
+  "sight": false,
+  "sounds": {"install": "tacz:attachments/scope_general_c", "uninstall": "tacz:attachments/scope_general_c"}
+}

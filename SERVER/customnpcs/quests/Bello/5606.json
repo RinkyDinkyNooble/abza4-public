@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Bounty: mindtissue",
-    "Text": "Major Bello pays for Primordial Mindtissue from Umbra's bosses.",
+    "Text": "Major Bello pays for Primordial Mindtissue from Umbra's bosses.
+
+Difficulty: Hard (Tier 7)",
     "CompleteText": "(He holds the bag well away from him.) If it was thinking something, I don't want to know. Here.",
     "CompleterNpc": "Bello",
     "NextQuestId": -1,
@@ -20,7 +22,7 @@
     "QuestCommand": "",
     "RandomReward": 0b,
     "QuestCompletion": 0,
-    "QuestRepeat": 1,
+    "QuestRepeat": 0,
     "QuestFactionPoints": {
         "OptionFactions1": 2,
         "OptionFaction1Points": 20,

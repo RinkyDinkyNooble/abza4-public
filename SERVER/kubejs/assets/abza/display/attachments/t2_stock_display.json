@@ -1,0 +1,10 @@
+{
+  "slot": "abza:attachment/slot/t2_stock",
+  "model": "abza:attachment/t2_stock_geo",
+  "texture": "abza:attachment/uv/t2_stock",
+  "lod": {"model": "abza:attachment/lod/t2_stock", "texture": "abza:attachment/lod/t2_stock"},
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_a",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

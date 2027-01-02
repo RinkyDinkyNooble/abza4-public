@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "The casing",
-    "Text": "Everwell's dig site in the north was surveyed. Bram wants the survey. The north's Survivors may know who can draw a map.",
+    "Text": "Everwell's dig site in the north was surveyed. Bram wants the survey. The north's Survivors may know who can draw a map.
+
+Difficulty: Hard (Tier 2)",
     "CompleteText": "Twelve cores, shipped south. (He reads it again.) They found a map in the ice and sent it to the desert. Somebody wanted to know where it led.",
     "CompleterNpc": "Bram",
     "NextQuestId": -1,

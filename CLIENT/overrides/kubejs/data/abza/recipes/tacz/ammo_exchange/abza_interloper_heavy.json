@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "type": "forge:partial_nbt",
+      "item": "tacz:ammo",
+      "nbt": {
+        "AmmoId": "abza:interloper_heavy"
+      }
+    },
+    {
+      "item": "spore:biomass"
+    },
+    {
+      "item": "abza:refined_ammo_scrap"
+    },
+    {
+      "item": "abza:refined_ammo_scrap"
+    },
+    {
+      "item": "abza:refined_ammo_scrap"
+    },
+    {
+      "item": "abza:refined_ammo_scrap"
+    },
+    {
+      "item": "abza:refined_ammo_scrap"
+    },
+    {
+      "item": "abza:refined_ammo_scrap"
+    },
+    {
+      "item": "abza:refined_ammo_scrap"
+    }
+  ],
+  "result": {
+    "item": "tacz:ammo",
+    "count": 3,
+    "nbt": "{AmmoId:\"abza:interloper_heavy\"}"
+  }
+}

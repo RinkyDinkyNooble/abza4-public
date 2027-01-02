@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 4,
     "Title": "Not a whiff",
-    "Text": "Kill eight Converted Humans on Umbra, then go back to the guard at the camp who says that nothing smells in this cold.",
+    "Text": "Kill eight Converted Humans on Umbra, then go back to the guard at the camp who says that nothing smells in this cold.
+
+Difficulty: Easy (Tier 7)",
     "CompleteText": "Nobody behind you. Not one. (They lean in to make sure, and lean out again.) Right. I'll say this once. They could. They'd have to be dead not to. Take these, and stand over there.",
     "CompleterNpc": "",
     "NextQuestId": -1,

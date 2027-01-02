@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Power",
-    "Text": "The Moon station's crew decks need two advanced solar generators.",
+    "Text": "The Moon station's crew decks need two advanced solar generators.
+
+Difficulty: Hard (Tier 4)",
     "CompleteText": "Lights in the crew decks. The wing never noticed they were off.",
     "CompleterNpc": "Paz",
     "NextQuestId": 4803,

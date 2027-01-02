@@ -9,6 +9,7 @@
 // pieces  small things dealt to people, by the id of their line: for good, or for a day (fresh)
 // jobs    by name: the id of their first line and quest, who gives them, what a player must have
 // aloud   what is said aloud, by whom and when
+// watch   by place: who of it is asked first when the next horde comes, and the answers' lines
 ABZA_TALK.desert = {
     people: {
         lamp_counter: { open: [13000], trades: 13001, back: [13003], o: [13006, 13008], t: [13006, 13008, 130970], b: [13006, 13008, 130970], says: ["That lamp stays lit. I don't care what they told you."], suits: ["shop", "guard", "talk"], temper: "counter", deal: ["from", "before", "carries", "fresh"], kept: 3, tags: ["never fought"] },
@@ -363,6 +364,18 @@ ABZA_TALK.desert = {
         131010: { of: "doctor", kind: "ask", ask: "I know a real nurse.", say: "A real one? When a wrist clicks, is that good, or is that... No. Don't ask her. Would you ask her?", when: [["read", 13027], ["read", 1100]], until: 131011, then: [131011] },
         131011: { of: "doctor", kind: "ask", ask: "She'd say you did fine.", say: "(They tidy the tray again. It was tidy.) You don't know that. Would she, though?", root: 131010 },
         131050: { of: "coach_driver", kind: "ask", ask: "I've been where they went.", say: "Was it nice? (They fold the fifty the other way.) No, don't tell me. Did it have a bus stop? I'd have liked to have been asked, that's all.", when: [["read", 9904]] },
+        137960: { kind: "watch", ask: "When's the next horde?", say: "They're on you now. Get something between you and them, and shout if you're hit.", when: [["horde", -1, -1]] },
+        137961: { kind: "watch", ask: "When's the next horde?", say: "Tonight, twelve o'clock. It goes on till it's light, and we fly at six. Do try and finish on time.", when: [["horde", 0, 0]] },
+        137962: { kind: "watch", ask: "When's the next horde?", say: "Nothing out there tonight. Tomorrow night, twelve o'clock, that's yours.", when: [["horde", 1, 1]] },
+        137963: { kind: "watch", ask: "When's the next horde?", say: "Clear tonight, clear tomorrow night. The night after that, stay off the road.", when: [["horde", 2, 2]] },
+        137964: { kind: "watch", ask: "When's the next horde?", say: "Three clear ones, tonight and two more. After those I'd have a roof on.", when: [["horde", 3, 3]] },
+        137965: { kind: "watch", ask: "When's the next horde?", say: "There's nothing on the board for you. Not for days.", when: [["horde", 4, 99]] },
+        137968: { kind: "watch", ask: "When's the next horde?", say: "Ask me later. (They pull the headphones off one ear.) You can hear them without a radio.", when: [["horde", -1, -1]] },
+        137969: { kind: "watch", ask: "When's the next horde?", say: "Midnight, tonight. I'll have the set on, if it helps to know that somebody's up.", when: [["horde", 0, 0]] },
+        137970: { kind: "watch", ask: "When's the next horde?", say: "Nothing's moving tonight, I've had an ear out. Tomorrow, at midnight, it will be.", when: [["horde", 1, 1]] },
+        137971: { kind: "watch", ask: "When's the next horde?", say: "It'll be quiet tonight, and tomorrow night too. Then find a roof, because the next one isn't.", when: [["horde", 2, 2]] },
+        137972: { kind: "watch", ask: "When's the next horde?", say: "You've three nights, if you count this one. People say it's always the fourth.", when: [["horde", 3, 3]] },
+        137973: { kind: "watch", ask: "When's the next horde?", say: "Nobody's said a word about you on here. It'll be days.", when: [["horde", 4, 99]] },
         138000: { kind: "piece", ask: "Are you from out here?", say: "Two valleys over. You'd see your visitors an hour before they knocked." },
         138004: { kind: "piece", ask: "Where was home?", say: "Lighthouse Road. No lighthouse. They'd moved it." },
         138008: { kind: "piece", ask: "Is this your first desert?", say: "Second. The other one had a bar." },
@@ -775,5 +788,6 @@ ABZA_TALK.desert = {
         { places: ["t3_holdout"], lines: [[0, "Bed behind the stairs! Quick as you like!"]], when: [["hurt"]] },
         { places: ["t3_holdout"], lines: [[0, "Planes over the valley! Look! There, over the valley!"]], when: [["lately", "final_t3", 2]] },
     ],
-    alone: {"airfield": "There's nobody left on the field. The map's still up, with its pins in. You leave it underneath."}
+    alone: {"airfield": "There's nobody left on the field. The map's still up, with its pins in. You leave it underneath."},
+    watch: {"airfield": {"who": ["desert_sky"], "lines": [137960, 137961, 137962, 137963, 137964, 137965]}, "t3_holdout": {"who": ["radio_room"], "lines": [137968, 137969, 137970, 137971, 137972, 137973]}}
 }

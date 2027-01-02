@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "The camps' fuel",
-    "Text": "Major Bello needs four buckets of cryo fuel to keep the camps' rockets flying.",
+    "Text": "Major Bello needs four buckets of cryo fuel to keep the camps' rockets flying.
+
+Difficulty: Medium (Tier 5)",
     "CompleteText": "That's one more rocket home and back. Thank you.",
     "CompleterNpc": "Bello",
     "NextQuestId": -1,
@@ -12,25 +14,15 @@
         "NpcMiscInv": [
             {
                 "Slot": 0b,
-                "id": "saros__money_mod:euro_50",
-                "Count": 1b
-            },
-            {
-                "Slot": 1b,
-                "id": "saros__money_mod:euro_20",
-                "Count": 1b
-            },
-            {
-                "Slot": 2b,
-                "id": "saros__money_mod:euro_10",
-                "Count": 1b
+                "id": "saros__money_mod:euro_500",
+                "Count": 2b
             }
         ]
     },
     "QuestCommand": "",
     "RandomReward": 0b,
     "QuestCompletion": 0,
-    "QuestRepeat": 3,
+    "QuestRepeat": 0,
     "QuestFactionPoints": {
         "OptionFactions1": 2,
         "OptionFaction1Points": 50,

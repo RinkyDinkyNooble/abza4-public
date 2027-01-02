@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 1,
     "Title": "Page four",
-    "Text": "The chip buyer at Umbra's camp never read the last page of the contract. Ask the mechanic at the air machine, who signed the same one, what page four says.",
+    "Text": "The chip buyer at Umbra's camp never read the last page of the contract. Ask the mechanic at the air machine, who signed the same one, what page four says.
+
+Difficulty: Easy (Tier 7)",
     "CompleteText": "Blank? (They unfold it, and it takes a while. It's blank on both sides.) All that time. I used to lie there and feel it in my pocket. (They turn it over once more.) But then they could have written anything on it.",
     "CompleterNpc": "",
     "NextQuestId": -1,

@@ -1,0 +1,7 @@
+{
+  "slot": "abza:attachment/slot/t1_silencer",
+  "model": "abza:attachment/t1_silencer_geo",
+  "texture": "abza:attachment/uv/t1_silencer",
+  "lod": {"model": "abza:attachment/lod/t1_silencer", "texture": "abza:attachment/lod/t1_silencer"},
+  "sounds": {"install": "tacz:attachments/muzzle_general", "uninstall": "tacz:attachments/muzzle_general"}
+}

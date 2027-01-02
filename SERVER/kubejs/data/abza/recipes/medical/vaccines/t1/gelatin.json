@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "ingredient": {
+      "item": "minecraft:leather"
+    },
+    "amount": 4
+  },
+  "output": {
+    "item": "abza:gelatin"
+  }
+}

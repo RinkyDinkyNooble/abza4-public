@@ -11,7 +11,7 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Common in Interloper's cities."
+      "text": "$(num)1x1$() chunk building. Common in Interloper's cities."
     },
     {
       "type": "patchouli:text",
@@ -19,11 +19,10 @@
       "text": "$(li)Sometimes a creature.$(li)A creature, asleep."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "spore:fang",
-      "link_recipe": false,
+      "type": "patchouli:icons_1",
       "title": "Notable loot",
-      "text": "Sometimes specimens."
+      "item1": "spore:fang",
+      "text": "Sometimes $(item)specimens$()."
     }
   ]
 }

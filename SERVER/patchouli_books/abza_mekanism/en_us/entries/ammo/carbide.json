@@ -1,0 +1,47 @@
+{
+  "name": "Cemented carbide",
+  "icon": "superbwarfare:cemented_carbide_ingot",
+  "category": "patchouli:ammo",
+  "sortnum": 1,
+  "extra_recipe_mappings": {
+    "superbwarfare:cemented_carbide_ingot": 1,
+    "superbwarfare:raw_cemented_carbide_powder": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_0e9ddd",
+      "anchor": "glance",
+      "title": "Cemented Carbide",
+      "item1": "superbwarfare:scheelite",
+      "item2": "mekanism:enrichment_chamber",
+      "item3": "superbwarfare:tungsten_powder#2",
+      "text1": "$(l:machines/enrichment_chamber)Enrichment Chamber$(): $(l:ores/tungsten#glance)Tungsten Dust$()",
+      "item4": "superbwarfare:tungsten_powder#7",
+      "item5": "mekanism:dust_iron",
+      "item6": "mekanism:dust_coal",
+      "item7": "minecraft:crafting_table",
+      "item8": "superbwarfare:raw_cemented_carbide_powder#8",
+      "text2": "Crafting Table: $(item)Raw Cemented Carbide Powder$()",
+      "item9": "superbwarfare:raw_cemented_carbide_powder",
+      "image1": "abza:textures/book/mek_gas_osmium.png",
+      "amount1": "200",
+      "tip1": "200 mB Osmium",
+      "item10": "mekanism:osmium_compressor",
+      "item11": "superbwarfare:cemented_carbide_ingot",
+      "text3": "$(l:machines/osmium_compressor)Compressor$(): $(l:ammo/carbide#cemented_carbide_ingot)Cemented Carbide Ingot$()",
+      "text4": "From Tier 2 on."
+    },
+    {
+      "type": "patchouli:step_5930fd",
+      "anchor": "cemented_carbide_ingot",
+      "title": "Cemented Carbide Ingot",
+      "item1": "superbwarfare:raw_cemented_carbide_powder",
+      "image1": "abza:textures/book/mek_gas_osmium.png",
+      "amount1": "200",
+      "tip1": "200 mB Osmium",
+      "item2": "mekanism:osmium_compressor",
+      "item3": "superbwarfare:cemented_carbide_ingot",
+      "text1": "$(l)Needs$() $(l:ammo/carbide#glance)Raw Cemented Carbide Powder$(), $(num)200 mB$() $(l:gases/gas_liquid#items)Osmium$()$(br)$(l)In$() the $(l:machines/osmium_compressor)Osmium Compressor$(), Tier 2$(br)$(l)Gives$() $(item)Cemented Carbide Ingot$()$(br2)The compressor takes an Osmium Ingot for each ingot it makes.$(br2)$(l)Used for$() Tier 2's guns, vehicle parts and the Tier 3 Material Pack"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "weight": 0.8,
+  "recoil": {
+    "pitch": {"multiplier": 0.96},
+    "yaw": {"multiplier": 0.96}
+  },
+  "inaccuracy": {"multiplier": 1},
+  "aim_inaccuracy": {"multiplier": 0.95},
+  "sneak_inaccuracy": {"multiplier": 0.8},
+  "lie_inaccuracy": {"multiplier": 0.8}
+}

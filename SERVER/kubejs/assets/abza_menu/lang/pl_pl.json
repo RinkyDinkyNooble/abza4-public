@@ -1,0 +1,16 @@
+{
+  "menu.abza.flash.off": "Wyłącz: Muzzle Flash Lighting",
+  "menu.abza.flash.title": "Ostrzeżenie: epilepsja",
+  "menu.abza.flash.what": "Z shaderami strzały błyskają.",
+  "menu.abza.graphics.high": "Wysoka",
+  "menu.abza.graphics.highest": "Maksymalna",
+  "menu.abza.graphics.low": "Niska",
+  "menu.abza.graphics.lowest": "Minimalna",
+  "menu.abza.graphics.medium": "Średnia",
+  "menu.abza.graphics.off": "Bez shaderów",
+  "menu.abza.lods": "Wczytaj LOD-y",
+  "menu.abza.lods.tip": "Wczytuje odległy teren zapisany w tym świecie, po 256 chunków w każdą stronę od ciebie. Teren w pobliżu wczytuje się sam.",
+  "menu.abza.minimap.off": "Minimapa: wył.",
+  "menu.abza.minimap.on": "Minimapa: wł.",
+  "menu.abza.minimap.tip": "Pokazuje mapę w prawym górnym rogu podczas gry. Kosztuje trochę FPS."
+}

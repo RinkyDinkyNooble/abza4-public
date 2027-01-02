@@ -1,0 +1,36 @@
+{
+  "model": "abza:gun/potoo_geo",
+  "texture": "abza:gun/uv/potoo",
+  "lod": {"model": "abza:gun/lod/potoo", "texture": "abza:gun/lod/potoo"},
+  "hud": "abza:gun/hud/potoo",
+  "slot": "abza:gun/slot/potoo",
+  "animation": "abza:potoo",
+  "use_default_animation": "rifle",
+  "third_person_animation": "default",
+  "state_machine": "tacz:manual_action_state_machine",
+  "iron_zoom": 1.6,
+  "transform": {
+    "scale": {"thirdperson": [0.6, 0.6, 0.6], "ground": [0.6, 0.6, 0.6], "fixed": [1.2, 1.2, 1.2]}
+  },
+  "muzzle_flash": {"texture": "tacz:flash/common_muzzle_flash", "scale": 1.0},
+  "shell": {
+    "initial_velocity": [5.5, 3.6, 0.6],
+    "random_velocity": [0.8, 0.8, 0.4],
+    "acceleration": [0.0, -12, 0.0],
+    "angular_velocity": [300, -700, 160],
+    "living_time": 1.0
+  },
+  "sounds": {
+    "shoot": "tacz:m95/m95_shoot",
+    "shoot_3p": "tacz:m95/m95_shoot_3p",
+    "silence": "tacz:m95/m95_silence",
+    "silence_3p": "tacz:m95/m95_silence_3p",
+    "melee_push": "tacz:melee_stock/melee_stock_02",
+    "melee_stock": "tacz:melee_stock/melee_stock_03"
+  },
+  "offhand_show": {"pos": [1, 17, 3.5], "rotate": [0, 0, 60], "scale": [0.5, 0.5, 0.5]},
+  "hotbar_show": {
+    "0": {"pos": [-1, 17, 3], "rotate": [-180, 0, 120], "scale": [0.5, 0.5, 0.5]}
+  },
+  "state_machine_param": {"bolt_shell_ejecting_time": 0.36}
+}

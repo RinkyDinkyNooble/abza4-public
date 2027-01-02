@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Air",
-    "Text": "Hab 3's oxygen distributor on the Moon station died. Paz needs a new one.",
+    "Text": "Hab 3's oxygen distributor on the Moon station died. Paz needs a new one.
+
+Difficulty: Medium (Tier 4)",
     "CompleteText": "Hear that? That's Hab 3 breathing. (She closes her eyes.) Thank you. Properly, thank you.",
     "CompleterNpc": "Paz",
     "NextQuestId": 4802,

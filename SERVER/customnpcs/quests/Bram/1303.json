@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "A data chip",
-    "Text": "Bram wants to see what's on a Common Data Chip.",
+    "Text": "Bram wants to see what's on a Common Data Chip.
+
+Difficulty: Easy (Tier 1)",
     "CompleteText": "Bookings. Every Everwell clinic in the region: names, times, doses. They knew exactly who'd had it.",
     "CompleterNpc": "Bram",
     "NextQuestId": -1,

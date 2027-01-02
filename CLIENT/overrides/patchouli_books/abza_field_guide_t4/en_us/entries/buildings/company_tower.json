@@ -11,19 +11,20 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x2 chunk building. Common in the Moon's bases."
+      "text": "$(num)2x2$() chunk building. Common in the Moon's bases."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)8 $(l:people/garrison)Garrison soldiers$(), one of them their leader. They attack on sight.$(br2)One room is locked by a code."
+      "text": "$(li)$(num)8$() $(l:people/garrison)Garrison soldiers$(), one of them their leader. They attack on sight.$(br2)One room is locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t3,abza:amber_vial,superbwarfare:rare_blueprint_data_chip",
-      "link_recipe": false,
+      "type": "patchouli:icons_3",
       "title": "Notable loot",
-      "text": "Lots of money. Usually data chips, and sometimes a health vial or an amber vial."
+      "item1": "abza:health_vial_t3",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:epic_blueprint_data_chip",
+      "text": "Lots of $(item)money$(). Usually $(item)data chips$(), and sometimes a $(item)health vial$() or an $(item)amber vial$()."
     }
   ]
 }

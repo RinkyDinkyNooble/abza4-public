@@ -1,0 +1,14 @@
+{
+  "shaderscompanion.levels.applying": "Aplicando...",
+  "shaderscompanion.levels.button": "Qualidade gráfica: %s",
+  "shaderscompanion.levels.changed": "%s (alterada)",
+  "shaderscompanion.levels.failed": "Não foi possível aplicar este nível. Suas configurações continuam como antes. O log diz o motivo.",
+  "shaderscompanion.levels.failed.not_copied": "Não foi possível copiar suas configurações, então nada foi alterado.",
+  "shaderscompanion.levels.failed.pack_missing": "O pacote de shaders não foi encontrado. Nada foi alterado.",
+  "shaderscompanion.levels.failed.title": "Qualidade gráfica não alterada",
+  "shaderscompanion.levels.my_settings": "Minhas configurações",
+  "shaderscompanion.levels.other": "Outras configurações",
+  "shaderscompanion.levels.quality": "Qualidade gráfica: %s",
+  "shaderscompanion.levels.recommended.card": "Recomendado para sua placa gráfica: %s",
+  "shaderscompanion.levels.step": "Clique esquerdo: um nível acima\nClique direito: um nível abaixo"
+}

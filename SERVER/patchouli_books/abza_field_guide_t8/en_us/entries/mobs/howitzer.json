@@ -15,20 +15,32 @@
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)A $(l:creatures/reconstructor)Womb$() can grow into one too."
+      "text": "$(li)A $(l:creatures/reconstructor)$(mob)Womb$() can grow into one too."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)61440 health, 10 armour.$(li)The barrels on its back take twice the damage, its arms 50% more.$(li)Takes only 10% damage from normal bullets. Bring grenades and charges."
+      "text": "$(li)$(num)61440$() health, $(num)10$() armour.$(li)The barrels on its back take twice the damage, its arms $(num)50%$() more.$(li)Takes only $(num)10%$() damage from normal bullets. Bring $(item)grenades$() and $(item)charges$().$(li)Melee does $(num)40%$() of its damage.$(li)Crouches, then leaps at where you stood. A ring of dust shows where it comes down."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Crouches, then leaps at where you stood. A ring of dust shows where it comes down.$(li)If it comes down near the middle of its room it gets stuck there for a few seconds, and takes twice the damage."
+      "text": "$(li)If it comes down near the middle of its room it gets stuck there for a few seconds, and takes twice the damage.$(li)Throws shells at you if you're more than $(num)9$() blocks away, more of them as its health falls.$(li)Heals if you stop attacking it.$(li)Your first kill gives you $(num)140$() more max health."
     },
     {
-      "type": "patchouli:text",
-      "text": "$(li)Throws shells at you if you're more than 9 blocks away, more of them as its health falls.$(li)Heals if you stop attacking it.$(li)Your first kill gives you 140 more max health."
+      "type": "patchouli:icons_11",
+      "title": "Drops",
+      "item1": "spore:amalgamated_heart",
+      "item2": "spore:mutated_heart",
+      "item3": "spore:armor_fragment",
+      "item4": "spore:cerebrum",
+      "item5": "spore:mutated_fiber",
+      "item6": "abza:health_vial_t8",
+      "item7": "abza:amber_vial",
+      "item8": "tacz:ammo{AmmoId:\"abza:interloper_pistol\"}",
+      "item9": "tacz:ammo{AmmoId:\"abza:interloper_heavy\"}",
+      "item10": "tacz:ammo{AmmoId:\"abza:interloper_rifle\"}",
+      "item11": "tacz:ammo{AmmoId:\"abza:interloper_shell\"}",
+      "text": "$(li)Every time: $(item)Amalgamated Heart$(), $(item)Mutated Heart$(), $(item)Armor Fragment$(), $(item)Mutated Fibre$(), $(item)Tier 8 Health Vial$() and $(num)120$() to $(num)160$() rounds.$(li)Usually: $(item)Cerebrum$() and $(item)Amber Vial$()."
     }
   ]
 }

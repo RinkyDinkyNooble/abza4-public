@@ -1,0 +1,20 @@
+{
+  "abza.ammo.interloper_heavy.name": "8티어 대구경탄",
+  "abza.ammo.interloper_pistol.name": "8티어 권총탄",
+  "abza.ammo.interloper_rifle.name": "8티어 소총탄",
+  "abza.ammo.interloper_rocket.name": "8티어 로켓탄",
+  "abza.ammo.interloper_shell.name": "8티어 산탄",
+  "abza.attachment.legend_laser.name": "레이저 메스",
+  "abza.attachment.t8_mag.name": "이식 핵",
+  "abza.attachment.t8_muzzle.name": "캐뉼라 총구",
+  "abza.attachment.t8_scope.name": "루페 스코프",
+  "abza.attachment.t8_stock.name": "부목 개머리판",
+  "abza.gun.bonesaw.name": "Bonesaw",
+  "abza.gun.brood.name": "Brood",
+  "abza.gun.cautery.name": "Cautery",
+  "abza.gun.curette.name": "Curette",
+  "abza.gun.probe.name": "Probe",
+  "abza.gun.retractor.name": "Retractor",
+  "abza.gun.suture.name": "Suture",
+  "abza.gun.trocar.name": "Trocar"
+}

@@ -18,8 +18,6 @@ hide any farmersdelight:cutting_board
 
 # Cooking ingredients
 hide item farmersdelight:wheat_dough
-hide item farmersdelight:raw_pasta
-hide item farmersdelight:pie_crust
 hide item farmersdelight:tomato_sauce
 hide item farmersdelight:minced_beef
 hide item farmersdelight:beef_patty
@@ -36,8 +34,6 @@ hide item farmersdelight:cooked_mutton_chops
 hide item farmersdelight:ham
 hide item farmersdelight:cabbage_leaf
 hide item farmersdelight:pumpkin_slice
-hide item farmersdelight:fried_egg
-hide item farmersdelight:milk_bottle
 
 # Slices
 hide item farmersdelight:cake_slice
@@ -50,10 +46,7 @@ hide item farmersdelight:debug_pumpkin_pie
 # Nether salad
 hide item farmersdelight:nether_salad
 
-# Rice
-hide item farmersdelight:rice
-hide item farmersdelight:rice_panicle
-hide any farmersdelight:rice_bag
+# Rice bale
 hide any farmersdelight:rice_bale
 
 # Wild crops, sandy shrubs and mushroom colonies

@@ -11,14 +11,14 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Rare on Umbra, outside its cities."
+      "text": "$(num)1x1$() chunk building. Rare on Umbra, outside its cities."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "superbwarfare:superb_blueprint_data_chip",
-      "link_recipe": false,
+      "type": "patchouli:icons_2",
       "title": "Notable loot",
-      "text": "Lots of parts. Usually data chips."
+      "item1": "superbwarfare:superb_blueprint_data_chip",
+      "item2": "mekanism:energy_tablet",
+      "text": "Lots of $(item)parts$(). Usually $(item)data chips$()."
     }
   ]
 }

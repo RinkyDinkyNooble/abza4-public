@@ -1,6 +1,6 @@
 {
   "name": "Armoured patrol",
-  "icon": "superbwarfare:container{BlockEntityTag:{EntityType:\"superbwarfare:lav_150\",id:\"superbwarfare:container\"}}",
+  "icon": "minecraft:chest",
   "category": "patchouli:buildings",
   "sortnum": 1,
   "pages": [
@@ -11,19 +11,18 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk lot. Common in Tier 3 and by highways."
+      "text": "$(num)1x1$() chunk lot. Common in Tier 3 and by highways."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)4 Garrison soldiers. They attack on sight."
+      "text": "$(li)$(num)4$() Garrison soldiers. They attack on sight."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "superbwarfare:container{BlockEntityTag:{EntityType:\"superbwarfare:lav_150\",id:\"superbwarfare:container\"}}",
-      "link_recipe": false,
+      "type": "patchouli:icons_1",
       "title": "Notable loot",
-      "text": "Munitions. Sometimes a LAV-150. Its battery is empty."
+      "item1": "superbwarfare:heavy_ammo",
+      "text": "$(item)Munitions$(). Sometimes a $(item)LAV-150$(). Its battery is empty."
     }
   ]
 }

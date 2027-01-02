@@ -10,12 +10,23 @@
       "scale": 0.45,
       "offset": 0.85,
       "name": "Zombie Breeder",
-      "text": "A Tier 1 mini-boss. 64 health, 5 armour."
+      "text": "A Tier 1 mini-boss. $(num)64$() health, $(num)5$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
       "text": "$(li)Never spawns on its own.$(li)Can turn up in any building with a mini-boss. Each building's page says if it has one.$(li)Rarely in the streets, and on later horde nights."
+    },
+    {
+      "type": "patchouli:icons_6",
+      "title": "Drops",
+      "item1": "abza:infected_gland",
+      "item2": "minecraft:rotten_flesh",
+      "item3": "tacz:ammo{AmmoId:\"abza:plains_pistol\"}",
+      "item4": "tacz:ammo{AmmoId:\"abza:plains_heavy\"}",
+      "item5": "tacz:ammo{AmmoId:\"abza:plains_rifle\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:plains_shell\"}",
+      "text": "$(li)Every time: $(item)Infected Gland$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)Rotten Flesh$()."
     }
   ]
 }

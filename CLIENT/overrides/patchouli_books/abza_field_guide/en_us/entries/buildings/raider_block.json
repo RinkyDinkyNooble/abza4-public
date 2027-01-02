@@ -1,6 +1,6 @@
 {
   "name": "Raider block",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:spr15hb\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"abza:sickle\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
   "category": "patchouli:buildings",
   "sortnum": 26,
   "pages": [
@@ -11,19 +11,23 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x1 chunk building. Uncommon in Tier 1 cities."
+      "text": "$(num)2x1$() chunk building. Uncommon in Tier 1 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)6 Raiders, one of them their leader. They attack on sight."
+      "text": "$(li)$(num)6$() Raiders, one of them their leader. They attack on sight."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:spr15hb\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},trol_armor:lv_1c_chestplate",
-      "link_recipe": false,
+      "type": "patchouli:icons_6",
       "title": "Notable loot",
-      "text": "Explosives and barricades, and lots of ammo and ingots. Sometimes a gun or Mercenary armour."
+      "item1": "tacz:modern_kinetic_gun{GunId:\"abza:sickle\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+      "item2": "trol_armor:lv_1c_chestplate",
+      "item3": "lrtactical:throwable{ThrowableId:\"lrtactical:molotov\"}",
+      "item4": "infectious:wooden_barricades",
+      "item5": "tacz:ammo{AmmoId:\"abza:plains_shell\"}",
+      "item6": "minecraft:gold_ingot",
+      "text": "$(item)Explosives$() and $(item)barricades$(), and lots of $(item)ammo$() and $(item)ingots$(). Sometimes a $(item)gun$() or $(item)Mercenary armour$()."
     }
   ]
 }

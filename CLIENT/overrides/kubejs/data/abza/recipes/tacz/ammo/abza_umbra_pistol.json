@@ -3,7 +3,7 @@
   "category": "equipment",
   "ingredients": [
     {
-      "item": "minecraft:copper_ingot"
+      "item": "phayriosisreborn:plutonium_ingot"
     },
     {
       "item": "minecraft:gunpowder"

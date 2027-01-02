@@ -1,0 +1,14 @@
+{
+  "name": "Mekanism Handbook",
+  "landing_text": "Every process Mekanism runs here, step by step.$(br2)$(l:gases)Gases and acids$()$(br)$(l:space)Rocket fuel and air$()$(br)$(l:power)Power and fuel$()$(br)$(l:ores)Ores$()$(br)$(l:planets)Planet materials$()$(br)$(l:materials)Materials$()$(br)$(l:ammo)Ammunition$()$(br)$(l:medicine)Medicine and vaccines$()$(br)$(l:nuclear)Nuclear and antimatter$()$(br)$(l:machines)Machines$()",
+  "version": 1,
+  "model": "abza:mekanism_handbook",
+  "show_progress": false,
+  "i18n": false,
+  "book_texture": "patchouli:textures/gui/book_gray.png",
+  "macros": {
+    "$(item)": "$(#268000)",
+    "$(mob)": "$(#a80014)",
+    "$(num)": "$(#bf13bf)"
+  }
+}

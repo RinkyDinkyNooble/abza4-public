@@ -1,0 +1,171 @@
+{
+  "ammo": "abza:eden_heavy",
+  "rpm": 170,
+  "bullet": {
+    "life": 1.2,
+    "bullet_amount": 1,
+    "damage": 336,
+    "tracer_count_interval": 0,
+    "extra_damage": {
+      "armor_ignore": 0.45,
+      "head_shot_multiplier": 2.5,
+      "damage_adjust": [
+        {
+          "distance": 75,
+          "damage": 336
+        },
+        {
+          "distance": 140,
+          "damage": 286
+        },
+        {
+          "distance": "infinite",
+          "damage": 235
+        }
+      ]
+    },
+    "speed": 340,
+    "gravity": 0.14,
+    "knockback": 0,
+    "friction": 0.015,
+    "ignite": false,
+    "pierce": 1
+  },
+  "ammo_amount": 5,
+  "bolt": "manual_action",
+  "reload": {
+    "type": "magazine",
+    "feed": {
+      "empty": 2.62,
+      "tactical": 2.27
+    },
+    "cooldown": {
+      "empty": 3.2,
+      "tactical": 2.7
+    }
+  },
+  "draw_time": 0.8,
+  "put_away_time": 0.64,
+  "sprint_time": 0.2,
+  "aim_time": 0.26,
+  "weight": 6.0,
+  "movement_speed": {
+    "base": 0.0,
+    "aim": -0.2,
+    "reload": 0.0
+  },
+  "crawl_recoil_multiplier": 0.5,
+  "fire_mode": [
+    "semi"
+  ],
+  "allow_attachment_types": [
+    "scope",
+    "muzzle",
+    "stock",
+    "grip",
+    "laser",
+    "extended_mag"
+  ],
+  "recoil": {
+    "pitch": [
+      {
+        "time": 0,
+        "value": [
+          5.372,
+          5.372
+        ]
+      },
+      {
+        "time": 0.1,
+        "value": [
+          5.372,
+          5.372
+        ]
+      },
+      {
+        "time": 0.3,
+        "value": [
+          2.559,
+          2.559
+        ]
+      },
+      {
+        "time": 0.7,
+        "value": [
+          -0.615,
+          -0.615
+        ]
+      },
+      {
+        "time": 1.05,
+        "value": [
+          -0.256,
+          -0.256
+        ]
+      },
+      {
+        "time": 1.2,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ],
+    "yaw": [
+      {
+        "time": 0,
+        "value": [
+          -0.512,
+          1.74
+        ]
+      },
+      {
+        "time": 0.12,
+        "value": [
+          -0.512,
+          1.74
+        ]
+      },
+      {
+        "time": 0.5,
+        "value": [
+          0.204,
+          0.204
+        ]
+      },
+      {
+        "time": 0.8,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "inaccuracy": {
+    "stand": 5.0,
+    "move": 6.0,
+    "sneak": 3.0,
+    "lie": 1.6,
+    "aim": 0.08
+  },
+  "melee": {
+    "distance": 1,
+    "cooldown": 0.8,
+    "default": {
+      "animation_type": "melee_stock",
+      "distance": 1,
+      "range_angle": 30,
+      "cooldown": 0.2,
+      "damage": 4,
+      "knockback": 0.6,
+      "prep": 0.1
+    }
+  },
+  "extended_mag_ammo_amount": [
+    7,
+    9,
+    11
+  ],
+  "bolt_action_time": 0.9
+}

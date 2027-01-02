@@ -1,0 +1,133 @@
+{
+  "ammo": "abza:umbra_rocket",
+  "rpm": 150,
+  "bullet": {
+    "life": 3,
+    "bullet_amount": 1,
+    "damage": 160,
+    "tracer_count_interval": 0,
+    "extra_damage": {
+      "armor_ignore": 0.0,
+      "head_shot_multiplier": 1.0
+    },
+    "speed": 80,
+    "gravity": 0.02,
+    "knockback": 0,
+    "friction": 0.005,
+    "ignite": false,
+    "pierce": 0,
+    "explosion": {
+      "explode": true,
+      "damage": 1280,
+      "radius": 4,
+      "knockback": true,
+      "destroy_block": true,
+      "delay": 30
+    }
+  },
+  "ammo_amount": 1,
+  "bolt": "open_bolt",
+  "reload": {
+    "type": "magazine",
+    "feed": {
+      "empty": 2.0,
+      "tactical": 2.0
+    },
+    "cooldown": {
+      "empty": 3.2,
+      "tactical": 3.2
+    }
+  },
+  "draw_time": 0.8,
+  "put_away_time": 0.64,
+  "sprint_time": 0.2,
+  "aim_time": 0.22,
+  "weight": 6.3,
+  "movement_speed": {
+    "base": 0.0,
+    "aim": -0.2,
+    "reload": 0.0
+  },
+  "crawl_recoil_multiplier": 0.5,
+  "fire_mode": [
+    "semi"
+  ],
+  "allow_attachment_types": [
+    "scope"
+  ],
+  "recoil": {
+    "pitch": [
+      {
+        "time": 0,
+        "value": [
+          3.586,
+          3.586
+        ]
+      },
+      {
+        "time": 0.26,
+        "value": [
+          3.586,
+          3.586
+        ]
+      },
+      {
+        "time": 0.62,
+        "value": [
+          -1.255,
+          -1.255
+        ]
+      },
+      {
+        "time": 0.9,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ],
+    "yaw": [
+      {
+        "time": 0,
+        "value": [
+          -0.897,
+          0.897
+        ]
+      },
+      {
+        "time": 0.26,
+        "value": [
+          -0.897,
+          0.897
+        ]
+      },
+      {
+        "time": 0.6,
+        "value": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "inaccuracy": {
+    "stand": 3.5,
+    "move": 4.2,
+    "sneak": 2.6,
+    "lie": 1.6,
+    "aim": 0.3
+  },
+  "melee": {
+    "distance": 1,
+    "cooldown": 0.8,
+    "default": {
+      "animation_type": "melee_stock",
+      "distance": 1,
+      "range_angle": 30,
+      "cooldown": 0.2,
+      "damage": 4,
+      "knockback": 0.6,
+      "prep": 0.1
+    }
+  }
+}

@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "One seat",
-    "Text": "Ines has the suit. Now she needs something to go in: a Level 1 Rocket.",
+    "Text": "Ines has the suit. Now she needs something to go in: a Level 1 Rocket.
+
+Difficulty: Hard (Tier 4)",
     "CompleteText": "(She walks round it twice. She checks the bolts. She checks them again.) I've sailed in worse.
 
 This hung in the wheelhouse. It won't help me where I'm going. Keep the light on.",
@@ -27,7 +29,7 @@ This hung in the wheelhouse. It won't help me where I'm going. Keep the light on
                 "id": "tacz:attachment",
                 "Count": 1b,
                 "tag": {
-                    "AttachmentId": "tacz:scope_vudu"
+                    "AttachmentId": "abza:t2_scope"
                 }
             },
             {

@@ -11,19 +11,23 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x2 chunk building. Uncommon in Umbra's cities."
+      "text": "$(num)3x2$() chunk building. Uncommon in Umbra's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)8 creatures.$(li)A $(l:creatures/monstrosity)Monstrosity$()."
+      "text": "$(li)$(num)8$() creatures.$(li)A $(l:creatures/monstrosity)$(mob)Monstrosity$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t7,abza:amber_vial,phayriosisreborn:crimson_bone",
-      "link_recipe": false,
+      "type": "patchouli:icons_6",
       "title": "Notable loot",
-      "text": "Lots of dravarium, plutonium and crimsonscale. Sometimes a health vial, specimens or an amber vial."
+      "item1": "abza:health_vial_t7",
+      "item2": "abza:amber_vial",
+      "item3": "phayriosisreborn:converted_heart",
+      "item4": "phayriosisreborn:dravarium_495_ingot",
+      "item5": "phayriosisreborn:raw_plutonium",
+      "item6": "phayriosisreborn:crimsonscale_fragment",
+      "text": "Lots of $(item)dravarium$(), $(item)plutonium$() and $(item)crimsonscale$(). Sometimes a $(item)health vial$(), $(item)specimens$() or an $(item)amber vial$()."
     }
   ]
 }

@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:oxidizing",
+  "input": {
+    "ingredient": {
+      "item": "entomophobia:bottled_corpsedew"
+    }
+  },
+  "output": {
+    "amount": 200,
+    "gas": "crafttweaker:corpsedew_vapour"
+  }
+}

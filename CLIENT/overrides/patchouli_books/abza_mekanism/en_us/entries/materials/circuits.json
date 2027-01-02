@@ -1,0 +1,47 @@
+{
+  "name": "Control circuits",
+  "icon": "mekanism:basic_control_circuit",
+  "category": "patchouli:materials",
+  "sortnum": 2,
+  "extra_recipe_mappings": {
+    "mekanism:basic_control_circuit": 0,
+    "mekanism:advanced_control_circuit": 0,
+    "mekanism:elite_control_circuit": 0,
+    "mekanism:ultimate_control_circuit": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_e92986",
+      "anchor": "glance",
+      "title": "Control circuits",
+      "item1": "mekanism:ingot_osmium",
+      "image1": "abza:textures/book/mek_infuse_redstone.png",
+      "amount1": "20",
+      "tip1": "20 mB Redstone",
+      "item2": "mekanism:metallurgic_infuser",
+      "item3": "mekanism:basic_control_circuit",
+      "text1": "$(l:machines/metallurgic_infuser)Metallurgic Infuser$(): $(item)Basic Control Circuit$()",
+      "item4": "mekanism:basic_control_circuit",
+      "item5": "mekanism:alloy_reinforced#2",
+      "item6": "minecraft:crafting_table",
+      "item7": "mekanism:advanced_control_circuit",
+      "text2": "Crafting Table: $(item)Advanced Control Circuit$()"
+    },
+    {
+      "type": "patchouli:flow_7cac03",
+      "title": "Control circuits",
+      "item1": "mekanism:advanced_control_circuit",
+      "item2": "mekanism:alloy_atomic#2",
+      "item3": "minecraft:crafting_table",
+      "item4": "mekanism:elite_control_circuit",
+      "text1": "Crafting Table: $(item)Elite Control Circuit$()",
+      "item5": "mekanism:elite_control_circuit",
+      "item6": "ad_astra:desh_ingot#6",
+      "item7": "mekanism:alloy_atomic#2",
+      "item8": "minecraft:crafting_table",
+      "item9": "mekanism:ultimate_control_circuit",
+      "text2": "Crafting Table: $(item)Ultimate Control Circuit$()",
+      "text3": "Basic: Tier 1, Advanced: Tier 2, Elite: Tier 3, Ultimate: Tier 4."
+    }
+  ]
+}

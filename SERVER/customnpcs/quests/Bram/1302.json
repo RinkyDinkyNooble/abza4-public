@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Paper for Bram",
-    "Text": "Bram pays for Everwell paperwork nobody was meant to find.",
+    "Text": "Bram pays for Everwell paperwork nobody was meant to find.
+
+Difficulty: Medium (Tier 1)",
     "CompleteText": "Not reportable. They had it from every clinic, in writing, and stamped it shut. This one's worth paying for.",
     "CompleterNpc": "Bram",
     "NextQuestId": -1,

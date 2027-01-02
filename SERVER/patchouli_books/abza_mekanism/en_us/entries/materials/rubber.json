@@ -1,0 +1,41 @@
+{
+  "name": "Rubber",
+  "icon": "phayriosisreborn:bar_of_rubber",
+  "category": "patchouli:materials",
+  "sortnum": 8,
+  "extra_recipe_mappings": {
+    "phayriosisreborn:bar_of_rubber": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:step_896498",
+      "anchor": "bar_of_rubber",
+      "title": "Rubber",
+      "item1": "mekanism:dust_sulfur",
+      "image1": "abza:textures/book/mek_fluid_water.png",
+      "amount1": "100",
+      "tip1": "100 mB Water",
+      "image2": "abza:textures/book/mek_gas_ethene.png",
+      "amount2": "100",
+      "tip2": "100 mB Ethylene",
+      "item2": "mekanism:pressurized_reaction_chamber",
+      "item3": "phayriosisreborn:bar_of_rubber#2",
+      "text1": "$(l)Needs$() $(l:gases/sulfur#dust_sulfur)Sulfur Dust$(), $(num)100 mB$() $(l:gases/water#water)Water$(), $(num)100 mB$() $(l:gases/ethylene#ethene)Ethylene$()$(br)$(l)In$() the $(l:machines/pressurized_reaction_chamber)Pressurized Reaction Chamber$(), Tier 1$(br)$(l)Gives$() $(num)2x$() $(item)Rubber$()$(br2)$(l)Used for$() tyres, the Blood Pack, some melee weapons and attachments"
+    },
+    {
+      "type": "patchouli:step_cda13f",
+      "anchor": "putrid_glob",
+      "title": "Rubber from a Putrid Glob",
+      "item1": "phayriosisreborn:putrid_glob",
+      "image1": "abza:textures/book/mek_fluid_water.png",
+      "amount1": "50",
+      "tip1": "50 mB Water",
+      "image2": "abza:textures/book/mek_gas_ethene.png",
+      "amount2": "50",
+      "tip2": "50 mB Ethylene",
+      "item2": "mekanism:pressurized_reaction_chamber",
+      "item3": "phayriosisreborn:bar_of_rubber#2",
+      "text1": "$(l)Needs$() $(item)Putrid Glob$() (from Tier 7's creatures), $(num)50 mB$() $(l:gases/water#water)Water$(), $(num)50 mB$() $(l:gases/ethylene#ethene)Ethylene$()$(br)$(l)In$() the $(l:machines/pressurized_reaction_chamber)Pressurized Reaction Chamber$(), Tier 7$(br)$(l)Gives$() $(num)2x$() $(item)Rubber$()$(br2)On Umbra, without any sulfur."
+    }
+  ]
+}

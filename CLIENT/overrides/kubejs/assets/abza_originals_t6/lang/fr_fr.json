@@ -1,0 +1,19 @@
+{
+  "abza.ammo.eden_heavy.name": "Munitions lourdes de Tier 6",
+  "abza.ammo.eden_pistol.name": "Munitions de pistolet de Tier 6",
+  "abza.ammo.eden_rifle.name": "Munitions de fusil de Tier 6",
+  "abza.ammo.eden_rocket.name": "Roquette de Tier 6",
+  "abza.ammo.eden_shell.name": "Munitions de fusil à pompe de Tier 6",
+  "abza.attachment.legend_stock.name": "Crosse fleur-cadavre",
+  "abza.attachment.t6_grip.name": "Poignée de lierre",
+  "abza.attachment.t6_mag.name": "Chargeur tête de pavot",
+  "abza.attachment.t6_scope.name": "Lunette népenthès",
+  "abza.attachment.t6_stock.name": "Crosse en if",
+  "abza.gun.bramble.name": "Bramble",
+  "abza.gun.foxglove.name": "Foxglove",
+  "abza.gun.hemlock.name": "Hemlock",
+  "abza.gun.hogweed.name": "Hogweed",
+  "abza.gun.mandrake.name": "Mandrake",
+  "abza.gun.nettle.name": "Nettle",
+  "abza.gun.wolfsbane.name": "Wolfsbane"
+}

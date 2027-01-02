@@ -100,3 +100,9 @@ remove recipe mekanism:nucleosynthesizing/quartz_block
 remove recipe mekanism:nucleosynthesizing/lapis_block
 remove recipe mekanism:nucleosynthesizing/glowstone_block
 remove recipe mekanism:nucleosynthesizing/redstone_block
+
+# Gunpowder: made in the metallurgic infuser
+remove recipe mekanism:crushing/flint_to_gunpowder
+remove recipe mekanism:enriching/conversion/sulfur_to_gunpowder
+remove recipe mekanism:injecting/gunpowder_to_sulfur
+remove recipe mekanism:enriching/conversion/gunpowder_to_flint

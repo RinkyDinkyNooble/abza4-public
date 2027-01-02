@@ -9,31 +9,31 @@
     "terms": [
       {
         "type": "obscure_tooltips:nbt",
+        "nbt": "{GunId:\"abza:bramble\"}"
+      },
+      {
+        "type": "obscure_tooltips:nbt",
+        "nbt": "{GunId:\"abza:crampon\"}"
+      },
+      {
+        "type": "obscure_tooltips:nbt",
+        "nbt": "{GunId:\"abza:flail\"}"
+      },
+      {
+        "type": "obscure_tooltips:nbt",
         "nbt": "{GunId:\"abza:nightjar\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"applied_armorer:niklas_smg_freedom\"}"
+        "nbt": "{GunId:\"abza:roadrunner\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:hk_mp5a5\"}"
+        "nbt": "{GunId:\"abza:suture\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:p90\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:ump45\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:uzi\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:vector45\"}"
+        "nbt": "{GunId:\"abza:tinder\"}"
       }
     ]
   }

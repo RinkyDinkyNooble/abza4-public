@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PRP",
+    "FTF",
+    "MMM"
+  ],
+  "key": {
+    "P": {
+      "item": "superbwarfare:common_material_pack"
+    },
+    "R": {
+      "tag": "minecraft:wool"
+    },
+    "F": {
+      "item": "mekanism:ingot_bronze"
+    },
+    "T": {
+      "item": "superbwarfare:steel_barrel"
+    },
+    "M": {
+      "item": "mekanism:ingot_steel"
+    }
+  },
+  "result": {
+    "item": "tacz:attachment",
+    "nbt": "{AttachmentId:\"abza:t1_silencer\"}"
+  }
+}

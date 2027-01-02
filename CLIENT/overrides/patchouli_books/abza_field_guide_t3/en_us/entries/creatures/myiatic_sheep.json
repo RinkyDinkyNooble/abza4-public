@@ -10,7 +10,7 @@
       "scale": 0.452,
       "offset": 0.14,
       "name": "Myiatic Sheep",
-      "text": "A Tier 3 creature. 88 health, 2 armour."
+      "text": "A Tier 3 creature. $(num)88$() health, $(num)2$() armour."
     },
     {
       "type": "patchouli:text",
@@ -20,7 +20,18 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Pulls you in from up to 30 blocks away if it sees you.$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+      "text": "$(li)Pulls you in from up to $(num)30$() blocks away if it sees you.$(li)Kind: Small.$(li)Takes $(num)50%$() more damage from shotguns and melee.$(li)Takes $(num)40%$() less damage from sniper rifles."
+    },
+    {
+      "type": "patchouli:icons_6",
+      "title": "Drops",
+      "item1": "entomophobia:lustrous_tissue",
+      "item2": "minecraft:string",
+      "item3": "tacz:ammo{AmmoId:\"abza:badlands_pistol\"}",
+      "item4": "tacz:ammo{AmmoId:\"abza:badlands_rifle\"}",
+      "item5": "tacz:ammo{AmmoId:\"abza:badlands_shell\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:badlands_heavy\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Lustrous Tissue$().$(li)Sometimes: $(item)String$()."
     }
   ]
 }

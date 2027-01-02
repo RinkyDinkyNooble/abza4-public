@@ -1,0 +1,19 @@
+{
+  "abza.ammo.eden_heavy.name": "Тяжёлые патроны тира 6",
+  "abza.ammo.eden_pistol.name": "Пистолетные патроны тира 6",
+  "abza.ammo.eden_rifle.name": "Винтовочные патроны тира 6",
+  "abza.ammo.eden_rocket.name": "Ракета тира 6",
+  "abza.ammo.eden_shell.name": "Дробовые патроны тира 6",
+  "abza.attachment.legend_stock.name": "Приклад из трупного цветка",
+  "abza.attachment.t6_grip.name": "Рукоять из плюща",
+  "abza.attachment.t6_mag.name": "Магазин-маковка",
+  "abza.attachment.t6_scope.name": "Прицел из кувшинницы",
+  "abza.attachment.t6_stock.name": "Тисовый приклад",
+  "abza.gun.bramble.name": "Bramble",
+  "abza.gun.foxglove.name": "Foxglove",
+  "abza.gun.hemlock.name": "Hemlock",
+  "abza.gun.hogweed.name": "Hogweed",
+  "abza.gun.mandrake.name": "Mandrake",
+  "abza.gun.nettle.name": "Nettle",
+  "abza.gun.wolfsbane.name": "Wolfsbane"
+}

@@ -10,17 +10,28 @@
       "scale": 0.312,
       "offset": 0.06,
       "name": "Zombified Wolf",
-      "text": "A Tier 1 zombie. 15 health, 2 armour."
+      "text": "A Tier 1 zombie. $(num)15$() health, $(num)2$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)Spawns across Tier 1's land, outdoors at night.$(li)Comes in groups of 4 to 8.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+      "text": "$(li)Spawns across Tier 1's land, outdoors at night.$(li)Comes in groups of $(num)4$() to $(num)8$().$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Kind: $(l:weapons/kinds)Small$().$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+      "text": "$(li)Kind: $(l:weapons/kinds)Small$().$(li)Takes $(num)50%$() more damage from shotguns and melee.$(li)Takes $(num)40%$() less damage from sniper rifles."
+    },
+    {
+      "type": "patchouli:icons_6",
+      "title": "Drops",
+      "item1": "minecraft:rotten_flesh",
+      "item2": "minecraft:bone",
+      "item3": "tacz:ammo{AmmoId:\"abza:plains_pistol\"}",
+      "item4": "tacz:ammo{AmmoId:\"abza:plains_heavy\"}",
+      "item5": "tacz:ammo{AmmoId:\"abza:plains_rifle\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:plains_shell\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Rotten Flesh$().$(li)Sometimes: $(item)Bone$()."
     }
   ]
 }

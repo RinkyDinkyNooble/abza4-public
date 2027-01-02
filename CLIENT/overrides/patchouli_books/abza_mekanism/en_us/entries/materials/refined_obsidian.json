@@ -1,0 +1,61 @@
+{
+  "name": "Refined obsidian",
+  "icon": "mekanism:ingot_refined_obsidian",
+  "category": "patchouli:materials",
+  "sortnum": 5,
+  "extra_recipe_mappings": {
+    "mekanism:dust_refined_obsidian": 1,
+    "mekanism:ingot_refined_obsidian": 2,
+    "mekanism:dust_obsidian": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_48312e",
+      "anchor": "glance",
+      "title": "Refined Obsidian Ingot",
+      "item1": "minecraft:obsidian",
+      "item2": "mekanism:enrichment_chamber",
+      "item3": "mekanism:dust_obsidian#4",
+      "text1": "$(l:machines/enrichment_chamber)Enrichment Chamber$(): $(item)Obsidian Dust$()",
+      "item4": "mekanism:dust_obsidian",
+      "image1": "abza:textures/book/mek_infuse_diamond.png",
+      "amount1": "10",
+      "tip1": "10 mB Diamond",
+      "item5": "mekanism:metallurgic_infuser",
+      "item6": "mekanism:dust_refined_obsidian",
+      "text2": "$(l:machines/metallurgic_infuser)Metallurgic Infuser$(): $(l:materials/refined_obsidian#dust_refined_obsidian)Refined Obsidian Dust$()",
+      "item7": "mekanism:dust_refined_obsidian",
+      "image2": "abza:textures/book/mek_gas_osmium.png",
+      "amount2": "200",
+      "tip2": "200 mB Osmium",
+      "item8": "mekanism:osmium_compressor",
+      "item9": "mekanism:ingot_refined_obsidian",
+      "text3": "$(l:machines/osmium_compressor)Compressor$(): $(l:materials/refined_obsidian#ingot_refined_obsidian)Refined Obsidian Ingot$()",
+      "text4": "From Tier 2 on."
+    },
+    {
+      "type": "patchouli:step_4c7e16",
+      "anchor": "dust_refined_obsidian",
+      "title": "Refined Obsidian Dust",
+      "item1": "mekanism:dust_obsidian",
+      "image1": "abza:textures/book/mek_infuse_diamond.png",
+      "amount1": "10",
+      "tip1": "10 mB Diamond",
+      "item2": "mekanism:metallurgic_infuser",
+      "item3": "mekanism:dust_refined_obsidian",
+      "text1": "$(l)Needs$() $(l:materials/refined_obsidian#glance)Obsidian Dust$(), $(num)10 mB$() $(l:materials/infusing)Diamond$()$(br)$(l)In$() the $(l:machines/metallurgic_infuser)Metallurgic Infuser$(), Tier 2$(br)$(l)Gives$() $(item)Refined Obsidian Dust$()"
+    },
+    {
+      "type": "patchouli:step_9b16b6",
+      "anchor": "ingot_refined_obsidian",
+      "title": "Refined Obsidian Ingot",
+      "item1": "mekanism:dust_refined_obsidian",
+      "image1": "abza:textures/book/mek_gas_osmium.png",
+      "amount1": "200",
+      "tip1": "200 mB Osmium",
+      "item2": "mekanism:osmium_compressor",
+      "item3": "mekanism:ingot_refined_obsidian",
+      "text1": "$(l)Needs$() $(l:materials/refined_obsidian#dust_refined_obsidian)Refined Obsidian Dust$(), $(num)200 mB$() $(l:gases/gas_liquid#items)Osmium$()$(br)$(l)In$() the $(l:machines/osmium_compressor)Osmium Compressor$(), Tier 2$(br)$(l)Gives$() $(item)Refined Obsidian Ingot$()$(br2)The compressor takes an Osmium Ingot for each ingot it makes."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "mekanism:oxidizing",
+  "input": {
+    "ingredient": {
+      "item": "phayriosisreborn:putrid_glob"
+    },
+    "amount": 2
+  },
+  "output": {
+    "amount": 200,
+    "gas": "crafttweaker:putrid_vapour"
+  }
+}

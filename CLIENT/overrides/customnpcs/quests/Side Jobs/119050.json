@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 3,
     "Title": "A light left on",
-    "Text": "The night watch aboard Prospero has been looking at one lit window for months. Go up near the top of any block of flats in the Plains' cities, and see what was left on.",
+    "Text": "The night watch aboard Prospero has been looking at one lit window for months. Go up near the top of any block of flats in the Plains' cities, and see what was left on.
+
+Difficulty: Medium (Tier 1)",
     "CompleteText": "A bed, made, and the lamp next to it. (They turn that over for a while.) So that's all it is. A lamp for reading in bed. (They look back at the city.) I'd given them a cat. Have these, I'm not going to need them up here.",
     "CompleterNpc": "",
     "NextQuestId": -1,
@@ -20,7 +22,7 @@
                 "id": "tacz:ammo",
                 "Count": 30b,
                 "tag": {
-                    "AmmoId": "tacz:9mm"
+                    "AmmoId": "abza:plains_pistol"
                 }
             }
         ]

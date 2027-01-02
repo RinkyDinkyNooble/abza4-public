@@ -1,0 +1,34 @@
+{
+  "model": "abza:gun/ember_geo",
+  "texture": "abza:gun/uv/ember",
+  "lod": {"model": "abza:gun/lod/ember", "texture": "abza:gun/lod/ember"},
+  "hud": "abza:gun/hud/ember",
+  "slot": "abza:gun/slot/ember",
+  "animation": "abza:ember",
+  "use_default_animation": "pistol",
+  "third_person_animation": "default",
+  "state_machine": "abza:cinder_long_state_machine",
+  "iron_zoom": 1.2,
+  "transform": {
+    "scale": {"thirdperson": [0.6, 0.6, 0.6], "ground": [0.6, 0.6, 0.6], "fixed": [1.2, 1.2, 1.2]}
+  },
+  "muzzle_flash": {"texture": "tacz:flash/common_muzzle_flash", "scale": 0.6},
+  "shell": {
+    "initial_velocity": [6, 2.2, 0.8],
+    "random_velocity": [1.2, 1.0, 0.5],
+    "acceleration": [0.0, -10, 0.0],
+    "angular_velocity": [420, -900, 120],
+    "living_time": 1.0
+  },
+  "sounds": {
+    "shoot": "tacz:mk23/mk23_shoot",
+    "shoot_3p": "tacz:mk23/mk23_shoot_3p",
+    "silence": "tacz:mk23/mk23_silence",
+    "silence_3p": "tacz:mk23/mk23_silence_3p",
+    "melee_push": "tacz:melee_stock/melee_stock_02"
+  },
+  "offhand_show": {"pos": [4, 13, -1], "rotate": [-90, -35, 90], "scale": [0.5, 0.5, 0.5]},
+  "hotbar_show": {
+    "0": {"pos": [-5, 13, -1], "rotate": [-90, -35, 90], "scale": [0.5, 0.5, 0.5]}
+  }
+}

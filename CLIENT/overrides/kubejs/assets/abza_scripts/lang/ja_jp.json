@@ -27,6 +27,7 @@
   "title.abza.boss_t2": "奴らは感じ取った",
   "title.abza.boss_t3": "群れが解き放たれた",
   "tooltip.abza.armour.fall_damage": "+%s 安全に落下できる距離",
+  "tooltip.abza.attachment.final_boss": "ティア%sの最終ボスが落とす",
   "tooltip.abza.gun.aiming": "エイム時",
   "tooltip.abza.gun.any_range": "全距離",
   "tooltip.abza.gun.armour_piercing": "防具貫通",

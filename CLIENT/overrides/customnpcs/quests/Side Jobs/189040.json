@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "An empty one",
-    "Text": "Lena's help at Interloper's camp wants an empty book and quill, to leave where Lena will find it.",
+    "Text": "Lena's help at Interloper's camp wants an empty book and quill, to leave where Lena will find it.
+
+Difficulty: Easy (Tier 8)",
     "CompleteText": "(It goes on Lena's bench, a bit crooked, as if it had been forgotten.) Now don't look. Look at the ceiling. (It takes a while. Then a pen starts.) There. Oh, there. Have this. I was never here.",
     "CompleterNpc": "",
     "NextQuestId": -1,

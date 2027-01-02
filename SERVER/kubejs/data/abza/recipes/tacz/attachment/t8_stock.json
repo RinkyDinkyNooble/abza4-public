@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PMP",
+    "FSR",
+    "WWW"
+  ],
+  "key": {
+    "P": {
+      "item": "superbwarfare:superb_material_pack"
+    },
+    "M": {
+      "item": "spore:armor_plate"
+    },
+    "F": {
+      "item": "spore:mutated_fiber"
+    },
+    "S": {
+      "item": "superbwarfare:crystal_spring"
+    },
+    "R": {
+      "item": "spore:mutated_fiber"
+    },
+    "W": {
+      "item": "minecraft:bone"
+    }
+  },
+  "result": {
+    "item": "tacz:attachment",
+    "nbt": "{AttachmentId:\"abza:t8_stock\"}"
+  }
+}

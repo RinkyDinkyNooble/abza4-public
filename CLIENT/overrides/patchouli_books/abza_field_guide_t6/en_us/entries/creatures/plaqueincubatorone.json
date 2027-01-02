@@ -10,25 +10,34 @@
       "scale": 0.751,
       "offset": 0.25,
       "name": "Flesh Incubator Biogenesis Phase",
-      "text": "A Tier 6 mini-boss. 1152 health, 10 armour."
+      "text": "A Tier 6 mini-boss. $(num)1152$() health, $(num)10$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)A $(l:creatures/plaqueincubatorstart)Flesh Incubator Embryo Phase$() grows into one after about 8 minutes."
+      "text": "$(li)A $(l:creatures/plaqueincubatorstart)$(mob)Flesh Incubator Embryo Phase$() grows into one after about $(num)8$() minutes."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Doesn't move or attack. Every 70 seconds it sends out 3 strong creatures, up to 14 at a time. One can be a $(l:mobs/plaquethreelegcreature)Flesh Hysterizer$().$(li)Hurting it turns every creature within 64 blocks on you."
+      "text": "$(li)Doesn't move or attack. Every $(num)70$() seconds it sends out $(num)3$() strong creatures, up to $(num)14$() at a time. One can be a $(l:mobs/plaquethreelegcreature)$(mob)Flesh Hysterizer$().$(li)Hurting it turns every creature within $(num)64$() blocks on you.$(li)Under three quarters of its health it calls up to $(num)6$() more and makes your view sway. Stay more than $(num)24$() blocks away and it does neither."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Under three quarters of its health it calls up to 6 more and makes your view sway. Stay more than 24 blocks away and it does neither.$(li)Flesh spreads from it until you kill it.$(li)Kind: Growth.$(li)Takes 75% more damage from machine guns and explosives."
+      "text": "$(li)Flesh spreads from it until you kill it.$(li)Kind: Growth.$(li)Takes $(num)75%$() more damage from machine guns and $(item)explosives$().$(li)Takes $(num)60%$() less damage from pistols, submachine guns and sniper rifles."
     },
     {
-      "type": "patchouli:text",
-      "text": "$(li)Takes 60% less damage from pistols, submachine guns and sniper rifles."
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_flesh_that_hates:mutated_flesh",
+      "item2": "the_flesh_that_hates:piece_of_flesh",
+      "item3": "abza:health_vial_t6",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:eden_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:eden_rifle\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:eden_shell\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:eden_heavy\"}",
+      "text": "$(li)Every time: $(item)Mutated Flesh$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)Piece of Flesh$().$(li)Sometimes: $(item)Tier 6 Health Vial$().$(li)Rarely: $(item)Amber Vial$()."
     }
   ]
 }

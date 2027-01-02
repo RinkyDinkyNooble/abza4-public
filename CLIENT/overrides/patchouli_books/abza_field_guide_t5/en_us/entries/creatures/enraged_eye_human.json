@@ -10,17 +10,30 @@
       "scale": 0.733,
       "offset": 0.11,
       "name": "Enraged eYe Humanoid",
-      "text": "A Tier 5 creature. 110 health, 3 armour. Hits hard."
+      "text": "A Tier 5 creature. $(num)110$() health, $(num)3$() armour. Hits hard."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)Spawns near you anywhere on Cinder.$(li)Up to 10 at a time.$(li)An $(l:creatures/eye_human)eYe Humanoid$() turns into one when it dies.$(li)You find it in every $(l:buildings/healing)healing house$() and every $(l:buildings/shut)shut house$()."
+      "text": "$(li)Spawns near you anywhere on Cinder.$(li)Up to $(num)10$() at a time.$(li)An $(l:creatures/eye_human)$(mob)eYe Humanoid$() turns into one when it dies.$(li)You find it in every $(l:buildings/healing)healing house$() and every $(l:buildings/shut)shut house$()."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)If it touches a $(l:creatures/crawling_eye_human)Crawling eYe Humanoid$(), the two turn into an $(l:mobs/extreme_eye_humanoid)EXTREME eYe Humanoid$(), a boss.$(li)Kind: Runner.$(li)Takes 50% more damage from submachine guns and shotguns.$(li)Takes 40% less damage from sniper rifles and explosives."
+      "text": "$(li)If it touches a $(l:creatures/crawling_eye_human)$(mob)Crawling eYe Humanoid$(), the two turn into an $(l:mobs/extreme_eye_humanoid)$(mob)EXTREME eYe Humanoid$(), a boss.$(li)Kind: Runner.$(li)Takes $(num)50%$() more damage from submachine guns and shotguns.$(li)Takes $(num)40%$() less damage from sniper rifles and $(item)explosives$()."
+    },
+    {
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_eyes_are_back:eye",
+      "item2": "the_eyes_are_back:eye_string",
+      "item3": "abza:health_vial_t5",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:cinder_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:cinder_heavy\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:cinder_rifle\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:cinder_shell\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)eYe$().$(li)Sometimes: $(item)Nerve String$().$(li)Rarely: $(item)Tier 5 Health Vial$() and $(item)Amber Vial$()."
     }
   ]
 }

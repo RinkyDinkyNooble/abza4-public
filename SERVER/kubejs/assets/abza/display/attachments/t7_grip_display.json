@@ -1,0 +1,10 @@
+{
+  "slot": "abza:attachment/slot/t7_grip",
+  "model": "abza:attachment/t7_grip_geo",
+  "texture": "abza:attachment/uv/t7_grip",
+  "lod": {"model": "abza:attachment/lod/t7_grip", "texture": "abza:attachment/lod/t7_grip"},
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_b",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

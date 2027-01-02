@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PGP",
+    "PRP",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "item": "ad_astra:desh_plate"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "R": {
+      "item": "ad_astra:steel_rod"
+    }
+  },
+  "result": {
+    "item": "abza:bulkhead"
+  }
+}

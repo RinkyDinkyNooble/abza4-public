@@ -1,0 +1,7 @@
+{
+  "name": "abza.attachment.t1_silencer.name",
+  "display": "abza:t1_silencer_display",
+  "data": "abza:t1_silencer_data",
+  "type": "muzzle",
+  "sort": 10
+}

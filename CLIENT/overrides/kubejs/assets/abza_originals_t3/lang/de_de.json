@@ -1,0 +1,19 @@
+{
+  "abza.ammo.badlands_heavy.name": "Schwere Munition der Stufe 3",
+  "abza.ammo.badlands_pistol.name": "Pistolenmunition der Stufe 3",
+  "abza.ammo.badlands_rifle.name": "Gewehrmunition der Stufe 3",
+  "abza.ammo.badlands_rocket.name": "Rakete der Stufe 3",
+  "abza.ammo.badlands_shell.name": "Schrotmunition der Stufe 3",
+  "abza.attachment.legend_muzzle.name": "Klapperschlangen-Schalldämpfer",
+  "abza.attachment.t3_barrel.name": "Stachelschwein-Lauf",
+  "abza.attachment.t3_bipod.name": "Mantis-Zweibein",
+  "abza.attachment.t3_mag.name": "Packratten-Magazin",
+  "abza.attachment.t3_sight.name": "Eselhasen-Visier",
+  "abza.gun.bighorn.name": "Bighorn",
+  "abza.gun.coyote.name": "Coyote",
+  "abza.gun.gila.name": "Gila",
+  "abza.gun.javelina.name": "Javelina",
+  "abza.gun.pronghorn.name": "Pronghorn",
+  "abza.gun.roadrunner.name": "Roadrunner",
+  "abza.gun.sidewinder.name": "Sidewinder"
+}

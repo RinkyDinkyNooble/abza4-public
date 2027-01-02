@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "For the runway",
-    "Text": "Major Bello wants an Annihilator for Earth, in case Interloper ever comes for it. Build one and bring him its crate.",
+    "Text": "Major Bello wants an Annihilator for Earth, in case Interloper ever comes for it. Build one and bring him its crate.
+
+Difficulty: Hard (Tier 8)",
     "CompleteText": "(He walks all the way round the crate.) The Corps never had one of these. Nobody did. (He salutes. Not the crate. You.)",
     "CompleterNpc": "Bello",
     "NextQuestId": -1,
@@ -20,7 +22,7 @@
                 "id": "tacz:attachment",
                 "Count": 1b,
                 "tag": {
-                    "AttachmentId": "tacz:ammo_mod_i"
+                    "AttachmentId": "abza:t8_mag"
                 }
             },
             {

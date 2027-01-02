@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "The sheet in the lock",
-    "Text": "Four ostrum plates for the one with the spanner at Cinder's camp. The airlock of the mess has a sheet in it where a panel ought to be.",
+    "Text": "Four ostrum plates for the one with the spanner at Cinder's camp. The airlock of the mess has a sheet in it where a panel ought to be.
+
+Difficulty: Medium (Tier 5)",
     "CompleteText": "(They turn each one over, looking for what's wrong with it.) They'll do. It was the panel or a chair, you know, on that pad. I was the one they asked. And I said the chair. So don't you tell the cook.",
     "CompleterNpc": "",
     "NextQuestId": -1,

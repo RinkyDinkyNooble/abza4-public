@@ -1,0 +1,16 @@
+{
+  "menu.abza.flash.off": "끄기: Muzzle Flash Lighting",
+  "menu.abza.flash.title": "광과민성 발작 주의",
+  "menu.abza.flash.what": "셰이더 사용 시 총격이 번쩍임",
+  "menu.abza.graphics.high": "높음",
+  "menu.abza.graphics.highest": "최고",
+  "menu.abza.graphics.low": "낮음",
+  "menu.abza.graphics.lowest": "최저",
+  "menu.abza.graphics.medium": "중간",
+  "menu.abza.graphics.off": "셰이더 없음",
+  "menu.abza.lods": "LOD 불러오기",
+  "menu.abza.lods.tip": "이 세계에 저장된 먼 지형을 현재 위치에서 각 방향으로 256청크까지 불러옵니다. 가까운 지형은 자동으로 불러옵니다.",
+  "menu.abza.minimap.off": "미니맵: 꺼짐",
+  "menu.abza.minimap.on": "미니맵: 켜짐",
+  "menu.abza.minimap.tip": "플레이 중 화면 오른쪽 위에 지도를 표시합니다. FPS가 조금 떨어집니다."
+}

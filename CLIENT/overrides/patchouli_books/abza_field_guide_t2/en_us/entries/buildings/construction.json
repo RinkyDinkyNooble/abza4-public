@@ -11,19 +11,19 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x2 chunk building. Uncommon in Tier 2 cities."
+      "text": "$(num)2x2$() chunk building. Uncommon in Tier 2 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)5 to 12 creatures.$(li)Sometimes a mini-boss."
+      "text": "$(li)$(num)5$() to $(num)12$() creatures.$(li)Sometimes a mini-boss."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "lrtactical:throwable{ThrowableId:\"lrtactical:c4\"}",
-      "link_recipe": false,
+      "type": "patchouli:icons_2",
       "title": "Notable loot",
-      "text": "Lots of barricades. Sometimes C4 charges."
+      "item1": "lrtactical:throwable{ThrowableId:\"lrtactical:c4\"}",
+      "item2": "infectious:wooden_barricades",
+      "text": "Lots of $(item)barricades$(). Sometimes $(item)C4 charges$()."
     }
   ]
 }

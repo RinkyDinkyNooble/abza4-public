@@ -10,12 +10,34 @@
       "scale": 0.764,
       "offset": 0.16,
       "name": "Flesh Human",
-      "text": "A Tier 6 creature. 285 health, 1 armour."
+      "text": "A Tier 6 creature. $(num)285$() health, $(num)1$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)Spawns near you anywhere on Eden.$(li)Up to 3 at a time, 6 at night.$(li)One rises where a player dies with One Of Us.$(li)You find it in all $(l:buildings/homes)homes$()."
+      "text": "$(li)Spawns near you anywhere on Eden.$(li)Up to $(num)3$() at a time, $(num)6$() at night.$(li)One rises where a player dies with One Of Us.$(li)You find it in all $(l:buildings/homes)homes$()."
+    },
+    {
+      "type": "patchouli:icons_17",
+      "title": "Drops",
+      "item1": "the_flesh_that_hates:piece_of_flesh",
+      "item2": "the_flesh_that_hates:stomach",
+      "item3": "the_flesh_that_hates:intestines",
+      "item4": "the_flesh_that_hates:liver",
+      "item5": "the_flesh_that_hates:lungs",
+      "item6": "the_flesh_that_hates:spinal_cord",
+      "item7": "the_flesh_that_hates:rotten_eye",
+      "item8": "the_flesh_that_hates:rotten_jaw",
+      "item9": "the_flesh_that_hates:damned_flesh_eye",
+      "item10": "the_flesh_that_hates:nervous_system",
+      "item11": "the_flesh_that_hates:mutant_hand",
+      "item12": "abza:health_vial_t6",
+      "item13": "abza:amber_vial",
+      "item14": "tacz:ammo{AmmoId:\"abza:eden_pistol\"}",
+      "item15": "tacz:ammo{AmmoId:\"abza:eden_rifle\"}",
+      "item16": "tacz:ammo{AmmoId:\"abza:eden_shell\"}",
+      "item17": "tacz:ammo{AmmoId:\"abza:eden_heavy\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Piece of Flesh$().$(li)Sometimes: $(item)Flesh Stomach$().$(li)Rarely: $(item)Tier 6 Health Vial$(), $(item)Amber Vial$() and a specimen."
     }
   ]
 }

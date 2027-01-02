@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 1,
     "Title": "A chair with arms",
-    "Text": "The soldier by the lock at Cinder's camp wants the armchair in the mess kept free, for the one it belongs to. Ask the cook.",
+    "Text": "The soldier by the lock at Cinder's camp wants the armchair in the mess kept free, for the one it belongs to. Ask the cook.
+
+Difficulty: Easy (Tier 5)",
     "CompleteText": "So there's this dish on it, and we're all standing up to eat, and nobody says why, and in comes you know who, and the cook lifts the dish off. (They hold two fingers a little way apart.) That much of a smile. I saw it.",
     "CompleterNpc": "",
     "NextQuestId": -1,

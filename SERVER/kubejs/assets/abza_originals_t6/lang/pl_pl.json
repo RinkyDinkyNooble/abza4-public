@@ -1,0 +1,19 @@
+{
+  "abza.ammo.eden_heavy.name": "Ciężka amunicja Tier 6",
+  "abza.ammo.eden_pistol.name": "Amunicja pistoletowa Tier 6",
+  "abza.ammo.eden_rifle.name": "Amunicja karabinowa Tier 6",
+  "abza.ammo.eden_rocket.name": "Rakieta Tier 6",
+  "abza.ammo.eden_shell.name": "Amunicja śrutowa Tier 6",
+  "abza.attachment.legend_stock.name": "Kolba z trupiego kwiatu",
+  "abza.attachment.t6_grip.name": "Chwyt z bluszczu",
+  "abza.attachment.t6_mag.name": "Magazynek z makówki",
+  "abza.attachment.t6_scope.name": "Luneta z dzbanecznika",
+  "abza.attachment.t6_stock.name": "Kolba z cisu",
+  "abza.gun.bramble.name": "Bramble",
+  "abza.gun.foxglove.name": "Foxglove",
+  "abza.gun.hemlock.name": "Hemlock",
+  "abza.gun.hogweed.name": "Hogweed",
+  "abza.gun.mandrake.name": "Mandrake",
+  "abza.gun.nettle.name": "Nettle",
+  "abza.gun.wolfsbane.name": "Wolfsbane"
+}

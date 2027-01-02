@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Beeswax",
-    "Text": "Lena's help wants three honeycombs, to make something for Lena's hands. They turn up now and then among a shop's or a workshop's stock.",
+    "Text": "Lena's help wants three honeycombs, to make something for Lena's hands. They turn up now and then among a shop's or a workshop's stock.
+
+Difficulty: Easy (Tier 2)",
     "CompleteText": "(They melt it in a lid, stir it, and set it down by her elbow without a word. For some time nothing happens.) She's seen it. That's enough. Here.",
     "CompleterNpc": "",
     "NextQuestId": -1,

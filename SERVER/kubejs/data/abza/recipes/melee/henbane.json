@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " C",
+    "CC",
+    "J "
+  ],
+  "key": {
+    "C": {
+      "item": "ad_astra:calorite_ingot"
+    },
+    "J": {
+      "item": "minecraft:jungle_planks"
+    }
+  },
+  "result": {
+    "item": "lrtactical:melee",
+    "nbt": "{MeleeWeaponId:\"abza:henbane\"}"
+  }
+}

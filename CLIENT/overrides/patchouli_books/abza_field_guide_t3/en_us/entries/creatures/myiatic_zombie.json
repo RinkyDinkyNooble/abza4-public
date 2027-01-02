@@ -10,17 +10,28 @@
       "scale": 0.528,
       "offset": 0.02,
       "name": "Myiatic Zombie",
-      "text": "A Tier 3 creature. 147 health, 4 armour."
+      "text": "A Tier 3 creature. $(num)147$() health, $(num)4$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)Spawns across Tier 3's land, at night or in the dark.$(li)Comes in groups of 2 to 4.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+      "text": "$(li)Spawns across Tier 3's land, at night or in the dark.$(li)Comes in groups of $(num)2$() to $(num)4$().$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Flies up to you if it can't reach you.$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+      "text": "$(li)Flies up to you if it can't reach you.$(li)Kind: Brute.$(li)Takes $(num)50%$() more damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)40%$() less damage from pistols, submachine guns and melee."
+    },
+    {
+      "type": "patchouli:icons_6",
+      "title": "Drops",
+      "item1": "entomophobia:lustrous_tissue",
+      "item2": "minecraft:string",
+      "item3": "tacz:ammo{AmmoId:\"abza:badlands_pistol\"}",
+      "item4": "tacz:ammo{AmmoId:\"abza:badlands_rifle\"}",
+      "item5": "tacz:ammo{AmmoId:\"abza:badlands_shell\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:badlands_heavy\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Lustrous Tissue$().$(li)Sometimes: $(item)String$()."
     }
   ]
 }

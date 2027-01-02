@@ -1,0 +1,26 @@
+{
+  "model": "abza:gun/trocar_geo",
+  "texture": "abza:gun/uv/trocar",
+  "lod": {"model": "abza:gun/lod/trocar", "texture": "abza:gun/lod/trocar"},
+  "hud": "abza:gun/hud/trocar",
+  "slot": "abza:gun/slot/trocar",
+  "animation": "abza:trocar",
+  "use_default_animation": "pistol",
+  "third_person_animation": "default",
+  "state_machine": "abza:interloper_state_machine",
+  "iron_zoom": 1.2,
+  "transform": {
+    "scale": {"thirdperson": [0.6, 0.6, 0.6], "ground": [0.6, 0.6, 0.6], "fixed": [1.2, 1.2, 1.2]}
+  },
+  "muzzle_flash": {"texture": "tacz:flash/common_muzzle_flash", "scale": 0.75},
+  "sounds": {
+    "shoot": "tacz:deagle/deagle_shoot",
+    "shoot_3p": "tacz:deagle/deagle_shoot_3p",
+    "melee_push": "tacz:melee_stock/melee_stock_02"
+  },
+  "offhand_show": {"pos": [4, 14.5, -1], "rotate": [-90, -35, 90], "scale": [0.42, 0.42, 0.42]},
+  "hotbar_show": {
+    "0": {"pos": [-5, 14.5, -1], "rotate": [-90, -35, 90], "scale": [0.42, 0.42, 0.42]}
+  },
+  "state_machine_param": {"shown": 6, "spend": 0.28, "fresh_tactical": 0.9, "fresh_empty": 0.9}
+}

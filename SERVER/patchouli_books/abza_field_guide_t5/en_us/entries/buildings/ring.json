@@ -11,12 +11,13 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x2 chunk building. Uncommon in Cinder's cities."
+      "text": "$(num)3x2$() chunk building. Uncommon in Cinder's cities."
     },
     {
-      "type": "patchouli:text",
+      "type": "patchouli:icons_1",
       "title": "Notable loot",
-      "text": "Lots of amethyst."
+      "item1": "minecraft:amethyst_shard",
+      "text": "Lots of $(item)amethyst$()."
     }
   ]
 }

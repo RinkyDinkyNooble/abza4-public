@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CPC",
+    "PKP",
+    " M "
+  ],
+  "key": {
+    "C": {
+      "item": "spore:claw_fragment"
+    },
+    "P": {
+      "item": "spore:armor_plate"
+    },
+    "K": {
+      "item": "spore:living_core"
+    },
+    "M": {
+      "item": "spore:mutated_fiber"
+    }
+  },
+  "result": {
+    "item": "lrtactical:melee",
+    "nbt": "{MeleeWeaponId:\"abza:ribsplitter\"}"
+  }
+}

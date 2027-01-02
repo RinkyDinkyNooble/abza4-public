@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "ingredient": {
+      "item": "the_flesh_that_hates:stomach"
+    },
+    "amount": 2
+  },
+  "output": {
+    "item": "abza:ground_stomach"
+  }
+}

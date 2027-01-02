@@ -9,79 +9,31 @@
     "terms": [
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"applied_armorer:moritz_rifle_ar77\"}"
+        "nbt": "{GunId:\"abza:bonesaw\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"applied_armorer:niklas_lever_vigenere\"}"
+        "nbt": "{GunId:\"abza:coyote\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:ak47\"}"
+        "nbt": "{GunId:\"abza:crosscut\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:aug\"}"
+        "nbt": "{GunId:\"abza:foxglove\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:fn_fal\"}"
+        "nbt": "{GunId:\"abza:harrow\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:g36k\"}"
+        "nbt": "{GunId:\"abza:kiln\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:hk416d\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:hk_g3\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:m16a1\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:m16a4\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:m4a1\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:mk14\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:qbz_191\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:qbz_95\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:scar_h\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:scar_l\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:sks_tactical\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:spr15hb\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:type_81\"}"
+        "nbt": "{GunId:\"abza:night_heron\"}"
       }
     ]
   }

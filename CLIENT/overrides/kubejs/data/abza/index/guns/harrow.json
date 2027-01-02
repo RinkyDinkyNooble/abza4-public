@@ -1,0 +1,7 @@
+{
+  "name": "abza.gun.harrow.name",
+  "display": "abza:harrow_display",
+  "data": "abza:harrow_data",
+  "type": "rifle",
+  "sort": 10
+}

@@ -15,16 +15,25 @@
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)An $(l:creatures/enraged_eye_human)Enraged eYe Humanoid$() and a $(l:creatures/crawling_eye_human)Crawling eYe Humanoid$() turn into one when they touch.$(li)An $(l:creatures/enraged_eye_human)Enraged eYe Humanoid$() turns into one after three kills.$(li)You hear thunder when one appears."
+      "text": "$(li)An $(l:creatures/enraged_eye_human)$(mob)Enraged eYe Humanoid$() and a $(l:creatures/crawling_eye_human)$(mob)Crawling eYe Humanoid$() turn into one when they touch.$(li)An $(l:creatures/enraged_eye_human)$(mob)Enraged eYe Humanoid$() turns into one after three kills.$(li)You hear thunder when one appears."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)2579 health, 6 armour.$(li)Breaks glass and other soft blocks to reach you. Stone and wood hold.$(li)Kind: Brute.$(li)Takes twice the damage from sniper rifles and explosives."
+      "text": "$(li)$(num)2579$() health, $(num)6$() armour.$(li)Breaks glass and other soft blocks to reach you. Stone and wood hold.$(li)Kind: Brute.$(li)Takes twice the damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)50%$() less damage from melee.$(li)Takes $(num)75%$() less damage from pistols and submachine guns.$(li)Heals if you stop attacking it."
     },
     {
-      "type": "patchouli:text",
-      "text": "$(li)Takes 75% less damage from pistols, submachine guns and melee.$(li)Heals if you stop attacking it."
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_eyes_are_back:eye_core",
+      "item2": "the_eyes_are_back:eye_soul",
+      "item3": "abza:health_vial_t5",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:cinder_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:cinder_heavy\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:cinder_rifle\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:cinder_shell\"}",
+      "text": "$(li)Every time: $(l:buildings/hive_core)Eye Core$(), $(item)eYe Soul Essence$(), $(item)Tier 5 Health Vial$() and $(num)40$() to $(num)60$() rounds.$(li)Usually: $(item)Amber Vial$()."
     }
   ]
 }

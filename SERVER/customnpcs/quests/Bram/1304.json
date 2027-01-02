@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Something with reach",
-    "Text": "Someone ashore is watching Prospero, too far off for a rifle. Build a mortar and 8 mortar shells and bring them to Bram.",
+    "Text": "Someone ashore is watching Prospero, too far off for a rifle. Build a mortar and 8 mortar shells and bring them to Bram.
+
+Difficulty: Medium (Tier 1)",
     "CompleteText": "Barrel's straight. Plate's level. (He checks it twice.) You didn't buy this. Good.
 
 Take the suppressor. I'm done being quiet.",
@@ -22,7 +24,7 @@ Take the suppressor. I'm done being quiet.",
                 "id": "tacz:attachment",
                 "Count": 1b,
                 "tag": {
-                    "AttachmentId": "tacz:muzzle_silencer_knight_qd"
+                    "AttachmentId": "abza:t1_silencer"
                 }
             }
         ]

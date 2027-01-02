@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crystallizing",
+  "chemicalType": "gas",
+  "input": {
+    "amount": 200,
+    "gas": "crafttweaker:trehalose_solution"
+  },
+  "output": {
+    "item": "abza:raw_trehalose"
+  }
+}

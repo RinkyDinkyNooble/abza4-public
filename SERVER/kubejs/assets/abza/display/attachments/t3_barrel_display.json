@@ -1,0 +1,7 @@
+{
+  "slot": "abza:attachment/slot/t3_barrel",
+  "model": "abza:attachment/t3_barrel_geo",
+  "texture": "abza:attachment/uv/t3_barrel",
+  "lod": {"model": "abza:attachment/lod/t3_barrel", "texture": "abza:attachment/lod/t3_barrel"},
+  "sounds": {"install": "tacz:attachments/muzzle_general", "uninstall": "tacz:attachments/muzzle_general"}
+}

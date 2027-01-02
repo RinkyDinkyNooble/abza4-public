@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "type": "forge:partial_nbt",
+      "item": "tacz:ammo",
+      "nbt": {
+        "AmmoId": "abza:eden_shell"
+      }
+    },
+    {
+      "item": "ad_astra:calorite_nugget"
+    },
+    {
+      "item": "ad_astra:calorite_nugget"
+    },
+    {
+      "item": "ad_astra:calorite_nugget"
+    },
+    {
+      "item": "abza:refined_ammo_scrap"
+    },
+    {
+      "item": "abza:refined_ammo_scrap"
+    },
+    {
+      "item": "abza:refined_ammo_scrap"
+    },
+    {
+      "item": "abza:refined_ammo_scrap"
+    }
+  ],
+  "result": {
+    "item": "tacz:ammo",
+    "count": 11,
+    "nbt": "{AmmoId:\"abza:eden_shell\"}"
+  }
+}

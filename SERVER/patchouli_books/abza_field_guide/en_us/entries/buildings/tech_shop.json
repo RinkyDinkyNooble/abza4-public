@@ -11,17 +11,19 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Uncommon in Tier 1 cities."
+      "text": "$(num)1x1$() chunk building. Uncommon in Tier 1 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)Up to 2 zombies.$(br2)Sometimes a safe locked by a code."
+      "text": "$(li)Up to $(num)2$() zombies.$(br2)Sometimes a safe locked by a code."
     },
     {
-      "type": "patchouli:text",
+      "type": "patchouli:icons_2",
       "title": "Notable loot",
-      "text": "Lots of parts."
+      "item1": "tacz:ammo{AmmoId:\"abza:plains_shell\"}",
+      "item2": "mekanism:energy_tablet",
+      "text": "Lots of $(item)ammo$() and $(item)parts$()."
     }
   ]
 }

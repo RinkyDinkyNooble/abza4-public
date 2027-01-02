@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "A clean cut",
-    "Text": "Lena needs to cut her samples without touching them. Build a Laser and an Advanced Energy Cube and bring them to her camp.",
+    "Text": "Lena needs to cut her samples without touching them. Build a Laser and an Advanced Energy Cube and bring them to her camp.
+
+Difficulty: Medium (Tier 2)",
     "CompleteText": "(She cuts. For once, it stays cut.) Look at that. It doesn't know what happened to it.
 
 Take this. It came off my microscope. It's good with small things. It may like large ones.",
@@ -27,7 +29,7 @@ Take this. It came off my microscope. It's good with small things. It may like l
                 "id": "tacz:attachment",
                 "Count": 1b,
                 "tag": {
-                    "AttachmentId": "tacz:scope_elcan_4x"
+                    "AttachmentId": "abza:t2_scope"
                 }
             },
             {

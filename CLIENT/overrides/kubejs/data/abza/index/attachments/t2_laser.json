@@ -1,0 +1,7 @@
+{
+  "name": "abza.attachment.t2_laser.name",
+  "display": "abza:t2_laser_display",
+  "data": "abza:t2_laser_data",
+  "type": "laser",
+  "sort": 20
+}

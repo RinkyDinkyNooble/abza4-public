@@ -1,0 +1,67 @@
+{
+  "name": "Oxygen for a suit",
+  "icon": "ad_astra:space_helmet",
+  "category": "patchouli:space",
+  "sortnum": 4,
+  "extra_recipe_mappings": {
+    "ad_astra:space_suit": 0,
+    "ad_astra:oxygen_loader": 2
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_bd8851",
+      "anchor": "glance",
+      "title": "Oxygen for a suit",
+      "image1": "abza:textures/book/mek_fluid_water.png",
+      "amount1": "2",
+      "tip1": "2 mB Water",
+      "item1": "mekanism:electrolytic_separator",
+      "image2": "abza:textures/book/mek_gas_hydrogen.png",
+      "amount2": "2",
+      "tip2": "2 mB Hydrogen",
+      "image3": "abza:textures/book/mek_gas_oxygen.png",
+      "amount3": "1",
+      "tip3": "1 mB Oxygen",
+      "text1": "$(l:machines/electrolytic_separator)Separator$(): $(l:gases/oxygen#oxygen)Oxygen$()",
+      "image4": "abza:textures/book/mek_gas_oxygen.png",
+      "amount4": "1",
+      "tip4": "1 mB Oxygen",
+      "item2": "mekanism:rotary_condensentrator",
+      "image5": "abza:textures/book/mek_fluid_oxygen.png",
+      "amount5": "1",
+      "tip5": "1 mB Liquid Oxygen",
+      "text2": "$(l:machines/rotary_condensentrator)Condensentrator$(): $(l:space/suit#oxygen)Liquid Oxygen$()",
+      "image6": "abza:textures/book/mek_fluid_oxygen.png",
+      "tip6": "Liquid Oxygen",
+      "item3": "ad_astra:space_suit",
+      "item4": "ad_astra:oxygen_loader",
+      "item5": "ad_astra:space_suit",
+      "text3": "Oxygen Loader: $(item)Tier 3 Space Suit$()",
+      "text4": "From Tier 3 on."
+    },
+    {
+      "type": "patchouli:step_f5e264",
+      "anchor": "oxygen",
+      "title": "Liquid Oxygen",
+      "image1": "abza:textures/book/mek_gas_oxygen.png",
+      "amount1": "1",
+      "tip1": "1 mB Oxygen",
+      "item1": "mekanism:rotary_condensentrator",
+      "image2": "abza:textures/book/mek_fluid_oxygen.png",
+      "amount2": "1",
+      "tip2": "1 mB Liquid Oxygen",
+      "text1": "$(l)Needs$() $(num)1 mB$() $(l:gases/oxygen#oxygen)Oxygen$()$(br)$(l)In$() the $(l:machines/rotary_condensentrator)Rotary Condensentrator$(), Tier 1$(br)$(l)Gives$() $(num)1 mB$() $(item)Liquid Oxygen$()$(br2)The loader and the distributor take only the liquid.$(br2)$(l)Used for$() $(l:space/room)Air for a room$()"
+    },
+    {
+      "type": "patchouli:step_97ba35",
+      "anchor": "loader",
+      "title": "Oxygen Loader",
+      "item1": "ad_astra:space_suit",
+      "image1": "abza:textures/book/mek_fluid_oxygen.png",
+      "tip1": "Liquid Oxygen",
+      "item2": "ad_astra:oxygen_loader",
+      "item3": "ad_astra:space_suit",
+      "text1": "$(l)Needs$() $(l:space/suit#glance)Tier 3 Space Suit$(), $(l:space/suit#oxygen)Liquid Oxygen$()$(br)$(l)In$() the Oxygen Loader, Tier 3$(br)$(l)Gives$() $(item)Tier 3 Space Suit$()$(br2)Gas Tanks fill there too."
+    }
+  ]
+}

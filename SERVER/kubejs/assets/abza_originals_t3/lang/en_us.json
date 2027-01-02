@@ -1,0 +1,19 @@
+{
+  "abza.ammo.badlands_heavy.name": "Tier 3 Heavy Ammo",
+  "abza.ammo.badlands_pistol.name": "Tier 3 Pistol Ammo",
+  "abza.ammo.badlands_rifle.name": "Tier 3 Rifle Ammo",
+  "abza.ammo.badlands_rocket.name": "Tier 3 Rocket",
+  "abza.ammo.badlands_shell.name": "Tier 3 Shotgun Ammo",
+  "abza.attachment.legend_muzzle.name": "Diamondback Silencer",
+  "abza.attachment.t3_barrel.name": "Quill Barrel",
+  "abza.attachment.t3_bipod.name": "Mantis Bipod",
+  "abza.attachment.t3_mag.name": "Packrat Magazine",
+  "abza.attachment.t3_sight.name": "Jackrabbit Sight",
+  "abza.gun.bighorn.name": "Bighorn",
+  "abza.gun.coyote.name": "Coyote",
+  "abza.gun.gila.name": "Gila",
+  "abza.gun.javelina.name": "Javelina",
+  "abza.gun.pronghorn.name": "Pronghorn",
+  "abza.gun.roadrunner.name": "Roadrunner",
+  "abza.gun.sidewinder.name": "Sidewinder"
+}

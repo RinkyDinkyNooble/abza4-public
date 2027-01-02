@@ -10,17 +10,28 @@
       "scale": 0.396,
       "offset": -0.22,
       "name": "Myiatic Chicken",
-      "text": "A Tier 3 creature. 44 health, 1 armour. Hits weakly."
+      "text": "A Tier 3 creature. $(num)44$() health, $(num)1$() armour. Hits weakly."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)Spawns across Tier 3's land, at night or in the dark.$(li)Comes alone or in groups of up to 3.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on every horde night."
+      "text": "$(li)Spawns across Tier 3's land, at night or in the dark.$(li)Comes alone or in groups of up to $(num)3$().$(li)Can turn up in any building.$(li)Sometimes in the streets, and on every horde night."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+      "text": "$(li)Kind: Small.$(li)Takes $(num)50%$() more damage from shotguns and melee.$(li)Takes $(num)40%$() less damage from sniper rifles."
+    },
+    {
+      "type": "patchouli:icons_6",
+      "title": "Drops",
+      "item1": "entomophobia:lustrous_tissue",
+      "item2": "minecraft:string",
+      "item3": "tacz:ammo{AmmoId:\"abza:badlands_pistol\"}",
+      "item4": "tacz:ammo{AmmoId:\"abza:badlands_rifle\"}",
+      "item5": "tacz:ammo{AmmoId:\"abza:badlands_shell\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:badlands_heavy\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Lustrous Tissue$().$(li)Sometimes: $(item)String$()."
     }
   ]
 }

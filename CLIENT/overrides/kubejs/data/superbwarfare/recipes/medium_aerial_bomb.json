@@ -3,7 +3,7 @@
   "category": "equipment",
   "key": {
     "a": {
-      "item": "minecraft:tnt"
+      "item": "superbwarfare:high_energy_explosives"
     },
     "b": {
       "tag": "forge:ingots/iron"

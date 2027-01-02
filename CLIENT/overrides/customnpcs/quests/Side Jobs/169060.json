@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 1,
     "Title": "Under the towels",
-    "Text": "Eden's quartermaster can't hand over the paper that ends a soldier's leave. Tell the one on the crate, however you like, then go back to the quartermaster.",
+    "Text": "Eden's quartermaster can't hand over the paper that ends a soldier's leave. Tell the one on the crate, however you like, then go back to the quartermaster.
+
+Difficulty: Easy (Tier 6)",
     "CompleteText": "I watched it in the lid of a tin. (They fold the towels, and put nothing under them.) You'd think I'd have a story for that, wouldn't you? Here. No, I haven't. Take it.",
     "CompleterNpc": "",
     "NextQuestId": -1,

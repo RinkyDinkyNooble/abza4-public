@@ -1,0 +1,16 @@
+{
+  "components": [
+    {
+      "type": "patchouli:header",
+      "text": "#title",
+      "x": -1,
+      "y": -1
+    },
+    {
+      "type": "patchouli:text",
+      "text": "#text1",
+      "x": 0,
+      "y": 13
+    }
+  ]
+}

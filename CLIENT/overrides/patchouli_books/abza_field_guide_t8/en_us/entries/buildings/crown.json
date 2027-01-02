@@ -11,19 +11,23 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "10x10 chunk lot. One in each world. Lena knows the way."
+      "text": "$(num)10x10$() chunk lot. One in each world. Lena knows the way."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)9 creatures.$(li)A $(l:creatures/hevoker)Hexenmeister$(), asleep.$(li)Tier 8's final boss, $(l:mobs/howitzer)the Howitzer$()."
+      "text": "$(li)$(num)9$() creatures.$(li)A $(l:creatures/hevoker)$(mob)Hexenmeister$(), asleep.$(li)Tier 8's final boss, $(l:mobs/howitzer)$(mob)the Howitzer$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t8,abza:amber_vial,spore:organoid_membrane",
-      "link_recipe": false,
+      "type": "patchouli:icons_6",
       "title": "Notable loot",
-      "text": "Lots of ingots, biomass and gems. A health vial, an amber vial and specimens every time."
+      "item1": "abza:health_vial_t8",
+      "item2": "abza:amber_vial",
+      "item3": "spore:organoid_membrane",
+      "item4": "phayriosisreborn:dravarium_495_ingot",
+      "item5": "spore:biomass",
+      "item6": "minecraft:emerald",
+      "text": "Lots of $(item)ingots$(), $(item)biomass$() and $(item)gems$(). A $(item)health vial$(), an $(item)amber vial$() and $(item)specimens$() every time."
     }
   ]
 }

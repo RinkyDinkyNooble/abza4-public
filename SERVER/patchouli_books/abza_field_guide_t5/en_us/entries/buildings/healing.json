@@ -11,19 +11,22 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x2 chunk building. Uncommon in Cinder's cities."
+      "text": "$(num)3x2$() chunk building. Uncommon in Cinder's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)4 creatures.$(li)An $(l:creatures/eye_protector)eYe Protector$()."
+      "text": "$(li)$(num)4$() creatures.$(li)An $(l:creatures/eye_protector)$(mob)eYe Protector$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t5,abza:amber_vial",
-      "link_recipe": false,
+      "type": "patchouli:icons_5",
       "title": "Notable loot",
-      "text": "Lots of medicine, eYe Soul Essence and Nerve Strings. Sometimes a health vial or an amber vial."
+      "item1": "abza:health_vial_t5",
+      "item2": "abza:amber_vial",
+      "item3": "lrtactical:consumable{ConsumableId:\"abza:nerve_suture_kit\"}",
+      "item4": "the_eyes_are_back:eye_soul",
+      "item5": "the_eyes_are_back:eye_string",
+      "text": "Lots of $(item)medicine$(), $(item)eYe Soul Essence$() and $(item)Nerve Strings$(). Sometimes a $(item)health vial$() or an $(item)amber vial$()."
     }
   ]
 }

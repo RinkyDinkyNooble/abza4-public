@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "A good dog",
-    "Text": "The airfield's storyteller made up a dog, and a girl in a window out west has sent it a biscuit. Two pieces of leather would make the dog's old collar, to send back.",
+    "Text": "The airfield's storyteller made up a dog, and a girl in a window out west has sent it a biscuit. Two pieces of leather would make the dog's old collar, to send back.
+
+Difficulty: Easy (Tier 3)",
     "CompleteText": "(They cut it, and scuff it on the step, and stop with the pen over it.) What do you call a dog who was never there? (They write something, and won't show you.) That goes tonight. Half the biscuit's yours. It's this half. And have these, he's no use for them.",
     "CompleterNpc": "",
     "NextQuestId": -1,
@@ -15,7 +17,7 @@
                 "id": "tacz:ammo",
                 "Count": 30b,
                 "tag": {
-                    "AmmoId": "abza:12g_magnum"
+                    "AmmoId": "abza:badlands_shell"
                 }
             },
             {

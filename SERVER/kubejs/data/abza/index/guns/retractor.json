@@ -1,0 +1,7 @@
+{
+  "name": "abza.gun.retractor.name",
+  "display": "abza:retractor_display",
+  "data": "abza:retractor_data",
+  "type": "shotgun",
+  "sort": 10
+}

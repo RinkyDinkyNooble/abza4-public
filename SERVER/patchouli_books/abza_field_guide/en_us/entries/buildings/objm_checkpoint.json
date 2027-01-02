@@ -11,19 +11,19 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk lot. Uncommon in Tier 1 cities."
+      "text": "$(num)1x1$() chunk lot. Uncommon in Tier 1 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)2 to 3 zombies."
+      "text": "$(li)$(num)2$() to $(num)3$() zombies."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "trol_armor:police_chestplate",
-      "link_recipe": false,
+      "type": "patchouli:icons_2",
       "title": "Notable loot",
-      "text": "Explosives and munitions. Sometimes Police armour or a pickup truck with a machine gun."
+      "item1": "trol_armor:police_chestplate",
+      "item2": "superbwarfare:heavy_ammo",
+      "text": "$(item)Munitions$(). Sometimes $(item)Police armour$() or a $(item)pickup truck with a machine gun$()."
     }
   ]
 }

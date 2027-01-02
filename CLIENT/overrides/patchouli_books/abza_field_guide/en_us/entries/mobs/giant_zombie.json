@@ -15,7 +15,18 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)377 health, 5 armour.$(li)Kind: $(l:weapons/kinds)Brute$().$(li)Takes twice the damage from sniper rifles and explosives.$(li)Takes 75% less damage from pistols, submachine guns and melee.$(li)Heals if you stop attacking it."
+      "text": "$(li)$(num)377$() health, $(num)5$() armour.$(li)Kind: $(l:weapons/kinds)Brute$().$(li)Takes twice the damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)50%$() less damage from melee.$(li)Takes $(num)75%$() less damage from pistols and submachine guns.$(li)Heals if you stop attacking it."
+    },
+    {
+      "type": "patchouli:icons_6",
+      "title": "Drops",
+      "item1": "abza:abomination_heart",
+      "item2": "abza:infected_gland",
+      "item3": "tacz:ammo{AmmoId:\"abza:plains_pistol\"}",
+      "item4": "tacz:ammo{AmmoId:\"abza:plains_heavy\"}",
+      "item5": "tacz:ammo{AmmoId:\"abza:plains_rifle\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:plains_shell\"}",
+      "text": "$(li)Every time: $(item)Abomination Heart$(), $(item)Infected Gland$() and $(num)40$() to $(num)60$() rounds."
     }
   ]
 }

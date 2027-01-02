@@ -1,6 +1,6 @@
 {
   "name": "Command tower",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:m1014\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"abza:javelina\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
   "category": "patchouli:buildings",
   "sortnum": 2,
   "pages": [
@@ -11,19 +11,24 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x3 chunk building. Uncommon in Tier 3 cities."
+      "text": "$(num)3x3$() chunk building. Uncommon in Tier 3 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)11 Garrison soldiers, one of them their leader. They attack on sight.$(br2)One room needs a keycard."
+      "text": "$(li)$(num)11$() Garrison soldiers, one of them their leader. They attack on sight.$(br2)One room needs a keycard."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:m1014\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},superbwarfare:common_blueprint_data_chip,trol_armor:rigmk_1_chestplate",
-      "link_recipe": false,
+      "type": "patchouli:icons_7",
       "title": "Notable loot",
-      "text": "Attachments, explosives and munitions, and lots of ammo. A gun every time. Usually data chips and RIG Hazard armour, and sometimes a T-90A tank. The T-90A's battery is empty."
+      "item1": "tacz:modern_kinetic_gun{GunId:\"abza:javelina\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+      "item2": "superbwarfare:common_blueprint_data_chip",
+      "item3": "trol_armor:rigmk_1_chestplate",
+      "item4": "tacz:attachment{AttachmentId:\"abza:t3_mag\"}",
+      "item5": "lrtactical:throwable{ThrowableId:\"lrtactical:rgn\"}",
+      "item6": "superbwarfare:heavy_ammo",
+      "item7": "tacz:ammo{AmmoId:\"abza:badlands_heavy\"}",
+      "text": "$(item)Attachments$(), $(item)explosives$() and $(item)munitions$(), and lots of $(item)ammo$(). A $(item)gun$() every time. Usually $(item)data chips$() and $(item)RIG Hazard armour$(), and sometimes a $(item)T-90A tank$(). The T-90A's battery is empty."
     }
   ]
 }

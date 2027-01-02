@@ -1,0 +1,7 @@
+{
+  "name": "abza.attachment.legend_muzzle.name",
+  "display": "abza:legend_muzzle_display",
+  "data": "abza:legend_muzzle_data",
+  "type": "muzzle",
+  "sort": 35
+}

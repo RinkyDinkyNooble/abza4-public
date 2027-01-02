@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PMP",
+    "LTL",
+    "FSF"
+  ],
+  "key": {
+    "P": {
+      "item": "superbwarfare:virtual_material_pack"
+    },
+    "M": {
+      "item": "ad_astra:calorite_ingot"
+    },
+    "L": {
+      "item": "abza:eye_lens"
+    },
+    "T": {
+      "item": "ad_astra:calorite_plate"
+    },
+    "F": {
+      "item": "ad_astra:calorite_nugget"
+    },
+    "S": {
+      "item": "superbwarfare:crystal_spring"
+    }
+  },
+  "result": {
+    "item": "tacz:attachment",
+    "nbt": "{AttachmentId:\"abza:t6_scope\"}"
+  }
+}

@@ -10,17 +10,30 @@
       "scale": 0.488,
       "offset": -0.24,
       "name": "Hyper Eye",
-      "text": "A Tier 5 mini-boss. 403 health, 4 armour."
+      "text": "A Tier 5 mini-boss. $(num)403$() health, $(num)4$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)An $(l:creatures/eye_tree_stage_3)eYe Tree$() sends one out about every 55 seconds while you're near it.$(li)An $(l:creatures/eye_ling)eYe Ling$() turns into one after three kills, or sooner near an $(l:creatures/eye_tree_stage_3)eYe Tree$().$(li)The meteors of an $(l:creatures/eye_colony_stage_3)eYe Satellite$() bring some.$(li)Sometimes in a $(l:buildings/works)heat works$() or an $(l:buildings/offering)offering house$()."
+      "text": "$(li)An $(l:creatures/eye_tree_stage_3)$(mob)eYe Tree$() sends one out about every $(num)55$() seconds while you're near it.$(li)An $(l:creatures/eye_ling)$(mob)eYe Ling$() turns into one after three kills, or sooner near an $(l:creatures/eye_tree_stage_3)$(mob)eYe Tree$().$(li)The meteors of an $(l:creatures/eye_colony_stage_3)$(mob)eYe Satellite$() bring some.$(li)Sometimes in a $(l:buildings/works)heat works$() or an $(l:buildings/offering)offering house$()."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Kind: Runner.$(li)Takes 75% more damage from submachine guns and shotguns.$(li)Takes 60% less damage from sniper rifles and explosives."
+      "text": "$(li)Kind: Runner.$(li)Takes $(num)75%$() more damage from submachine guns and shotguns.$(li)Takes $(num)60%$() less damage from sniper rifles and $(item)explosives$()."
+    },
+    {
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_eyes_are_back:eye_soul",
+      "item2": "the_eyes_are_back:eye",
+      "item3": "abza:health_vial_t5",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:cinder_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:cinder_heavy\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:cinder_rifle\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:cinder_shell\"}",
+      "text": "$(li)Every time: $(item)eYe Soul Essence$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)eYe$().$(li)Sometimes: $(item)Tier 5 Health Vial$().$(li)Rarely: $(item)Amber Vial$()."
     }
   ]
 }

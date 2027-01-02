@@ -1,0 +1,25 @@
+{
+  "model": "abza:gun/post_driver_geo",
+  "texture": "abza:gun/uv/post_driver",
+  "lod": {"model": "abza:gun/lod/post_driver", "texture": "abza:gun/lod/post_driver"},
+  "hud": "abza:gun/hud/post_driver",
+  "slot": "abza:gun/slot/post_driver",
+  "animation": "abza:post_driver",
+  "use_default_animation": "rifle",
+  "third_person_animation": "default",
+  "state_machine": "tacz:default_state_machine",
+  "iron_zoom": 1.25,
+  "transform": {
+    "scale": {"thirdperson": [0.6, 0.6, 0.6], "ground": [0.6, 0.6, 0.6], "fixed": [1.2, 1.2, 1.2]}
+  },
+  "muzzle_flash": {"texture": "tacz:flash/common_muzzle_flash", "scale": 1.7},
+  "sounds": {
+    "shoot": "tacz:m320/m320_shoot",
+    "shoot_3p": "tacz:m320/m320_shoot",
+    "melee_stock": "tacz:melee_stock/melee_stock_03"
+  },
+  "offhand_show": {"pos": [0, 20, 5], "rotate": [-20, 0, 30], "scale": [0.5, 0.5, 0.5]},
+  "hotbar_show": {
+    "0": {"pos": [-4, 24, 4], "rotate": [-90, -5, -90], "scale": [0.5, 0.5, 0.5]}
+  }
+}

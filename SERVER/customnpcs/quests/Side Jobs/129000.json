@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "For the sledge",
-    "Text": "A guard at Lena's gate wants a bowl of beef stew, to leave out at night on the sledge in the yard. The north's grocers sell it.",
+    "Text": "A guard at Lena's gate wants a bowl of beef stew, to leave out at night on the sledge in the yard. The north's grocers sell it.
+
+Difficulty: Easy (Tier 2)",
     "CompleteText": "(There's a lid ready for it.) I put it out when it goes blue, and I fetch the bowl in before anybody's up. For the sledge. (They aren't even trying.) Have these, it doesn't shoot.",
     "CompleterNpc": "",
     "NextQuestId": -1,
@@ -15,7 +17,7 @@
                 "id": "tacz:ammo",
                 "Count": 60b,
                 "tag": {
-                    "AmmoId": "tacz:556x45"
+                    "AmmoId": "abza:snow_rifle"
                 }
             },
             {

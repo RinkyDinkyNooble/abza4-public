@@ -8,17 +8,28 @@
       "type": "patchouli:entity",
       "entity": "minecraft:zombie_horse",
       "name": "Zombie Horse",
-      "text": "A Tier 1 zombie. 16 health, no armour."
+      "text": "A Tier 1 zombie. $(num)16$() health, no armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)A killed $(l:creatures/zombie_horseman)Zombie Horseman$() sometimes leaves it behind.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
+      "text": "$(li)A killed $(l:creatures/zombie_horseman)$(mob)Zombie Horseman$() sometimes leaves it behind.$(li)Can turn up in any building.$(li)Sometimes in the streets, and on later horde nights."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Kind: $(l:weapons/kinds)Brute$().$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+      "text": "$(li)Kind: $(l:weapons/kinds)Brute$().$(li)Takes $(num)50%$() more damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)40%$() less damage from pistols, submachine guns and melee."
+    },
+    {
+      "type": "patchouli:icons_6",
+      "title": "Drops",
+      "item1": "minecraft:rotten_flesh",
+      "item2": "minecraft:bone",
+      "item3": "tacz:ammo{AmmoId:\"abza:plains_pistol\"}",
+      "item4": "tacz:ammo{AmmoId:\"abza:plains_heavy\"}",
+      "item5": "tacz:ammo{AmmoId:\"abza:plains_rifle\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:plains_shell\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Rotten Flesh$().$(li)Sometimes: $(item)Bone$()."
     }
   ]
 }

@@ -11,12 +11,12 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x2 chunk building. Uncommon in Tier 1 towns."
+      "text": "$(num)2x2$() chunk building. Uncommon in Tier 1 towns."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)A trader, a supplier, a grocer and 2 guards, all Survivors."
+      "text": "$(li)A trader, a supplier, a grocer and $(num)2$() guards, all Survivors."
     }
   ]
 }

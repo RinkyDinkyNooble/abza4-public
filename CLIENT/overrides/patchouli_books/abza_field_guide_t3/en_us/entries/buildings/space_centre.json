@@ -11,19 +11,22 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "5x4 chunk building. Uncommon in Tier 3 cities."
+      "text": "$(num)5x4$() chunk building. Uncommon in Tier 3 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)20 to 27 creatures.$(li)Up to 2 $(l:creatures/celestial_carrion)Celestial Carrions$().$(br2)One room is locked by a code."
+      "text": "$(li)$(num)20$() to $(num)27$() creatures.$(li)Up to $(num)2$() $(l:creatures/celestial_carrion)$(mob)Celestial Carrions$().$(br2)One room is locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t3,abza:amber_vial,superbwarfare:common_blueprint_data_chip",
-      "link_recipe": false,
+      "type": "patchouli:icons_5",
       "title": "Notable loot",
-      "text": "Lots of parts and ingots. Usually data chips, and sometimes a health vial or an amber vial."
+      "item1": "abza:health_vial_t3",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:common_blueprint_data_chip",
+      "item4": "mekanism:alloy_atomic",
+      "item5": "mekanism:ingot_refined_glowstone",
+      "text": "Lots of $(item)parts$() and $(item)ingots$(). Usually $(item)data chips$(), and sometimes a $(item)health vial$() or an $(item)amber vial$()."
     }
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "menu.abza.flash.off": "オフ: Muzzle Flash Lighting",
+  "menu.abza.flash.title": "てんかんに関する注意",
+  "menu.abza.flash.what": "シェーダー使用時は銃撃が光る",
+  "menu.abza.graphics.high": "高",
+  "menu.abza.graphics.highest": "最高",
+  "menu.abza.graphics.low": "低",
+  "menu.abza.graphics.lowest": "最低",
+  "menu.abza.graphics.medium": "中",
+  "menu.abza.graphics.off": "シェーダーなし",
+  "menu.abza.lods": "LODを読み込む",
+  "menu.abza.lods.tip": "このワールドに保存されている遠くの地形を、自分から各方向に256チャンクまで読み込む。近くの地形は自動で読み込まれる。",
+  "menu.abza.minimap.off": "ミニマップ：オフ",
+  "menu.abza.minimap.on": "ミニマップ：オン",
+  "menu.abza.minimap.tip": "プレイ中、画面の右上に地図を表示する。FPSが少し下がる。"
+}

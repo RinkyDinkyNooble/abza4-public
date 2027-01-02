@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "ingredient": {
+      "item": "spore:mutated_fiber"
+    },
+    "amount": 4
+  },
+  "output": {
+    "item": "abza:fibre_pulp"
+  }
+}

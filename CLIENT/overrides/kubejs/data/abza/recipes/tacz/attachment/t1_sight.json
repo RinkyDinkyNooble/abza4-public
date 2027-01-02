@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PMP",
+    "LTL",
+    "FSF"
+  ],
+  "key": {
+    "P": {
+      "item": "superbwarfare:common_material_pack"
+    },
+    "M": {
+      "item": "mekanism:block_steel"
+    },
+    "L": {
+      "item": "minecraft:glass_pane"
+    },
+    "T": {
+      "item": "superbwarfare:steel_barrel"
+    },
+    "F": {
+      "item": "mekanism:ingot_bronze"
+    },
+    "S": {
+      "item": "superbwarfare:steel_spring"
+    }
+  },
+  "result": {
+    "item": "tacz:attachment",
+    "nbt": "{AttachmentId:\"abza:t1_sight\"}"
+  }
+}

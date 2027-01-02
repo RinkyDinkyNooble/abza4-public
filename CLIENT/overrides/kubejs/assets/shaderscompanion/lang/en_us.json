@@ -1,0 +1,14 @@
+{
+  "shaderscompanion.levels.button": "Graphics Quality: %s",
+  "shaderscompanion.levels.quality": "Graphics Quality: %s",
+  "shaderscompanion.levels.applying": "Applying...",
+  "shaderscompanion.levels.step": "Left click: one level up\nRight click: one level down",
+  "shaderscompanion.levels.recommended.card": "Recommended for your graphics card: %s",
+  "shaderscompanion.levels.my_settings": "My settings",
+  "shaderscompanion.levels.changed": "%s (changed)",
+  "shaderscompanion.levels.other": "Other settings",
+  "shaderscompanion.levels.failed.title": "Graphics quality not changed",
+  "shaderscompanion.levels.failed": "This level couldn't be set. Your settings are as before. The log says why.",
+  "shaderscompanion.levels.failed.pack_missing": "The shader pack is missing. Nothing was changed.",
+  "shaderscompanion.levels.failed.not_copied": "Your settings couldn't be copied, so nothing was changed."
+}

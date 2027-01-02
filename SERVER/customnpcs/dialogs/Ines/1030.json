@@ -1,7 +1,7 @@
 {
     "DialogId": 1030,
     "DialogTitle": "Trade",
-    "DialogText": "Flares bring the planes. Fire them into open sky, and stand clear. The glass I've tested myself.",
+    "DialogText": "Flares bring the planes. Fire them into open sky, and stand clear.",
     "DialogQuest": -1,
     "DialogSound": "",
     "DialogCommand": "",
@@ -33,36 +33,6 @@
         },
         {
             "OptionSlot": 1,
-            "Option": {
-                "OptionType": 4,
-                "Title": "Rifle sights.",
-                "Dialog": -1,
-                "DialogCommand": "abza market @dp ines_sights",
-                "DialogColor": 14737632
-            }
-        },
-        {
-            "OptionSlot": 2,
-            "Option": {
-                "OptionType": 4,
-                "Title": "Scopes.",
-                "Dialog": -1,
-                "DialogCommand": "abza market @dp ines_scopes",
-                "DialogColor": 14737632
-            }
-        },
-        {
-            "OptionSlot": 3,
-            "Option": {
-                "OptionType": 4,
-                "Title": "Pistol sights and lasers.",
-                "Dialog": -1,
-                "DialogCommand": "abza market @dp ines_small",
-                "DialogColor": 14737632
-            }
-        },
-        {
-            "OptionSlot": 4,
             "Option": {
                 "OptionType": 0,
                 "Title": "[Leave.]",

@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "ingredient": {
+      "item": "spore:cerebrum"
+    }
+  },
+  "output": {
+    "item": "abza:cerebral_pulp",
+    "count": 2
+  }
+}

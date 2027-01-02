@@ -1,6 +1,6 @@
 {
   "name": "Garrison outpost",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:m16a1\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"abza:crosscut\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
   "category": "patchouli:buildings",
   "sortnum": 10,
   "pages": [
@@ -11,19 +11,23 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Common in Tier 2 and by highways."
+      "text": "$(num)1x1$() chunk building. Common in Tier 2 and by highways."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)4 Garrison soldiers, one of them their leader. They attack on sight.$(br2)One room needs a keycard."
+      "text": "$(li)$(num)4$() Garrison soldiers, one of them their leader. They attack on sight.$(br2)One room needs a keycard."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:m16a1\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61},trol_armor:ltv_chestplate",
-      "link_recipe": false,
+      "type": "patchouli:icons_6",
       "title": "Notable loot",
-      "text": "Attachments, explosives and munitions, and lots of ammo. Sometimes a gun or Light Tactical armour."
+      "item1": "tacz:modern_kinetic_gun{GunId:\"abza:crosscut\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
+      "item2": "trol_armor:ltv_chestplate",
+      "item3": "tacz:attachment{AttachmentId:\"abza:t2_brake\"}",
+      "item4": "lrtactical:throwable{ThrowableId:\"lrtactical:molotov\"}",
+      "item5": "superbwarfare:heavy_ammo",
+      "item6": "tacz:ammo{AmmoId:\"abza:snow_shell\"}",
+      "text": "$(item)Attachments$(), $(item)explosives$() and $(item)munitions$(), and lots of $(item)ammo$(). Sometimes a $(item)gun$() or $(item)Light Tactical armour$()."
     }
   ]
 }

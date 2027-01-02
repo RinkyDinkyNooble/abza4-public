@@ -1,0 +1,19 @@
+{
+  "abza.ammo.snow_heavy.name": "2티어 대구경탄",
+  "abza.ammo.snow_pistol.name": "2티어 권총탄",
+  "abza.ammo.snow_rifle.name": "2티어 소총탄",
+  "abza.ammo.snow_rocket.name": "2티어 로켓탄",
+  "abza.ammo.snow_shell.name": "2티어 산탄",
+  "abza.attachment.legend_grip.name": "첫 등정 그립",
+  "abza.attachment.t2_brake.name": "아이스 스크루 소염기",
+  "abza.attachment.t2_laser.name": "헤드랜턴 레이저",
+  "abza.attachment.t2_scope.name": "쌍안경 스코프",
+  "abza.attachment.t2_stock.name": "설피 개머리판",
+  "abza.gun.alpenstock.name": "Alpenstock",
+  "abza.gun.avalanche.name": "Avalanche",
+  "abza.gun.crampon.name": "Crampon",
+  "abza.gun.crosscut.name": "Crosscut",
+  "abza.gun.peavey.name": "Peavey",
+  "abza.gun.piton.name": "Piton",
+  "abza.gun.snowplough.name": "Snowplough"
+}

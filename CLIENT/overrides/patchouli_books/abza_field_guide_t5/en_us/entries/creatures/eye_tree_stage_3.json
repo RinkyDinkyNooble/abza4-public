@@ -10,21 +10,30 @@
       "scale": 0.615,
       "offset": 1.23,
       "name": "eYe Tree",
-      "text": "A Tier 5 mini-boss. 653 health, 8 armour."
+      "text": "A Tier 5 mini-boss. $(num)653$() health, $(num)8$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)Sometimes grows where an $(l:creatures/enraged_eye_human)Enraged eYe Humanoid$(), an $(l:creatures/eye_spida)eYe Spida$() or a $(l:creatures/hyper_eye)Hyper Eye$() kills someone.$(li)It starts as a sapling. Break that and no tree grows.$(li)Everyone on Cinder hears it when a tree grows."
+      "text": "$(li)Sometimes grows where an $(l:creatures/enraged_eye_human)$(mob)Enraged eYe Humanoid$(), an $(l:creatures/eye_spida)$(mob)eYe Spida$() or a $(l:creatures/hyper_eye)$(mob)Hyper Eye$() kills someone.$(li)It starts as a sapling. Break that and no tree grows.$(li)Everyone on Cinder hears it when a tree grows."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Doesn't move. While you're within 32 blocks it sends out a $(l:creatures/hyper_eye)Hyper Eye$(), a $(l:creatures/hyper_flying_eye)Hyper Flying eYe$() and an $(l:creatures/eye_spida)eYe Spida$() about every 55 seconds.$(li)Hurting it can poison everyone within 4 blocks of it for 10 seconds."
+      "text": "$(li)Doesn't move. While you're within $(num)32$() blocks it sends out a $(l:creatures/hyper_eye)$(mob)Hyper Eye$(), a $(l:creatures/hyper_flying_eye)$(mob)Hyper Flying eYe$() and an $(l:creatures/eye_spida)$(mob)eYe Spida$() about every $(num)55$() seconds.$(li)Hurting it can poison everyone within $(num)4$() blocks of it for $(num)10$() seconds.$(li)Kind: Growth.$(li)Takes $(num)75%$() more damage from machine guns and $(item)explosives$().$(li)Takes $(num)60%$() less damage from pistols, submachine guns and sniper rifles."
     },
     {
-      "type": "patchouli:text",
-      "text": "$(li)While someone is near one, every item lying on the ground disappears about every 50 seconds, wherever it is.$(li)Kind: Growth.$(li)Takes 75% more damage from machine guns and explosives.$(li)Takes 60% less damage from pistols, submachine guns and sniper rifles."
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_eyes_are_back:eye_soul",
+      "item2": "the_eyes_are_back:eye",
+      "item3": "abza:health_vial_t5",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:cinder_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:cinder_heavy\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:cinder_rifle\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:cinder_shell\"}",
+      "text": "$(li)Every time: $(item)eYe Soul Essence$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)eYe$().$(li)Sometimes: $(item)Tier 5 Health Vial$().$(li)Rarely: $(item)Amber Vial$()."
     }
   ]
 }

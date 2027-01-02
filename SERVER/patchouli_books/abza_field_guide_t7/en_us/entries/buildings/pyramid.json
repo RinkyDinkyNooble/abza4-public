@@ -11,19 +11,21 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x3 chunk building. Rare in Umbra's cities."
+      "text": "$(num)3x3$() chunk building. Rare in Umbra's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)5 creatures.$(li)An $(l:mobs/immaculate_resistor)Immaculate Resistor$()."
+      "text": "$(li)$(num)5$() creatures.$(li)An $(l:mobs/immaculate_resistor)$(mob)Immaculate Resistor$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t7,abza:amber_vial,superbwarfare:virtual_blueprint_data_chip,phayriosisreborn:pestilent_marrow",
-      "link_recipe": false,
+      "type": "patchouli:icons_4",
       "title": "Notable loot",
-      "text": "Usually a health vial, and sometimes an amber vial, specimens or data chips."
+      "item1": "abza:health_vial_t7",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:virtual_blueprint_data_chip",
+      "item4": "phayriosisreborn:overgrown_molar",
+      "text": "Usually a $(item)health vial$(), and sometimes an $(item)amber vial$(), $(item)specimens$() or $(item)data chips$()."
     }
   ]
 }

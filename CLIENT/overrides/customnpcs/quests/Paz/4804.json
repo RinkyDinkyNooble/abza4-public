@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 2,
     "Title": "End it",
-    "Text": "Julian holds the Moon station's overrides from his wing. Paz asked you to end it, through his guards or past them.",
+    "Text": "Julian holds the Moon station's overrides from his wing. Paz asked you to end it, through his guards or past them.
+
+Difficulty: Hard (Tier 4)",
     "CompleteText": "(She's quiet for a moment.) Then it's ours. The air, the doors, all of it. We'll open them.",
     "CompleterNpc": "Paz",
     "NextQuestId": -1,

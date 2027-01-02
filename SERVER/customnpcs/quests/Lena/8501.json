@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Research: Interloper",
-    "Text": "Lena wants The Eye of the Vigil, two organoid membranes and two hyperbolized livers from Interloper's creatures.",
+    "Text": "Lena wants The Eye of the Vigil, two organoid membranes and two hyperbolized livers from Interloper's creatures.
+
+Difficulty: Hard (Tier 8)",
     "CompleteText": "The last list. (She closes the notebook and hands you a page.) I've written everything I know.",
     "CompleterNpc": "Lena",
     "NextQuestId": -1,

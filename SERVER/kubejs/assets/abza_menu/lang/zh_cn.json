@@ -1,0 +1,16 @@
+{
+  "menu.abza.flash.off": "关闭：Muzzle Flash Lighting",
+  "menu.abza.flash.title": "癫痫警告",
+  "menu.abza.flash.what": "开启光影时，枪口会闪光。",
+  "menu.abza.graphics.high": "高",
+  "menu.abza.graphics.highest": "最高",
+  "menu.abza.graphics.low": "低",
+  "menu.abza.graphics.lowest": "最低",
+  "menu.abza.graphics.medium": "中",
+  "menu.abza.graphics.off": "无光影",
+  "menu.abza.lods": "加载LOD",
+  "menu.abza.lods.tip": "加载这个世界已保存的远处地形，以你为中心每个方向256个区块。附近的地形会自动加载。",
+  "menu.abza.minimap.off": "小地图：关",
+  "menu.abza.minimap.on": "小地图：开",
+  "menu.abza.minimap.tip": "游戏时在右上角显示地图。会略微降低FPS。"
+}

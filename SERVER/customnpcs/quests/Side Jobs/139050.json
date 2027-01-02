@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Three colours",
-    "Text": "The quiet guard for hire on the airfield's porch draws faces on the crates, and has run out of colours. Four red, four yellow and four blue dye.",
+    "Text": "The quiet guard for hire on the airfield's porch draws faces on the crates, and has run out of colours. Four red, four yellow and four blue dye.
+
+Difficulty: Easy (Tier 3)",
     "CompleteText": "(They try each one on the back of a hand.) Good red. (They hold out a box, take it back, draw on it, and hold it out again.) Now.",
     "CompleterNpc": "",
     "NextQuestId": -1,

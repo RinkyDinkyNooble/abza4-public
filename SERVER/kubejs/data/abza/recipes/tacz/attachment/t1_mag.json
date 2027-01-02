@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PFP",
+    "MSM",
+    "MFM"
+  ],
+  "key": {
+    "P": {
+      "item": "superbwarfare:common_material_pack"
+    },
+    "F": {
+      "item": "mekanism:ingot_bronze"
+    },
+    "M": {
+      "item": "ad_astra:iron_plate"
+    },
+    "S": {
+      "item": "superbwarfare:steel_spring"
+    }
+  },
+  "result": {
+    "item": "tacz:attachment",
+    "nbt": "{AttachmentId:\"abza:t1_mag\"}"
+  }
+}

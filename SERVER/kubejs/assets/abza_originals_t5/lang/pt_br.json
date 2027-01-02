@@ -1,0 +1,20 @@
+{
+  "abza.ammo.cinder_heavy.name": "Munição Pesada Tier 5",
+  "abza.ammo.cinder_pistol.name": "Munição de Pistola Tier 5",
+  "abza.ammo.cinder_rifle.name": "Munição de Fuzil Tier 5",
+  "abza.ammo.cinder_rocket.name": "Foguete Tier 5",
+  "abza.ammo.cinder_shell.name": "Munição de Escopeta Tier 5",
+  "abza.attachment.legend_mag.name": "Câmara Magmática",
+  "abza.attachment.t5_laser.name": "Laser de Chama-Piloto",
+  "abza.attachment.t5_muzzle.name": "Maçarico de Corte",
+  "abza.attachment.t5_scope.name": "Luneta Olho Mágico",
+  "abza.attachment.t5_stock.name": "Coronha de Ferradura",
+  "abza.gun.bellows.name": "Bellows",
+  "abza.gun.caldera.name": "Caldera",
+  "abza.gun.crucible.name": "Crucible",
+  "abza.gun.ember.name": "Ember",
+  "abza.gun.firebrand.name": "Firebrand",
+  "abza.gun.flashpoint.name": "Flashpoint",
+  "abza.gun.kiln.name": "Kiln",
+  "abza.gun.tinder.name": "Tinder"
+}

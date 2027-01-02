@@ -1,0 +1,42 @@
+{
+  "name": "Compound",
+  "icon": "spore:compound",
+  "category": "patchouli:planets",
+  "sortnum": 7,
+  "extra_recipe_mappings": {
+    "spore:compound": 1,
+    "spore:amethyst_dust": 0,
+    "spore:compound_plate": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_9afac5",
+      "anchor": "glance",
+      "title": "Compound",
+      "item1": "minecraft:amethyst_shard",
+      "item2": "mekanism:crusher",
+      "item3": "spore:amethyst_dust",
+      "text1": "$(l:machines/crusher)Crusher$(): $(item)Amethyst Dust$()",
+      "item4": "spore:amethyst_dust",
+      "item5": "mekanism:hdpe_pellet",
+      "item6": "mekanism:combiner",
+      "item7": "spore:compound",
+      "text2": "$(l:machines/combiner)Combiner$(): $(l:planets/compound#compound)Compound$()",
+      "item8": "spore:compound",
+      "item9": "mekanism:energized_smelter",
+      "item10": "spore:compound_plate",
+      "text3": "$(l:machines/energized_smelter)Smelter$(): $(item)Compound Plate$()",
+      "text4": "From Tier 5 on."
+    },
+    {
+      "type": "patchouli:step_0e7d58",
+      "anchor": "compound",
+      "title": "Compound",
+      "item1": "mekanism:hdpe_pellet",
+      "item2": "spore:amethyst_dust",
+      "item3": "mekanism:combiner",
+      "item4": "spore:compound",
+      "text1": "$(l)Needs$() $(l:materials/plastic#hdpe_pellet)HDPE Pellet$(), $(l:planets/compound#glance)Amethyst Dust$()$(br)$(l)In$() the $(l:machines/combiner)Combiner$(), Tier 5$(br)$(l)Gives$() $(item)Compound$()$(br2)$(l)Used for$() plates, which the $(item)C.D.U.$() and the $(item)Scanner$() are built from"
+    }
+  ]
+}

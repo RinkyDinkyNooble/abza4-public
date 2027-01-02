@@ -1,0 +1,13 @@
+{
+  "name": "Nuclear waste",
+  "icon": "abza:textures/book/mek_gas_nuclear_waste.png",
+  "category": "patchouli:nuclear",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:words_7965e7",
+      "title": "Nuclear Waste",
+      "text1": "The reactor leaves $(num)1$() mB for each mB of fuel. Radiation is off, so any chemical tank holds it safely.$(br2)Keep it: it becomes $(l:nuclear/polonium)polonium$() or $(l:nuclear/plutonium)plutonium$(), and $(l:medicine/vaccine_t3)Tier 3's vaccine$() takes some.$(br2)Making a pellet leaves $(num)1,000$() mB of Spent Nuclear Waste. Nothing takes that. A $(item)Radioactive Waste Barrel$() gets rid of either kind, $(num)1$() mB a second, and holds $(num)512,000$()."
+    }
+  ]
+}

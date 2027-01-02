@@ -9,6 +9,7 @@
 // pieces  small things dealt to people, by the id of their line: for good, or for a day (fresh)
 // jobs    by name: the id of their first line and quest, who gives them, what a player must have
 // aloud   what is said aloud, by whom and when
+// watch   by place: who of it is asked first when the next horde comes, and the answers' lines
 ABZA_TALK.cinder = {
     people: {
         gunner: { open: [15000], back: [150324, 15003], news: [150350], o: [15006, 15007, 15008], t: [15007, 15008, 150330, 150331, 150332, 150333, 150334, 150335], b: [15007, 15008, 150330, 150331, 150332, 150333, 150334, 150335], says: ["Is it morning yet? Don't tell me.", "The white one's ours. The white one's ours."], temper: "worrier", deal: ["before", "carries", "grudge", "fresh"], kept: 3, tags: ["fought"] },
@@ -557,5 +558,6 @@ ABZA_TALK.cinder = {
         { places: ["cinder_camp"], lines: [[["gunner"], "It's still up there. The green one."]], when: [["lately", "job_cinder_up", 2]] },
         { places: ["cinder_camp"], lines: [[["cinder_right"], "There's dumplings. I've had two. I've had five."]], when: [["lately", "job_cinder_bucket", 2]] },
     ],
-    alone: {"cinder_camp": "Nobody's left in the yard. The lamp is still on, under the pot. You put it down where they'd sit."}
+    alone: {"cinder_camp": "Nobody's left in the yard. The lamp is still on, under the pot. You put it down where they'd sit."},
+    watch: {}
 }

@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Bounty: a flesh brain",
-    "Text": "Major Bello pays for the Flesh Brain of the Flesh Community, Eden's final boss.",
+    "Text": "Major Bello pays for the Flesh Brain of the Flesh Community, Eden's final boss.
+
+Difficulty: Extreme (Tier 6)",
     "CompleteText": "(He looks at it a long time.) One brain for a whole crowd. Here. You've earned it.",
     "CompleterNpc": "Bello",
     "NextQuestId": -1,
@@ -20,7 +22,7 @@
     "QuestCommand": "",
     "RandomReward": 0b,
     "QuestCompletion": 0,
-    "QuestRepeat": 1,
+    "QuestRepeat": 0,
     "QuestFactionPoints": {
         "OptionFactions1": 2,
         "OptionFaction1Points": 50,

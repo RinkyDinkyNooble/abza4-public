@@ -1,11 +1,15 @@
 # ParCool
 
-# Zipline rope recipe
-remove recipe parcool:zipline_rope
+# Zipline rope and hooks
+hide any parcool:zipline_rope
+hide any parcool:iron_zipline_hook
+hide any parcool:wooden_zipline_hook
 
 # Guide book
 hide any parcool:parcool_guide
-remove recipe parcool:parcool_guide
+
+# Recipes
+remove recipe parcool:*
 
 # Advancements
 remove advancement parcool:*

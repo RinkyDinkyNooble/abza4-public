@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 1,
     "Title": "By the stove",
-    "Text": "Nobody at Eden's camp sits in the middle of the table, by the stove. Ask the cook, the quartermaster and the pump hand from the Moon why not, then tell the one who sweeps.",
+    "Text": "Nobody at Eden's camp sits in the middle of the table, by the stove. Ask the cook, the quartermaster and the pump hand from the Moon why not, then tell the one who sweeps.
+
+Difficulty: Easy (Tier 6)",
     "CompleteText": "The cook's keeping it for the Corps, the Corps for the Moon lot, and the Moon lot for... (They look at the broom.) For me? All this time? (They sit down, on the wrong crate, and get straight up again.) Well. You'll want pie.",
     "CompleterNpc": "",
     "NextQuestId": -1,

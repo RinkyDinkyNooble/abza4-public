@@ -1,0 +1,17 @@
+{
+  "name": "Metallurgic Infuser",
+  "icon": "mekanism:metallurgic_infuser",
+  "category": "patchouli:machines",
+  "sortnum": 3,
+  "extra_recipe_mappings": {
+    "mekanism:metallurgic_infuser": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_06eba4",
+      "title": "Metallurgic Infuser",
+      "item1": "mekanism:metallurgic_infuser",
+      "text1": "Tier 1. Puts carbon, redstone and the like into an item. $(l:materials/infusing)What gives how much$().$(br2)$(l)In this book$() $(l:power/fusion_fuel)Fusion fuel$(), $(l:ores/netherite)Netherite$(), $(l:materials/alloys)Alloys$(), $(l:materials/circuits)Control circuits$(), $(l:materials/steel)Steel$(), $(l:materials/bronze)Bronze$(), $(l:materials/refined_obsidian)Refined obsidian$(), $(l:ammo/gunpowder)Gunpowder$(), $(l:medicine/vaccine_t1)Tier 1 vaccine$(), $(l:medicine/vaccine_t2)Tier 2 vaccine$()"
+    }
+  ]
+}

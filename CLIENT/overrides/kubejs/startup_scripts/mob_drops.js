@@ -67,6 +67,9 @@ function abzaVialDrops(event, row) {
     abzaDrop(event, 'abza:amber_vial', roll(chances[1]))
 }
 
+// Rockets of ABZA's launchers fall a few at a time, by the creature's class
+const ABZA_ROCKET_DROPS = { common: [1, 1], mini: [2, 3], boss: [5, 8], final: [12, 18] }
+
 // Ammo: the region's rounds only; the killer's gun's round when it fires one of them, else one at random
 function abzaAmmoDrops(event, row) {
     var region = (global.ABZA_AMMO || {})[String(row[0])]
@@ -82,12 +85,15 @@ function abzaAmmoDrops(event, row) {
             if (own) ammo = own
         }
     }
+    var rocket = /^abza:.*_rocket$/.test(ammo)
+    if (rocket) range = ABZA_ROCKET_DROPS[row[1]] || range
+    var size = rocket ? 6 : 30
     var count = range[0] + Math.floor(Math.random() * (range[1] - range[0] + 1))
     var entity = event.getEntity()
     while (count > 0) {
-        var stack = Item.of('tacz:ammo', Math.min(count, 30), `{AmmoId:"${ammo}"}`)
+        var stack = Item.of('tacz:ammo', Math.min(count, size), `{AmmoId:"${ammo}"}`)
         event.getDrops().add(new $ItemEntity(entity.getLevel(), entity.getX(), entity.getY() + 0.5, entity.getZ(), stack))
-        count -= 30
+        count -= size
     }
 }
 

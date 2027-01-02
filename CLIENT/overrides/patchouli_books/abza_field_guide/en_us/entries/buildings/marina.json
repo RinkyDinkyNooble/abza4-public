@@ -11,19 +11,18 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x1 chunk building. Uncommon in Tier 1 shallow seas."
+      "text": "$(num)2x1$() chunk building. Uncommon in Tier 1 shallow seas."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)2 to 5 zombies."
+      "text": "$(li)$(num)2$() to $(num)5$() zombies."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "superbwarfare:container{BlockEntityTag:{EntityType:\"superbwarfare:tiny_speedboat\",id:\"superbwarfare:container\"}}",
-      "link_recipe": false,
+      "type": "patchouli:icons_1",
       "title": "Notable loot",
-      "text": "Sometimes a tiny speedboat."
+      "item1": "superbwarfare:container{BlockEntityTag:{EntityType:\"superbwarfare:tiny_speedboat\",id:\"superbwarfare:container\"}}",
+      "text": "Sometimes a $(item)tiny speedboat$()."
     }
   ]
 }

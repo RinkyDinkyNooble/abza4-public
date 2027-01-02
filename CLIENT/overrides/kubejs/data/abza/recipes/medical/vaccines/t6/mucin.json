@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "ingredient": {
+      "item": "abza:raw_mucin"
+    }
+  },
+  "output": {
+    "item": "abza:mucin"
+  }
+}

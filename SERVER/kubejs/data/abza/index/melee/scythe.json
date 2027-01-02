@@ -1,0 +1,46 @@
+{
+  "name": "abza.melee.scythe.name",
+  "tooltip": "abza.melee.scythe.desc",
+  "type": "lrtactical:normal",
+  "base_item": "lrtactical:melee",
+  "data": {
+    "attributes": {
+      "minecraft:generic.attack_damage": 51,
+      "minecraft:generic.movement_speed": {
+        "amount": -0.1,
+        "operation": "percent"
+      }
+    },
+    "draw_time": 22,
+    "put_away_time": 10,
+    "max_durability": 420,
+    "attack": {
+      "attack_left": {
+        "factor": 1.0,
+        "knockback": 0.4,
+        "cooldown": 26,
+        "delay": 9,
+        "hitbox": {
+          "type": "cone",
+          "max_range": 5.0,
+          "max_angle": 150,
+          "exclude_self": true
+        },
+        "durability_damage": 1
+      },
+      "attack_right": {
+        "factor": 1.66,
+        "knockback": 0.9,
+        "cooldown": 40,
+        "delay": 13,
+        "hitbox": {
+          "type": "cone",
+          "max_range": 5.0,
+          "max_angle": 70,
+          "exclude_self": true
+        },
+        "durability_damage": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "slot": "abza:attachment/slot/t2_brake",
+  "model": "abza:attachment/t2_brake_geo",
+  "texture": "abza:attachment/uv/t2_brake",
+  "lod": {"model": "abza:attachment/lod/t2_brake", "texture": "abza:attachment/lod/t2_brake"},
+  "sounds": {"install": "tacz:attachments/muzzle_general", "uninstall": "tacz:attachments/muzzle_general"}
+}

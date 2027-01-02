@@ -1,0 +1,19 @@
+{
+  "abza.ammo.snow_heavy.name": "Tier 2 Heavy Ammo",
+  "abza.ammo.snow_pistol.name": "Tier 2 Pistol Ammo",
+  "abza.ammo.snow_rifle.name": "Tier 2 Rifle Ammo",
+  "abza.ammo.snow_rocket.name": "Tier 2 Rocket",
+  "abza.ammo.snow_shell.name": "Tier 2 Shotgun Ammo",
+  "abza.attachment.legend_grip.name": "First Ascent Grip",
+  "abza.attachment.t2_brake.name": "Ice Screw Brake",
+  "abza.attachment.t2_laser.name": "Headlamp Laser",
+  "abza.attachment.t2_scope.name": "Field Glass Scope",
+  "abza.attachment.t2_stock.name": "Snowshoe Stock",
+  "abza.gun.alpenstock.name": "Alpenstock",
+  "abza.gun.avalanche.name": "Avalanche",
+  "abza.gun.crampon.name": "Crampon",
+  "abza.gun.crosscut.name": "Crosscut",
+  "abza.gun.peavey.name": "Peavey",
+  "abza.gun.piton.name": "Piton",
+  "abza.gun.snowplough.name": "Snowplough"
+}

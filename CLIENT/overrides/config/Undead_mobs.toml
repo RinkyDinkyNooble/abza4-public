@@ -45,7 +45,7 @@
 
 [clogger]
 	#Clogger will usaully not tolererate player cheesing in a fight
-	"Will clogger dig away(despawn) from cowardice enemy?" = true
+	"Will clogger dig away(despawn) from cowardice enemy?" = false
 
 [suckers]
 	#To disable/enable this machanic

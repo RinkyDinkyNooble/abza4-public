@@ -1,0 +1,19 @@
+{
+  "abza.ammo.eden_heavy.name": "Tier 6 Heavy Ammo",
+  "abza.ammo.eden_pistol.name": "Tier 6 Pistol Ammo",
+  "abza.ammo.eden_rifle.name": "Tier 6 Rifle Ammo",
+  "abza.ammo.eden_rocket.name": "Tier 6 Rocket",
+  "abza.ammo.eden_shell.name": "Tier 6 Shotgun Ammo",
+  "abza.attachment.legend_stock.name": "Corpse Flower Stock",
+  "abza.attachment.t6_grip.name": "Ivy Grip",
+  "abza.attachment.t6_mag.name": "Poppy Head Magazine",
+  "abza.attachment.t6_scope.name": "Pitcher Scope",
+  "abza.attachment.t6_stock.name": "Yew Stock",
+  "abza.gun.bramble.name": "Bramble",
+  "abza.gun.foxglove.name": "Foxglove",
+  "abza.gun.hemlock.name": "Hemlock",
+  "abza.gun.hogweed.name": "Hogweed",
+  "abza.gun.mandrake.name": "Mandrake",
+  "abza.gun.nettle.name": "Nettle",
+  "abza.gun.wolfsbane.name": "Wolfsbane"
+}

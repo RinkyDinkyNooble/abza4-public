@@ -20,8 +20,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 49.0d
-			x: 21.0d
+			width: 61.25d
+			x: 26.25d
 			y: -2.62d
 		}
 		{
@@ -31,8 +31,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 49.0d
-			x: 21.0d
+			width: 61.25d
+			x: 26.25d
 			y: 2.62d
 		}
 		{
@@ -54,7 +54,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 42.0d
+			x: 52.5d
 			y: 0.0d
 		}
 		{
@@ -62,7 +62,7 @@
 			image: "abza:textures/quests/ores_t6.png"
 			rotation: 0.0d
 			width: 3.85d
-			x: 21.0d
+			x: 26.25d
 			y: 8.18d
 		}
 	]
@@ -74,7 +74,7 @@
 			description: [
 				"{image:abza:textures/environment/eden.png width:48 height:48}"
 				""
-				"&aAir.&r Every generator works here, wind and solar too."
+				"&aAir.&r Every generator works here, wind and solar too, and &eaircraft&r fly."
 			]
 			icon: {
 				id: "ftbquests:custom_icon"
@@ -130,7 +130,7 @@
 				}
 			]
 			title: "Eden's Ores"
-			x: 7.0d
+			x: 8.75d
 			y: -2.62d
 		}
 		{
@@ -148,7 +148,7 @@
 				}
 			]
 			title: "Biometal Ingot"
-			x: 14.0d
+			x: 17.5d
 			y: -2.62d
 		}
 		{
@@ -166,7 +166,7 @@
 				}
 			]
 			title: "Digestive Acid"
-			x: 21.0d
+			x: 26.25d
 			y: -2.62d
 		}
 		{
@@ -184,7 +184,7 @@
 				}
 			]
 			title: "Calorite Crystal"
-			x: 28.0d
+			x: 35.0d
 			y: -2.62d
 		}
 		{
@@ -205,7 +205,7 @@
 				}
 			]
 			title: "Tier 6 Material Pack"
-			x: 35.0d
+			x: 43.75d
 			y: -2.62d
 		}
 		{
@@ -255,7 +255,9 @@
 		}
 		{
 			description: [
-				"&eRestock&r fills the pack from the container you open. All ten slots are in use."
+				"&aSneak and right-click&r a container with the pack in hand: &eRestock&r fills the pack from it."
+				""
+				"All ten slots are in use."
 			]
 			icon: "sophisticatedbackpacks:restock_upgrade"
 			id: "73BF64A8D688196D"
@@ -319,18 +321,19 @@
 		}
 		{
 			description: [
-				"&ePistols&r: Nettle, Mandrake"
+				"&ePistols&r: Nettle"
 				"&eSubmachine guns&r: Bramble"
-				"&eRifles&r: Foxglove, Larkspur, Oleander"
+				"&eRifles&r: Foxglove"
 				"&eShotguns&r: Hogweed"
 				"&eSniper rifles&r: Hemlock"
 				"&eMachine guns&r: Wolfsbane"
+				"&eLaunchers&r: Mandrake"
 			]
 			icon: {
 				id: "tacz:modern_kinetic_gun"
 				Count: 1b
 				tag: {
-					GunId: "tacz:aug"
+					GunId: "abza:foxglove"
 				}
 			}
 			id: "7125A6CA14A332EF"
@@ -343,7 +346,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:p320"
+							GunId: "abza:nettle"
 						}
 					}
 					id: "79F7FD9175C1680D"
@@ -351,7 +354,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:p320\"})nbt(fuzzy:{GunId:\"tacz:lonetrail\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:nettle\"}))"
 						}
 					}
 					title: "A pistol"
@@ -362,7 +365,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:vector45"
+							GunId: "abza:bramble"
 						}
 					}
 					id: "403B7E10ADDB5CAF"
@@ -370,7 +373,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:vector45\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:bramble\"}))"
 						}
 					}
 					title: "A submachine gun"
@@ -381,7 +384,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:aug"
+							GunId: "abza:foxglove"
 						}
 					}
 					id: "4444BAA794EEE61F"
@@ -389,7 +392,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:aug\"})nbt(fuzzy:{GunId:\"tacz:g36k\"})nbt(fuzzy:{GunId:\"tacz:hk416d\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:foxglove\"}))"
 						}
 					}
 					title: "A rifle"
@@ -400,7 +403,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:spas_12"
+							GunId: "abza:hogweed"
 						}
 					}
 					id: "30ACB5378CF81667"
@@ -408,7 +411,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:spas_12\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:hogweed\"}))"
 						}
 					}
 					title: "A shotgun"
@@ -419,7 +422,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:m95"
+							GunId: "abza:hemlock"
 						}
 					}
 					id: "5B0A90165455EA94"
@@ -427,7 +430,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m95\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:hemlock\"}))"
 						}
 					}
 					title: "A sniper rifle"
@@ -438,7 +441,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:minigun"
+							GunId: "abza:wolfsbane"
 						}
 					}
 					id: "4183E5B7280A128A"
@@ -446,15 +449,211 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:minigun\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:wolfsbane\"}))"
 						}
 					}
 					title: "A machine gun"
 					type: "item"
 				}
+				{
+					icon: {
+						id: "tacz:modern_kinetic_gun"
+						Count: 1b
+						tag: {
+							GunId: "abza:mandrake"
+						}
+					}
+					id: "40FA5FFC95CE30E8"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:mandrake\"}))"
+						}
+					}
+					title: "A launcher"
+					type: "item"
+				}
 			]
 			title: "Tier 6 Guns"
 			x: 17.5d
+			y: 2.62d
+		}
+		{
+			description: [
+				"Made of &ecalorite&r and gunpowder."
+			]
+			icon: {
+				id: "tacz:ammo"
+				Count: 1b
+				tag: {
+					AmmoId: "abza:eden_rifle"
+				}
+			}
+			id: "0C4A6F47284031ED"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "tacz:ammo"
+						Count: 1b
+						tag: {
+							AmmoId: "abza:eden_rifle"
+						}
+					}
+					id: "4E8F7F93AB14B0B7"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:ammo)or(nbt(fuzzy:{AmmoId:\"abza:eden_pistol\"})nbt(fuzzy:{AmmoId:\"abza:eden_rifle\"})nbt(fuzzy:{AmmoId:\"abza:eden_heavy\"})nbt(fuzzy:{AmmoId:\"abza:eden_shell\"})nbt(fuzzy:{AmmoId:\"abza:eden_rocket\"}))"
+						}
+					}
+					title: "Any Tier 6 round"
+					type: "item"
+				}
+			]
+			title: "Tier 6 Ammo"
+			x: 21.0d
+			y: 2.62d
+		}
+		{
+			description: [
+				"A trader at the camp sells them."
+			]
+			icon: {
+				id: "tacz:attachment"
+				Count: 1b
+				tag: {
+					AttachmentId: "abza:t6_scope"
+				}
+			}
+			id: "4B06899AEC0DBD12"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t6_scope"
+						}
+					}
+					id: "04F4DA885406F2BA"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t6_scope\"}))"
+						}
+					}
+					title: "Pitcher Scope"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t6_mag"
+						}
+					}
+					id: "586FE0243E968490"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t6_mag\"}))"
+						}
+					}
+					title: "Poppy Head Magazine"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t6_grip"
+						}
+					}
+					id: "37FFD732CF6CC385"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t6_grip\"}))"
+						}
+					}
+					title: "Ivy Grip"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t6_stock"
+						}
+					}
+					id: "63A772CA82D77853"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t6_stock\"}))"
+						}
+					}
+					title: "Yew Stock"
+					type: "item"
+				}
+			]
+			title: "Tier 6 Attachments"
+			x: 24.5d
+			y: 2.62d
+		}
+		{
+			description: [
+				"The &eHenbane&r is fast. The &eBlackthorn&r is slow and hits everything in front of you."
+			]
+			icon: {
+				id: "lrtactical:melee"
+				Count: 1b
+				tag: {
+					MeleeWeaponId: "abza:blackthorn"
+				}
+			}
+			id: "57019C7064601703"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "lrtactical:melee"
+						Count: 1b
+						tag: {
+							MeleeWeaponId: "abza:blackthorn"
+						}
+					}
+					id: "057461DBD66C758D"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(lrtactical:melee)or(nbt(fuzzy:{MeleeWeaponId:\"abza:henbane\"})nbt(fuzzy:{MeleeWeaponId:\"abza:blackthorn\"}))"
+						}
+					}
+					title: "Either one"
+					type: "item"
+				}
+			]
+			title: "Tier 6 Melee"
+			x: 28.0d
 			y: 2.62d
 		}
 		{
@@ -488,12 +687,12 @@
 				}
 			]
 			title: "A Tier 6 Vehicle"
-			x: 21.0d
+			x: 31.5d
 			y: 2.62d
 		}
 		{
 			description: [
-				"Eden's final boss: &e+30 max health&r for everyone who deals a tenth of its health."
+				"Eden's final boss: &e+30 max health&r for everyone who deals a tenth of its health, and the &eCorpse Flower Stock&r, which &enobody sells or makes&r."
 				""
 				"&eLena&r, at the camp, tells you where it is once you bring the first specimens she asks for."
 			]
@@ -512,7 +711,7 @@
 				}
 			]
 			title: "The Flesh Community"
-			x: 24.5d
+			x: 35.0d
 			y: 2.62d
 		}
 		{
@@ -550,7 +749,7 @@
 				}
 			]
 			title: "Jet Suit"
-			x: 28.0d
+			x: 38.5d
 			y: 2.62d
 		}
 		{
@@ -569,12 +768,12 @@
 				}
 			]
 			title: "Level 4 Rocket"
-			x: 31.5d
+			x: 42.0d
 			y: 2.62d
 		}
 		{
 			description: [
-				"The Level 4 Rocket burns &eliquid superheated sodium&r."
+				"The Level 4 Rocket burns &e1 bucket&r of &eliquid superheated sodium&r a launch."
 			]
 			icon: "mekanism:superheated_sodium_bucket"
 			id: "5D6FF5C52CDAFB7F"
@@ -587,7 +786,7 @@
 				}
 			]
 			title: "Sodium Fuel"
-			x: 35.0d
+			x: 45.5d
 			y: 2.62d
 		}
 		{
@@ -623,12 +822,16 @@
 				}
 			]
 			title: "Work on Eden"
-			x: 38.5d
+			x: 49.0d
 			y: 2.62d
 		}
 		{
 			description: [
 				"Ends &cFlesh Hunger&r in Eden for you, &afor good&r."
+				""
+				"&eFlesh Virus&r, the antigen: from Mutated Flesh, dropped by &emini-bosses&r"
+				"&eAlbumin&r: from Piece of Flesh"
+				"&eMucin&r: from Flesh Stomach"
 			]
 			icon: "abza:vaccine_t6"
 			id: "5CC5E8AB46FB8E3C"
@@ -642,7 +845,7 @@
 				}
 			]
 			title: "Flesh Hunger Vaccine"
-			x: 42.0d
+			x: 52.5d
 			y: 0.0d
 		}
 	]

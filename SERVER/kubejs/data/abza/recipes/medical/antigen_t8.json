@@ -3,7 +3,7 @@
   "duration": 500,
   "itemInput": {
     "ingredient": {
-      "item": "spore:cerebrum"
+      "item": "abza:concentrated_spores"
     }
   },
   "gasInput": {

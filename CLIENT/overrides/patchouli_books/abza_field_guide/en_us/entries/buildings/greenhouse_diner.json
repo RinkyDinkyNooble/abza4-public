@@ -11,17 +11,18 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Rare in Tier 1 towns."
+      "text": "$(num)1x1$() chunk building. Rare in Tier 1 towns."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)1 to 3 zombies."
+      "text": "$(li)$(num)1$() to $(num)3$() zombies."
     },
     {
-      "type": "patchouli:text",
+      "type": "patchouli:icons_1",
       "title": "Notable loot",
-      "text": "Seeds."
+      "item1": "minecraft:pumpkin_seeds",
+      "text": "$(item)Seeds$()."
     }
   ]
 }

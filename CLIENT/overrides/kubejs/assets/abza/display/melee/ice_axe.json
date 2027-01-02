@@ -1,0 +1,20 @@
+{
+  "model": "abza:melee/ice_axe_geo",
+  "animation": "abza:melee/ice_axe",
+  "state_machine": "lrtactical:default_melee_state_machine",
+  "texture": "abza:melee/ice_axe",
+  "slot_texture": "abza:melee/slot/ice_axe",
+  "sounds": {
+    "attack_left_hit": "minecraft:item.trident.hit",
+    "attack_right_hit": "minecraft:item.trident.hit",
+    "kill": "minecraft:item.trident.hit",
+    "crit": "minecraft:entity.player.attack.crit"
+  },
+  "transforms": {
+    "thirdperson_righthand": {"rotation": [18, 0, 0], "translation": [0, 0.6, 0.4], "scale": [0.86, 0.86, 0.86]},
+    "thirdperson_lefthand": {"rotation": [18, 0, 0], "translation": [0, 0.6, 0.4], "scale": [0.86, 0.86, 0.86]},
+    "ground": {"rotation": [25, 0, 90], "scale": [0.7, 0.7, 0.7], "translation": [1.03, 1.63, 1.56]},
+    "fixed": {"rotation": [0, 90, 0], "scale": [0.92, 0.92, 0.92], "translation": [2.56, -1.36, 0]},
+    "head": {"translation": [0, 6, 0]}
+  }
+}

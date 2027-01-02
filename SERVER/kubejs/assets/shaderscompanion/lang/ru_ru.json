@@ -1,0 +1,14 @@
+{
+  "shaderscompanion.levels.applying": "Применение...",
+  "shaderscompanion.levels.button": "Качество графики: %s",
+  "shaderscompanion.levels.changed": "%s (изменено)",
+  "shaderscompanion.levels.failed": "Не удалось установить этот уровень. Ваши настройки остались прежними. Причина указана в логе.",
+  "shaderscompanion.levels.failed.not_copied": "Не удалось скопировать ваши настройки, поэтому ничего не изменено.",
+  "shaderscompanion.levels.failed.pack_missing": "Набор шейдеров не найден. Ничего не изменено.",
+  "shaderscompanion.levels.failed.title": "Качество графики не изменено",
+  "shaderscompanion.levels.my_settings": "Мои настройки",
+  "shaderscompanion.levels.other": "Другие настройки",
+  "shaderscompanion.levels.quality": "Качество графики: %s",
+  "shaderscompanion.levels.recommended.card": "Рекомендуется для вашей видеокарты: %s",
+  "shaderscompanion.levels.step": "ЛКМ: на уровень выше\nПКМ: на уровень ниже"
+}

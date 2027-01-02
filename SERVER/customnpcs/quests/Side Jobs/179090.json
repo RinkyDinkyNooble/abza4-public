@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 3,
     "Title": "From the top",
-    "Text": "Fly up one of the needles in Umbra's cities, near the top, and look down. Then tell the one for hire at the camp's long table what's there.",
+    "Text": "Fly up one of the needles in Umbra's cities, near the top, and look down. Then tell the one for hire at the camp's long table what's there.
+
+Difficulty: Medium (Tier 7)",
     "CompleteText": "Lines? All down the wide streets, blue on the one side and amber on the other? (They've put the mug down.) But they flew. What does a person who flies want with a lit street? (They look up.) Oh. They couldn't tell, either.",
     "CompleterNpc": "",
     "NextQuestId": -1,

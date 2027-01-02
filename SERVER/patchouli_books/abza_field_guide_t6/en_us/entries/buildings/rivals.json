@@ -1,6 +1,6 @@
 {
   "name": "Tower house",
-  "icon": "the_flesh_that_hates:intestines",
+  "icon": "the_flesh_that_hates:nervous_system",
   "category": "patchouli:buildings",
   "sortnum": 13,
   "pages": [
@@ -11,19 +11,18 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x1 chunk building. Common in Eden's cities."
+      "text": "$(num)2x1$() chunk building. Common in Eden's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)A $(l:creatures/flesh_hunter_two)Flesh Hunter Two$()."
+      "text": "$(li)A $(l:creatures/flesh_hunter_two)$(mob)Flesh Hunter Two$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "the_flesh_that_hates:intestines",
-      "link_recipe": false,
+      "type": "patchouli:icons_1",
       "title": "Notable loot",
-      "text": "Sometimes specimens."
+      "item1": "the_flesh_that_hates:nervous_system",
+      "text": "Sometimes $(item)specimens$()."
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "name": "Planet shells",
+  "icon": "abza:cinder_small_he_shell",
+  "category": "patchouli:ammo",
+  "sortnum": 3,
+  "extra_recipe_mappings": {
+    "abza:cinder_small_he_shell": 0,
+    "abza:eden_small_he_shell": 0,
+    "abza:umbra_small_he_shell": 0,
+    "abza:interloper_small_he_shell": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_1b23c5",
+      "anchor": "glance",
+      "title": "Planet shells",
+      "item1": "superbwarfare:small_shell_he#4",
+      "item2": "ad_astra:ostrum_ingot",
+      "item3": "mekanism:combiner",
+      "item4": "abza:cinder_small_he_shell#4",
+      "text1": "$(l:machines/combiner)Combiner$(): $(item)Cinder Small HE Shell$()",
+      "item5": "superbwarfare:small_shell_he#4",
+      "item6": "ad_astra:calorite_ingot",
+      "item7": "mekanism:combiner",
+      "item8": "abza:eden_small_he_shell#4",
+      "text2": "$(l:machines/combiner)Combiner$(): $(item)Eden Small HE Shell$()",
+      "item9": "superbwarfare:small_shell_he#4",
+      "item10": "phayriosisreborn:dravarium_495_ingot",
+      "item11": "mekanism:combiner",
+      "item12": "abza:umbra_small_he_shell#4",
+      "text3": "$(l:machines/combiner)Combiner$(): $(item)Umbra Small HE Shell$()",
+      "item13": "superbwarfare:small_shell_he#4",
+      "item14": "spore:biomass",
+      "item15": "mekanism:combiner",
+      "item16": "abza:interloper_small_he_shell#4",
+      "text4": "$(l:machines/combiner)Combiner$(): $(item)Interloper Small HE Shell$()"
+    },
+    {
+      "type": "patchouli:words_7965e7",
+      "title": "Planet shells",
+      "text1": "Each world's shell does twice the damage of the last one's. Any vehicle that fires the plain shell fires these. Rockets, missiles and bombs go the same way."
+    }
+  ]
+}

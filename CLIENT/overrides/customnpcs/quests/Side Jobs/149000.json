@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 3,
     "Title": "Small news",
-    "Text": "The trader at the Moon's station wants small news from Earth. Look into a school in the Plains, and a cafe and a corner shop there or in the Snow, then go back and say what's lying about.",
+    "Text": "The trader at the Moon's station wants small news from Earth. Look into a school in the Plains, and a cafe and a corner shop there or in the Snow, then go back and say what's lying about.
+
+Difficulty: Easy (Tier 4)",
     "CompleteText": "The boards still written on. Plates on the counter. A delivery, half unpacked. (They've stopped writing.) So they'd only popped out, then. All of them. (They open the till, and it takes them a while.) Here. That's the going rate.",
     "CompleterNpc": "",
     "NextQuestId": -1,

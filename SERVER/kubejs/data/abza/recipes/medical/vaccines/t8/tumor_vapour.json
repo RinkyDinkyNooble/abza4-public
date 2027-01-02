@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:oxidizing",
+  "input": {
+    "ingredient": {
+      "item": "abza:ground_tumor"
+    }
+  },
+  "output": {
+    "amount": 200,
+    "gas": "crafttweaker:tumor_vapour"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "mekanism:reaction",
+  "duration": 100,
+  "itemInput": {
+    "ingredient": {
+      "item": "abza:flesh_crystal"
+    }
+  },
+  "fluidInput": {
+    "amount": 100,
+    "fluid": "mekanism:nutritional_paste"
+  },
+  "gasInput": {
+    "amount": 100,
+    "gas": "mekanism:oxygen"
+  },
+  "itemOutput": {
+    "item": "abza:viral_culture"
+  }
+}

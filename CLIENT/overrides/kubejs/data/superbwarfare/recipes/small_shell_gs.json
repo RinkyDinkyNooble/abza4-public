@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "a": {
+      "tag": "forge:ingots/lead"
+    },
+    "b": {
+      "tag": "forge:ingots/bronze"
+    },
+    "c": {
+      "item": "minecraft:gunpowder"
+    },
+    "d": {
+      "item": "superbwarfare:primer"
+    },
+    "u": {
+      "tag": "forge:nuggets/lead"
+    }
+  },
+  "pattern": [
+    "ua ",
+    "bcb",
+    " d "
+  ],
+  "result": {
+    "count": 12,
+    "item": "superbwarfare:small_shell_gs"
+  },
+  "show_notification": true
+}

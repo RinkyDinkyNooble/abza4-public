@@ -41,6 +41,16 @@ hide any securitycraft:gilded_blackstone_mine
 hide any securitycraft:suspicious_sand_mine
 hide any securitycraft:suspicious_gravel_mine
 
+# Mines without a recipe
+hide any securitycraft:mine
+hide any securitycraft:stone_mine
+hide any securitycraft:cobblestone_mine
+hide any securitycraft:deepslate_mine
+hide any securitycraft:cobbled_deepslate_mine
+hide any securitycraft:dirt_mine
+hide any securitycraft:sand_mine
+hide any securitycraft:gravel_mine
+
 # Furnace, smoker and blast furnace mines
 hide any securitycraft:furnace_mine
 hide any securitycraft:smoker_mine

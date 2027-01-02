@@ -1,15 +1,19 @@
 {
   "type": "minecraft:crafting_shaped",
   "pattern": [
-    "N",
-    "G"
+    "A",
+    "B",
+    "C"
   ],
   "key": {
-    "N": {
+    "A": {
       "item": "minecraft:iron_nugget"
     },
-    "G": {
+    "B": {
       "item": "minecraft:glass_pane"
+    },
+    "C": {
+      "item": "mekanism:nugget_steel"
     }
   },
   "result": {

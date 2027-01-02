@@ -1,0 +1,8 @@
+{
+  "weight": 0.3,
+  "recoil": {
+    "pitch": {"multiplier": 1.06},
+    "yaw": {"multiplier": 1.06}
+  },
+  "armor_ignore": {"addend": 0.08}
+}

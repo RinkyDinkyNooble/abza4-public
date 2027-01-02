@@ -1,0 +1,17 @@
+{
+  "name": "Crusher",
+  "icon": "mekanism:crusher",
+  "category": "patchouli:machines",
+  "sortnum": 0,
+  "extra_recipe_mappings": {
+    "mekanism:crusher": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_06eba4",
+      "title": "Crusher",
+      "item1": "mekanism:crusher",
+      "text1": "Tier 1. Crushes ingots and gems to dust, clumps to dirty dust, food and plants to Bio Fuel, cobblestone to gravel, gravel to sand. $(item)Glass Bottles$() give their iron back.$(br)$(l)In this book$() $(l:space/level_1)Level 1 rocket fuel$(), $(l:power/bio_fuel)Bio Fuel$(), $(l:ores/three)3x ore$(), $(l:ores/four)4x ore$(), $(l:ores/five)5x ore$(), $(l:ores/netherite)Netherite$(), $(l:planets/desh)Desh$(), $(l:planets/ostrum)Ostrum$(), $(l:planets/calorite)Calorite$(), $(l:planets/dravarium)Dravarium-495$(), $(l:planets/compound)Compound$(), $(l:materials/refined_glowstone)Refined glowstone$(), $(l:ammo/gunpowder)Gunpowder$(), $(l:ammo/scrap)Ammo Scrap$(), $(l:medicine)medicine and vaccines$()"
+    }
+  ]
+}

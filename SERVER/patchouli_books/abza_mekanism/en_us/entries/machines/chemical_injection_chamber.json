@@ -1,0 +1,17 @@
+{
+  "name": "Chemical Injection Chamber",
+  "icon": "mekanism:chemical_injection_chamber",
+  "category": "patchouli:machines",
+  "sortnum": 16,
+  "extra_recipe_mappings": {
+    "mekanism:chemical_injection_chamber": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_e43a74",
+      "title": "Chemical Injection Chamber",
+      "item1": "mekanism:chemical_injection_chamber",
+      "text1": "Tier 3. Treats an item with a gas, mostly hydrogen chloride. Ore's third stage.$(br2)$(l)In this book$() $(l:power/fissile_fuel)Fissile fuel$(), $(l:ores/four)4x ore$(), $(l:ores/five)5x ore$(), $(l:planets/desh)Desh$(), $(l:planets/ostrum)Ostrum$(), $(l:planets/calorite)Calorite$(), $(l:planets/dravarium)Dravarium-495$(), $(l:planets/plasma)Plasma$(), $(l:medicine)medicine and vaccines$()"
+    }
+  ]
+}

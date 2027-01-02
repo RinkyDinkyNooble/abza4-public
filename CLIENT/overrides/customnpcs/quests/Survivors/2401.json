@@ -3,9 +3,11 @@
     "ModRev": 18,
     "Type": 2,
     "Title": "The Garrison's fuel",
-    "Text": "The Garrison took the north's Survivors' fuel. Kill five of them.",
-    "CompleteText": "",
-    "CompleterNpc": "",
+    "Text": "The Garrison took the north's Survivors' fuel. Kill five of them, then tell any Survivor in the north.
+
+Difficulty: Medium (Tier 2)",
+    "CompleteText": "Five? Then they can't watch the whole fence. We'll go and fetch our fuel. (They count out the notes twice.) This was for paraffin.",
+    "CompleterNpc": "a Survivor",
     "NextQuestId": -1,
     "RewardExp": 0,
     "Rewards": {
@@ -24,8 +26,8 @@
     },
     "QuestCommand": "",
     "RandomReward": 0b,
-    "QuestCompletion": 1,
-    "QuestRepeat": 1,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
     "QuestFactionPoints": {
         "OptionFactions1": 1,
         "OptionFaction1Points": 50,

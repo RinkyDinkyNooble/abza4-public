@@ -1,0 +1,17 @@
+{
+  "name": "Reaction Chamber",
+  "icon": "mekanism:pressurized_reaction_chamber",
+  "category": "patchouli:machines",
+  "sortnum": 5,
+  "extra_recipe_mappings": {
+    "mekanism:pressurized_reaction_chamber": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_d0940e",
+      "title": "Pressurized Reaction Chamber",
+      "item1": "mekanism:pressurized_reaction_chamber",
+      "text1": "Tier 1. Presses an item, a liquid and a gas together. They give an item, a gas or both.$(br2)$(l)In this book$() $(l:gases/oxygen)Hydrogen and oxygen$(), $(l:gases/sulfur)Sulfur$(), $(l:gases/ethylene)Ethylene$(), $(l:gases/digestive_acid)Digestive Acid$(), $(l:space/level_1)Level 1 rocket fuel$(), $(l:planets/ice_canister)Ice Canister$(), $(l:materials/plastic)Plastic$(), $(l:materials/rubber)Rubber$(), $(l:materials/quartz)Quartz$(), $(l:ammo/gunpowder)Gunpowder$(), $(l:nuclear/polonium)Polonium$(), $(l:nuclear/plutonium)Plutonium$(), $(l:nuclear/living_core)Living Core$(), $(l:medicine)medicine and vaccines$()"
+    }
+  ]
+}

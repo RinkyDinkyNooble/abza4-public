@@ -1,0 +1,7 @@
+{
+  "name": "abza.gun.snowplough.name",
+  "display": "abza:snowplough_display",
+  "data": "abza:snowplough_data",
+  "type": "mg",
+  "sort": 10
+}

@@ -11,19 +11,21 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Common in Tier 2 cities."
+      "text": "$(num)1x1$() chunk building. Common in Tier 2 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)1 to 5 creatures.$(br2)One room is locked by a code. Sometimes a safe locked by a code."
+      "text": "$(li)$(num)1$() to $(num)5$() creatures.$(br2)One room is locked by a code. Sometimes a safe locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t2,abza:amber_vial,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"}",
-      "link_recipe": false,
+      "type": "patchouli:icons_4",
       "title": "Notable loot",
-      "text": "Lots of medicine. Usually a health vial, and sometimes an amber vial or blood packs."
+      "item1": "abza:health_vial_t2",
+      "item2": "abza:amber_vial",
+      "item3": "lrtactical:consumable{ConsumableId:\"abza:blood_pack\"}",
+      "item4": "lrtactical:consumable{ConsumableId:\"abza:cold_weather_kit\"}",
+      "text": "Lots of $(item)medicine$(). Usually a $(item)health vial$(), and sometimes an $(item)amber vial$() or $(item)blood packs$()."
     }
   ]
 }

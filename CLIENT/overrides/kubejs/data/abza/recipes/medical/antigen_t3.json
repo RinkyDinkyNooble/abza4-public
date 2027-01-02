@@ -2,7 +2,7 @@
   "type": "mekanism:injecting",
   "itemInput": {
     "ingredient": {
-      "item": "entomophobia:bottled_corpsedew"
+      "item": "abza:irradiated_larvae"
     }
   },
   "chemicalInput": {

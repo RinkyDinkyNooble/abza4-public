@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Keep the light on",
-    "Text": "Prospero's light burns fuel the crew is running out of. Build a Bio-Generator and a Basic Energy Cube and bring them to Ines.",
+    "Text": "Prospero's light burns fuel the crew is running out of. Build a Bio-Generator and a Basic Energy Cube and bring them to Ines.
+
+Difficulty: Medium (Tier 1)",
     "CompleteText": "That's the light, for as long as things rot. So, for good.
 
 This was on the watch's rifle. And take the book. Everyone who's come aboard has written in it: what's where, and what bites.",
@@ -27,7 +29,7 @@ This was on the watch's rifle. And take the book. Everyone who's come aboard has
                 "id": "tacz:attachment",
                 "Count": 1b,
                 "tag": {
-                    "AttachmentId": "tacz:sight_t2"
+                    "AttachmentId": "abza:t1_sight"
                 }
             },
             {

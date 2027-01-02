@@ -15,20 +15,34 @@
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)$(l:creatures/mound)Flesh Mounds$() that are left alone can start one. Creatures that have killed feed it until it rises.$(li)Chat says \"Endure...\" when it does.$(li)A $(l:creatures/hivetumor)Hivetumor$() turns into one after 20 minutes."
+      "text": "$(li)$(l:creatures/mound)$(mob)Flesh Mounds$() that are left alone can start one. Creatures that have killed feed it until it rises.$(li)Chat says \"Endure...\" when it does.$(li)A $(l:creatures/hivetumor)$(mob)Hivetumor$() turns into one after $(num)20$() minutes."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)14400 health, 10 armour.$(li)Doesn't move. Sees you through walls within 128 blocks.$(li)Hurting it brings up to three $(l:creatures/verva)Verwahrungen$() at a time.$(li)Under half its health it takes 20% less damage."
+      "text": "$(li)$(num)14400$() health, $(num)10$() armour.$(li)Doesn't move. Sees you through walls within $(num)128$() blocks.$(li)Hurting it brings up to three $(l:creatures/verva)$(mob)Verwahrungen$() at a time.$(li)Under half its health it takes $(num)20%$() less damage.$(li)If you kill creatures near it, it can send a boss after you. Chat says \"Incoming...\" when it does."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)If you kill creatures near it, it can send a boss after you. Chat says \"Incoming...\" when it does.$(li)Leaves brain remnants. Light one with flint and steel and waves of creatures come. There's usually a reward at the end.$(li)Kind: Growth."
+      "text": "$(li)Leaves brain remnants. Light one with flint and steel and waves of creatures come. There's usually a reward at the end.$(li)Kind: Growth.$(li)Takes twice the damage from machine guns and $(item)explosives$().$(li)Takes $(num)40%$() less damage from melee."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Takes twice the damage from machine guns and explosives.$(li)Takes 75% less damage from pistols, submachine guns and sniper rifles.$(li)Heals if you stop attacking it."
+      "text": "$(li)Takes $(num)75%$() less damage from pistols, submachine guns and sniper rifles.$(li)Heals if you stop attacking it."
+    },
+    {
+      "type": "patchouli:icons_9",
+      "title": "Drops",
+      "item1": "spore:mutated_heart",
+      "item2": "spore:armor_fragment",
+      "item3": "spore:cerebrum",
+      "item4": "abza:health_vial_t8",
+      "item5": "abza:amber_vial",
+      "item6": "tacz:ammo{AmmoId:\"abza:interloper_pistol\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:interloper_heavy\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:interloper_rifle\"}",
+      "item9": "tacz:ammo{AmmoId:\"abza:interloper_shell\"}",
+      "text": "$(li)Every time: $(item)Mutated Heart$(), $(item)Armor Fragment$(), $(item)Tier 8 Health Vial$() and $(num)40$() to $(num)60$() rounds.$(li)Usually: $(item)Cerebrum$() and $(item)Amber Vial$()."
     }
   ]
 }

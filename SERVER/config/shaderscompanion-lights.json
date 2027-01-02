@@ -1,0 +1,17 @@
+// Lights that shaders draw for what a player holds
+{
+  "format": 1,
+
+  // angle: degrees from the beam's middle to its edge; core: degrees to where it starts to fade; reach: blocks
+  "lights": {
+    "weapon": { "shape": "cone", "angle": 14, "core": 6, "reach": 96, "color": "#FFF2BF", "strength": 1.0 }
+  },
+
+  // Attachments in a gun's laser slot
+  "taczAttachments": {
+    "abza:t2_laser": "weapon",
+    "abza:t5_laser": "weapon",
+    "abza:t7_laser": "weapon",
+    "abza:legend_laser": "weapon"
+  }
+}

@@ -10,17 +10,39 @@
       "scale": 1.185,
       "offset": -0.21,
       "name": "Flesh Human Head",
-      "text": "A Tier 6 creature. 160 health, no armour."
+      "text": "A Tier 6 creature. $(num)160$() health, no armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)Can crawl off a dead $(l:creatures/flesh_human)Flesh Human$(), $(l:creatures/flesh_villager)Flesh Villager$(), $(l:creatures/flesh_pillager)Flesh Pillager$() or $(l:creatures/flesh_vindicator)Flesh Vindicator$() that was caught in a $(l:creatures/flesh_boomer)Flesh Boomer$()'s burst."
+      "text": "$(li)Can crawl off a dead $(l:creatures/flesh_human)$(mob)Flesh Human$(), $(l:creatures/flesh_villager)$(mob)Flesh Villager$(), $(l:creatures/flesh_pillager)$(mob)Flesh Pillager$() or $(l:creatures/flesh_vindicator)$(mob)Flesh Vindicator$() that was caught in a $(l:creatures/flesh_boomer)$(mob)Flesh Boomer$()'s burst."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Keeps away from you and looks for a $(l:creatures/plaquecreatureone)Flesh Mutant$(). If it reaches one, the two turn into a $(l:creatures/flesh_suffer)Flesh Suffer$().$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+      "text": "$(li)Keeps away from you and looks for a $(l:creatures/plaquecreatureone)$(mob)Flesh Mutant$(). If it reaches one, the two turn into a $(l:creatures/flesh_suffer)$(mob)Flesh Suffer$().$(li)Kind: Small.$(li)Takes $(num)50%$() more damage from shotguns and melee.$(li)Takes $(num)40%$() less damage from sniper rifles."
+    },
+    {
+      "type": "patchouli:icons_17",
+      "title": "Drops",
+      "item1": "the_flesh_that_hates:piece_of_flesh",
+      "item2": "the_flesh_that_hates:stomach",
+      "item3": "the_flesh_that_hates:intestines",
+      "item4": "the_flesh_that_hates:liver",
+      "item5": "the_flesh_that_hates:lungs",
+      "item6": "the_flesh_that_hates:spinal_cord",
+      "item7": "the_flesh_that_hates:rotten_eye",
+      "item8": "the_flesh_that_hates:rotten_jaw",
+      "item9": "the_flesh_that_hates:damned_flesh_eye",
+      "item10": "the_flesh_that_hates:nervous_system",
+      "item11": "the_flesh_that_hates:mutant_hand",
+      "item12": "abza:health_vial_t6",
+      "item13": "abza:amber_vial",
+      "item14": "tacz:ammo{AmmoId:\"abza:eden_pistol\"}",
+      "item15": "tacz:ammo{AmmoId:\"abza:eden_rifle\"}",
+      "item16": "tacz:ammo{AmmoId:\"abza:eden_shell\"}",
+      "item17": "tacz:ammo{AmmoId:\"abza:eden_heavy\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Piece of Flesh$().$(li)Sometimes: $(item)Flesh Stomach$().$(li)Rarely: $(item)Tier 6 Health Vial$(), $(item)Amber Vial$() and a specimen."
     }
   ]
 }

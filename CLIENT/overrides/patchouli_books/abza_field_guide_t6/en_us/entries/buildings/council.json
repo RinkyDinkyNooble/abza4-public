@@ -11,19 +11,22 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x3 chunk building. Uncommon in Eden's cities."
+      "text": "$(num)3x3$() chunk building. Uncommon in Eden's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)4 to 6 creatures.$(li)A $(l:creatures/bruteplaquecreatureone)Flesh Brute One$()."
+      "text": "$(li)$(num)4$() to $(num)6$() creatures.$(li)A $(l:creatures/bruteplaquecreatureone)$(mob)Flesh Brute One$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t6,abza:amber_vial,superbwarfare:legendary_blueprint_data_chip,the_flesh_that_hates:intestines",
-      "link_recipe": false,
+      "type": "patchouli:icons_5",
       "title": "Notable loot",
-      "text": "Lots of food. Usually a health vial, and sometimes an amber vial, specimens or data chips."
+      "item1": "abza:health_vial_t6",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:legendary_blueprint_data_chip",
+      "item4": "the_flesh_that_hates:liver",
+      "item5": "minecraft:sweet_berries",
+      "text": "Lots of $(item)food$(). Usually a $(item)health vial$(), and sometimes an $(item)amber vial$(), $(item)specimens$() or $(item)data chips$()."
     }
   ]
 }

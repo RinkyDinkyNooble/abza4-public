@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "ingredient": {
+      "item": "abza:infected_gland"
+    }
+  },
+  "output": {
+    "item": "abza:gland_pulp"
+  }
+}

@@ -1,7 +1,7 @@
 {
     "DialogId": 3620,
     "DialogTitle": "Logistics",
-    "DialogText": "Planes run on fuel and parts. I'm short of both.",
+    "DialogText": "Planes run on fuel and parts. Whatever we're short of is on this list.",
     "DialogQuest": -1,
     "DialogSound": "",
     "DialogCommand": "",

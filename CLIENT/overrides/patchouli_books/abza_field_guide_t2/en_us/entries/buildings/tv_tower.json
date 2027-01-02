@@ -1,6 +1,6 @@
 {
   "name": "Broadcast tower",
-  "icon": "superbwarfare:rare_blueprint_data_chip",
+  "icon": "superbwarfare:common_blueprint_data_chip",
   "category": "patchouli:buildings",
   "sortnum": 1,
   "pages": [
@@ -11,19 +11,18 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Rare in Tier 2 cities."
+      "text": "$(num)1x1$() chunk building. Rare in Tier 2 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)1 to 5 creatures.$(li)Sometimes a mini-boss.$(br2)Sometimes a safe locked by a code."
+      "text": "$(li)$(num)1$() to $(num)5$() creatures.$(li)Sometimes a mini-boss.$(br2)Sometimes a safe locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "superbwarfare:rare_blueprint_data_chip",
-      "link_recipe": false,
+      "type": "patchouli:icons_1",
       "title": "Notable loot",
-      "text": "Sometimes data chips."
+      "item1": "superbwarfare:common_blueprint_data_chip",
+      "text": "Sometimes $(item)data chips$()."
     }
   ]
 }

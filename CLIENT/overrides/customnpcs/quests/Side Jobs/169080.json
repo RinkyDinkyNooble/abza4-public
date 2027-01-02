@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "A clock from home",
-    "Text": "The lamp keeper at Eden's camp says the days here are longer than at home, and the pump hand says they aren't. A clock would settle it. Any clock that goes.",
+    "Text": "The lamp keeper at Eden's camp says the days here are longer than at home, and the pump hand says they aren't. A clock would settle it. Any clock that goes.
+
+Difficulty: Easy (Tier 6)",
     "CompleteText": "From home. (They hold it to their ear.) Hear that? It's rushing. It'll slow down, out here. (They look about for something to give you, and unhook a lamp.) That's the spare's spare. Keep it lit.",
     "CompleterNpc": "",
     "NextQuestId": -1,

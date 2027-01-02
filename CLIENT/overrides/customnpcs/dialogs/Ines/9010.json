@@ -34,6 +34,16 @@
         {
             "OptionSlot": 1,
             "Option": {
+                "OptionType": 4,
+                "Title": "When's the next horde?",
+                "Dialog": -1,
+                "DialogCommand": "abza horde @dp",
+                "DialogColor": 14737632
+            }
+        },
+        {
+            "OptionSlot": 2,
+            "Option": {
                 "OptionType": 1,
                 "Title": "Let's trade.",
                 "Dialog": 1030,

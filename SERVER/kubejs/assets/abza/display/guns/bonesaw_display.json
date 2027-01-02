@@ -1,0 +1,27 @@
+{
+  "model": "abza:gun/bonesaw_geo",
+  "texture": "abza:gun/uv/bonesaw",
+  "lod": {"model": "abza:gun/lod/bonesaw", "texture": "abza:gun/lod/bonesaw"},
+  "hud": "abza:gun/hud/bonesaw",
+  "slot": "abza:gun/slot/bonesaw",
+  "animation": "abza:bonesaw",
+  "use_default_animation": "rifle",
+  "third_person_animation": "default",
+  "state_machine": "tacz:default_state_machine",
+  "iron_zoom": 1.25,
+  "transform": {
+    "scale": {"thirdperson": [0.6, 0.6, 0.6], "ground": [0.6, 0.6, 0.6], "fixed": [1.2, 1.2, 1.2]}
+  },
+  "muzzle_flash": {"texture": "tacz:flash/common_muzzle_flash", "scale": 0.7},
+  "sounds": {
+    "shoot": "tacz:type_81/type_81_shoot",
+    "shoot_3p": "tacz:type_81/type_81_shoot_3p",
+    "silence": "tacz:type_81/type_81_silence",
+    "silence_3p": "tacz:type_81/type_81_silence_3p",
+    "melee_stock": "tacz:melee_stock/melee_stock_02"
+  },
+  "offhand_show": {"pos": [1, 20, 3.5], "rotate": [0, 0, 60], "scale": [0.5, 0.5, 0.5]},
+  "hotbar_show": {
+    "0": {"pos": [-1, 20, 3], "rotate": [-180, 0, 120], "scale": [0.5, 0.5, 0.5]}
+  }
+}

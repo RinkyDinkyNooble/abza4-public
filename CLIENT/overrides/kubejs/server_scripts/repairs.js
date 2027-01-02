@@ -26,6 +26,7 @@ function abzaRepairKey(stack) {
     var tag = stack.getNbt()
     if (!tag) return id
     if (id == 'tacz:modern_kinetic_gun') return 'gun:' + tag.getString('GunId')
+    if (id == 'tacz:attachment') return 'attachment:' + tag.getString('AttachmentId')
     if (id == 'grapplemod:grapplinghook' && tag.contains('abza_hook')) {
         return 'hook:' + String(tag.getString('abza_hook')).replace('abza:', '')
     }
@@ -68,7 +69,7 @@ function abzaRepairCost(stack) {
     if (stack.isEmpty()) return 0
     var dollars = abzaRepairWorth(stack) * abzaWornShare(stack)
     abzaGunAttachments(stack).forEach(part => {
-        dollars += global.ABZA_REPAIRS.fallback.attachment * abzaWornShare(part)
+        dollars += abzaRepairWorth(part) * abzaWornShare(part)
     })
     if (dollars <= 0) return 0
     return Math.max(1, Math.ceil(dollars * global.ABZA_REPAIRS.share)) * 100

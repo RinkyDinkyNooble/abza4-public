@@ -1,6 +1,6 @@
 {
   "name": "Hit markers",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:glock_17\"}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"abza:trowel\"}",
   "category": "patchouli:weapons",
   "sortnum": 1,
   "pages": [
@@ -16,7 +16,7 @@
     {
       "type": "patchouli:text",
       "title": "The colours",
-      "text": "$(li)White: normal damage.$(li)Gold: the creature takes more damage from that gun.$(li)Blue: it takes less. Try another gun.$(li)Red: a headshot. Its edge is gold or blue when the gun does more or less damage.$(li)Final bosses show blue for every bullet."
+      "text": "$(li)White: normal damage.$(li)Gold: the creature takes more damage from that $(item)gun$().$(li)Blue: it takes less. Try another $(item)gun$().$(li)Red: a headshot. Its edge is gold or blue when the $(item)gun$() does more or less damage.$(li)Final bosses show blue for every bullet."
     }
   ]
 }

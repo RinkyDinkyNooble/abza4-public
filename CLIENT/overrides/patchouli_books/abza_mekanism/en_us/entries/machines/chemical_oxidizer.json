@@ -1,0 +1,17 @@
+{
+  "name": "Chemical Oxidizer",
+  "icon": "mekanism:chemical_oxidizer",
+  "category": "patchouli:machines",
+  "sortnum": 7,
+  "extra_recipe_mappings": {
+    "mekanism:chemical_oxidizer": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_06eba4",
+      "title": "Chemical Oxidizer",
+      "item1": "mekanism:chemical_oxidizer",
+      "text1": "Tier 1. Turns an item into a gas.$(br2)$(l)In this book$() $(l:gases/water)Water$(), $(l:gases/brine)Brine and salt$(), $(l:gases/sulfuric_acid)Sulfuric acid$(), $(l:power/fissile_fuel)Fissile fuel$(), $(l:planets/dravarium)Dravarium-495$(), $(l:planets/plasma)Plasma$(), $(l:materials/lithium)Lithium Dust$(), $(l:nuclear/plutonium)Plutonium$(), $(l:nuclear/antimatter)Antimatter$(), $(l:medicine)medicine and vaccines$()"
+    }
+  ]
+}

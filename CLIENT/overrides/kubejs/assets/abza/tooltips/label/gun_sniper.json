@@ -9,31 +9,31 @@
     "terms": [
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"applied_armorer:moritz_sniper_semi_k30\"}"
+        "nbt": "{GunId:\"abza:alpenstock\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:ai_awp\"}"
+        "nbt": "{GunId:\"abza:flashpoint\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:kar98\"}"
+        "nbt": "{GunId:\"abza:hemlock\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:m107\"}"
+        "nbt": "{GunId:\"abza:pitchfork\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:m700\"}"
+        "nbt": "{GunId:\"abza:potoo\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:m95\"}"
+        "nbt": "{GunId:\"abza:probe\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:springfield1873\"}"
+        "nbt": "{GunId:\"abza:pronghorn\"}"
       }
     ]
   }

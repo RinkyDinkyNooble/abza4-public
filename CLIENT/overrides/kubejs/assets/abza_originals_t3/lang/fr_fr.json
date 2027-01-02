@@ -1,0 +1,19 @@
+{
+  "abza.ammo.badlands_heavy.name": "Munitions lourdes de Tier 3",
+  "abza.ammo.badlands_pistol.name": "Munitions de pistolet de Tier 3",
+  "abza.ammo.badlands_rifle.name": "Munitions de fusil de Tier 3",
+  "abza.ammo.badlands_rocket.name": "Roquette de Tier 3",
+  "abza.ammo.badlands_shell.name": "Munitions de fusil à pompe de Tier 3",
+  "abza.attachment.legend_muzzle.name": "Silencieux crotale diamantin",
+  "abza.attachment.t3_barrel.name": "Canon porc-épic",
+  "abza.attachment.t3_bipod.name": "Bipied mante",
+  "abza.attachment.t3_mag.name": "Chargeur rat des bois",
+  "abza.attachment.t3_sight.name": "Viseur lièvre",
+  "abza.gun.bighorn.name": "Bighorn",
+  "abza.gun.coyote.name": "Coyote",
+  "abza.gun.gila.name": "Gila",
+  "abza.gun.javelina.name": "Javelina",
+  "abza.gun.pronghorn.name": "Pronghorn",
+  "abza.gun.roadrunner.name": "Roadrunner",
+  "abza.gun.sidewinder.name": "Sidewinder"
+}

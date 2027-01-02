@@ -10,21 +10,38 @@
       "scale": 0.832,
       "offset": 0.09,
       "name": "Stalker",
-      "text": "A Tier 8 creature. 2065 health, 3 armour. Hits hard."
+      "text": "A Tier 8 creature. $(num)2065$() health, $(num)3$() armour. Hits hard."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)An $(l:creatures/inf_pillager)Infected Pillager$() that has killed someone can turn into one after 5 minutes.$(li)A $(l:creatures/vigil)Vigil$() or a $(l:creatures/vanguard)Vanguard$() can bring one.$(li)The $(l:mobs/howitzer)Howitzer$() calls some up in its fight."
-    },
-    {
-      "type": "patchouli:text",
-      "text": "$(li)You find it in every $(l:buildings/lure)courtyard house$(), every $(l:buildings/kept)gate house$(), every $(l:buildings/inside)hall$(), all $(l:buildings/stack)homes$(), $(l:buildings/crown)Interloper's base$(), every $(l:buildings/giant)large house$(), every $(l:buildings/doors)narrow tower$(), all $(l:buildings/wheel)row houses$(), all $(l:buildings/seedbed)terraced houses$() and every $(l:buildings/lying)tower$()."
+      "text": "$(li)An $(l:creatures/inf_pillager)$(mob)Infected Pillager$() that has killed someone can turn into one after $(num)5$() minutes.$(li)A $(l:creatures/vigil)$(mob)Vigil$() or a $(l:creatures/vanguard)$(mob)Vanguard$() can bring one.$(li)The $(l:mobs/howitzer)$(mob)Howitzer$() calls some up in its fight.$(li)You find it in every $(l:buildings/lure)courtyard house$(), every $(l:buildings/kept)gate house$(), every $(l:buildings/inside)hall$(), all $(l:buildings/stack)homes$(), $(l:buildings/crown)Interloper's base$(), every $(l:buildings/giant)large house$(), every $(l:buildings/doors)narrow tower$(), all $(l:buildings/wheel)row houses$(), all $(l:buildings/seedbed)terraced houses$() and every $(l:buildings/lying)tower$()."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
       "text": "$(li)Climbs walls. Speeds up when you run or drop under half your health."
+    },
+    {
+      "type": "patchouli:icons_16",
+      "title": "Drops",
+      "item1": "spore:mutated_fiber",
+      "item2": "spore:tumor",
+      "item3": "spore:altered_spleen",
+      "item4": "spore:claw_fragment",
+      "item5": "spore:corrosive_sack",
+      "item6": "spore:fang",
+      "item7": "spore:hyperbolized_liver",
+      "item8": "spore:innards",
+      "item9": "spore:organoid_membrane",
+      "item10": "spore:vigil_eye",
+      "item11": "abza:health_vial_t8",
+      "item12": "abza:amber_vial",
+      "item13": "tacz:ammo{AmmoId:\"abza:interloper_pistol\"}",
+      "item14": "tacz:ammo{AmmoId:\"abza:interloper_heavy\"}",
+      "item15": "tacz:ammo{AmmoId:\"abza:interloper_rifle\"}",
+      "item16": "tacz:ammo{AmmoId:\"abza:interloper_shell\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Mutated Fibre$().$(li)Sometimes: $(mob)Tumor$().$(li)Rarely: $(item)Tier 8 Health Vial$(), $(item)Amber Vial$() and a specimen."
     }
   ]
 }

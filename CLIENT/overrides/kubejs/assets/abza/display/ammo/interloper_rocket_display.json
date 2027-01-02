@@ -1,0 +1,19 @@
+{
+  "slot": "abza:ammo/slot/interloper_rocket",
+  "entity": {
+    "model": "abza:ammo_entity/interloper_egg",
+    "texture": "abza:ammo_entity/interloper_egg"
+  },
+  "particle": {
+    "name": "crimson_spore",
+    "delta": [
+      0.05,
+      0.05,
+      0.05
+    ],
+    "speed": 0.01,
+    "life_time": 40,
+    "count": 6
+  },
+  "tracer_color": "#FF5A72"
+}

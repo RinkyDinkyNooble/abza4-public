@@ -1,0 +1,11 @@
+{
+  "slot": "abza:attachment/slot/legend_laser",
+  "model": "abza:attachment/legend_laser_geo",
+  "texture": "abza:attachment/uv/legend_laser",
+  "lod": {"model": "abza:attachment/lod/legend_laser", "texture": "abza:attachment/lod/legend_laser"},
+  "laser": {"default_color": "#ff3f58", "can_edit": true, "length": 75, "width": 0.008},
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_b",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

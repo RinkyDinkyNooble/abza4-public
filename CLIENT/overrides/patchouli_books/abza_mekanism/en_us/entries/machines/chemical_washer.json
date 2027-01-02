@@ -1,0 +1,17 @@
+{
+  "name": "Chemical Washer",
+  "icon": "mekanism:chemical_washer",
+  "category": "patchouli:machines",
+  "sortnum": 21,
+  "extra_recipe_mappings": {
+    "mekanism:chemical_washer": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_06eba4",
+      "title": "Chemical Washer",
+      "item1": "mekanism:chemical_washer",
+      "text1": "Tier 4. Washes dirty slurry clean with water.$(br2)$(l)In this book$() $(l:ores/five)5x ore$(), $(l:planets/desh)Desh$(), $(l:planets/ostrum)Ostrum$(), $(l:planets/calorite)Calorite$(), $(l:medicine)medicine and vaccines$()"
+    }
+  ]
+}

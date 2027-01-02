@@ -1,0 +1,19 @@
+{
+  "name": "Plain food",
+  "icon": "minecraft:apple",
+  "category": "patchouli:food",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:icons_6",
+      "title": "Plain food",
+      "item1": "minecraft:apple",
+      "item2": "minecraft:melon_slice",
+      "item3": "minecraft:sweet_berries",
+      "item4": "minecraft:glow_berries",
+      "item5": "farmersdelight:sweet_berry_cookie",
+      "item6": "farmersdelight:melon_popsicle",
+      "text": "Fills your hunger bar and cools you down."
+    }
+  ]
+}

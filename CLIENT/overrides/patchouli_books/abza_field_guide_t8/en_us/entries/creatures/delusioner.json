@@ -10,17 +10,38 @@
       "scale": 0.768,
       "offset": -0.06,
       "name": "Delusioner",
-      "text": "A Tier 8 creature. 1314 health, 2 armour."
+      "text": "A Tier 8 creature. $(num)1314$() health, $(num)2$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)A $(l:mobs/proto)Proto Hivemind$() grows them around whoever it fights."
+      "text": "$(li)A $(l:mobs/proto)$(mob)Proto Hivemind$() grows them around whoever it fights."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Doesn't move. Some turn the creatures around them invisible or bring them to you, others throw fire and lightning.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives.$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+      "text": "$(li)Doesn't move. Some turn the creatures around them invisible or bring them to you, others throw fire and lightning.$(li)Kind: Growth.$(li)Takes $(num)50%$() more damage from machine guns and $(item)explosives$().$(li)Takes $(num)40%$() less damage from pistols, submachine guns and sniper rifles."
+    },
+    {
+      "type": "patchouli:icons_16",
+      "title": "Drops",
+      "item1": "spore:mutated_fiber",
+      "item2": "spore:tumor",
+      "item3": "spore:altered_spleen",
+      "item4": "spore:claw_fragment",
+      "item5": "spore:corrosive_sack",
+      "item6": "spore:fang",
+      "item7": "spore:hyperbolized_liver",
+      "item8": "spore:innards",
+      "item9": "spore:organoid_membrane",
+      "item10": "spore:vigil_eye",
+      "item11": "abza:health_vial_t8",
+      "item12": "abza:amber_vial",
+      "item13": "tacz:ammo{AmmoId:\"abza:interloper_pistol\"}",
+      "item14": "tacz:ammo{AmmoId:\"abza:interloper_heavy\"}",
+      "item15": "tacz:ammo{AmmoId:\"abza:interloper_rifle\"}",
+      "item16": "tacz:ammo{AmmoId:\"abza:interloper_shell\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Mutated Fibre$().$(li)Sometimes: $(mob)Tumor$().$(li)Rarely: $(item)Tier 8 Health Vial$(), $(item)Amber Vial$() and a specimen."
     }
   ]
 }

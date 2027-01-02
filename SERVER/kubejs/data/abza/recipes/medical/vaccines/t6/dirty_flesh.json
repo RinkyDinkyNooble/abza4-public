@@ -1,0 +1,17 @@
+{
+  "type": "mekanism:dissolution",
+  "itemInput": {
+    "ingredient": {
+      "item": "the_flesh_that_hates:mutated_flesh"
+    }
+  },
+  "gasInput": {
+    "amount": 1,
+    "gas": "crafttweaker:digestive_acid"
+  },
+  "output": {
+    "chemicalType": "slurry",
+    "amount": 200,
+    "slurry": "crafttweaker:dirty_flesh"
+  }
+}

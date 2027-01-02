@@ -1,0 +1,73 @@
+{
+  "name": "Antimatter",
+  "icon": "mekanism:pellet_antimatter",
+  "category": "patchouli:nuclear",
+  "sortnum": 3,
+  "extra_recipe_mappings": {
+    "mekanism:pellet_antimatter": 3,
+    "mekanism:sps_port": 2
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_27764a",
+      "anchor": "glance",
+      "title": "Antimatter Pellet",
+      "image1": "abza:textures/book/mek_gas_polonium.png",
+      "amount1": "1,000",
+      "tip1": "1,000 mB Polonium",
+      "item1": "mekanism:sps_port",
+      "image2": "abza:textures/book/mek_gas_antimatter.png",
+      "amount2": "1",
+      "tip2": "1 mB Antimatter",
+      "text1": "$(l:nuclear/antimatter#antimatter)SPS$(): $(l:nuclear/antimatter#antimatter)Antimatter$()",
+      "image3": "abza:textures/book/mek_gas_antimatter.png",
+      "amount3": "1,000",
+      "tip3": "1,000 mB Antimatter",
+      "item2": "mekanism:chemical_crystallizer",
+      "item3": "mekanism:pellet_antimatter",
+      "text2": "$(l:machines/chemical_crystallizer)Crystallizer$(): $(l:nuclear/antimatter#pellet_antimatter)Antimatter Pellet$()",
+      "text3": "From Tier 8 on.$(br2)A pellet takes $(num)1,000,000$() mB of polonium, from ten times as much waste."
+    },
+    {
+      "type": "patchouli:picture_649ea9",
+      "title": "SPS",
+      "picture1": "abza:textures/book/mek_sps.png",
+      "text1": "The Supercritical Phase Shifter: 7 by 7 by 7 of casing and glass. Polonium goes in at a port, power at the port behind its coil, and antimatter comes out at a third."
+    },
+    {
+      "type": "patchouli:step_491216",
+      "anchor": "antimatter",
+      "title": "Antimatter",
+      "image1": "abza:textures/book/mek_gas_polonium.png",
+      "amount1": "1,000",
+      "tip1": "1,000 mB Polonium",
+      "item1": "mekanism:sps_port",
+      "image2": "abza:textures/book/mek_gas_antimatter.png",
+      "amount2": "1",
+      "tip2": "1 mB Antimatter",
+      "text1": "$(l)Needs$() $(num)1,000 mB$() $(l:nuclear/polonium#polonium)Polonium$()$(br)$(l)In$() the $(l:nuclear/antimatter#antimatter)SPS$(), Tier 8$(br)$(l)Gives$() $(num)1 mB$() $(item)Antimatter$()$(br2)It takes a great deal of power through its Supercharged Coils.$(br2)$(l)Used for$() $(l:medicine/vaccine_t8)Tier 8 vaccine$(), $(l:medicine/reagents)Medicine materials$(), $(l:nuclear/transmute)Planet metals from Earth's$()"
+    },
+    {
+      "type": "patchouli:step_76db21",
+      "anchor": "pellet_antimatter",
+      "title": "Antimatter Pellet",
+      "image1": "abza:textures/book/mek_gas_antimatter.png",
+      "amount1": "1,000",
+      "tip1": "1,000 mB Antimatter",
+      "item1": "mekanism:chemical_crystallizer",
+      "item2": "mekanism:pellet_antimatter",
+      "text1": "$(l)Needs$() $(num)1,000 mB$() $(l:nuclear/antimatter#antimatter)Antimatter$()$(br)$(l)In$() the $(l:machines/chemical_crystallizer)Chemical Crystallizer$(), Tier 8$(br)$(l)Gives$() $(item)Antimatter Pellet$()$(br2)$(l)Used for$() $(item)Supermassive QIO Drive$(), $(item)Antiprotonic Nucleosynthesizer$(), $(item)Tier 8 E-X II Chestplate$(), $(item)Tier 8 E-X II Leggings$()"
+    },
+    {
+      "type": "patchouli:step_70f54c",
+      "anchor": "back",
+      "title": "Antimatter from a pellet",
+      "item1": "mekanism:pellet_antimatter",
+      "item2": "mekanism:chemical_oxidizer",
+      "image1": "abza:textures/book/mek_gas_antimatter.png",
+      "amount1": "1,000",
+      "tip1": "1,000 mB Antimatter",
+      "text1": "$(l)Needs$() $(l:nuclear/antimatter#pellet_antimatter)Antimatter Pellet$()$(br)$(l)In$() the $(l:machines/chemical_oxidizer)Chemical Oxidizer$(), Tier 8$(br)$(l)Gives$() $(num)1,000 mB$() $(item)Antimatter$()"
+    }
+  ]
+}

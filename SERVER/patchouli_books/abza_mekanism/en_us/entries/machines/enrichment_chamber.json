@@ -1,0 +1,17 @@
+{
+  "name": "Enrichment Chamber",
+  "icon": "mekanism:enrichment_chamber",
+  "category": "patchouli:machines",
+  "sortnum": 1,
+  "extra_recipe_mappings": {
+    "mekanism:enrichment_chamber": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_06eba4",
+      "title": "Enrichment Chamber",
+      "item1": "mekanism:enrichment_chamber",
+      "text1": "Tier 1. Makes dust of raw ore, cleans dirty dust, and enriches items for infusing. It also makes straw from grass.$(br)$(l)In this book$() $(l:power/fissile_fuel)Fissile fuel$(), $(l:ores/two)2x ore$(), $(l:ores/three)3x ore$(), $(l:ores/four)4x ore$(), $(l:ores/five)5x ore$(), $(l:ores/netherite)Netherite$(), $(l:ores/tungsten)Tungsten and silver$(), $(l:planets/desh)Desh$(), $(l:planets/ostrum)Ostrum$(), $(l:planets/calorite)Calorite$(), $(l:planets/dravarium)Dravarium-495$(), $(l:planets/plasma)Plasma$(), $(l:materials/infusing)Infusing$(), $(l:materials/refined_obsidian)Refined obsidian$(), $(l:materials/plastic)Plastic$(), $(l:ammo/gunpowder)Gunpowder$(), $(l:ammo/carbide)Cemented carbide$(), $(l:ammo/scrap)Ammo Scrap$(), $(l:medicine)medicine and vaccines$()"
+    }
+  ]
+}

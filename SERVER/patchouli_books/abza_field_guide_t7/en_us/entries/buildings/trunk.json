@@ -11,19 +11,23 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x3 chunk building. Rare in Umbra's cities."
+      "text": "$(num)3x3$() chunk building. Rare in Umbra's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)13 creatures."
+      "text": "$(li)$(num)13$() creatures."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t7,abza:amber_vial,superbwarfare:virtual_blueprint_data_chip,phayriosisreborn:bundle_of_veins",
-      "link_recipe": false,
+      "type": "patchouli:icons_6",
       "title": "Notable loot",
-      "text": "Lots of medicine and food. Usually a health vial, and sometimes an amber vial, specimens or data chips."
+      "item1": "abza:health_vial_t7",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:virtual_blueprint_data_chip",
+      "item4": "phayriosisreborn:elastic_tendon",
+      "item5": "lrtactical:consumable{ConsumableId:\"abza:umbral_stimulants\"}",
+      "item6": "minecraft:apple",
+      "text": "Lots of $(item)medicine$() and $(item)food$(). Usually a $(item)health vial$(), and sometimes an $(item)amber vial$(), $(item)specimens$() or $(item)data chips$()."
     }
   ]
 }

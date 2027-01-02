@@ -1,0 +1,16 @@
+{
+  "menu.abza.flash.off": "Aus: Muzzle Flash Lighting",
+  "menu.abza.flash.title": "Epilepsie-Warnung",
+  "menu.abza.flash.what": "Schüsse blitzen mit Shadern.",
+  "menu.abza.graphics.high": "Hoch",
+  "menu.abza.graphics.highest": "Maximal",
+  "menu.abza.graphics.low": "Niedrig",
+  "menu.abza.graphics.lowest": "Minimal",
+  "menu.abza.graphics.medium": "Mittel",
+  "menu.abza.graphics.off": "Ohne Shader",
+  "menu.abza.lods": "LODs laden",
+  "menu.abza.lods.tip": "Lädt die ferne Landschaft, die diese Welt gespeichert hat, 256 Chunks in jede Richtung von dir aus. Was in deiner Nähe liegt, lädt von selbst.",
+  "menu.abza.minimap.off": "Minikarte: Aus",
+  "menu.abza.minimap.on": "Minikarte: An",
+  "menu.abza.minimap.tip": "Zeigt beim Spielen oben rechts eine Karte. Kostet ein paar FPS."
+}

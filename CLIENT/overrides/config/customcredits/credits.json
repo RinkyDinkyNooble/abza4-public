@@ -42,6 +42,7 @@
                             "  §7nekocrane, f1zeil, maydaymemory,",
                             "  §7TartaricAcid",
                             "[Tacz]TROLARMOR  §7marshmallowwwwww",
+                            "[TFTH] Performance Patch  §7RinkyNooble",
                             "Ad Astra  §7terrariumearth, AlexNijjar",
                             "Ad Astra Flight Expansion  §7RinkyNooble",
                             "AI Improvements: Performance Tuning",
@@ -58,9 +59,9 @@
                             "Armor Points ++  §7Cheos",
                             "Atlas Lib  §7smileycorp",
                             "AttributeFix  §7DarkhaxDev",
+                            "Auto Quest HUD [FTB Quests]  §7sushiyaro",
                             "Bad Mobs  §7DarkhaxDev",
                             "BadOptimizations  §7thosea",
-                            "BaguetteLib  §7Project8gbDeRam",
                             "Balm  §7BlayTheNinth",
                             "Better Compatibility Checker  §7Gaz_",
                             "Better Ping Display  §7Quintinity",
@@ -85,9 +86,6 @@
                             "Connector Extras  §7Su5eD",
                             "Controlling  §7Jaredlll08",
                             "CoroUtil  §7Corosus",
-                            "Corpse  §7henkelmax",
-                            "Corpse x Curios API Compat",
-                            "  §7Project8gbDeRam",
                             "CraftTweaker",
                             "  §7Jaredlll08, TheSilkMiner, kindlich",
                             "CrashExploitFixer  §7drexhd",
@@ -130,7 +128,6 @@
                             "FTB Filter System  §7FTB, FTBTeam",
                             "FTB Library  §7FTB, FTBTeam",
                             "FTB Quests  §7FTB, FTBTeam",
-                            "FTB Quests Optimizer  §7big_energy",
                             "FTB Teams  §7FTB, FTBTeam",
                             "FTB XMod Compat  §7FTB, FTBTeam",
                             "Fungal Infection: Spore  §7the_harbinger69",
@@ -175,6 +172,7 @@
                             "Mekanism Generators",
                             "  §7bradyaidanc, thommy101, pupnewfster,",
                             "  §7Thiakil",
+                            "Mekanism: Ponders  §7alyx20",
                             "Melody  §7Keksuccino",
                             "Memory Usage Screen  §7morimori0317",
                             "MidnightLib  §7Motschen",
@@ -196,6 +194,7 @@
                             "Obscure Tooltips  §7Obscuria",
                             "Oculus  §7Asek3",
                             "Packet Fixer  §7TonimatasDEV",
+                            "Papyrus Config Library  §7SuperMartijn642",
                             "ParCool! ~ Minecraft Parkour ~  §7alRex_U",
                             "Particle Core  §7fzzyhmstrs",
                             "Patchouli  §7Vazkii",
@@ -249,8 +248,6 @@
                             "Stylish Effects  §7Fuzs",
                             "Superb Warfare Vehicle Overhaul [SBW]",
                             "  §7RinkyNooble",
-                            "SuperMartijn642's Config Lib",
-                            "  §7SuperMartijn642",
                             "TaCZ Ad Astra Arm Fix  §7RinkyNooble",
                             "TaCZ Tweaks  §7MUKSC",
                             "TACZ: Durability (Timeless and Classics",
@@ -258,7 +255,6 @@
                             "  §7jeducklet",
                             "TaCZ_Attributes  §7leopoko",
                             "TenshiLib  §7flemmli97",
-                            "TFTH Performance Fix  §7RinkyNooble",
                             "The eYes Remastered  §7CaliyTheCalico",
                             "The eYes Remastered Patch  §7RinkyNooble",
                             "The Flesh That Hates  §7winvicc",
@@ -302,23 +298,6 @@
                             "  §7RinkyNooble,",
                             "  §7Sundial Lite by GeForceLegend",
                             "Tissou's Zombie Pack  §7Tissou"
-                        ]
-                    }
-                ]
-            }
-        ]
-    },
-    {
-        "section": "Gun Packs",
-        "disciplines": [
-            {
-                "discipline": "",
-                "titles": [
-                    {
-                        "title": "",
-                        "names": [
-                            "Applied Armorer  §7Koei, Ithaqua",
-                            "  §7CC BY-NC-ND 4.0"
                         ]
                     }
                 ]

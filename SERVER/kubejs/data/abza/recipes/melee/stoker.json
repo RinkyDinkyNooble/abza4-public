@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BOB",
+    " R ",
+    " R "
+  ],
+  "key": {
+    "B": {
+      "item": "minecraft:basalt"
+    },
+    "O": {
+      "item": "ad_astra:ostrum_ingot"
+    },
+    "R": {
+      "item": "ad_astra:steel_rod"
+    }
+  },
+  "result": {
+    "item": "lrtactical:melee",
+    "nbt": "{MeleeWeaponId:\"abza:stoker\"}"
+  }
+}

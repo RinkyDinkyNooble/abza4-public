@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Research: the north",
-    "Text": "Lena wants organs from the Snow's infected: a heart, a liver and a stomach. Bring them to her camp.",
+    "Text": "Lena wants organs from the Snow's infected: a heart, a liver and a stomach. Bring them to her camp.
+
+Difficulty: Hard (Tier 2)",
     "CompleteText": "Look at the edges. They're closing, even now. (She hands you a page of notes.) For your trouble.",
     "CompleterNpc": "Lena",
     "NextQuestId": 2502,

@@ -10,21 +10,38 @@
       "scale": 0.847,
       "offset": -0.2,
       "name": "Vigil",
-      "text": "A Tier 8 creature. 2253 health, 5 armour."
+      "text": "A Tier 8 creature. $(num)2253$() health, $(num)5$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)A $(l:mobs/proto)Proto Hivemind$() grows one now and then near anyone within 300 blocks.$(li)A boss that came out of a $(l:creatures/reconstructor)Womb$() calls one under half its health."
+      "text": "$(li)A $(l:mobs/proto)$(mob)Proto Hivemind$() grows one now and then near anyone within $(num)300$() blocks.$(li)A boss that came out of a $(l:creatures/reconstructor)$(mob)Womb$() calls one under half its health."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Doesn't move or attack. While it sees you it calls waves of 15 creatures, each wave stronger than the last.$(li)Sinks away within 10 seconds of your first hit, or if you come within 12 blocks.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives."
+      "text": "$(li)Doesn't move or attack. While it sees you it calls waves of $(num)15$() creatures, each wave stronger than the last.$(li)Sinks away within $(num)10$() seconds of your first hit, or if you come within $(num)12$() blocks.$(li)Kind: Growth.$(li)Takes $(num)50%$() more damage from machine guns and $(item)explosives$().$(li)Takes $(num)40%$() less damage from pistols, submachine guns and sniper rifles."
     },
     {
-      "type": "patchouli:text",
-      "text": "$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+      "type": "patchouli:icons_16",
+      "title": "Drops",
+      "item1": "spore:mutated_fiber",
+      "item2": "spore:tumor",
+      "item3": "spore:altered_spleen",
+      "item4": "spore:claw_fragment",
+      "item5": "spore:corrosive_sack",
+      "item6": "spore:fang",
+      "item7": "spore:hyperbolized_liver",
+      "item8": "spore:innards",
+      "item9": "spore:organoid_membrane",
+      "item10": "spore:vigil_eye",
+      "item11": "abza:health_vial_t8",
+      "item12": "abza:amber_vial",
+      "item13": "tacz:ammo{AmmoId:\"abza:interloper_pistol\"}",
+      "item14": "tacz:ammo{AmmoId:\"abza:interloper_heavy\"}",
+      "item15": "tacz:ammo{AmmoId:\"abza:interloper_rifle\"}",
+      "item16": "tacz:ammo{AmmoId:\"abza:interloper_shell\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Mutated Fibre$().$(li)Sometimes: $(mob)Tumor$().$(li)Rarely: $(item)Tier 8 Health Vial$(), $(item)Amber Vial$() and a specimen."
     }
   ]
 }

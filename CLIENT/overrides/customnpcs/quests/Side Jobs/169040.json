@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "No swimming",
-    "Text": "Bring four slices of melon to the soldier on leave at Eden's camp. The old jars in Eden's cities still hold some.",
+    "Text": "Bring four slices of melon to the soldier on leave at Eden's camp. The old jars in Eden's cities still hold some.
+
+Difficulty: Easy (Tier 6)",
     "CompleteText": "(They don't eat it.) Right. You see the one with the lamp? They've never had a day off. It was their turn for leave, not mine, and they gave it up. (They're on their feet already.) Mind the crate. Take these, I'm not using them.",
     "CompleterNpc": "",
     "NextQuestId": -1,

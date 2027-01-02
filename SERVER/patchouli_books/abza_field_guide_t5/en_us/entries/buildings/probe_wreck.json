@@ -11,19 +11,19 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Rare on Cinder, outside its cities."
+      "text": "$(num)1x1$() chunk building. Rare on Cinder, outside its cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)Sometimes an $(l:creatures/eye_humanoid)eYe Person$()."
+      "text": "$(li)Sometimes an $(l:creatures/eye_humanoid)$(mob)eYe Person$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "superbwarfare:legendary_blueprint_data_chip",
-      "link_recipe": false,
+      "type": "patchouli:icons_2",
       "title": "Notable loot",
-      "text": "Lots of parts. Usually data chips."
+      "item1": "superbwarfare:legendary_blueprint_data_chip",
+      "item2": "mekanism:energy_tablet",
+      "text": "Lots of $(item)parts$(). Usually $(item)data chips$()."
     }
   ]
 }

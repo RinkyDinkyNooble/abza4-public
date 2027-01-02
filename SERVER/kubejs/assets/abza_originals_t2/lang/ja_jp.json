@@ -1,0 +1,19 @@
+{
+  "abza.ammo.snow_heavy.name": "ティア2大口径弾",
+  "abza.ammo.snow_pistol.name": "ティア2拳銃弾",
+  "abza.ammo.snow_rifle.name": "ティア2ライフル弾",
+  "abza.ammo.snow_rocket.name": "ティア2ロケット弾",
+  "abza.ammo.snow_shell.name": "ティア2散弾",
+  "abza.attachment.legend_grip.name": "初登頂グリップ",
+  "abza.attachment.t2_brake.name": "アイススクリューブレーキ",
+  "abza.attachment.t2_laser.name": "ヘッドランプレーザー",
+  "abza.attachment.t2_scope.name": "双眼鏡スコープ",
+  "abza.attachment.t2_stock.name": "スノーシューストック",
+  "abza.gun.alpenstock.name": "Alpenstock",
+  "abza.gun.avalanche.name": "Avalanche",
+  "abza.gun.crampon.name": "Crampon",
+  "abza.gun.crosscut.name": "Crosscut",
+  "abza.gun.peavey.name": "Peavey",
+  "abza.gun.piton.name": "Piton",
+  "abza.gun.snowplough.name": "Snowplough"
+}

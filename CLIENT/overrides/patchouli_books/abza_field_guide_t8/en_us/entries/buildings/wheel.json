@@ -11,19 +11,21 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x1 chunk building. Uncommon in Interloper's cities."
+      "text": "$(num)3x1$() chunk building. Uncommon in Interloper's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)4 creatures.$(li)An $(l:creatures/umarmed)Umarmer$()."
+      "text": "$(li)$(num)4$() creatures.$(li)An $(l:creatures/umarmed)$(mob)Umarmer$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t8,abza:amber_vial,spore:corrosive_sack",
-      "link_recipe": false,
+      "type": "patchouli:icons_4",
       "title": "Notable loot",
-      "text": "Lots of food. Sometimes specimens, a health vial or an amber vial."
+      "item1": "abza:health_vial_t8",
+      "item2": "abza:amber_vial",
+      "item3": "spore:corrosive_sack",
+      "item4": "minecraft:melon_slice",
+      "text": "Lots of $(item)food$(). Sometimes $(item)specimens$(), a $(item)health vial$() or an $(item)amber vial$()."
     }
   ]
 }

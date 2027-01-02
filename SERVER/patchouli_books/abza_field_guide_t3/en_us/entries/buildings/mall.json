@@ -11,19 +11,20 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "4x4 chunk building. Uncommon in Tier 3 cities."
+      "text": "$(num)4x4$() chunk building. Uncommon in Tier 3 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)35 to 45 creatures.$(li)Up to 2 $(l:creatures/celestial_carrion)Celestial Carrions$().$(br2)One room is locked by a code."
+      "text": "$(li)$(num)35$() to $(num)45$() creatures.$(li)Up to $(num)2$() $(l:creatures/celestial_carrion)$(mob)Celestial Carrions$().$(br2)One room is locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "superbwarfare:common_blueprint_data_chip,trol_armor:rigmk_1_chestplate",
-      "link_recipe": false,
+      "type": "patchouli:icons_3",
       "title": "Notable loot",
-      "text": "Seeds, and lots of money. Sometimes data chips or RIG Hazard armour."
+      "item1": "superbwarfare:common_blueprint_data_chip",
+      "item2": "trol_armor:rigmk_1_chestplate",
+      "item3": "minecraft:melon_seeds",
+      "text": "$(item)Seeds$(), and lots of $(item)money$(). Sometimes $(item)data chips$() or $(item)RIG Hazard armour$()."
     }
   ]
 }

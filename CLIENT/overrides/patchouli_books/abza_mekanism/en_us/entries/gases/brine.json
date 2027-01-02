@@ -1,0 +1,52 @@
+{
+  "name": "Brine and salt",
+  "icon": "abza:textures/book/mek_fluid_brine.png",
+  "category": "patchouli:gases",
+  "sortnum": 3,
+  "extra_recipe_mappings": {
+    "mekanism:salt": 3
+  },
+  "pages": [
+    {
+      "type": "patchouli:step_aff51a",
+      "anchor": "brine",
+      "title": "Brine",
+      "image1": "abza:textures/book/mek_fluid_water.png",
+      "amount1": "10",
+      "tip1": "10 mB Water",
+      "item1": "mekanism:thermal_evaporation_controller",
+      "image2": "abza:textures/book/mek_fluid_brine.png",
+      "amount2": "1",
+      "tip2": "1 mB Brine",
+      "text1": "$(l)Needs$() $(num)10 mB$() $(l:gases/water#water)Water$()$(br)$(l)In$() the $(l:machines/thermal_evaporation_controller)Thermal Evaporation Plant$(), Tier 2$(br)$(l)Gives$() $(num)1 mB$() $(item)Brine$()$(br)The plant needs heat. The Badlands are hot enough. Anywhere cooler, put a $(item)Resistive Heater$() against one of its valves.$(br)$(l)Used for$() $(l:gases/chlorine)Sodium and chlorine$(), $(l:gases/hydrogen_chloride)Hydrogen chloride$(), $(l:space/level_3)Level 3 rocket fuel$(), $(l:space/level_4)Level 4 rocket fuel$(), $(l:materials/lithium)Lithium Dust$()"
+    },
+    {
+      "type": "patchouli:picture_97176c",
+      "title": "Thermal Evaporation Plant",
+      "picture1": "abza:textures/book/mek_evaporation.png",
+      "text1": "The smallest one: 4 by 4, 3 high, open at the top. A taller one works faster, up to 18. Water goes in by one valve and brine comes out by another."
+    },
+    {
+      "type": "patchouli:step_116971",
+      "anchor": "from_salt",
+      "title": "Brine from salt",
+      "item1": "mekanism:salt",
+      "item2": "mekanism:chemical_oxidizer",
+      "image1": "abza:textures/book/mek_gas_brine.png",
+      "amount1": "15",
+      "tip1": "15 mB Gaseous Brine",
+      "text1": "$(l)Needs$() $(l:gases/brine#salt)Salt$()$(br)$(l)In$() the $(l:machines/chemical_oxidizer)Chemical Oxidizer$(), Tier 1$(br)$(l)Gives$() $(num)15 mB$() $(item)Gaseous Brine$()$(br2)For salt you find in the cities."
+    },
+    {
+      "type": "patchouli:step_a0806e",
+      "anchor": "salt",
+      "title": "Salt",
+      "image1": "abza:textures/book/mek_gas_brine.png",
+      "amount1": "15",
+      "tip1": "15 mB Gaseous Brine",
+      "item1": "mekanism:chemical_crystallizer",
+      "item2": "mekanism:salt",
+      "text1": "$(l)Needs$() $(num)15 mB$() $(l:gases/brine#from_salt)Gaseous Brine$()$(br)$(l)In$() the $(l:machines/chemical_crystallizer)Chemical Crystallizer$(), Tier 3$(br)$(l)Gives$() $(item)Salt$()$(br2)$(l)Used for$() $(item)Smoked Ham$(), $(item)Roasted Mutton Chops$(), $(item)Plate of Roast Chicken$()"
+    }
+  ]
+}

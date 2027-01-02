@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "CSS",
+    " H ",
+    " L "
+  ],
+  "key": {
+    "C": {
+      "item": "superbwarfare:cemented_carbide_ingot"
+    },
+    "S": {
+      "item": "mekanism:ingot_steel"
+    },
+    "H": {
+      "item": "minecraft:stick"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    }
+  },
+  "result": {
+    "item": "lrtactical:melee",
+    "nbt": "{MeleeWeaponId:\"abza:splitting_maul\"}"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "Police station",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:cz75\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"abza:harrow\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
   "category": "patchouli:buildings",
   "sortnum": 24,
   "pages": [
@@ -11,19 +11,25 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x2 chunk building. Uncommon in Tier 1 cities."
+      "text": "$(num)2x2$() chunk building. Uncommon in Tier 1 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)8 to 12 zombies.$(li)A mini-boss every time.$(br2)One room needs a keycard. Another room is locked by a code."
+      "text": "$(li)$(num)8$() to $(num)12$() zombies.$(li)A mini-boss every time.$(br2)One room needs a keycard. Another room is locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:cz75\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61},abza:health_vial_t1,abza:amber_vial,lrtactical:flash_shield,trol_armor:police_chestplate,trol_armor:ltv_chestplate",
-      "link_recipe": false,
+      "type": "patchouli:icons_8",
       "title": "Notable loot",
-      "text": "Attachments and explosives, and lots of ammo. Sometimes Police armour, a gun, a health vial, a flash shield, Light Tactical armour or an amber vial."
+      "item1": "tacz:modern_kinetic_gun{GunId:\"abza:harrow\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
+      "item2": "abza:health_vial_t1",
+      "item3": "abza:amber_vial",
+      "item4": "lrtactical:flash_shield",
+      "item5": "trol_armor:police_chestplate",
+      "item6": "trol_armor:ltv_chestplate",
+      "item7": "tacz:attachment{AttachmentId:\"abza:t1_sight\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:plains_rifle\"}",
+      "text": "$(item)Attachments$(), and lots of $(item)ammo$(). Sometimes $(item)Police armour$(), a $(item)gun$(), a $(item)health vial$(), a $(item)flash shield$(), $(item)Light Tactical armour$() or an $(item)amber vial$()."
     }
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "name": "Planet metals from Earth's",
+  "icon": "mekanism:antiprotonic_nucleosynthesizer",
+  "category": "patchouli:nuclear",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:flow_77650a",
+      "anchor": "glance",
+      "title": "Planet metals",
+      "item1": "minecraft:copper_ingot",
+      "image1": "abza:textures/book/mek_gas_antimatter.png",
+      "amount1": "1",
+      "tip1": "1 mB Antimatter",
+      "item2": "mekanism:antiprotonic_nucleosynthesizer",
+      "item3": "ad_astra:desh_ingot",
+      "text1": "$(l:machines/antiprotonic_nucleosynthesizer)Nucleosynthesizer$(): $(l:planets/desh#glance)Desh Ingot$()",
+      "item4": "superbwarfare:silver_ingot",
+      "image2": "abza:textures/book/mek_gas_antimatter.png",
+      "amount2": "2",
+      "tip2": "2 mB Antimatter",
+      "item5": "mekanism:antiprotonic_nucleosynthesizer",
+      "item6": "ad_astra:ostrum_ingot",
+      "text2": "$(l:machines/antiprotonic_nucleosynthesizer)Nucleosynthesizer$(): $(l:planets/ostrum#glance)Ostrum Ingot$()",
+      "item7": "superbwarfare:tungsten_ingot",
+      "image3": "abza:textures/book/mek_gas_antimatter.png",
+      "amount3": "3",
+      "tip3": "3 mB Antimatter",
+      "item8": "mekanism:antiprotonic_nucleosynthesizer",
+      "item9": "ad_astra:calorite_ingot",
+      "text3": "$(l:machines/antiprotonic_nucleosynthesizer)Nucleosynthesizer$(): $(l:planets/calorite#glance)Calorite Ingot$()",
+      "item10": "mekanism:ingot_uranium",
+      "image4": "abza:textures/book/mek_gas_antimatter.png",
+      "amount4": "1",
+      "tip4": "1 mB Antimatter",
+      "item11": "mekanism:antiprotonic_nucleosynthesizer",
+      "item12": "phayriosisreborn:dravarium_495_ingot",
+      "text4": "$(l:machines/antiprotonic_nucleosynthesizer)Nucleosynthesizer$(): $(l:planets/dravarium#glance)Dravarium-495 Ingot$()"
+    }
+  ]
+}

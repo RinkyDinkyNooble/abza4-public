@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Bounty: Abomination Heart",
-    "Text": "Teddy pays for the heart of an Abomination, one of the Plains' bosses. Bring him one on Prospero.",
+    "Text": "Teddy pays for the heart of an Abomination, one of the Plains' bosses. Bring him one on Prospero.
+
+Difficulty: Hard (Tier 1)",
     "CompleteText": "Heavier than it looks. Pleasure doing business.",
     "CompleterNpc": "Teddy",
     "NextQuestId": -1,
@@ -30,7 +32,7 @@
     "QuestCommand": "",
     "RandomReward": 0b,
     "QuestCompletion": 0,
-    "QuestRepeat": 1,
+    "QuestRepeat": 0,
     "QuestFactionPoints": {
         "OptionFactions1": -1,
         "OptionFaction1Points": 0,

@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "A data chip",
-    "Text": "Bram wants to see what's on a Rare Data Chip.",
+    "Text": "Bram wants to see what's on a Rare Data Chip.
+
+Difficulty: Medium (Tier 2)",
     "CompleteText": "Site security. Fence lines, shift patterns, and an order to hold the site until relieved. Nobody was ever sent to relieve them.",
     "CompleterNpc": "Bram",
     "NextQuestId": -1,

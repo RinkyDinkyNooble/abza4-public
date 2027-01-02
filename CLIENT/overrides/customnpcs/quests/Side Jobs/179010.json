@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 1,
     "Title": "Ten past three",
-    "Text": "A guard at Umbra's camp wants to be rid of the watch at ten past three. Ask the other guard, who says that it's nothing and it's the roof.",
+    "Text": "A guard at Umbra's camp wants to be rid of the watch at ten past three. Ask the other guard, who says that it's nothing and it's the roof.
+
+Difficulty: Easy (Tier 7)",
     "CompleteText": "They said yes? (They go through every pocket for something to be cross about.) I'll get the whole night, then. I shan't know what to do with it. Take these. They were digging into me.",
     "CompleterNpc": "",
     "NextQuestId": -1,

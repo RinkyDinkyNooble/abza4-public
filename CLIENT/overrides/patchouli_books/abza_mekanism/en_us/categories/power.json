@@ -1,0 +1,6 @@
+{
+  "name": "Power and fuel",
+  "description": "What each generator and reactor burns, and how it's made.",
+  "icon": "mekanismgenerators:gas_burning_generator",
+  "sortnum": 2
+}

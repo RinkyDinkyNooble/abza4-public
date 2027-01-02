@@ -1,6 +1,6 @@
 {
   "name": "Water works",
-  "icon": "superbwarfare:epic_blueprint_data_chip",
+  "icon": "superbwarfare:common_blueprint_data_chip",
   "category": "patchouli:buildings",
   "sortnum": 16,
   "pages": [
@@ -11,19 +11,19 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x3 chunk building. Uncommon in Tier 3 cities and towns."
+      "text": "$(num)3x3$() chunk building. Uncommon in Tier 3 cities and towns."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)21 to 26 creatures.$(li)Sometimes a $(l:creatures/celestial_carrion)Celestial Carrion$()."
+      "text": "$(li)$(num)21$() to $(num)26$() creatures.$(li)Sometimes a $(l:creatures/celestial_carrion)$(mob)Celestial Carrion$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "superbwarfare:epic_blueprint_data_chip",
-      "link_recipe": false,
+      "type": "patchouli:icons_2",
       "title": "Notable loot",
-      "text": "Lots of barricades. Sometimes data chips."
+      "item1": "superbwarfare:common_blueprint_data_chip",
+      "item2": "infectious:wooden_barricades",
+      "text": "Lots of $(item)barricades$(). Sometimes $(item)data chips$()."
     }
   ]
 }

@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "For nobody at all",
-    "Text": "The airfield's trader wants to send a crate to somebody who never fired a flare: four apples, four melon juices, two fruit salads. The desert's kitchens have them, and the grocer across the hall sells them.",
+    "Text": "The airfield's trader wants to send a crate to somebody who never fired a flare: four apples, four melon juices, two fruit salads. The desert's kitchens have them, and the grocer across the hall sells them.
+
+Difficulty: Easy (Tier 3)",
     "CompleteText": "(They pack it themself, and put the apples on top, where they'll be seen first.) The pilot's taking it tonight. I'm not to expect a wave. (There's a pin in their hand already.) Here. I've been saving these, and I've never once needed them.",
     "CompleterNpc": "",
     "NextQuestId": -1,

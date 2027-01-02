@@ -1,0 +1,17 @@
+{
+  "name": "Haste",
+  "icon": "farmersdelight:salmon_roll",
+  "category": "patchouli:food",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:icons_4",
+      "title": "Haste for 3 minutes",
+      "item1": "farmersdelight:salmon_roll",
+      "item2": "farmersdelight:cod_roll",
+      "item3": "farmersdelight:kelp_roll_slice",
+      "item4": "farmersdelight:kelp_roll",
+      "text": "The $(item)Kelp Roll$() gives Haste II for $(num)5$() minutes. One you crafted gives it for a third of the time."
+    }
+  ]
+}

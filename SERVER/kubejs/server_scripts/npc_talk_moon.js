@@ -9,6 +9,7 @@
 // pieces  small things dealt to people, by the id of their line: for good, or for a day (fresh)
 // jobs    by name: the id of their first line and quest, who gives them, what a player must have
 // aloud   what is said aloud, by whom and when
+// watch   by place: who of it is asked first when the next horde comes, and the answers' lines
 ABZA_TALK.moon = {
     people: {
         laundry: { open: [14000], back: [140111, 14004, 14003], news: [140114, 140115, 140112, 140113], o: [14006, 14007], t: [14006, 14007, 140090, 140091, 140092, 140094, 140095, 140096], b: [14006, 14007, 140090, 140091, 140092, 140094, 140095, 140096], says: ["Suite four's rolled, suite two's flat. Who's mixed them up?", "That's not wine.", "Six white. Six more white."], suits: ["talk"], temper: "watcher", deal: ["before", "carries", "habit", "fresh"], kept: 3, once: true },
@@ -644,5 +645,6 @@ ABZA_TALK.moon = {
         { places: ["moon_city"], lines: [[0, "They've opened up the wing, at the station. It's just rooms, they say."]], when: [["quest", 4804], ["hours", 12, 16]] },
         { places: ["moon_city"], lines: [[0, "They're asking who'd go farther out. Don't all look at me."]], when: [["read", 9905], ["hours", 9, 12]] },
     ],
-    alone: {"station": "There's nobody left in here. It's still humming. You leave it on the counter, by the book."}
+    alone: {"station": "There's nobody left in here. It's still humming. You leave it on the counter, by the book."},
+    watch: {}
 }

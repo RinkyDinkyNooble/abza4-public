@@ -10,17 +10,23 @@
       "scale": 0.698,
       "offset": -0.3,
       "name": "Vomiter",
-      "text": "A Tier 2 boss."
-    },
-    {
-      "type": "patchouli:text",
-      "title": "Where to find it",
-      "text": "$(li)In a $(l:buildings/hive_arena)Hive's arena$().$(li)Rarely in the streets, and on later horde nights."
+      "text": "A Tier 2 boss. You find it in a $(l:buildings/hive_arena)Hive's arena$(), rarely in the streets, and on later horde nights."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)520 health, 12 armour.$(li)Can leave $(l:creatures/lure)Lures$() behind when it dies.$(li)Kind: Armoured.$(li)Takes twice the damage from rifles and sniper rifles.$(li)Takes 75% less damage from pistols, submachine guns, shotguns and melee.$(li)Heals if you stop attacking it."
+      "text": "$(li)$(num)520$() health, $(num)12$() armour.$(li)Can leave $(l:creatures/lure)$(mob)Lures$() behind when it dies.$(li)Kind: Armoured.$(li)Takes twice the damage from rifles and sniper rifles.$(li)Takes $(num)60%$() less damage from melee.$(li)Takes $(num)75%$() less damage from pistols, submachine guns and shotguns.$(li)Heals if you stop attacking it."
+    },
+    {
+      "type": "patchouli:icons_6",
+      "title": "Drops",
+      "item1": "prionmod:brain",
+      "item2": "prionmod:fat",
+      "item3": "tacz:ammo{AmmoId:\"abza:snow_pistol\"}",
+      "item4": "tacz:ammo{AmmoId:\"abza:snow_rifle\"}",
+      "item5": "tacz:ammo{AmmoId:\"abza:snow_shell\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:snow_heavy\"}",
+      "text": "$(li)Every time: $(item)Infected Brain$(), $(item)Infected Fat$() and $(num)40$() to $(num)60$() rounds."
     }
   ]
 }

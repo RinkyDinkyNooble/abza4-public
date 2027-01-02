@@ -11,19 +11,24 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "5x5 chunk lot. One in each world. Lena knows the way."
+      "text": "$(num)5x5$() chunk lot. One in each world. Lena knows the way."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)16 creatures.$(li)Tier 7's final boss, $(l:mobs/dreadmind)the Dreadmind$()."
+      "text": "$(li)$(num)16$() creatures.$(li)Tier 7's final boss, $(l:mobs/dreadmind)$(mob)the Dreadmind$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t7,abza:amber_vial,superbwarfare:superb_blueprint_data_chip,phayriosisreborn:primordial_carapace_fragment,phayriosisreborn:perennial_membrane",
-      "link_recipe": false,
+      "type": "patchouli:icons_7",
       "title": "Notable loot",
-      "text": "Lots of money, medicine and plutonium. A health vial and specimens every time. Usually primordial carapace fragments and an amber vial, and sometimes data chips."
+      "item1": "abza:health_vial_t7",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:superb_blueprint_data_chip",
+      "item4": "phayriosisreborn:primordial_carapace_fragment",
+      "item5": "phayriosisreborn:perennial_membrane",
+      "item6": "lrtactical:consumable{ConsumableId:\"abza:umbral_stimulants\"}",
+      "item7": "phayriosisreborn:plutonium_nugget",
+      "text": "Lots of $(item)money$(), $(item)medicine$() and $(item)plutonium$(). A $(item)health vial$() and $(item)specimens$() every time. Usually $(item)primordial carapace fragments$() and an $(item)amber vial$(), and sometimes $(item)data chips$()."
     }
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "abza.ammo.umbra_heavy.name": "T7重型弹",
+  "abza.ammo.umbra_pistol.name": "T7手枪弹",
+  "abza.ammo.umbra_rifle.name": "T7步枪弹",
+  "abza.ammo.umbra_rocket.name": "T7火箭弹",
+  "abza.ammo.umbra_shell.name": "T7霰弹",
+  "abza.attachment.legend_scope.name": "乌林鸮瞄准镜",
+  "abza.attachment.t7_grip.name": "栖木握把",
+  "abza.attachment.t7_laser.name": "瞳光激光指示器",
+  "abza.attachment.t7_scope.name": "猫头鹰眼瞄准镜",
+  "abza.attachment.t7_silencer.name": "静默消音器",
+  "abza.gun.eagle_owl.name": "Eagle Owl",
+  "abza.gun.elf_owl.name": "Elf Owl",
+  "abza.gun.night_heron.name": "Night Heron",
+  "abza.gun.potoo.name": "Potoo"
+}

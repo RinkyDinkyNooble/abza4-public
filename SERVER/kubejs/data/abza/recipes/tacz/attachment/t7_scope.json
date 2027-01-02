@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PMP",
+    "LTL",
+    "FSF"
+  ],
+  "key": {
+    "P": {
+      "item": "superbwarfare:superb_material_pack"
+    },
+    "M": {
+      "item": "phayriosisreborn:crimsonscale"
+    },
+    "L": {
+      "item": "abza:eye_lens"
+    },
+    "T": {
+      "item": "phayriosisreborn:dravarium_495_ingot"
+    },
+    "F": {
+      "item": "phayriosisreborn:dravarium_495_nugget"
+    },
+    "S": {
+      "item": "superbwarfare:crystal_spring"
+    }
+  },
+  "result": {
+    "item": "tacz:attachment",
+    "nbt": "{AttachmentId:\"abza:t7_scope\"}"
+  }
+}

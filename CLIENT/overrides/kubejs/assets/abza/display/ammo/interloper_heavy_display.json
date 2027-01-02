@@ -1,0 +1,8 @@
+{
+  "slot": "abza:ammo/slot/interloper_heavy",
+  "tracer_color": "#FF5A72",
+  "shell": {
+    "model": "tacz:shell/308_shell",
+    "texture": "tacz:shell/308_shell"
+  }
+}

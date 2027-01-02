@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Something that keeps still",
-    "Text": "The seasick guard aboard Prospero wants to stand on something that doesn't move. Bring two blocks of dirt from ashore, one for each boot.",
+    "Text": "The seasick guard aboard Prospero wants to stand on something that doesn't move. Bring two blocks of dirt from ashore, one for each boot.
+
+Difficulty: Easy (Tier 1)",
     "CompleteText": "(They pack it in, both boots, and get up very slowly.) There. The boat can do what it likes, I'm on land. (They sway.) Don't talk for a minute. No, here, have my dinner. All of it. Go and open it over there.",
     "CompleterNpc": "",
     "NextQuestId": -1,

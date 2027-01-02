@@ -11,12 +11,12 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Common in Cinder's cities."
+      "text": "$(num)1x1$() chunk building. Common in Cinder's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)Sometimes an $(l:creatures/eye_protector)eYe Protector$()."
+      "text": "$(li)Sometimes an $(l:creatures/eye_protector)$(mob)eYe Protector$()."
     }
   ]
 }

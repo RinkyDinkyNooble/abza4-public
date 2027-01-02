@@ -1,0 +1,42 @@
+{
+  "name": "Tungsten and silver",
+  "icon": "superbwarfare:tungsten_ingot",
+  "category": "patchouli:ores",
+  "sortnum": 5,
+  "extra_recipe_mappings": {
+    "superbwarfare:tungsten_powder": 0,
+    "superbwarfare:tungsten_ingot": 0,
+    "abza:silver_dust": 1,
+    "superbwarfare:silver_ingot": 1
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_25f74a",
+      "anchor": "glance",
+      "title": "Tungsten Ingot",
+      "item1": "superbwarfare:scheelite",
+      "item2": "mekanism:enrichment_chamber",
+      "item3": "superbwarfare:tungsten_powder#2",
+      "text1": "$(l:machines/enrichment_chamber)Enrichment Chamber$(): $(item)Tungsten Dust$()",
+      "item4": "superbwarfare:tungsten_powder",
+      "item5": "minecraft:blast_furnace",
+      "item6": "superbwarfare:tungsten_ingot",
+      "text2": "Blast Furnace: $(item)Tungsten Ingot$()",
+      "text3": "From Tier 2 on.$(br2)The dust melts only in a Blast Furnace."
+    },
+    {
+      "type": "patchouli:flow_25f74a",
+      "anchor": "silver",
+      "title": "Silver Ingot",
+      "item1": "superbwarfare:raw_silver",
+      "item2": "mekanism:enrichment_chamber",
+      "item3": "abza:silver_dust#2",
+      "text1": "$(l:machines/enrichment_chamber)Enrichment Chamber$(): $(item)Silver Dust$()",
+      "item4": "abza:silver_dust",
+      "item5": "mekanism:energized_smelter",
+      "item6": "superbwarfare:silver_ingot",
+      "text2": "$(l:machines/energized_smelter)Smelter$(): $(item)Silver Ingot$()",
+      "text3": "From Tier 2 on."
+    }
+  ]
+}

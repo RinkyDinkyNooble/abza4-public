@@ -20,8 +20,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 32.67d
-			x: 14.0d
+			width: 40.83d
+			x: 17.5d
 			y: -5.25d
 		}
 		{
@@ -31,8 +31,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 32.67d
-			x: 14.0d
+			width: 40.83d
+			x: 17.5d
 			y: 0.0d
 		}
 		{
@@ -42,8 +42,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 32.67d
-			x: 14.0d
+			width: 40.83d
+			x: 17.5d
 			y: 5.25d
 		}
 		{
@@ -65,7 +65,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 28.0d
+			x: 35.0d
 			y: 0.0d
 		}
 		{
@@ -73,7 +73,7 @@
 			image: "abza:textures/quests/ores_t8.png"
 			rotation: 0.0d
 			width: 19.5d
-			x: 14.0d
+			x: 17.5d
 			y: 10.78d
 		}
 	]
@@ -86,6 +86,8 @@
 				"{image:abza:textures/environment/interloper.png width:48 height:48}"
 				""
 				"A level 1 rocket reaches it. &cIt kills anyone who comes early.&r"
+				""
+				"&cNo air. One half is hot (3) by day, the other cold (3) by night.&r"
 				""
 				"Every ore of the Plains, the Snow and the Badlands, at &e2×&r Earth's rate. No metal of its own."
 				""
@@ -162,7 +164,7 @@
 				}
 			]
 			title: "Regenerative Gel"
-			x: 5.6d
+			x: 7.0d
 			y: -5.25d
 		}
 		{
@@ -182,7 +184,7 @@
 				}
 			]
 			title: "Scanner"
-			x: 11.2d
+			x: 14.0d
 			y: -5.25d
 		}
 		{
@@ -202,7 +204,7 @@
 				}
 			]
 			title: "C.D.U."
-			x: 16.8d
+			x: 21.0d
 			y: -5.25d
 		}
 		{
@@ -222,7 +224,7 @@
 				}
 			]
 			title: "Frozen Tumors"
-			x: 22.4d
+			x: 28.0d
 			y: -5.25d
 		}
 		{
@@ -240,7 +242,7 @@
 				}
 			]
 			title: "Living Core"
-			x: 3.5d
+			x: 4.38d
 			y: 0.0d
 		}
 		{
@@ -258,7 +260,7 @@
 				}
 			]
 			title: "Plutonium"
-			x: 7.0d
+			x: 8.75d
 			y: 0.0d
 		}
 		{
@@ -276,12 +278,12 @@
 				}
 			]
 			title: "SPS"
-			x: 10.5d
+			x: 13.12d
 			y: 0.0d
 		}
 		{
 			description: [
-				"Needs fusion-scale power."
+				"Needs fusion-scale power, and &c10,000 buckets&r of &enuclear waste&r a pellet, made into polonium first."
 			]
 			icon: "mekanism:pellet_antimatter"
 			id: "1999C5B8381BFE38"
@@ -294,7 +296,7 @@
 				}
 			]
 			title: "Antimatter"
-			x: 14.0d
+			x: 17.5d
 			y: 0.0d
 		}
 		{
@@ -315,7 +317,7 @@
 				}
 			]
 			title: "Antiprotonic Nucleosynthesizer"
-			x: 17.5d
+			x: 21.88d
 			y: 0.0d
 		}
 		{
@@ -335,7 +337,7 @@
 				}
 			]
 			title: "Supermassive QIO Drive"
-			x: 21.0d
+			x: 26.25d
 			y: 0.0d
 		}
 		{
@@ -357,14 +359,14 @@
 				}
 			]
 			title: "Linking Worlds"
-			x: 24.5d
+			x: 30.62d
 			y: 0.0d
 		}
 		{
 			description: [
 				"A &eradio call&r gives you its place when you first land."
 				""
-				"The camp sells &emedicine&r and &efood&r, and repairs gear. A trader there sells the &eTier 8 Field Guide&r."
+				"The camp sells &eTier 8 rounds&r, medicine and food, and repairs gear. A trader there sells the &eTier 8 Field Guide&r."
 			]
 			icon: "minecraft:campfire"
 			id: "03AD65853AE88FEF"
@@ -379,26 +381,26 @@
 				}
 			]
 			title: "Interloper's Camp"
-			x: 4.0d
+			x: 3.5d
 			y: 5.25d
 		}
 		{
 			description: [
 				"The last guns, crafted only. Each takes a &eLiving Core&r."
 				""
-				"&ePistols&r: Right, Pride, Win-Win, Union"
-				"&eSubmachine guns&r: Freedom"
-				"&eRifles&r: Vigenere, AR-77"
-				"&eShotguns&r: SG-914"
-				"&eSniper rifles&r: K30"
-				"&eMachine guns&r: EMG-Prototype Exoskeleton Machine Gun, HMG-22"
-				"&eLaunchers&r: GL-3"
+				"&ePistols&r: Curette, Trocar"
+				"&eSubmachine guns&r: Suture"
+				"&eRifles&r: Bonesaw"
+				"&eShotguns&r: Retractor"
+				"&eSniper rifles&r: Probe"
+				"&eMachine guns&r: Cautery"
+				"&eLaunchers&r: Brood"
 			]
 			icon: {
 				id: "tacz:modern_kinetic_gun"
 				Count: 1b
 				tag: {
-					GunId: "applied_armorer:niklas_lever_vigenere"
+					GunId: "abza:bonesaw"
 				}
 			}
 			id: "126A112ACC085870"
@@ -411,7 +413,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "applied_armorer:niklas_pistol_semi_right"
+							GunId: "abza:curette"
 						}
 					}
 					id: "4A224901180E9CB8"
@@ -419,7 +421,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"applied_armorer:niklas_pistol_semi_right\"})nbt(fuzzy:{GunId:\"applied_armorer:niklas_pistol_semi_pride\"})nbt(fuzzy:{GunId:\"applied_armorer:niklas_pistol_double_win_win\"})nbt(fuzzy:{GunId:\"applied_armorer:niklas_pistol_semi_union\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:curette\"})nbt(fuzzy:{GunId:\"abza:trocar\"}))"
 						}
 					}
 					title: "A pistol"
@@ -430,7 +432,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "applied_armorer:niklas_smg_freedom"
+							GunId: "abza:suture"
 						}
 					}
 					id: "328554A6088C4A69"
@@ -438,7 +440,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"applied_armorer:niklas_smg_freedom\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:suture\"}))"
 						}
 					}
 					title: "A submachine gun"
@@ -449,7 +451,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "applied_armorer:niklas_lever_vigenere"
+							GunId: "abza:bonesaw"
 						}
 					}
 					id: "6DC16383A1018447"
@@ -457,7 +459,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"applied_armorer:niklas_lever_vigenere\"})nbt(fuzzy:{GunId:\"applied_armorer:moritz_rifle_ar77\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:bonesaw\"}))"
 						}
 					}
 					title: "A rifle"
@@ -468,7 +470,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "applied_armorer:moritz_shotgun_sg914"
+							GunId: "abza:retractor"
 						}
 					}
 					id: "263E4FBB8B07EEC0"
@@ -476,7 +478,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"applied_armorer:moritz_shotgun_sg914\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:retractor\"}))"
 						}
 					}
 					title: "A shotgun"
@@ -487,7 +489,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "applied_armorer:moritz_sniper_semi_k30"
+							GunId: "abza:probe"
 						}
 					}
 					id: "758B68E81AF58FB6"
@@ -495,7 +497,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"applied_armorer:moritz_sniper_semi_k30\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:probe\"}))"
 						}
 					}
 					title: "A sniper rifle"
@@ -506,7 +508,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "applied_armorer:moritz_mg_emg_prototype"
+							GunId: "abza:cautery"
 						}
 					}
 					id: "194E47ECEA4EB1DA"
@@ -514,7 +516,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"applied_armorer:moritz_mg_emg_prototype\"})nbt(fuzzy:{GunId:\"applied_armorer:moritz_mg_hmg22\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:cautery\"}))"
 						}
 					}
 					title: "A machine gun"
@@ -525,7 +527,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "applied_armorer:moritz_gernade_gl3"
+							GunId: "abza:brood"
 						}
 					}
 					id: "281C11F431901204"
@@ -533,7 +535,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"applied_armorer:moritz_gernade_gl3\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:brood\"}))"
 						}
 					}
 					title: "A launcher"
@@ -541,7 +543,185 @@
 				}
 			]
 			title: "Tier 8 Guns"
-			x: 8.0d
+			x: 7.0d
+			y: 5.25d
+		}
+		{
+			description: [
+				"Made of &edravarium-495&r and gunpowder."
+				"Interloper has no dravarium: &abring it from Umbra.&r"
+			]
+			icon: {
+				id: "tacz:ammo"
+				Count: 1b
+				tag: {
+					AmmoId: "abza:interloper_rifle"
+				}
+			}
+			id: "4DFFE136F0BD9DFC"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "tacz:ammo"
+						Count: 1b
+						tag: {
+							AmmoId: "abza:interloper_rifle"
+						}
+					}
+					id: "68F3C4E086573CF8"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:ammo)or(nbt(fuzzy:{AmmoId:\"abza:interloper_pistol\"})nbt(fuzzy:{AmmoId:\"abza:interloper_rifle\"})nbt(fuzzy:{AmmoId:\"abza:interloper_heavy\"})nbt(fuzzy:{AmmoId:\"abza:interloper_shell\"})nbt(fuzzy:{AmmoId:\"abza:interloper_rocket\"}))"
+						}
+					}
+					title: "Any Tier 8 round"
+					type: "item"
+				}
+			]
+			title: "Tier 8 Ammo"
+			x: 10.5d
+			y: 5.25d
+		}
+		{
+			description: [
+				"&cNobody sells them.&r Find them here, or make them."
+			]
+			icon: {
+				id: "tacz:attachment"
+				Count: 1b
+				tag: {
+					AttachmentId: "abza:t8_scope"
+				}
+			}
+			id: "1A4B51E5EC06BD8A"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t8_scope"
+						}
+					}
+					id: "70C150A7DEF55FA6"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t8_scope\"}))"
+						}
+					}
+					title: "Loupe Scope"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t8_muzzle"
+						}
+					}
+					id: "5CB70A9EFA9CDC28"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t8_muzzle\"}))"
+						}
+					}
+					title: "Cannula Muzzle"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t8_stock"
+						}
+					}
+					id: "536091FE4C80FCB6"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t8_stock\"}))"
+						}
+					}
+					title: "Splint Stock"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t8_mag"
+						}
+					}
+					id: "4E848ABFBCFBB9C0"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t8_mag\"}))"
+						}
+					}
+					title: "Graft Core"
+					type: "item"
+				}
+			]
+			title: "Tier 8 Attachments"
+			x: 14.0d
+			y: 5.25d
+		}
+		{
+			description: [
+				"The &eLancet&r is fast. The &eRibsplitter&r is slow and hits everything in front of you."
+			]
+			icon: {
+				id: "lrtactical:melee"
+				Count: 1b
+				tag: {
+					MeleeWeaponId: "abza:ribsplitter"
+				}
+			}
+			id: "7039349EC1C1D6AB"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "lrtactical:melee"
+						Count: 1b
+						tag: {
+							MeleeWeaponId: "abza:ribsplitter"
+						}
+					}
+					id: "1E71B033F323461E"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(lrtactical:melee)or(nbt(fuzzy:{MeleeWeaponId:\"abza:lancet\"})nbt(fuzzy:{MeleeWeaponId:\"abza:ribsplitter\"}))"
+						}
+					}
+					title: "Either one"
+					type: "item"
+				}
+			]
+			title: "Tier 8 Melee"
+			x: 17.5d
 			y: 5.25d
 		}
 		{
@@ -575,12 +755,12 @@
 				}
 			]
 			title: "A Tier 8 Vehicle"
-			x: 12.0d
+			x: 21.0d
 			y: 5.25d
 		}
 		{
 			description: [
-				"Interloper's final boss: &e+140 max health&r for everyone who deals a tenth of its health."
+				"Interloper's final boss: &e+140 max health&r for everyone who deals a tenth of its health, and the &eLaser Scalpel&r, which &enobody sells or makes&r."
 				""
 				"&eLena&r, at the camp, tells you where it is once you bring the first specimens she asks for."
 			]
@@ -599,7 +779,7 @@
 				}
 			]
 			title: "The Howitzer"
-			x: 16.0d
+			x: 24.5d
 			y: 5.25d
 		}
 		{
@@ -634,7 +814,7 @@
 				}
 			]
 			title: "E-X II"
-			x: 20.0d
+			x: 28.0d
 			y: 5.25d
 		}
 		{
@@ -663,12 +843,16 @@
 				}
 			]
 			title: "Work on Interloper"
-			x: 24.0d
+			x: 31.5d
 			y: 5.25d
 		}
 		{
 			description: [
 				"Ends &cSpore Lung&r in Interloper for you, &afor good&r."
+				""
+				"&eMycelium Spores&r, the antigen: from Cerebrum, dropped by &emini-bosses&r"
+				"&eBeta-Glucan&r: from Mutated Fibre"
+				"&eTrehalose&r: from Tumor"
 			]
 			icon: "abza:vaccine_t8"
 			id: "40D1D36FB89C5C32"
@@ -682,7 +866,7 @@
 				}
 			]
 			title: "Spore Lung Vaccine"
-			x: 28.0d
+			x: 35.0d
 			y: 0.0d
 		}
 		{
@@ -716,7 +900,7 @@
 				}
 			]
 			title: "The End, for Now"
-			x: 31.5d
+			x: 38.5d
 			y: 0.0d
 		}
 	]

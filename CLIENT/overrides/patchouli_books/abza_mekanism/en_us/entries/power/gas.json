@@ -1,0 +1,24 @@
+{
+  "name": "Gas-Burning Generator",
+  "icon": "mekanismgenerators:gas_burning_generator",
+  "category": "patchouli:power",
+  "sortnum": 2,
+  "extra_recipe_mappings": {
+    "mekanismgenerators:gas_burning_generator": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:step_dace94",
+      "anchor": "generator",
+      "title": "Gas-Burning Generator",
+      "image1": "abza:textures/book/mek_gas_ethene.png",
+      "amount1": "1",
+      "tip1": "1 mB Ethylene",
+      "item1": "mekanismgenerators:gas_burning_generator",
+      "image2": "abza:textures/book/mek_energy.png",
+      "amount2": "5,680",
+      "tip2": "5,680 FE",
+      "text1": "$(l)Needs$() $(num)1 mB$() $(l:gases/ethylene#ethene)Ethylene$()$(br)$(l)In$() the Gas-Burning Generator, Tier 2$(br)$(l)Gives$() $(num)5,680 FE$()$(br2)The fuller its tank, the faster it burns. It takes hydrogen too, for $(num)80$() FE a mB."
+    }
+  ]
+}

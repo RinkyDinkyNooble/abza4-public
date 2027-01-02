@@ -1,0 +1,17 @@
+{
+  "name": "Isotopic Centrifuge",
+  "icon": "mekanism:isotopic_centrifuge",
+  "category": "patchouli:machines",
+  "sortnum": 19,
+  "extra_recipe_mappings": {
+    "mekanism:isotopic_centrifuge": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_06eba4",
+      "title": "Isotopic Centrifuge",
+      "item1": "mekanism:isotopic_centrifuge",
+      "text1": "Tier 3. Spins a gas into a purer one.$(br2)$(l)In this book$() $(l:power/fissile_fuel)Fissile fuel$(), $(l:planets/dravarium)Dravarium-495$(), $(l:nuclear/plutonium)Plutonium$(), $(l:medicine)medicine and vaccines$()"
+    }
+  ]
+}

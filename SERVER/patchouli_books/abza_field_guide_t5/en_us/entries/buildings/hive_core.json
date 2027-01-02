@@ -9,7 +9,7 @@
       "item": "the_eyes_are_back:hive_core",
       "link_recipe": false,
       "title": "Hive Core",
-      "text": "Break it with an iron axe or better and it drops an Eye Core. A pickaxe gets you nothing.$(br2)Major Bello pays $1,000 for every Eye Core, at $(l:buildings/camp)Cinder's joint camp$()."
+      "text": "Break it with an iron axe or better and it drops an $(item)Eye Core$(). A pickaxe gets you nothing.$(br2)Major Bello pays $(num)$1,000$() for your first $(item)Eye Core$() and $(num)$500$() for each one after that, at $(l:buildings/camp)Cinder's joint camp$()."
     },
     {
       "type": "patchouli:text",

@@ -1,0 +1,17 @@
+{
+  "name": "Osmium Compressor",
+  "icon": "mekanism:osmium_compressor",
+  "category": "patchouli:machines",
+  "sortnum": 13,
+  "extra_recipe_mappings": {
+    "mekanism:osmium_compressor": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_06eba4",
+      "title": "Osmium Compressor",
+      "item1": "mekanism:osmium_compressor",
+      "text1": "Tier 2. Presses osmium into an item: $(num)200$() mB, which is one ingot.$(br2)$(l)In this book$() $(l:materials/refined_obsidian)Refined obsidian$(), $(l:materials/refined_glowstone)Refined glowstone$(), $(l:ammo/carbide)Cemented carbide$(), $(l:medicine)medicine and vaccines$()"
+    }
+  ]
+}

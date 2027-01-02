@@ -1,0 +1,16 @@
+{
+  "abza.ammo.umbra_heavy.name": "Munición pesada de nivel 7",
+  "abza.ammo.umbra_pistol.name": "Munición de pistola de nivel 7",
+  "abza.ammo.umbra_rifle.name": "Munición de fusil de nivel 7",
+  "abza.ammo.umbra_rocket.name": "Cohete de nivel 7",
+  "abza.ammo.umbra_shell.name": "Munición de escopeta de nivel 7",
+  "abza.attachment.legend_scope.name": "Mira de cárabo lapón",
+  "abza.attachment.t7_grip.name": "Empuñadura de percha",
+  "abza.attachment.t7_laser.name": "Láser de brillo ocular",
+  "abza.attachment.t7_scope.name": "Mira de ojo de búho",
+  "abza.attachment.t7_silencer.name": "Silenciador sigiloso",
+  "abza.gun.eagle_owl.name": "Eagle Owl",
+  "abza.gun.elf_owl.name": "Elf Owl",
+  "abza.gun.night_heron.name": "Night Heron",
+  "abza.gun.potoo.name": "Potoo"
+}

@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "A warm sickbay",
-    "Text": "Ruth's sickbay has no heat. Build a Hearth and bring it to her on Prospero.",
+    "Text": "Ruth's sickbay has no heat. Build a Hearth and bring it to her on Prospero.
+
+Difficulty: Medium (Tier 1)",
     "CompleteText": "There. Listen. Nobody's teeth are chattering.
 
 A patient left this behind. He walked out of here, so don't look at me like that. Point it away from your eyes.",
@@ -22,7 +24,7 @@ A patient left this behind. He walked out of here, so don't look at me like that
                 "id": "tacz:attachment",
                 "Count": 1b,
                 "tag": {
-                    "AttachmentId": "tacz:laser_nightstick"
+                    "AttachmentId": "abza:t2_laser"
                 }
             },
             {

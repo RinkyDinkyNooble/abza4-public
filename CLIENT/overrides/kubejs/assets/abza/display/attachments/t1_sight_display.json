@@ -1,0 +1,12 @@
+{
+  "slot": "abza:attachment/slot/t1_sight",
+  "model": "abza:attachment/t1_sight_geo",
+  "texture": "abza:attachment/uv/t1_sight",
+  "lod": {"model": "abza:attachment/lod/t1_sight", "texture": "abza:attachment/lod/t1_sight"},
+  "zoom": [1.25],
+  "views": [1],
+  "views_fov": [40.0],
+  "scope": false,
+  "sight": true,
+  "sounds": {"install": "tacz:attachments/scope_general_c", "uninstall": "tacz:attachments/scope_general_c"}
+}

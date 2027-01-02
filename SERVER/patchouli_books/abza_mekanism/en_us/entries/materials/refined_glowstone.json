@@ -1,0 +1,32 @@
+{
+  "name": "Refined glowstone",
+  "icon": "mekanism:ingot_refined_glowstone",
+  "category": "patchouli:materials",
+  "sortnum": 6,
+  "extra_recipe_mappings": {
+    "mekanism:ingot_refined_glowstone": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:step_a62075",
+      "anchor": "ingot_refined_glowstone",
+      "title": "Refined Glowstone Ingot",
+      "item1": "minecraft:glowstone_dust",
+      "image1": "abza:textures/book/mek_gas_osmium.png",
+      "amount1": "200",
+      "tip1": "200 mB Osmium",
+      "item2": "mekanism:osmium_compressor",
+      "item3": "mekanism:ingot_refined_glowstone",
+      "text1": "$(l)Needs$() $(item)Glowstone Dust$(), $(num)200 mB$() $(l:gases/gas_liquid#items)Osmium$()$(br)$(l)In$() the $(l:machines/osmium_compressor)Osmium Compressor$(), Tier 3$(br)$(l)Gives$() $(item)Refined Glowstone Ingot$()$(br2)The compressor takes an Osmium Ingot for each ingot it makes.$(br2)$(l)Used for$() $(item)Teleporter Frame$()"
+    },
+    {
+      "type": "patchouli:step_cde6b6",
+      "anchor": "glowstone_dust",
+      "title": "Glowstone from tissue",
+      "item1": "entomophobia:lustrous_tissue",
+      "item2": "mekanism:crusher",
+      "item3": "minecraft:glowstone_dust",
+      "text1": "$(l)Needs$() $(item)Lustrous Tissue$() (from Tier 3's creatures)$(br)$(l)In$() the $(l:machines/crusher)Crusher$(), Tier 3$(br)$(l)Gives$() $(item)Glowstone Dust$()"
+    }
+  ]
+}

@@ -187,7 +187,11 @@
 	    ["farmersdelight:kelp_roll", -35, "{}", 3600, 1],
 	    ["farmersdelight:glow_berry_custard", -35, "{}", 3600, 1],
 	    ["farmersdelight:sweet_berry_cheesecake", -35, "{}", 3600, 1],
-	    ["farmersdelight:gleaming_salad", -35, "{}", 3600, 1]
+	    ["farmersdelight:gleaming_salad", -35, "{}", 3600, 1],
+	    ["farmersdelight:apple_pie_slice", 25, "{}", 2400, 1],
+	    ["farmersdelight:chocolate_pie_slice", 35, "{}", 3600, 1],
+	    ["farmersdelight:sweet_berry_cheesecake_slice", -35, "{}", 3600, 1],
+	    ["farmersdelight:pumpkin_pie_slice", 25, "{}", 2400, 1]
 	]
 	#─────────────────────────────────────────────────────────────────────────
 	# Defines how much a waterskin will change the player's body temperature when used

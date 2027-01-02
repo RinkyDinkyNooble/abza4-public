@@ -1,0 +1,61 @@
+{
+  "name": "Infusing",
+  "icon": "mekanism:enriched_carbon",
+  "category": "patchouli:materials",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:doses_aebfa5",
+      "title": "Infusing",
+      "text1": "$(item)Carbon$()",
+      "item1": "minecraft:coal",
+      "text2": "$(num)10$()",
+      "item2": "minecraft:charcoal",
+      "text3": "$(num)20$()",
+      "item3": "mekanism:enriched_carbon",
+      "text4": "$(num)80$()",
+      "text5": "$(item)Redstone$()",
+      "item4": "minecraft:redstone",
+      "text6": "$(num)10$()",
+      "item5": "mekanism:enriched_redstone",
+      "text7": "$(num)80$()",
+      "text8": "$(item)Diamond$()",
+      "item6": "mekanism:dust_diamond",
+      "text9": "$(num)10$()",
+      "item7": "mekanism:enriched_diamond",
+      "text10": "$(num)80$()",
+      "text11": "$(item)Refined Obsidian$()",
+      "item8": "mekanism:dust_refined_obsidian",
+      "text12": "$(num)10$()",
+      "item9": "mekanism:enriched_refined_obsidian",
+      "text13": "$(num)80$()"
+    },
+    {
+      "type": "patchouli:doses_aa0690",
+      "title": "Infusing",
+      "text1": "$(item)Gold$()",
+      "item1": "mekanism:dust_gold",
+      "text2": "$(num)10$()",
+      "item2": "mekanism:enriched_gold",
+      "text3": "$(num)80$()",
+      "text4": "$(item)Tin$()",
+      "item3": "mekanism:dust_tin",
+      "text5": "$(num)10$()",
+      "item4": "mekanism:enriched_tin",
+      "text6": "$(num)80$()",
+      "text7": "$(item)Biomass$()",
+      "item5": "mekanism:bio_fuel",
+      "text8": "$(num)5$()",
+      "text9": "Enriched first, an item gives up to eight times as much."
+    },
+    {
+      "type": "patchouli:step_cde6b6",
+      "anchor": "enriched",
+      "title": "Enriched items",
+      "item1": "minecraft:coal,minecraft:charcoal",
+      "item2": "mekanism:enrichment_chamber",
+      "item3": "mekanism:enriched_carbon",
+      "text1": "$(l)Needs$() $(item)Coal or Charcoal$()$(br)$(l)In$() the $(l:machines/enrichment_chamber)Enrichment Chamber$(), Tier 1$(br)$(l)Gives$() $(item)Enriched Carbon$()$(br2)Redstone, diamonds, refined obsidian, gold dust and tin dust are enriched the same way."
+    }
+  ]
+}

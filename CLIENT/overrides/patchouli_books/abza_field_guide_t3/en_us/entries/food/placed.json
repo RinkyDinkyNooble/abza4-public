@@ -1,0 +1,15 @@
+{
+  "name": "Placed food",
+  "icon": "farmersdelight:rice_roll_medley_block",
+  "category": "patchouli:food",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:icons_2",
+      "title": "Placed food",
+      "item1": "farmersdelight:gleaming_salad_block",
+      "item2": "farmersdelight:rice_roll_medley_block",
+      "text": "Place one, then take your servings. The $(item)Gleaming Salad$() needs a bowl."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Plain food",
+  "icon": "minecraft:bread",
+  "category": "patchouli:food",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:icons_15",
+      "title": "Raw food",
+      "item1": "minecraft:potato",
+      "item2": "minecraft:carrot",
+      "item3": "minecraft:beetroot",
+      "item4": "farmersdelight:cabbage",
+      "item5": "farmersdelight:tomato",
+      "item6": "farmersdelight:onion",
+      "item7": "minecraft:beef",
+      "item8": "minecraft:porkchop",
+      "item9": "minecraft:chicken",
+      "item10": "minecraft:mutton",
+      "item11": "minecraft:rabbit",
+      "item12": "minecraft:cod",
+      "item13": "minecraft:salmon",
+      "item14": "minecraft:tropical_fish",
+      "item15": "minecraft:pufferfish",
+      "text": "$(item)Pufferfish$() poisons you. $(item)Raw Chicken$() can make you hungry."
+    },
+    {
+      "type": "patchouli:icons_17",
+      "title": "Ready to eat",
+      "item1": "minecraft:bread",
+      "item2": "minecraft:baked_potato",
+      "item3": "minecraft:dried_kelp",
+      "item4": "minecraft:cookie",
+      "item5": "farmersdelight:honey_cookie",
+      "item6": "minecraft:cooked_beef",
+      "item7": "minecraft:cooked_porkchop",
+      "item8": "minecraft:cooked_chicken",
+      "item9": "minecraft:cooked_mutton",
+      "item10": "minecraft:cooked_rabbit",
+      "item11": "minecraft:cooked_cod",
+      "item12": "minecraft:cooked_salmon",
+      "item13": "farmersdelight:egg_sandwich",
+      "item14": "farmersdelight:barbecue_stick",
+      "item15": "farmersdelight:dumplings",
+      "item16": "farmersdelight:cabbage_rolls",
+      "item17": "farmersdelight:stuffed_potato",
+      "text": "Fills your hunger bar and nothing else."
+    }
+  ]
+}

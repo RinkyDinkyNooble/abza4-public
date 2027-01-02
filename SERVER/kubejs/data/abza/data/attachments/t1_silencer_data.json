@@ -1,0 +1,5 @@
+{
+  "weight": 0.4,
+  "effective_range": {"multiplier": 0.8},
+  "silence": {"distance_addend": -48, "use_silence_sound": true}
+}

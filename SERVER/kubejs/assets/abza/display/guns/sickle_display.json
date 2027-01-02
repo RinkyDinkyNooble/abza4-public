@@ -1,0 +1,25 @@
+{
+  "model": "abza:gun/sickle_geo",
+  "texture": "abza:gun/uv/sickle",
+  "lod": {"model": "abza:gun/lod/sickle", "texture": "abza:gun/lod/sickle"},
+  "hud": "abza:gun/hud/sickle",
+  "slot": "abza:gun/slot/sickle",
+  "animation": "abza:sickle",
+  "use_default_animation": "pistol",
+  "third_person_animation": "default",
+  "state_machine": "abza:sickle_state_machine",
+  "iron_zoom": 1.2,
+  "transform": {
+    "scale": {"thirdperson": [0.6, 0.6, 0.6], "ground": [0.6, 0.6, 0.6], "fixed": [1.2, 1.2, 1.2]}
+  },
+  "muzzle_flash": {"texture": "tacz:flash/common_muzzle_flash", "scale": 0.85},
+  "sounds": {
+    "shoot": "tacz:springfield1873/springfield1873_shoot",
+    "shoot_3p": "tacz:springfield1873/springfield1873_shoot_3p",
+    "melee_push": "tacz:melee_stock/melee_stock_02"
+  },
+  "offhand_show": {"pos": [4, 13, -1], "rotate": [-90, -35, 90], "scale": [0.5, 0.5, 0.5]},
+  "hotbar_show": {
+    "0": {"pos": [-5, 13, -1], "rotate": [-90, -35, 90], "scale": [0.5, 0.5, 0.5]}
+  }
+}

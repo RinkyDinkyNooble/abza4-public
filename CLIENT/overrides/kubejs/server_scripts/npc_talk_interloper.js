@@ -9,6 +9,7 @@
 // pieces  small things dealt to people, by the id of their line: for good, or for a day (fresh)
 // jobs    by name: the id of their first line and quest, who gives them, what a player must have
 // aloud   what is said aloud, by whom and when
+// watch   by place: who of it is asked first when the next horde comes, and the answers' lines
 ABZA_TALK.interloper = {
     people: {
         inter_loans: { open: [180000], back: [180004, 180005, 180003, 180006], news: [180030, 180031, 180032, 180033], o: [180010, 180011, 180012, 180025, 180026], t: [180011, 180012, 180013, 180015, 180017, 180018, 180019, 180020, 180025, 180026], b: [180011, 180012, 180013, 180015, 180017, 180018, 180019, 180020, 180025, 180026], says: ["Who's had the good scissors? They're down to nobody.", "That isn't worn out. That's worn."], suits: ["shop"], places: ["interloper_camp"], title: "Quartermaster", temper: "grumbler", deal: ["from", "before", "grudge", "fresh"], kept: 3, tags: ["fought"] },
@@ -414,5 +415,6 @@ ABZA_TALK.interloper = {
         { places: ["interloper_camp"], lines: [[0, "Who's that? Are we expecting anybody?"]], when: [["!read", 9908]] },
         { places: ["interloper_camp"], lines: [[0, "Look at that suit. Get them a blanket."]], temper: ["warm", "sharp"], when: [["!read", 9908]] },
     ],
-    alone: {"interloper_camp": "Nobody's left in here. The lamps are all lit. You put it down by the stove, where it's warm."}
+    alone: {"interloper_camp": "Nobody's left in here. The lamps are all lit. You put it down by the stove, where it's warm."},
+    watch: {}
 }

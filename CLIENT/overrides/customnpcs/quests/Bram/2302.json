@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Paper for Bram",
-    "Text": "Bram pays for Everwell paperwork nobody was meant to find.",
+    "Text": "Bram pays for Everwell paperwork nobody was meant to find.
+
+Difficulty: Hard (Tier 2)",
     "CompleteText": "Animals first, then people. Some changed, most didn't, and they launched anyway. (A pause.) There's a field biologist on the staff list. Ask your friend at the camp what she signed.",
     "CompleterNpc": "Bram",
     "NextQuestId": -1,

@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:oxidizing",
+  "input": {
+    "ingredient": {
+      "item": "abza:converted_pulp"
+    }
+  },
+  "output": {
+    "amount": 200,
+    "gas": "crafttweaker:converted_vapour"
+  }
+}

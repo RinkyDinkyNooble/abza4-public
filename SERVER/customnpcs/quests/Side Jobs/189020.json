@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 1,
     "Title": "Till it got light",
-    "Text": "The guard for hire at Interloper's camp thinks that the radio was switched off, the night the lab called. Ask the one who mends the lamps.",
+    "Text": "The guard for hire at Interloper's camp thinks that the radio was switched off, the night the lab called. Ask the one who mends the lamps.
+
+Difficulty: Easy (Tier 8)",
     "CompleteText": "(They listen to all of it.) Till it got light. (They bend down and undo a boot. Then the other one.) Right. Here. That's what I'd packed.",
     "CompleterNpc": "",
     "NextQuestId": -1,

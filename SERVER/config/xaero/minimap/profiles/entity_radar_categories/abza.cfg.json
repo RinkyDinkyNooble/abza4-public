@@ -51,7 +51,6 @@
           "name": "gui.xaero_entity_category_players",
           "protection": true,
           "settingOverrides": {
-            "displayed": true,
             "renderOrder": 6.0,
             "heightLimit": 2050.0,
             "names": 1.0,
@@ -79,6 +78,7 @@
               "name": "gui.xaero_entity_category_tracked",
               "protection": true,
               "settingOverrides": {
+                "displayed": true,
                 "names": 2.0,
                 "icons": 2.0
               },

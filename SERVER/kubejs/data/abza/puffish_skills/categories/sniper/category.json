@@ -11,7 +11,7 @@
   "icon": {
     "type": "texture",
     "data": {
-      "texture": "tacz:textures/gun/slot/kar98.png"
+      "texture": "abza:textures/gun/slot/alpenstock.png"
     }
   },
   "background": {

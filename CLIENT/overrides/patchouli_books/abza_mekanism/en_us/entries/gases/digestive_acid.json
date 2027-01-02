@@ -1,0 +1,32 @@
+{
+  "name": "Digestive Acid",
+  "icon": "abza:textures/book/mek_gas_digestive_acid.png",
+  "category": "patchouli:gases",
+  "sortnum": 10,
+  "pages": [
+    {
+      "type": "patchouli:step_957d78",
+      "anchor": "digestive_acid",
+      "title": "Digestive Acid",
+      "item1": "the_flesh_that_hates:stomach",
+      "image1": "abza:textures/book/mek_fluid_water.png",
+      "amount1": "100",
+      "tip1": "100 mB Water",
+      "image2": "abza:textures/book/mek_gas_hydrogen_chloride.png",
+      "amount2": "100",
+      "tip2": "100 mB Hydrogen Chloride",
+      "item2": "mekanism:pressurized_reaction_chamber",
+      "item3": "minecraft:bone_meal",
+      "image3": "abza:textures/book/mek_gas_digestive_acid.png",
+      "amount3": "1,000",
+      "tip3": "1,000 mB Digestive Acid",
+      "text1": "$(l)Needs$() $(item)Flesh Stomach$() (from Tier 6's creatures), $(num)100 mB$() $(l:gases/water#water)Water$(), $(num)100 mB$() $(l:gases/hydrogen_chloride#hydrogen_chloride)Hydrogen Chloride$()$(br)$(l)In$() the $(l:machines/pressurized_reaction_chamber)Pressurized Reaction Chamber$(), Tier 6$(br)$(l)Gives$() $(item)Bone Meal$(), $(num)1,000 mB$() $(item)Digestive Acid$()$(br2)$(l)Used for$() $(l:planets/calorite)Calorite$(), $(l:medicine)medicine and vaccines$()"
+    },
+    {
+      "type": "patchouli:picture_649ea9",
+      "title": "Built as a line",
+      "picture1": "abza:textures/book/mek_digestive.png",
+      "text1": "The lower barrel holds the stomachs, the upper takes the Bone Meal. Hydrogen chloride comes from above and water from below."
+    }
+  ]
+}

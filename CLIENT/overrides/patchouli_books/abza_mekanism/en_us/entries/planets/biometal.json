@@ -1,0 +1,21 @@
+{
+  "name": "Biometal",
+  "icon": "phayriosisreborn:biometal_ingot",
+  "category": "patchouli:planets",
+  "sortnum": 5,
+  "extra_recipe_mappings": {
+    "phayriosisreborn:biometal_nugget": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:step_0e7d58",
+      "anchor": "biometal_nugget",
+      "title": "Biometal Nugget",
+      "item1": "minecraft:copper_ingot",
+      "item2": "the_flesh_that_hates:piece_of_flesh",
+      "item3": "mekanism:combiner",
+      "item4": "phayriosisreborn:biometal_nugget#2",
+      "text1": "$(l)Needs$() $(l:ores/two#glance)Copper Ingot$(), $(item)Piece of Flesh$() (from Tier 6's creatures)$(br)$(l)In$() the $(l:machines/combiner)Combiner$(), Tier 6$(br)$(l)Gives$() $(num)2x$() $(item)Biometal Nugget$()$(br2)Nine nuggets make an ingot. On Umbra, Converted Flesh works too. Eden's ore gives nuggets without any flesh."
+    }
+  ]
+}

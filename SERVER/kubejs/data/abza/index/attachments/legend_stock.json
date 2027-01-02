@@ -1,0 +1,7 @@
+{
+  "name": "abza.attachment.legend_stock.name",
+  "display": "abza:legend_stock_display",
+  "data": "abza:legend_stock_data",
+  "type": "stock",
+  "sort": 65
+}

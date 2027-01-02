@@ -1,0 +1,15 @@
+{
+  "name": "Placed food",
+  "icon": "farmersdelight:honey_glazed_ham_block",
+  "category": "patchouli:food",
+  "sortnum": 5,
+  "pages": [
+    {
+      "type": "patchouli:icons_2",
+      "title": "Placed food",
+      "item1": "minecraft:cake",
+      "item2": "farmersdelight:honey_glazed_ham_block",
+      "text": "Place them first. The $(item)Cake$() is eaten in bites. The ham is served with a bowl."
+    }
+  ]
+}

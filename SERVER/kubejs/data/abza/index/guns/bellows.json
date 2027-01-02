@@ -1,0 +1,7 @@
+{
+  "name": "abza.gun.bellows.name",
+  "display": "abza:bellows_display",
+  "data": "abza:bellows_data",
+  "type": "mg",
+  "sort": 10
+}

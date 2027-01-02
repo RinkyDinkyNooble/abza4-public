@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "The ship's launch",
-    "Text": "Teddy lost what made Prospero's launch go, at cards. Build two motors, two propellers and an energy tablet, and bring them to him.",
+    "Text": "Teddy lost what made Prospero's launch go, at cards. Build two motors, two propellers and an energy tablet, and bring them to him.
+
+Difficulty: Medium (Tier 1)",
     "CompleteText": "(He listens to it turn over.) Lovely. If Ines asks, it was always this quiet.
 
 The stock's off a rifle I won. I do win, sometimes.",
@@ -22,7 +24,7 @@ The stock's off a rifle I won. I do win, sometimes.",
                 "id": "tacz:attachment",
                 "Count": 1b,
                 "tag": {
-                    "AttachmentId": "tacz:stock_carbon_bone_c5"
+                    "AttachmentId": "abza:t2_stock"
                 }
             }
         ]

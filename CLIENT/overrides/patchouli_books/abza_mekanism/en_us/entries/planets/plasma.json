@@ -1,0 +1,53 @@
+{
+  "name": "Plasma",
+  "icon": "phayriosisreborn:refined_plasma",
+  "category": "patchouli:planets",
+  "sortnum": 4,
+  "extra_recipe_mappings": {
+    "phayriosisreborn:refined_plasma": 0,
+    "phayriosisreborn:plasma_ingot": 0,
+    "phayriosisreborn:plasma_battery": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_aeead9",
+      "anchor": "glance",
+      "title": "Plasma",
+      "item1": "phayriosisreborn:unrefined_plasma",
+      "item2": "mekanism:enrichment_chamber",
+      "item3": "phayriosisreborn:refined_plasma",
+      "text1": "$(l:machines/enrichment_chamber)Enrichment Chamber$(): $(item)Refined Plasma$()",
+      "item4": "phayriosisreborn:refined_plasma",
+      "item5": "mekanism:chemical_oxidizer",
+      "image1": "abza:textures/book/mek_gas_plasma.png",
+      "amount1": "25",
+      "tip1": "25 mB Plasma",
+      "text2": "$(l:machines/chemical_oxidizer)Oxidizer$(): $(l:planets/plasma#plasma)Plasma$()",
+      "image2": "abza:textures/book/mek_gas_plasma.png",
+      "amount2": "200",
+      "tip2": "200 mB Plasma",
+      "item6": "phayriosisreborn:biometal_ingot",
+      "item7": "mekanism:chemical_injection_chamber",
+      "item8": "phayriosisreborn:plasma_ingot",
+      "text3": "$(l:machines/chemical_injection_chamber)Injection Chamber$(): $(item)Plasma Ingot$()",
+      "item9": "phayriosisreborn:redstone_battery",
+      "image3": "abza:textures/book/mek_gas_plasma.png",
+      "amount3": "200",
+      "tip3": "200 mB Plasma",
+      "item10": "mekanism:chemical_injection_chamber",
+      "item11": "phayriosisreborn:plasma_battery",
+      "text4": "$(l:machines/chemical_injection_chamber)Injection Chamber$(): $(item)Plasma Battery$()"
+    },
+    {
+      "type": "patchouli:step_116971",
+      "anchor": "plasma",
+      "title": "Plasma",
+      "item1": "phayriosisreborn:refined_plasma",
+      "item2": "mekanism:chemical_oxidizer",
+      "image1": "abza:textures/book/mek_gas_plasma.png",
+      "amount1": "25",
+      "tip1": "25 mB Plasma",
+      "text1": "$(l)Needs$() $(l:planets/plasma#glance)Refined Plasma$()$(br)$(l)In$() the $(l:machines/chemical_oxidizer)Chemical Oxidizer$(), Tier 7$(br)$(l)Gives$() $(num)25 mB$() $(item)Plasma$()$(br2)An ingot or a battery takes $(num)200$() mB, so $(num)8$() Refined Plasma.$(br2)$(l)Used for$() $(l:medicine/vaccine_t7)Tier 7 vaccine$()"
+    }
+  ]
+}

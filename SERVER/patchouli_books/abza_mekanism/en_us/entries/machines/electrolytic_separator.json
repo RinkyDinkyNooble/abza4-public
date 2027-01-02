@@ -1,0 +1,17 @@
+{
+  "name": "Electrolytic Separator",
+  "icon": "mekanism:electrolytic_separator",
+  "category": "patchouli:machines",
+  "sortnum": 4,
+  "extra_recipe_mappings": {
+    "mekanism:electrolytic_separator": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_06eba4",
+      "title": "Electrolytic Separator",
+      "item1": "mekanism:electrolytic_separator",
+      "text1": "Tier 1. Splits water, brine or heavy water into two gases.$(br2)$(l)In this book$() $(l:gases/oxygen)Hydrogen and oxygen$(), $(l:gases/chlorine)Sodium and chlorine$(), $(l:gases/hydrogen_chloride)Hydrogen chloride$(), $(l:space/level_4)Level 4 rocket fuel$(), $(l:space/suit)Oxygen for a suit$(), $(l:power/fusion_fuel)Fusion fuel$()"
+    }
+  ]
+}

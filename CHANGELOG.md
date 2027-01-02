@@ -1,5 +1,125 @@
 # Changelog
 
+## [10.1.0] CLIENT and SERVER
+
+### New since 10.0.0-alpha
+
+**Guns**
+- Every gun is new: 52 of them, made for ABZA. Tiers 1, 2, 3, 5, 6, 7 and 8 each have a pistol, a submachine gun, a rifle, a shotgun, a sniper rifle, a machine gun and a launcher, and Tiers 1, 5 and 8 a revolver too. The guns of before are gone.
+- Each tier's guns share a look and, from Tier 2 on, do one thing of their own: knock creatures back, pierce armour, set them alight, slow them, hit as hard at any range, or shoot through them.
+- Ammo is named by tier, such as Tier 3 Rifle Ammo: four kinds a tier and a rocket. Spare rounds still crush into scrap, and scrap becomes other rounds.
+- 34 new attachments that fit every gun with the slot. Six of them have no downside, and each comes from a final boss.
+- Attachments can be crafted, all but the six that final bosses drop, which say so. Each takes two of its tier's Material Packs.
+- Ammo takes a better ingot each tier: bronze for Tier 2, gold for Tier 3, then ostrum, calorite, plutonium and dravarium-495. Ammo for vehicles' machine guns and small cannons does the same with bronze and gold.
+- Everybody starts with a new handgun.
+- ABZA's weapons and attachments have a creative tab of their own.
+
+**Dying and backpacks**
+- You keep everything when you die: what you carry, what you wear and your backpack. A death still costs 5% of your max health. The Corpse mod is gone.
+- Backpacks hold more: 54, 81, 108, 120, 132 and 144 slots from Tier 1 to Tier 6. The first held 18. A world you already have keeps the old sizes.
+
+**People and quests**
+- Every quest people give you says how hard it is for its tier, from Easy to Extreme.
+- Ask Ines, a guard at a holdout, or a guard at a region's camp when your next horde comes.
+- You go back to whoever gave you a job to get paid, kill jobs too.
+- Every quest can be done once. After that, the person who paid you for a boss's trophy buys further ones for half as much.
+- Nobody says the same line twice in a day. Somebody with nothing new for you says hello and doesn't open a window.
+- The answer that gives up a side job says so, and you aren't offered that job again until the next day.
+- Bello trades at the planets' camps too.
+- The questbook counts armour, off-hand items and curios you wear, and notices an item within a second of you picking it up.
+- Its vaccine steps name a vaccine's three parts and the drops they come from.
+- 25 new steps in the questbook: every tier's ammo, attachments and melee weapons, the Mekanism Handbook, gunpowder, bronze, the Solar Generator and the two shields. About 35 others say something new or more exact, such as which ammo creatures drop and where a final boss is.
+- When a horde comes for you at Lena's camp or the Corps' airfield, people there who are usually unarmed take up weapons until morning.
+
+**Loot and crafting**
+- Twelve new melee weapons, a fast one and a heavy one for Tier 2, Tier 3 and every tier from 5 to 8. All can be crafted, Tier 2's and 3's found, and Tier 2's to 7's bought.
+- Each final boss's blast has its own damage, pace and colour.
+- Two new shields: the Bulkhead in Tier 4 and the Barn Owl in Tier 7. They last 4 and 10 times as long as the flash shield, without its flash. Craft them, or buy them from Paz on the Moon and the quartermaster at Umbra's camp.
+- The flash and smoke grenades are gone. They did nothing to creatures or people.
+- Melee does about half its damage to bosses and final bosses. Bullets still do a tenth to a final boss, explosives all of theirs.
+- A shield in your main hand stops a final boss's blast if you face it. It costs the shield durability, and it can break.
+- The field traders of Tier 2 sell the Ammo Box, Major Bello the Ammo Crate with his explosives.
+- Food can be cooked and crafted. Raw meat, fish, potatoes, kelp and eggs cook in a furnace, a smoker or on a campfire, and every other dish has a recipe at the crafting table that looks like the dish.
+- A dish feeds more than what goes in it.
+- A crafted dish gives Speed or Haste for a third as long as one you find. Its tooltip shows the time.
+- Food that gives an effect, warms you up or cools you down can be eaten on a full hunger bar.
+- A bite of a placed pie or cheesecake now warms you up or cools you down too.
+- The timer Cold Sweat shows for food you ate counts down.
+- Eggs, milk and rice turn up in loot. Rice grows in shallow water.
+- The crusher turns every food into bio fuel.
+- The smoker is back, with the Smoking and Auto-smoking Upgrades for backpacks.
+- Hoppers are back, crafted from iron ingots and nuggets.
+- About every second hardware store in Tier 1 holds a lava bucket.
+- Lootr's chests and barrels always hold something worth taking: rounds, medicine, a part or cash. On the planets it can also be a gem or that world's metal.
+- Wardrobes and beds sometimes hold medicine.
+- Drones and their monitor are crafted from Tier 2, and one craft makes eight drones.
+- Vaccines are a production line now. Each takes two antigens, a stabilizer and an adjuvant around an Empty Syringe, and each of those is made from a different creature's drop in Mekanism's machines. An antigen takes three steps in Tier 1 and nine in Tier 8.
+- Nuclear waste has a use: Tier 3's vaccine needs some.
+- The tooltips of the C.D.U. and the Frozen Tumor say how to use them.
+- Ethylene gives a fifth of the power it did in a Gas-Burning Generator. It made the fission reactor pointless.
+- Solar Generators give five times as much power, Advanced Solar Generators eight times.
+- Medicine's materials are no longer bottles, and a Blood Pack doesn't take a glass bottle. An Empty Syringe takes a steel nugget too.
+- A glass bottle takes an iron ingot, and the crusher turns it back into one.
+- New book: the Mekanism Handbook. It shows every process step by step with pictures: each fuel, acid, ore stage, planet metal, plastic, gunpowder, vaccine and the late game's pellets. Traders sell it for $100.
+- Hold the book and sneak and right-click a Mekanism machine to open that machine's page. With the book in your hotbar, hold Ctrl over an item in your inventory to see how it's made.
+- Gunpowder is made in the Metallurgic Infuser with carbon: one from flint, sixteen from sulfur. Flint in the crusher no longer gives any.
+- The crusher takes two motors instead of two buckets of lava.
+- The Enrichment Chamber turns grass into straw.
+- Propellers, the electric pump and the turbine's rotational complex take bronze.
+- Teddy and the Survivors' suppliers sell clay.
+- Ruth buys what Earth's creatures drop, and each planet's camp what that planet's do. A stack of rotten flesh is worth $10.
+- Shoot a box, a nightstand, desk drawers or a decorated pot and it breaks, and everything in it drops.
+- Decorated pots in Eden's and Interloper's cities hold small finds.
+- TNT, zipline ropes and hooks, and the skin spray are gone. What needed TNT takes high energy explosives.
+
+**Buildings**
+- Every room behind a code has a button inside, so nobody gets locked in. The keypad is on the wall beside the door.
+- Tier 1's plaza, hydro garden and playground have a chest each.
+- Lakes, rivers and seas on Earth no longer have magma blocks at the bottom.
+
+**Field Guides**
+- Every creature's page shows everything it drops, and how often.
+- Tiers 1 to 3 have a food chapter: what each food gives you, and what you can eat on a full hunger bar.
+- Items, creatures and numbers have a colour each.
+- A building's page shows all its notable loot at once.
+
+**Controls, sound and menus**
+- New pictures on the title screen and on both loading screens.
+- The title screen has a card for the graphics quality, the music's volume and the minimap.
+- The card has an epilepsy warning: shaders make gunshots flash. Muzzle Flash Lighting in the shader's settings turns that off.
+- On a new install, the game picks the shader's settings by your graphics card and resolution: No Shaders, Lowest, Low, Medium or High. Change them with Graphics Quality on the title screen, which also marks the recommended one. Highest is there for strong cards.
+- New in the pause menu, in singleplayer: Load LODs. It reads the distant land your world has saved, 256 chunks each way.
+- The drone no longer falls through the floor in its Ponder scene.
+- With a gun in hand, the interact key no longer boards vehicles and rockets. It still talks to people and opens containers.
+- Music plays at half volume on new installs.
+- Rain no longer puts blue drops on your screen.
+- No more chat messages when dropped items are cleared, and items within 16 blocks of you stay.
+- The language and accessibility buttons on the title screen match the others.
+- The museum's waypoint is called Museum.
+
+**Fixes**
+- The Deposit, Refill and Restock Upgrades for backpacks can each be crafted, and so can the QIO Exporter. They shared a recipe with one another or with the QIO Importer.
+- A launcher's tooltip shows the damage of its blast beside the rocket's own hit.
+- Leaving the game on the day of a horde no longer skips that horde.
+- A big creature on barbed wire no longer floods you with hurt sounds (Infectious Patch 1.0.4).
+- Looking up recipes from the Hearth's window, snow's for one, no longer crashes the game.
+- Lena buys your samples at the camps on Eden, Umbra and Interloper.
+- ClientSort's buttons no longer show on an air drop, where they gave an error.
+
+**Bosses**
+- The Clogger no longer digs itself in and disappears when nobody is near.
+- With Shaders Companion's far terrain, every boss is seen past the view distance, as the final bosses already were.
+
+**Map**
+- The minimap is off at first, since it costs some FPS. Turn it on in the title screen's card.
+- The minimap and the world map show the heads of your party's members only. Other players near you no longer show.
+- Xaero's map shows all generated land, whoever was there, in single player and on servers.
+
+**Mods**
+- New: Mekanism: Ponders. Hold W over a fission reactor casing, an evaporation block or another multiblock's part to watch how it is built.
+- New: Auto Quest HUD. Your next three quests show at the top left, and the space suit's gauges moved below them. F7 moves the panel, hides a quest or turns it off, and a quest you pin in the questbook goes first.
+- Gone: Corpse, Corpse x Curios API Compat, BaguetteLib and FTB Quests Optimizer.
+
 ## [10.0.0-alpha] CLIENT and SERVER
 
 **This is an alpha.** Every tier is in and can be played, but expect bugs, rough edges and the odd crash.

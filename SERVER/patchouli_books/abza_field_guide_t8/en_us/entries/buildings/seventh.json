@@ -11,19 +11,18 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Uncommon in Interloper's cities."
+      "text": "$(num)1x1$() chunk building. Uncommon in Interloper's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)A $(l:creatures/gorgon)Gorgon$()."
+      "text": "$(li)A $(l:creatures/gorgon)$(mob)Gorgon$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "spore:altered_spleen",
-      "link_recipe": false,
+      "type": "patchouli:icons_1",
       "title": "Notable loot",
-      "text": "Sometimes specimens."
+      "item1": "spore:altered_spleen",
+      "text": "Sometimes $(item)specimens$()."
     }
   ]
 }

@@ -10,17 +10,30 @@
       "scale": 0.333,
       "offset": 0.74,
       "name": "eYe Sentry",
-      "text": "A Tier 5 creature. 90 health, 2 armour. Hits hard."
+      "text": "A Tier 5 creature. $(num)90$() health, $(num)2$() armour. Hits hard."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)An $(l:creatures/eye_colony_stage_3)eYe Satellite$() sometimes calls one up when you hurt it."
+      "text": "$(li)An $(l:creatures/eye_colony_stage_3)$(mob)eYe Satellite$() sometimes calls one up when you hurt it."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Doesn't move. Shoots poison from up to 18 blocks away.$(li)Gone after 25 seconds.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives.$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+      "text": "$(li)Doesn't move. Shoots poison from up to $(num)18$() blocks away.$(li)Gone after $(num)25$() seconds.$(li)Kind: Growth.$(li)Takes $(num)50%$() more damage from machine guns and $(item)explosives$().$(li)Takes $(num)40%$() less damage from pistols, submachine guns and sniper rifles."
+    },
+    {
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_eyes_are_back:eye",
+      "item2": "the_eyes_are_back:eye_string",
+      "item3": "abza:health_vial_t5",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:cinder_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:cinder_heavy\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:cinder_rifle\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:cinder_shell\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)eYe$().$(li)Sometimes: $(item)Nerve String$().$(li)Rarely: $(item)Tier 5 Health Vial$() and $(item)Amber Vial$()."
     }
   ]
 }

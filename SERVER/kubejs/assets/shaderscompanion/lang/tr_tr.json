@@ -1,0 +1,14 @@
+{
+  "shaderscompanion.levels.applying": "Uygulanıyor...",
+  "shaderscompanion.levels.button": "Grafik Kalitesi: %s",
+  "shaderscompanion.levels.changed": "%s (değiştirildi)",
+  "shaderscompanion.levels.failed": "Bu düzey uygulanamadı. Ayarlarınız eskisi gibi. Nedeni günlükte yazıyor.",
+  "shaderscompanion.levels.failed.not_copied": "Ayarlarınız kopyalanamadı, bu yüzden hiçbir şey değiştirilmedi.",
+  "shaderscompanion.levels.failed.pack_missing": "Shader paketi eksik. Hiçbir şey değiştirilmedi.",
+  "shaderscompanion.levels.failed.title": "Grafik kalitesi değişmedi",
+  "shaderscompanion.levels.my_settings": "Benim Ayarlarım",
+  "shaderscompanion.levels.other": "Diğer Ayarlar",
+  "shaderscompanion.levels.quality": "Grafik Kalitesi: %s",
+  "shaderscompanion.levels.recommended.card": "Ekran kartınız için önerilen: %s",
+  "shaderscompanion.levels.step": "Sol tık: bir düzey yukarı\nSağ tık: bir düzey aşağı"
+}

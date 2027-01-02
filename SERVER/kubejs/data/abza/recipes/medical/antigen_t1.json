@@ -1,9 +1,13 @@
 {
-  "type": "mekanism:enriching",
-  "input": {
+  "type": "mekanism:metallurgic_infusing",
+  "itemInput": {
     "ingredient": {
-      "item": "abza:infected_gland"
+      "item": "abza:viral_concentrate"
     }
+  },
+  "chemicalInput": {
+    "amount": 10,
+    "tag": "mekanism:carbon"
   },
   "output": {
     "item": "abza:antigen_t1"

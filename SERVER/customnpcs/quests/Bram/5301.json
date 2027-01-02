@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "A data chip",
-    "Text": "Bram wants to see what's on a Superb Data Chip.",
+    "Text": "Bram wants to see what's on a Superb Data Chip.
+
+Difficulty: Medium (Tier 6)",
     "CompleteText": "Probe survey, Eden. 'Biomass exceptional. Commercial potential: high.' (He sets it down carefully.) They wanted to sell it.",
     "CompleterNpc": "Bram",
     "NextQuestId": -1,

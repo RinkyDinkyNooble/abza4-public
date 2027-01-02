@@ -1,6 +1,6 @@
 {
   "slot": "abza:ammo/slot/cinder_heavy",
-  "tracer_color": "#C77DFF",
+  "tracer_color": "#FF9C2A",
   "shell": {
     "model": "tacz:shell/308_shell",
     "texture": "tacz:shell/308_shell"

@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "A new barrel",
-    "Text": "Bram wants a gun that wasn't made before the Turn. Build him a cemented carbide barrel, action and trigger.",
+    "Text": "Bram wants a gun that wasn't made before the Turn. Build him a cemented carbide barrel, action and trigger.
+
+Difficulty: Medium (Tier 2)",
     "CompleteText": "(He looks down it at the lamp for a long time.) No stamp. No number. (He scratches today's date on it.) There.
 
 Have this. It's the best one I've got. It was.",
@@ -27,7 +29,7 @@ Have this. It's the best one I've got. It was.",
                 "id": "tacz:attachment",
                 "Count": 1b,
                 "tag": {
-                    "AttachmentId": "tacz:muzzle_silencer_ursus"
+                    "AttachmentId": "abza:t2_brake"
                 }
             }
         ]

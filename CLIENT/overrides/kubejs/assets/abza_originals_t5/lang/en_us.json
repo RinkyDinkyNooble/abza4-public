@@ -1,0 +1,20 @@
+{
+  "abza.ammo.cinder_heavy.name": "Tier 5 Heavy Ammo",
+  "abza.ammo.cinder_pistol.name": "Tier 5 Pistol Ammo",
+  "abza.ammo.cinder_rifle.name": "Tier 5 Rifle Ammo",
+  "abza.ammo.cinder_rocket.name": "Tier 5 Rocket",
+  "abza.ammo.cinder_shell.name": "Tier 5 Shotgun Ammo",
+  "abza.attachment.legend_mag.name": "Magma Chamber",
+  "abza.attachment.t5_laser.name": "Pilot Light Laser",
+  "abza.attachment.t5_muzzle.name": "Cutting Torch",
+  "abza.attachment.t5_scope.name": "Peephole Scope",
+  "abza.attachment.t5_stock.name": "Horseshoe Stock",
+  "abza.gun.bellows.name": "Bellows",
+  "abza.gun.caldera.name": "Caldera",
+  "abza.gun.crucible.name": "Crucible",
+  "abza.gun.ember.name": "Ember",
+  "abza.gun.firebrand.name": "Firebrand",
+  "abza.gun.flashpoint.name": "Flashpoint",
+  "abza.gun.kiln.name": "Kiln",
+  "abza.gun.tinder.name": "Tinder"
+}

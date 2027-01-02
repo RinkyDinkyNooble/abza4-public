@@ -1,0 +1,11 @@
+{
+  "slot": "abza:attachment/slot/t5_laser",
+  "model": "abza:attachment/t5_laser_geo",
+  "texture": "abza:attachment/uv/t5_laser",
+  "lod": {"model": "abza:attachment/lod/t5_laser", "texture": "abza:attachment/lod/t5_laser"},
+  "laser": {"default_color": "#ff8c1e", "can_edit": true, "length": 75, "width": 0.008},
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_b",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

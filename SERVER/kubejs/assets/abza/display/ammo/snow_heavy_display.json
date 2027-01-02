@@ -1,0 +1,8 @@
+{
+  "slot": "abza:ammo/slot/snow_heavy",
+  "tracer_color": "#BFE6FF",
+  "shell": {
+    "model": "tacz:shell/308_shell",
+    "texture": "tacz:shell/308_shell"
+  }
+}

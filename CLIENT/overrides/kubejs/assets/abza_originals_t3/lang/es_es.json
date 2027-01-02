@@ -1,0 +1,19 @@
+{
+  "abza.ammo.badlands_heavy.name": "Munición pesada de nivel 3",
+  "abza.ammo.badlands_pistol.name": "Munición de pistola de nivel 3",
+  "abza.ammo.badlands_rifle.name": "Munición de fusil de nivel 3",
+  "abza.ammo.badlands_rocket.name": "Cohete de nivel 3",
+  "abza.ammo.badlands_shell.name": "Munición de escopeta de nivel 3",
+  "abza.attachment.legend_muzzle.name": "Silenciador de cascabel diamantina",
+  "abza.attachment.t3_barrel.name": "Cañón de puercoespín",
+  "abza.attachment.t3_bipod.name": "Bípode de mantis",
+  "abza.attachment.t3_mag.name": "Cargador de rata cambalachera",
+  "abza.attachment.t3_sight.name": "Mira de liebre",
+  "abza.gun.bighorn.name": "Bighorn",
+  "abza.gun.coyote.name": "Coyote",
+  "abza.gun.gila.name": "Gila",
+  "abza.gun.javelina.name": "Javelina",
+  "abza.gun.pronghorn.name": "Pronghorn",
+  "abza.gun.roadrunner.name": "Roadrunner",
+  "abza.gun.sidewinder.name": "Sidewinder"
+}

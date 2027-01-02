@@ -1,0 +1,69 @@
+{
+  "name": "Lithium Dust",
+  "icon": "mekanism:dust_lithium",
+  "category": "patchouli:materials",
+  "sortnum": 10,
+  "extra_recipe_mappings": {
+    "mekanism:dust_lithium": 1
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_44dadb",
+      "anchor": "glance",
+      "title": "Lithium Dust",
+      "image1": "abza:textures/book/mek_fluid_water.png",
+      "amount1": "10",
+      "tip1": "10 mB Water",
+      "item1": "mekanism:thermal_evaporation_controller",
+      "image2": "abza:textures/book/mek_fluid_brine.png",
+      "amount2": "1",
+      "tip2": "1 mB Brine",
+      "text1": "$(l:machines/thermal_evaporation_controller)Evaporation Plant$(): $(l:gases/brine#brine)Brine$()",
+      "image3": "abza:textures/book/mek_fluid_brine.png",
+      "amount3": "10",
+      "tip3": "10 mB Brine",
+      "item2": "mekanism:thermal_evaporation_controller",
+      "image4": "abza:textures/book/mek_fluid_lithium.png",
+      "amount4": "1",
+      "tip4": "1 mB Liquid Lithium",
+      "text2": "$(l:machines/thermal_evaporation_controller)Evaporation Plant$(): $(l:space/level_3#lithium)Liquid Lithium$()",
+      "image5": "abza:textures/book/mek_fluid_lithium.png",
+      "amount5": "1",
+      "tip5": "1 mB Liquid Lithium",
+      "item3": "mekanism:rotary_condensentrator",
+      "image6": "abza:textures/book/mek_gas_lithium.png",
+      "amount6": "1",
+      "tip6": "1 mB Lithium",
+      "text3": "$(l:machines/rotary_condensentrator)Condensentrator$(): $(item)Lithium$()",
+      "image7": "abza:textures/book/mek_gas_lithium.png",
+      "amount7": "100",
+      "tip7": "100 mB Lithium",
+      "item4": "mekanism:chemical_crystallizer",
+      "item5": "mekanism:dust_lithium",
+      "text4": "$(l:machines/chemical_crystallizer)Crystallizer$(): $(l:materials/lithium#dust_lithium)Lithium Dust$()",
+      "text5": "From Tier 3 on."
+    },
+    {
+      "type": "patchouli:step_d66dae",
+      "anchor": "dust_lithium",
+      "title": "Lithium Dust",
+      "image1": "abza:textures/book/mek_gas_lithium.png",
+      "amount1": "100",
+      "tip1": "100 mB Lithium",
+      "item1": "mekanism:chemical_crystallizer",
+      "item2": "mekanism:dust_lithium",
+      "text1": "$(l)Needs$() $(num)100 mB$() $(l:materials/lithium#glance)Lithium$()$(br)$(l)In$() the $(l:machines/chemical_crystallizer)Chemical Crystallizer$(), Tier 3$(br)$(l)Gives$() $(item)Lithium Dust$()$(br2)$(l)Used for$() the Induction Matrix's cells and providers"
+    },
+    {
+      "type": "patchouli:step_f4710d",
+      "anchor": "lithium",
+      "title": "Lithium from its dust",
+      "item1": "mekanism:dust_lithium",
+      "item2": "mekanism:chemical_oxidizer",
+      "image1": "abza:textures/book/mek_gas_lithium.png",
+      "amount1": "100",
+      "tip1": "100 mB Lithium",
+      "text1": "$(l)Needs$() $(l:materials/lithium#dust_lithium)Lithium Dust$()$(br)$(l)In$() the $(l:machines/chemical_oxidizer)Chemical Oxidizer$(), Tier 3$(br)$(l)Gives$() $(num)100 mB$() $(item)Lithium$()"
+    }
+  ]
+}

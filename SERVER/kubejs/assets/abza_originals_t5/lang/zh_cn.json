@@ -1,0 +1,20 @@
+{
+  "abza.ammo.cinder_heavy.name": "T5重型弹",
+  "abza.ammo.cinder_pistol.name": "T5手枪弹",
+  "abza.ammo.cinder_rifle.name": "T5步枪弹",
+  "abza.ammo.cinder_rocket.name": "T5火箭弹",
+  "abza.ammo.cinder_shell.name": "T5霰弹",
+  "abza.attachment.legend_mag.name": "岩浆库",
+  "abza.attachment.t5_laser.name": "长明火激光指示器",
+  "abza.attachment.t5_muzzle.name": "割炬",
+  "abza.attachment.t5_scope.name": "窥孔瞄准镜",
+  "abza.attachment.t5_stock.name": "马蹄铁枪托",
+  "abza.gun.bellows.name": "Bellows",
+  "abza.gun.caldera.name": "Caldera",
+  "abza.gun.crucible.name": "Crucible",
+  "abza.gun.ember.name": "Ember",
+  "abza.gun.firebrand.name": "Firebrand",
+  "abza.gun.flashpoint.name": "Flashpoint",
+  "abza.gun.kiln.name": "Kiln",
+  "abza.gun.tinder.name": "Tinder"
+}

@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "phayriosisreborn:plutonium_ingot"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "phayriosisreborn:dravarium_495_nugget"
+    },
+    {
+      "item": "phayriosisreborn:dravarium_495_nugget"
+    },
+    {
+      "item": "phayriosisreborn:dravarium_495_nugget"
+    },
+    {
+      "item": "phayriosisreborn:dravarium_495_nugget"
+    }
+  ],
+  "result": {
+    "item": "tacz:ammo",
+    "count": 2,
+    "nbt": "{AmmoId:\"abza:umbra_rocket\"}"
+  }
+}

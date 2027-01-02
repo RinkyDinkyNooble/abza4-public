@@ -1,0 +1,6 @@
+{
+  "name": "Tier 2 food",
+  "description": "Food you find in the Snow, and what it gives you.$(br2)Hot food warms you up, Hot Cocoa the most. You can eat all of it on a full hunger bar.",
+  "icon": "farmersdelight:beef_stew",
+  "sortnum": 4
+}

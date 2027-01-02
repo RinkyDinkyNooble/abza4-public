@@ -10,7 +10,7 @@
       "scale": 0.742,
       "offset": 0.06,
       "name": "Infected Cow",
-      "text": "A Tier 2 creature. 40 health, 7 armour."
+      "text": "A Tier 2 creature. $(num)40$() health, $(num)7$() armour."
     },
     {
       "type": "patchouli:text",
@@ -20,7 +20,24 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+      "text": "$(li)Kind: Brute.$(li)Takes $(num)50%$() more damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)40%$() less damage from pistols, submachine guns and melee."
+    },
+    {
+      "type": "patchouli:icons_12",
+      "title": "Drops",
+      "item1": "prionmod:meat",
+      "item2": "prionmod:infbone",
+      "item3": "prionmod:liver",
+      "item4": "prionmod:heart",
+      "item5": "prionmod:intestines",
+      "item6": "prionmod:stomach",
+      "item7": "prionmod:organ_mixture",
+      "item8": "prionmod:preservedbone",
+      "item9": "tacz:ammo{AmmoId:\"abza:snow_pistol\"}",
+      "item10": "tacz:ammo{AmmoId:\"abza:snow_rifle\"}",
+      "item11": "tacz:ammo{AmmoId:\"abza:snow_shell\"}",
+      "item12": "tacz:ammo{AmmoId:\"abza:snow_heavy\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Infected Meat$().$(li)Sometimes: $(item)Infected Bone$().$(li)Rarely: a specimen."
     }
   ]
 }

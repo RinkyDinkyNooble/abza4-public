@@ -1,0 +1,17 @@
+{
+  "name": "Chemical Dissolution Chamber",
+  "icon": "mekanism:chemical_dissolution_chamber",
+  "category": "patchouli:machines",
+  "sortnum": 17,
+  "extra_recipe_mappings": {
+    "mekanism:chemical_dissolution_chamber": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_55a010",
+      "title": "Chemical Dissolution Chamber",
+      "item1": "mekanism:chemical_dissolution_chamber",
+      "text1": "Tier 3. An item in acid becomes a slurry or a gas. Ore's fourth stage.$(br2)$(l)In this book$() $(l:gases/hydrofluoric_acid)Hydrofluoric acid$(), $(l:ores/five)5x ore$(), $(l:planets/desh)Desh$(), $(l:planets/ostrum)Ostrum$(), $(l:planets/calorite)Calorite$(), $(l:medicine)medicine and vaccines$()"
+    }
+  ]
+}

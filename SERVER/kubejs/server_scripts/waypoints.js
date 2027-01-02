@@ -14,7 +14,7 @@ const $AbzaWaypointCompound = Java.loadClass('net.minecraft.nbt.CompoundTag')
 const ABZA_WAYPOINTS = {
     prospero: { initials: 'P', colour: 'BLUE', mark: 'abza_prospero_letter' },
     bunker: { initials: 'LD', colour: 'MAGENTA' },
-    museum: { initials: 'BM', colour: 'GOLD' },
+    museum: { initials: 'M', colour: 'GOLD' },
     lena_camp: { initials: 'LC', colour: 'DARK_GREEN' },
     dig_site: { initials: 'NS', colour: 'DARK_RED' },
     airfield: { initials: 'AC', colour: 'BROWN' },

@@ -10,17 +10,39 @@
       "scale": 0.852,
       "offset": 0.09,
       "name": "Flesh Mutant",
-      "text": "A Tier 6 creature. 428 health, 4 armour. Hits hard."
+      "text": "A Tier 6 creature. $(num)428$() health, $(num)4$() armour. Hits hard."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)Spawns near you anywhere on Eden.$(li)One at a time, 2 at night."
+      "text": "$(li)Spawns near you anywhere on Eden.$(li)One at a time, $(num)2$() at night."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)If a $(l:creatures/flesh_human_head)Flesh Human Head$() reaches it, the two turn into a $(l:creatures/flesh_suffer)Flesh Suffer$().$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+      "text": "$(li)If a $(l:creatures/flesh_human_head)$(mob)Flesh Human Head$() reaches it, the two turn into a $(l:creatures/flesh_suffer)$(mob)Flesh Suffer$().$(li)Kind: Brute.$(li)Takes $(num)50%$() more damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)40%$() less damage from pistols, submachine guns and melee."
+    },
+    {
+      "type": "patchouli:icons_17",
+      "title": "Drops",
+      "item1": "the_flesh_that_hates:piece_of_flesh",
+      "item2": "the_flesh_that_hates:stomach",
+      "item3": "the_flesh_that_hates:intestines",
+      "item4": "the_flesh_that_hates:liver",
+      "item5": "the_flesh_that_hates:lungs",
+      "item6": "the_flesh_that_hates:spinal_cord",
+      "item7": "the_flesh_that_hates:rotten_eye",
+      "item8": "the_flesh_that_hates:rotten_jaw",
+      "item9": "the_flesh_that_hates:damned_flesh_eye",
+      "item10": "the_flesh_that_hates:nervous_system",
+      "item11": "the_flesh_that_hates:mutant_hand",
+      "item12": "abza:health_vial_t6",
+      "item13": "abza:amber_vial",
+      "item14": "tacz:ammo{AmmoId:\"abza:eden_pistol\"}",
+      "item15": "tacz:ammo{AmmoId:\"abza:eden_rifle\"}",
+      "item16": "tacz:ammo{AmmoId:\"abza:eden_shell\"}",
+      "item17": "tacz:ammo{AmmoId:\"abza:eden_heavy\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Piece of Flesh$().$(li)Sometimes: $(item)Flesh Stomach$().$(li)Rarely: $(item)Tier 6 Health Vial$(), $(item)Amber Vial$() and a specimen."
     }
   ]
 }

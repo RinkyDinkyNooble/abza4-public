@@ -1,0 +1,16 @@
+{
+  "menu.abza.flash.off": "Выкл.: Muzzle Flash Lighting",
+  "menu.abza.flash.title": "Риск эпилепсии",
+  "menu.abza.flash.what": "Шейдеры: вспышки выстрелов",
+  "menu.abza.graphics.high": "Высокое",
+  "menu.abza.graphics.highest": "Максимальное",
+  "menu.abza.graphics.low": "Низкое",
+  "menu.abza.graphics.lowest": "Минимальное",
+  "menu.abza.graphics.medium": "Среднее",
+  "menu.abza.graphics.off": "Без шейдеров",
+  "menu.abza.lods": "Загрузить LOD",
+  "menu.abza.lods.tip": "Загружает дальние земли, сохранённые в этом мире: 256 чанков в каждую сторону от вас. Земли рядом с вами загружаются сами.",
+  "menu.abza.minimap.off": "Мини-карта: выкл.",
+  "menu.abza.minimap.on": "Мини-карта: вкл.",
+  "menu.abza.minimap.tip": "Показывает карту в правом верхнем углу во время игры. Немного снижает FPS."
+}

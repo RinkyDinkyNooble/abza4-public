@@ -1,6 +1,6 @@
 {
   "name": "Hive's arena",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:rhino357\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"abza:avalanche\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
   "category": "patchouli:buildings",
   "sortnum": 12,
   "pages": [
@@ -11,23 +11,33 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "5x4 chunk building. Uncommon in Tier 2 cities."
+      "text": "$(num)5x4$() chunk building. Uncommon in Tier 2 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)30 to 34 creatures.$(li)5 mini-bosses every time.$(li)2 bosses every time.$(li)Tier 2's final boss, $(l:mobs/hive)the Hive$().$(br2)One room needs a keycard. Another room needs the keycard $(l:mobs/hive)the Hive$() drops."
+      "text": "$(li)$(num)30$() to $(num)34$() creatures.$(li)$(num)5$() mini-bosses every time.$(li)$(num)2$() bosses every time.$(li)Tier 2's final boss, $(l:mobs/hive)$(mob)the Hive$().$(br2)One room needs a keycard. Another room needs the keycard $(l:mobs/hive)$(mob)the Hive$() drops."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:rhino357\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},abza:health_vial_t2,abza:amber_vial,sophisticatedbackpacks:backpack,tacz:ammo_box{Level:0},grapplemod:grapplinghook,dyairdrop:flaregun2,superbwarfare:drone,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:common_blueprint_data_chip,trol_armor:rigmk_1_chestplate",
-      "link_recipe": false,
+      "type": "patchouli:icons_12",
       "title": "Notable loot",
-      "text": "Ammo, attachments and explosives, and lots of medicine, parts and ingots. A gun and a health vial every time. One prize every time: a backpack, an ammo box, a grappling hook, a flare gun or a drone."
+      "item1": "tacz:modern_kinetic_gun{GunId:\"abza:avalanche\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+      "item2": "abza:health_vial_t2",
+      "item3": "abza:amber_vial",
+      "item4": "sophisticatedbackpacks:backpack",
+      "item5": "tacz:ammo_box{Level:1}",
+      "item6": "dyairdrop:flaregun2",
+      "item7": "grapplemod:grapplinghook",
+      "item8": "superbwarfare:drone",
+      "item9": "lrtactical:consumable{ConsumableId:\"abza:blood_pack\"}",
+      "item10": "superbwarfare:common_blueprint_data_chip",
+      "item11": "trol_armor:rigmk_1_chestplate",
+      "item12": "tacz:attachment{AttachmentId:\"abza:t2_scope\"}",
+      "text": "$(item)Attachments$() and $(item)explosives$(), and lots of $(item)medicine$(), $(item)parts$() and $(item)ingots$(). A $(item)gun$() and a $(item)health vial$() every time. One prize every time: a $(item)backpack$(), an $(item)ammo box$(), a $(item)flare gun$(), a $(item)grappling hook$() or a $(item)drone$()."
     },
     {
       "type": "patchouli:text",
-      "text": "Usually an amber vial and data chips, and sometimes blood packs or RIG Hazard armour."
+      "text": "Usually an $(item)amber vial$() and $(item)data chips$(), and sometimes $(item)blood packs$() or $(item)RIG Hazard armour$()."
     }
   ]
 }

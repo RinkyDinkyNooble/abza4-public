@@ -1,0 +1,7 @@
+{
+  "name": "abza.gun.alpenstock.name",
+  "display": "abza:alpenstock_display",
+  "data": "abza:alpenstock_data",
+  "type": "sniper",
+  "sort": 10
+}

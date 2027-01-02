@@ -25,7 +25,7 @@
             "OptionSlot": 0,
             "Option": {
                 "OptionType": 4,
-                "Title": "Guns and ammo.",
+                "Title": "Guns, ammo and attachments.",
                 "Dialog": -1,
                 "DialogCommand": "abza market @dp bram_guns",
                 "DialogColor": 14737632
@@ -34,10 +34,10 @@
         {
             "OptionSlot": 1,
             "Option": {
-                "OptionType": 1,
-                "Title": "Gear and attachments.",
-                "Dialog": 1331,
-                "DialogCommand": "",
+                "OptionType": 4,
+                "Title": "Hooks, blades and vehicles.",
+                "Dialog": -1,
+                "DialogCommand": "abza market @dp bram_gear",
                 "DialogColor": 14737632
             }
         },

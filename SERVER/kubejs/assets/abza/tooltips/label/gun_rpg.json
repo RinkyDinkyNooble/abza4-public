@@ -9,15 +9,31 @@
     "terms": [
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"applied_armorer:moritz_gernade_gl3\"}"
+        "nbt": "{GunId:\"abza:avalanche\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:m320\"}"
+        "nbt": "{GunId:\"abza:brood\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:rpg7\"}"
+        "nbt": "{GunId:\"abza:crucible\"}"
+      },
+      {
+        "type": "obscure_tooltips:nbt",
+        "nbt": "{GunId:\"abza:eagle_owl\"}"
+      },
+      {
+        "type": "obscure_tooltips:nbt",
+        "nbt": "{GunId:\"abza:gila\"}"
+      },
+      {
+        "type": "obscure_tooltips:nbt",
+        "nbt": "{GunId:\"abza:mandrake\"}"
+      },
+      {
+        "type": "obscure_tooltips:nbt",
+        "nbt": "{GunId:\"abza:post_driver\"}"
       }
     ]
   }

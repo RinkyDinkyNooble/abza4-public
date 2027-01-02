@@ -1,0 +1,7 @@
+{
+  "slot": "abza:attachment/slot/t5_muzzle",
+  "model": "abza:attachment/t5_muzzle_geo",
+  "texture": "abza:attachment/uv/t5_muzzle",
+  "lod": {"model": "abza:attachment/lod/t5_muzzle", "texture": "abza:attachment/lod/t5_muzzle"},
+  "sounds": {"install": "tacz:attachments/muzzle_general", "uninstall": "tacz:attachments/muzzle_general"}
+}

@@ -1,0 +1,20 @@
+{
+  "abza.ammo.interloper_heavy.name": "Munição Pesada Tier 8",
+  "abza.ammo.interloper_pistol.name": "Munição de Pistola Tier 8",
+  "abza.ammo.interloper_rifle.name": "Munição de Fuzil Tier 8",
+  "abza.ammo.interloper_rocket.name": "Foguete Tier 8",
+  "abza.ammo.interloper_shell.name": "Munição de Escopeta Tier 8",
+  "abza.attachment.legend_laser.name": "Bisturi a Laser",
+  "abza.attachment.t8_mag.name": "Núcleo Enxertado",
+  "abza.attachment.t8_muzzle.name": "Bocal de Cânula",
+  "abza.attachment.t8_scope.name": "Luneta de Lupa",
+  "abza.attachment.t8_stock.name": "Coronha de Tala",
+  "abza.gun.bonesaw.name": "Bonesaw",
+  "abza.gun.brood.name": "Brood",
+  "abza.gun.cautery.name": "Cautery",
+  "abza.gun.curette.name": "Curette",
+  "abza.gun.probe.name": "Probe",
+  "abza.gun.retractor.name": "Retractor",
+  "abza.gun.suture.name": "Suture",
+  "abza.gun.trocar.name": "Trocar"
+}

@@ -11,19 +11,21 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x2 chunk building. Uncommon in Interloper's cities."
+      "text": "$(num)2x2$() chunk building. Uncommon in Interloper's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)4 creatures, asleep."
+      "text": "$(li)$(num)4$() creatures, asleep."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t8,abza:amber_vial,spore:fang",
-      "link_recipe": false,
+      "type": "patchouli:icons_4",
       "title": "Notable loot",
-      "text": "Lots of food. Usually specimens, and sometimes a health vial or an amber vial."
+      "item1": "abza:health_vial_t8",
+      "item2": "abza:amber_vial",
+      "item3": "spore:fang",
+      "item4": "minecraft:melon_slice",
+      "text": "Lots of $(item)food$(). Usually $(item)specimens$(), and sometimes a $(item)health vial$() or an $(item)amber vial$()."
     }
   ]
 }

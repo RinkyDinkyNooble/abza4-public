@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "mekanism:ingot_bronze"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "minecraft:gunpowder"
+    },
+    {
+      "item": "mekanism:nugget_lead"
+    },
+    {
+      "item": "mekanism:nugget_lead"
+    },
+    {
+      "item": "mekanism:nugget_lead"
+    },
+    {
+      "item": "mekanism:nugget_lead"
+    }
+  ],
+  "result": {
+    "item": "tacz:ammo",
+    "count": 2,
+    "nbt": "{AmmoId:\"abza:snow_rocket\"}"
+  }
+}

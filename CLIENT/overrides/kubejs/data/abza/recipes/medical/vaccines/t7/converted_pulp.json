@@ -1,0 +1,12 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "ingredient": {
+      "item": "phayriosisreborn:converted_flesh"
+    },
+    "amount": 4
+  },
+  "output": {
+    "item": "abza:converted_pulp"
+  }
+}

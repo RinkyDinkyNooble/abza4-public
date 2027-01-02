@@ -1,0 +1,17 @@
+{
+  "name": "Thermal Evaporation Plant",
+  "icon": "mekanism:thermal_evaporation_controller",
+  "category": "patchouli:machines",
+  "sortnum": 14,
+  "extra_recipe_mappings": {
+    "mekanism:thermal_evaporation_controller": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_3932ee",
+      "title": "Thermal Evaporation Plant",
+      "item1": "mekanism:thermal_evaporation_controller",
+      "text1": "Tier 2. Boils water down to brine, and brine to lithium. It's built of Thermal Evaporation Blocks, with this one controller.$(br2)$(l)In this book$() $(l:gases/brine)Brine and salt$(), $(l:space/level_3)Level 3 rocket fuel$(), $(l:materials/lithium)Lithium Dust$()"
+    }
+  ]
+}

@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "No use at all",
-    "Text": "The trader at the Moon's station wants a thing with no use at all: a dead bush from the Badlands. Shears take one whole.",
+    "Text": "The trader at the Moon's station wants a thing with no use at all: a dead bush from the Badlands. Shears take one whole.
+
+Difficulty: Easy (Tier 4)",
     "CompleteText": "(They turn it all the way round.) What's it for? Nothing. What does it do? It doesn't. (They put it under the counter, where they can see it.) That's the best thing in the shop, and it's not for sale.",
     "CompleterNpc": "",
     "NextQuestId": -1,
@@ -30,7 +32,7 @@
                 "id": "tacz:ammo",
                 "Count": 48b,
                 "tag": {
-                    "AmmoId": "tacz:308"
+                    "AmmoId": "abza:badlands_rifle"
                 }
             }
         ]

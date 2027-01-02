@@ -11,19 +11,22 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x3 chunk building. Uncommon in Cinder's cities."
+      "text": "$(num)3x3$() chunk building. Uncommon in Cinder's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)2 $(l:creatures/eye_humanoid)eYe People$().$(li)Sometimes a $(l:creatures/hyper_eye)Hyper Eye$().$(li)An $(l:mobs/extreme_eye_humanoid)EXTREME eYe Humanoid$()."
+      "text": "$(li)$(num)2$() $(l:creatures/eye_humanoid)$(mob)eYe People$().$(li)Sometimes a $(l:creatures/hyper_eye)$(mob)Hyper Eye$().$(li)An $(l:mobs/extreme_eye_humanoid)$(mob)EXTREME eYe Humanoid$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t5,abza:amber_vial,superbwarfare:epic_blueprint_data_chip",
-      "link_recipe": false,
+      "type": "patchouli:icons_5",
       "title": "Notable loot",
-      "text": "Lots of amethyst and eYe Lenses. Sometimes a health vial, an amber vial or data chips."
+      "item1": "abza:health_vial_t5",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:epic_blueprint_data_chip",
+      "item4": "minecraft:amethyst_shard",
+      "item5": "abza:eye_lens",
+      "text": "Lots of $(item)amethyst$() and $(item)eYe Lenses$(). Sometimes a $(item)health vial$(), an $(item)amber vial$() or $(item)data chips$()."
     }
   ]
 }

@@ -8,7 +8,8 @@
 // A building's table (abza:chests/<name>) picks different items from the region its container stands in, more in a
 // bigger container, by the weight of each source (a category, or a kind of thing in ABZA_LOOT_KINDS); it can add
 // cash, and extras: a lock's note, a story document or one more item, each at a chance. The more chunks its building
-// covers, the fewer of its finds are plain things (ABZA_GRADES):
+// covers, the fewer of its finds are plain things (ABZA_GRADES). A Lootr container always holds a find: rounds,
+// medicine, a part, cash or better (ABZA_FIND_ITEMS, ABZA_SURE_FINDS):
 //
 //   ['home/bedroom', [['linen', 5], ['homegear', 2], ['ammo', 0.5]], [1, 5, 0.25]]
 //   ['home/keepsakes', [['linen', 4]], [5, 10], [['note', 'safe', 0.33]]]
@@ -126,12 +127,13 @@ const ABZA_LOOT_KINDS = {
         'minecraft:diamond_axe', 'minecraft:wooden_pickaxe', 'minecraft:stone_pickaxe', 'minecraft:iron_pickaxe',
         'minecraft:diamond_pickaxe', 'minecraft:wooden_shovel', 'minecraft:stone_shovel', 'minecraft:iron_shovel',
         'minecraft:diamond_shovel', 'minecraft:wooden_hoe', 'minecraft:stone_hoe', 'minecraft:iron_hoe', 'mekanism:configurator',
-        'mekanism:gauge_dropper', 'superbwarfare:repair_tool', 'parcool:wooden_zipline_hook', 'parcool:iron_zipline_hook',
-        'tacz:target'] },
+        'mekanism:gauge_dropper', 'superbwarfare:repair_tool', 'tacz:target'] },
     // Grappling hooks
     hooks: { from: ['gear'], only: ['grapplemod:grapplinghook'] },
+    // A lava bucket
+    lavabucket: { from: ['lava'] },
     // Workshop consumables
-    supplies: { from: ['gear'], only: ['minecraft:torch', 'parcool:zipline_rope'] },
+    supplies: { from: ['gear', 'materials'], only: ['minecraft:torch', 'minecraft:string'] },
     // Vials of max health (the region's) and of max hunger
     healthvial: { from: ['vials'], not: ['abza:amber_vial'] },
     ambervial: { from: ['vials'], only: ['abza:amber_vial'] },
@@ -165,9 +167,6 @@ const ABZA_LOOT_KINDS = {
             4: { add: ['ad_astra:space_helmet', 'ad_astra:space_suit', 'ad_astra:space_pants', 'ad_astra:space_boots'] } } },
     // The flash shield
     shield: { from: ['melee'], only: ['lrtactical:flash_shield'] },
-    // Flash and smoke grenades
-    riot: { from: ['explosives'], only: ['lrtactical:throwable{ThrowableId:"lrtactical:flash_grenade"}',
-        'lrtactical:throwable{ThrowableId:"lrtactical:smoke_grenade"}'] },
     // A pharmacy's stockroom: what medicine is made of
     dispensing: { from: ['materials'], only: ['minecraft:glass_bottle', 'minecraft:paper', 'minecraft:string',
         'minecraft:leather', 'minecraft:white_wool', 'minecraft:sugar'],
@@ -437,7 +436,33 @@ const ABZA_LOOT_KINDS = {
             'mekanism:alloy_atomic', 'minecraft:netherite_scrap'], drop: ['mekanism:ingot_osmium', 'ad_astra:steel_plate', 'mekanism:basic_control_circuit',
             'mekanism:alloy_infused'], weights: { 'minecraft:netherite_scrap': 4 } } } },
     // The region's flare gun
-    flares: { from: ['gear'], only: ['dyairdrop:flaregun1', 'dyairdrop:flaregun2', 'dyairdrop:flaregun3'] }
+    flares: { from: ['gear'], only: ['dyairdrop:flaregun1', 'dyairdrop:flaregun2', 'dyairdrop:flaregun3'] },
+    // Parks: something to eat on a bench, a gardener's tools, a child's things, a baseball bat
+    snacks: { from: ['food'], only: ['minecraft:cookie', 'farmersdelight:honey_cookie', 'minecraft:honey_bottle', 'minecraft:bread',
+        'farmersdelight:egg_sandwich', 'farmersdelight:chicken_sandwich', 'farmersdelight:hot_cocoa',
+        'farmersdelight:sweet_berry_cookie', 'minecraft:apple'] },
+    gardentools: { from: ['gear'], only: ['minecraft:shears', 'minecraft:bucket', 'minecraft:wooden_hoe', 'minecraft:stone_hoe',
+        'minecraft:iron_hoe', 'minecraft:wooden_shovel', 'minecraft:stone_shovel', 'minecraft:iron_shovel'] },
+    toys: { from: ['materials'], only: ['minecraft:red_wool', 'minecraft:orange_wool', 'minecraft:yellow_wool', 'minecraft:lime_wool',
+        'minecraft:light_blue_wool', 'minecraft:pink_wool', 'minecraft:book', 'minecraft:string', 'minecraft:stick', 'minecraft:feather'],
+        weights: { 'minecraft:feather': 4, 'minecraft:stick': 4 } },
+    bat: { from: ['melee'], only: ['lrtactical:melee{MeleeWeaponId:"lrtactical:baseball_bat"}'] },
+    // Small finds: one medicine, a few rounds, a small part; on the planets a gem and a piece of the region's worked metal
+    dressing: { from: ['medical'], not: ['lrtactical:consumable{ConsumableId:"abza:blood_pack"}'], stack: [1, 1] },
+    handful: { from: ['ammo'], not: ['tacz:ammo{AmmoId:"tacz:40mm"}', 'tacz:ammo{AmmoId:"tacz:rpg_rocket"}'].concat(
+        ['plains', 'snow', 'badlands', 'cinder', 'eden', 'umbra', 'interloper'].map(place => `tacz:ammo{AmmoId:"abza:${place}_rocket"}`)),
+        stack: [6, 12] },
+    smallpart: { from: ['parts'], only: ['superbwarfare:iron_spring', 'superbwarfare:steel_spring', 'superbwarfare:steel_trigger',
+        'superbwarfare:copper_plate', 'mekanism:hdpe_sheet', 'mekanism:alloy_infused', 'mekanism:basic_control_circuit',
+        'mekanism:energy_tablet'],
+        tiers: { 2: { add: ['superbwarfare:cemented_carbide_spring', 'superbwarfare:cemented_carbide_trigger', 'mekanism:alloy_reinforced'],
+            drop: ['superbwarfare:iron_spring', 'superbwarfare:copper_plate', 'mekanism:hdpe_sheet'] } } },
+    gem: { from: ['materials'], only: ['minecraft:diamond', 'minecraft:emerald'], stack: [1, 1] },
+    worked: { from: ['materials'], only: ['ad_astra:ostrum_ingot', 'ad_astra:ostrum_plate'], stack: [1, 1],
+        tiers: { 6: { add: ['ad_astra:calorite_ingot', 'ad_astra:calorite_plate'], drop: ['ad_astra:ostrum_ingot', 'ad_astra:ostrum_plate'] },
+            7: { add: ['phayriosisreborn:dravarium_495_ingot', 'phayriosisreborn:refined_plasma', 'phayriosisreborn:crimsonscale'],
+                drop: ['ad_astra:calorite_ingot', 'ad_astra:calorite_plate'] },
+            8: { add: ['ad_astra:ostrum_plate', 'ad_astra:calorite_plate'] } } }
 }
 
 // A category's entries in a tier, from the nearest earlier tier that has a pool when it has none of its own
@@ -564,7 +589,7 @@ const ABZA_PLAIN = {
         'minecraft:flint', 'minecraft:bone', 'minecraft:clay_ball', 'minecraft:brick', 'minecraft:honeycomb', 'minecraft:rotten_flesh',
         'minecraft:book', 'minecraft:torch', 'minecraft:iron_nugget', 'minecraft:gold_nugget', 'minecraft:lapis_lazuli', 'minecraft:leather',
         'mekanism:nugget_bronze', 'mekanism:nugget_osmium', 'mekanism:nugget_steel', 'mekanism:nugget_tin', 'mekanism:nugget_lead',
-        'mekanism:dust_coal', 'mekanism:dust_sulfur', 'mekanism:bio_fuel', 'parcool:zipline_rope']),
+        'mekanism:dust_coal', 'mekanism:dust_sulfur', 'mekanism:bio_fuel']),
     2: ['minecraft:coal', 'minecraft:copper_ingot', 'mekanism:dust_copper', 'mekanism:dust_tin', 'mekanism:ingot_tin', 'ad_astra:iron_rod',
         'ad_astra:iron_plate', 'mekanism:dust_iron'],
     3: ['minecraft:iron_ingot', 'minecraft:redstone', 'mekanism:dust_lead', 'mekanism:ingot_lead', 'mekanism:ingot_bronze', 'mekanism:nugget_uranium',
@@ -589,7 +614,7 @@ const ABZA_BETTER = { toiletries: 'medicine', dispensing: 'finestock', kitchenwa
     trifles: 'finery', spun: 'finery', patches: 'jewels', oddments: 'jewels' }
 // Those that only a container with nothing better gets, and the tables of no grade: Prospero's and the Survivors' holdouts
 const ABZA_BETTER_ONCE = ['medicine', 'shelffood']
-const ABZA_GRADELESS = /^(hub|holdout)\//
+const ABZA_GRADELESS = /^(hub|holdout)\/|\/pot$/
 
 // A building's grade at a place, by its size (building_finder.js)
 function abzaGrade(level, pos) {
@@ -627,14 +652,104 @@ function abzaGradeStacks(stacks, sources, tier, grade, taken) {
 }
 var abzaStockIds = null
 
+// Finds: rounds, medicine, parts and what is worth more, by category and by id; from a tier on, what its world gives too
+const ABZA_FIND_ITEMS = {
+    1: { from: ['ammo', 'medical', 'parts', 'vials', 'guns', 'intel', 'armour'], only: ['sophisticatedbackpacks:backpack', 'tacz:ammo_box',
+        'grapplemod:grapplinghook', 'dyairdrop:flaregun1', 'dyairdrop:flaregun2', 'dyairdrop:flaregun3', 'superbwarfare:drone',
+        'superbwarfare:parachute'] },
+    5: { from: ['organics', 'specimens'], only: ['minecraft:diamond', 'minecraft:emerald', 'minecraft:netherite_scrap',
+        'mekanism:ingot_refined_glowstone', 'mekanism:pellet_antimatter', 'ad_astra:ostrum_ingot', 'ad_astra:ostrum_plate',
+        'ad_astra:calorite_ingot', 'ad_astra:calorite_plate', 'phayriosisreborn:biometal_ingot', 'phayriosisreborn:dravarium_495_ingot',
+        'phayriosisreborn:plasma_ingot', 'phayriosisreborn:refined_plasma', 'phayriosisreborn:plutonium_ingot',
+        'phayriosisreborn:crimsonscale', 'phayriosisreborn:plasma_battery', 'spore:armor_plate'] }
+}
+var abzaFindIds = null
+function abzaIsFind(id, tier) {
+    if (!abzaFindIds) {
+        abzaFindIds = {}
+        Object.keys(ABZA_FIND_ITEMS).forEach(from => {
+            var note = found => { if (abzaFindIds[found] === undefined) abzaFindIds[found] = Number(from) }
+            ABZA_FIND_ITEMS[from].only.forEach(note)
+            Object.keys(global.ABZA_LOOT).forEach(key => {
+                if (ABZA_FIND_ITEMS[from].from.indexOf(key.replace(/_t\d+$/, '')) >= 0) global.ABZA_LOOT[key].forEach(entry => note(entry[0]))
+            })
+        })
+    }
+    return abzaFindIds[id] !== undefined && abzaFindIds[id] <= tier
+}
+
+// What a Lootr container gets when nothing in it is a find, by its table, its table's place, or 'any': one of these by weight,
+// or cash ([least, most] in tier 1 dollars)
+const ABZA_SURE_FINDS = {
+    any: [['cash', 1, [1, 3]], ['dressing', 1], ['handful', 1], ['smallpart', 1]],
+    home: [['cash', 1, [1, 2]], ['dressing', 1], ['handful', 1]],
+    'home/post': [['cash', 2, [1, 2]], ['handful', 1]],
+    'home/guest': [['cash', 1, [1, 2]], ['dressing', 1]],
+    'home/bedroom': [['cash', 2, [1, 2]], ['dressing', 1]],
+    'home/desk': [['cash', 2, [2, 6]], ['smallpart', 1]],
+    'home/garage': [['smallpart', 3], ['handful', 1]],
+    'shop/locker': [['cash', 2, [1, 4]], ['dressing', 1], ['handful', 1]],
+    'shop/pharmacy_office': [['cash', 1, [1, 4]], ['dressing', 1]],
+    'shop/pharmacy_stock': [['dressing', 1]],
+    'shop/stock': [['smallpart', 2], ['dressing', 1]],
+    police: [['handful', 2], ['cash', 1, [1, 5]]],
+    holdout: [['dressing', 1], ['cash', 1, [1, 2]]],
+    park: [['cash', 2, [1, 4]], ['dressing', 1], ['handful', 1]],
+    'park/shed': [['cash', 1, [1, 3]], ['dressing', 1], ['handful', 1], ['smallpart', 1]],
+    'park/toys': [['cash', 1, [1, 3]], ['dressing', 1]],
+    cinder: [['worked', 2], ['gem', 1]],
+    'cinder/home': [['worked', 2], ['gem', 1], ['dressing', 1]],
+    'cinder/stash': [['worked', 2], ['gem', 1], ['dressing', 1]],
+    eden: [['worked', 2], ['gem', 1]],
+    'eden/home': [['worked', 2], ['gem', 1], ['dressing', 1]],
+    'eden/stash': [['worked', 2], ['gem', 1], ['dressing', 1]],
+    'eden/well': [['worked', 1], ['dressing', 1]],
+    umbra: [['worked', 2], ['gem', 1]],
+    'umbra/stash': [['worked', 2], ['gem', 1], ['dressing', 1]],
+    interloper: [['worked', 2], ['gem', 1]],
+    'interloper/home': [['worked', 2], ['gem', 1], ['dressing', 1]],
+    'interloper/kept': [['worked', 2], ['gem', 1], ['dressing', 1]],
+    'interloper/stash': [['worked', 2], ['gem', 1], ['dressing', 1]]
+}
+
+// Whether a container is one of Lootr's, which every player opens for a roll of their own
+function abzaIsLootr(level, pos) {
+    return String(level.getBlockState(pos).getBlock().id).indexOf('lootr:') == 0
+}
+
+// A container's stacks with a find in place of one its table picked (the first `picked`): the last plain one, else the last
+// that isn't food, else the last; beside them where it picked fewer than three
+function abzaSureFind(name, stacks, picked, tier, taken) {
+    var sources = ABZA_SURE_FINDS[name] || ABZA_SURE_FINDS[name.split('/')[0]] || ABZA_SURE_FINDS.any
+    var source = abzaWeighted(sources, entry => entry[1])
+    var find = source[0] == 'cash' ? abzaCashStacks(abzaDollars(source[2], tier)) :
+        abzaPickStacks([[source[0], 1]], tier, 1, taken, true)
+    if (picked < 3) return stacks.concat(find)
+    var latest = test => {
+        for (var i = picked - 1; i >= 0; i--) if (test(String(stacks[i].id))) return i
+        return -1
+    }
+    var gone = latest(id => abzaPlain(id, tier))
+    if (gone < 0) gone = latest(id => abzaStorageShare([id, '']) == 1)
+    if (gone < 0) gone = picked - 1
+    return stacks.filter((stack, at) => at != gone).concat(find)
+}
+
+// Cash from [least, most] in tier 1 dollars, doubled for each tier above
+function abzaDollars(range, tier) {
+    return (range[0] + Math.floor(Math.random() * (range[1] - range[0] + 1))) * Math.pow(2, tier - 1)
+}
+
 // How many different items a container holds, by its size: a chest or barrel 3 to 6 (a double one 5 to 10), Lootr's pod
 // as a chest on Umbra and Interloper (regions 7 and 8), other storage 1 to 2 up to 9 slots, 1 to 3 up to 18, 2 to 4 up to 27, 3 to 6 up to 36,
-// 5 to 10 above
+// 5 to 10 above; a decorated pot 1 to 2
 function abzaLootCount(level, pos, region) {
     var slots = 27
     var chest = false
     try {
-        chest = (region >= 7 ? /chest|barrel|lootr_shulker/ : /chest|barrel/).test(String(level.getBlockState(pos).getBlock().id))
+        var id = String(level.getBlockState(pos).getBlock().id)
+        if (id == 'minecraft:decorated_pot') return 1 + Math.floor(Math.random() * 2)
+        chest = (region >= 7 ? /chest|barrel|lootr_shulker/ : /chest|barrel/).test(id)
         var entity = level.getBlockEntity(pos)
         if (entity && entity.getContainerSize) slots = entity.getContainerSize()
     } catch (e) {
@@ -649,7 +764,8 @@ function abzaLootCount(level, pos, region) {
 // ([least, most, chance] in tier 1 dollars, doubled for each tier above; every time when the chance is left out) and
 // extras: ['note', lock, share] the lock's note where this copy of the building has the lock (abzaLockHere),
 // ['story', document, chance, region] a story document (story_notes.js; nothing where it holds none of that name),
-// ['pool', source, chance] one more item; at: the tier it rolls in every region, its own region's when left out
+// ['pool', source, chance] one more item; at: the tier it rolls in every region, its own region's when left out.
+// A Lootr container that comes out without a find gets one (ABZA_SURE_FINDS)
 function abzaBuildingLoot(event, name, sources, cash, extras, at) {
     ;[1, 2, 3, 4, 5, 6, 7, 8].forEach(region => {
         var tier = at || region
@@ -659,6 +775,7 @@ function abzaBuildingLoot(event, name, sources, cash, extras, at) {
             var taken = {}
             var grade = ABZA_GRADELESS.test(name) ? ABZA_GRADES[0] : abzaGrade(level, pos)
             var stacks = abzaGradeStacks(abzaPickStacks(sources, tier, abzaLootCount(level, pos, region), taken, true), sources, tier, grade, taken)
+            var picked = stacks.length
             ;(extras || []).forEach(extra => {
                 if (extra[0] == 'note' && abzaLockHere(level, extra[1], pos, extra[2])) {
                     stacks.push(abzaLockItem(level, extra[1], pos))
@@ -670,8 +787,9 @@ function abzaBuildingLoot(event, name, sources, cash, extras, at) {
                 }
             })
             if (cash && (cash[2] === undefined || Math.random() < cash[2] * grade.cash)) {
-                var dollars = (cash[0] + Math.floor(Math.random() * (cash[1] - cash[0] + 1))) * Math.pow(2, tier - 1)
-                stacks = stacks.concat(abzaCashStacks(dollars))
+                stacks = stacks.concat(abzaCashStacks(abzaDollars(cash, tier)))
+            } else if (abzaIsLootr(level, pos) && !stacks.some(stack => abzaIsFind(String(stack.id), tier))) {
+                stacks = abzaSureFind(name, stacks, picked, tier, taken)
             }
             stacks.forEach(stack => ctx.addLoot(LootEntry.of(stack)))
         })
@@ -705,8 +823,8 @@ const ABZA_BUILDING_LOOT_TABLES = [
     // cabinets, workroom shelves and benches, garden boxes, desks, and anything else that stores (living rooms, halls)
     ['home/kitchen', [['kitchenware', 5], ['food', 0.4]]],
     ['home/fridge', [['food', 1]]],
-    ['home/bedroom', [['linen', 6], ['ammo', 0.1]], [1, 4, 0.15]],
-    ['home/nightstand', [['personal', 5], ['medicine', 0.5], ['homegear', 0.15], ['ammo', 0.3]], [1, 6, 0.4]],
+    ['home/bedroom', [['linen', 6], ['ammo', 0.1], ['dressing', 0.12]], [1, 4, 0.15]],
+    ['home/nightstand', [['personal', 5], ['medicine', 0.5], ['homegear', 0.15], ['ammo', 0.25]], [1, 6, 0.4]],
     ['home/bathroom', [['medicine', 1], ['toiletries', 4]]],
     ['home/garage', [['workshop', 6], ['supplies', 1], ['tools', 0.1], ['parts', 1], ['defence', 1]]],
     ['home/garden', [['farming', 6], ['gardening', 3], ['defence', 1], ['tools', 0.1]]],
@@ -714,11 +832,11 @@ const ABZA_BUILDING_LOOT_TABLES = [
     ['home/odds', [['household', 6]], [1, 3, 0.1]],
     // Homes' chests, a roll for every player: the main bedroom's (the house's cash, the safe's note), the one by
     // the door (the post), the second bedroom's
-    ['home/keepsakes', [['personal', 4], ['linen', 2], ['medicine', 0.25], ['ammo', 0.5], ['homegear', 0.15]], [6, 12], [['note', 'safe', 0.33]]],
+    ['home/keepsakes', [['personal', 4], ['linen', 2], ['medicine', 0.2], ['ammo', 0.4], ['homegear', 0.15]], [6, 12], [['note', 'safe', 0.33]]],
     ['home/post', [['household', 5]], null, [['story', 'premium_letter', 0.2, 1]]],
     // A flat's Lootr chest on a storey that repeats: the home's sure money, without the safe's note
-    ['home/flat', [['personal', 4], ['linen', 2], ['medicine', 0.25], ['ammo', 0.5], ['homegear', 0.15]], [5, 10]],
-    ['home/guest', [['linen', 4], ['personal', 2], ['medicine', 0.25]], null, [['story', 'booking', 0.2, 1], ['story', 'survivor_note_t2', 0.2, 2], ['story', 'desert_note', 0.2, 3]]],
+    ['home/flat', [['personal', 4], ['linen', 2], ['medicine', 0.2], ['ammo', 0.4], ['homegear', 0.15]], [5, 10]],
+    ['home/guest', [['linen', 4], ['personal', 2], ['medicine', 0.1]], null, [['story', 'booking', 0.2, 1], ['story', 'survivor_note_t2', 0.2, 2], ['story', 'desert_note', 0.2, 3]]],
     // Homes' keypad safe
     ['home/safe', [['ammo', 3], ['medicine', 1], ['gear', 1]], [10, 30], [['pool', 'guns', 0.15], ['pool', 'bloodpack', 0.15], ['pool', 'healthvial', 0.15], ['pool', 'ambervial', 0.1]]],
     // Shops: shelves, coolers, the stockroom's crates and shelves, the till, the stockroom's keypad safe
@@ -727,6 +845,10 @@ const ABZA_BUILDING_LOOT_TABLES = [
     ['shop/stock', [['shelffood', 0.3], ['household', 3], ['workshop', 2], ['supplies', 1], ['parts', 0.3]]],
     ['shop/till', [['personal', 1]], [8, 20]],
     ['shop/safe', [['ammo', 2], ['medicine', 1], ['gear', 1]], [20, 50], [['pool', 'guns', 0.15], ['pool', 'healthvial', 0.15], ['pool', 'ambervial', 0.1]]],
+    // The parks: a box by a bench in the plaza, the garden's shed, the playground's toy chest
+    ['park/bench', [['personal', 2], ['household', 2], ['snacks', 1.2]], [1, 4, 0.4]],
+    ['park/shed', [['farming', 3], ['gardening', 2], ['gardentools', 0.35], ['dressing', 0.15]]],
+    ['park/toys', [['toys', 4], ['snacks', 1.5], ['dressing', 0.2]], [1, 3, 0.4], [['pool', 'bat', 0.05]]],
     // The pharmacy: its shelves, the dispensary's cabinets and the counter, the stockroom, the office's chest
     ['shop/pharmacy', [['toiletries', 4], ['household', 1], ['shelffood', 1]]],
     ['shop/dispensary', [['medicine', 1.25], ['toiletries', 2]]],
@@ -741,10 +863,12 @@ const ABZA_BUILDING_LOOT_TABLES = [
     ['grocery/stock', [['shelffood', 0.08], ['household', 3], ['workshop', 2], ['supplies', 1], ['parts', 0.3]]],
     ['shop/garden', [['farming', 6], ['gardening', 2], ['supplies', 0.5]]],
     ['shop/locker', [['personal', 3], ['household', 1]], [1, 6, 0.2], [['note', 'safe', 0.33]]],
-    // The hardware store: the tool aisle, the building aisles and timber racks, the outdoor aisles, the office's safe
+    // The hardware store: the tool aisle, the building aisles and timber racks, the outdoor aisles, the boxes by the loading
+    // bay, the office's safe
     ['hardware/tools', [['workshop', 3], ['supplies', 1], ['homegear', 0.03], ['tools', 0.04]]],
     ['hardware/build', [['workshop', 4], ['defence', 1.5]]],
     ['hardware/outdoor', [['supplies', 1.5], ['household', 2], ['shelffood', 0.15], ['homegear', 0.03]]],
+    ['shop/hardware_stock', [['shelffood', 0.3], ['household', 3], ['workshop', 2], ['supplies', 1], ['parts', 0.3]], null, [['pool', 'lavabucket', 0.3]]],
     ['hardware/safe', [['ammo', 2], ['medicine', 1], ['homegear', 1]], [20, 50], [['pool', 'hooks', 0.3], ['pool', 'healthvial', 0.15], ['pool', 'ambervial', 0.1]]],
     // The car park: the attendant's office, the maintenance room, the decks' bins, cages and cabinets, the plant room
     ['carpark/office', [['household', 3], ['personal', 2], ['parts', 0.5], ['medicine', 0.2]], [1, 6, 0.2]],
@@ -766,7 +890,7 @@ const ABZA_BUILDING_LOOT_TABLES = [
     ['emergency/office', [['household', 3], ['personal', 2]], [5, 15]],
     // The police station: the armoury's racks behind its keycard reader, the evidence vault's shelves behind its keypad,
     // the officers' lockers, the desks, the cells and the custody desk
-    ['police/armoury', [['ammo', 2], ['attachments', 1], ['riot', 0.8], ['supplies', 0.5]], null, [['pool', 'guns', 0.08], ['pool', 'police', 0.1]]],
+    ['police/armoury', [['ammo', 2.2], ['attachments', 1.2], ['supplies', 0.9]], null, [['pool', 'guns', 0.08], ['pool', 'police', 0.1]]],
     ['police/evidence', [['personal', 2], ['medicine', 0.5], ['homegear', 0.05], ['ammo', 0.3]], [10, 25, 0.6], [['pool', 'guns', 0.04], ['pool', 'healthvial', 0.05], ['pool', 'ambervial', 0.03]]],
     ['police/locker', [['personal', 2], ['linen', 1], ['toiletries', 1], ['ammo', 0.1]], [1, 6, 0.3], [['pool', 'police', 0.04], ['pool', 'tactical', 0.02], ['pool', 'shield', 0.03]]],
     ['police/office', [['household', 3], ['personal', 2], ['ammo', 0.05]], [1, 6, 0.2]],
@@ -774,7 +898,7 @@ const ABZA_BUILDING_LOOT_TABLES = [
     ['police/stash', [['personal', 2], ['supplies', 1]]],
     // The night's checkpoint: the ordnance crates, the officers' kit boxes
     ['checkpoint/crate', [['munitions', 1]]],
-    ['checkpoint/kit', [['ammo', 1.2], ['personal', 1.5], ['riot', 0.4], ['supplies', 0.8], ['medicine', 0.3], ['shelffood', 0.4]], [1, 6, 0.3], [['pool', 'police', 0.06]]],
+    ['checkpoint/kit', [['ammo', 1.3], ['personal', 1.6], ['supplies', 1], ['medicine', 0.3], ['shelffood', 0.4]], [1, 6, 0.3], [['pool', 'police', 0.06]]],
     // The marina: the dive shop's racks and cabinets, the kiosk's coolers, the boathouse's racks, the berth holders'
     // lockers
     ['marina/dive', [['linen', 2], ['supplies', 1], ['toiletries', 1], ['medicine', 0.1], ['homegear', 0.08]]],
@@ -802,7 +926,7 @@ const ABZA_BUILDING_LOOT_TABLES = [
     ['museum/shop', [['household', 3], ['personal', 2], ['shelffood', 0.5]]],
     ['museum/office', [['household', 3], ['personal', 2]], [1, 6, 0.4]],
     ['museum/store', [['household', 2], ['workshop', 2], ['exhibits', 1], ['supplies', 1]]],
-    ['museum/guard', [['personal', 2], ['ammo', 1], ['supplies', 1], ['riot', 0.3], ['medicine', 0.3]], [1, 6, 0.3]],
+    ['museum/guard', [['personal', 2.1], ['ammo', 1.1], ['supplies', 1.1], ['medicine', 0.3]], [1, 6, 0.3]],
     ['museum/security', [['ammo', 0.8], ['breaching', 1], ['supplies', 1], ['personal', 1], ['medicine', 0.4]], null, [['pool', 'eod', 0.15]]],
     ['museum/weapons', [['attachments', 2], ['ammo', 1]], null, [['pool', 'guns', 1]]],
     ['museum/cold', [['medicine', 2], ['dispensing', 1]], null, [['pool', 'bloodpack', 0.15], ['pool', 'healthvial', 0.3], ['pool', 'ambervial', 0.2]]],
@@ -851,7 +975,7 @@ const ABZA_BUILDING_LOOT_TABLES = [
     ['garrison/mess', [['shelffood', 2], ['kitchenware', 2]]],
     ['garrison/crate', [['munitions', 2], ['supplies', 1]]],
     ['garrison/desk', [['household', 2], ['personal', 2]], [5, 12], [['story', 'hart_log_41', 0.5], ['story', 'hart_log_quiet', 0.5], ['story', 'hart_log_210', 0.5], ['story', 'garrison_order', 0.35], ['story', 'soldier_letter', 0.35, 2]]],
-    ['garrison/armoury', [['ammo', 2.5], ['attachments', 1], ['breaching', 1], ['riot', 0.5]], null, [['pool', 'guns', 0.18], ['pool', 'tactical', 0.1]]],
+    ['garrison/armoury', [['ammo', 2.7], ['attachments', 1.1], ['breaching', 1.2]], null, [['pool', 'guns', 0.18], ['pool', 'tactical', 0.1]]],
     // The command tower: the staff's desks and cabinets
     ['command/office', [['household', 3], ['personal', 2]], [1, 6, 0.2], [['pool', 'intel', 0.12]]],
     // Everwell's research site: the laboratories' benches and cabinets; behind the uplink room's door its racks; in the
@@ -906,9 +1030,10 @@ const ABZA_BUILDING_LOOT_TABLES = [
     ['cinder/probe', [['parts', 3], ['cells', 1]], null, [['pool', 'intel', 0.6]]],
     ['cinder/probe_papers', [['parts', 3], ['cells', 1]], null, [['pool', 'intel', 0.6], ['story', 'probe_cinder', 1], ['story', 'probe_cinder_2', 1]]],
     ['cinder/pack', [['ammo', 2], ['medicine', 1], ['shelffood', 1], ['supplies', 0.5]], [15, 30], [['pool', 'intel', 0.35], ['pool', 'ambervial', 0.05]]],
-    // Eden's cities: a home's store, a jar, a workshop's store, the kilns' store, the plaques of a hall of law, the well's
+    // Eden's cities: a home's store, a decorated pot, a jar, a workshop's store, the kilns' store, the plaques of a hall of law, the well's
     // niches, a grave, an offering, the mouth, the mouth behind a guard, a treasury, the colossus' last chest, a stash
     ['eden/home', [['cloth', 2.5], ['charms', 2], ['fruits', 0.4], ['medicine', 0.25]]],
+    ['eden/pot', [['charms', 2], ['fruits', 1], ['roots', 0.6], ['riches', 0.3]]],
     ['eden/jar', [['roots', 1.8], ['fruits', 1.5], ['drygoods', 1.5]]],
     ['eden/tools', [['edenmetals', 2.5], ['embers', 1], ['cloth', 1], ['crystaltools', 0.07]]],
     ['eden/kiln', [['biometal', 2], ['calorite', 1.2], ['embers', 2]]],
@@ -943,10 +1068,11 @@ const ABZA_BUILDING_LOOT_TABLES = [
     ['umbra/probe', [['parts', 3], ['cells', 1]], null, [['pool', 'umbrachips', 0.4]]],
     ['umbra/probe_papers', [['parts', 3], ['cells', 1]], null, [['pool', 'umbrachips', 0.4], ['story', 'probe_umbra', 1], ['story', 'probe_umbra_2', 1]]],
     ['umbra/pack', [['ammo', 2], ['medicine', 1], ['shelffood', 1], ['supplies', 0.5]], [15, 30], [['pool', 'umbrachips', 0.25], ['pool', 'ambervial', 0.05]]],
-    // Interloper's copies: a home's vessel, food and roots, the healers', what reckons, the works' store, rounds and gun
+    // Interloper's copies: a home's vessel, a decorated pot, food and roots, the healers', what reckons, the works' store, rounds and gun
     // parts, the growth's own; the best find of a room, the one in the root behind its guard, a treasury, the lure's mouth,
     // the kept's store, a stash
     ['interloper/home', [['patches', 2.2], ['oddments', 2.2], ['jewels', 0.4], ['orchard', 0.4], ['medicine', 0.35], ['growths', 0.4]]],
+    ['interloper/pot', [['oddments', 2], ['orchard', 1], ['growths', 0.5], ['jewels', 0.3]]],
     ['interloper/jar', [['roots', 1.5], ['orchard', 1.5], ['fruits', 1], ['drygoods', 1], ['farming', 0.5]]],
     ['interloper/medicine', [['medicine', 1.4], ['extract', 1.2], ['serum', 0.6], ['growths', 0.8], ['patches', 0.6]], null, [['pool', 'organs', 0.06], ['pool', 'healthvial', 0.05], ['pool', 'ambervial', 0.03]]],
     ['interloper/compute', [['circuitry', 3], ['oddments', 0.7], ['ammo', 0.7], ['plasma', 0.4]], null, [['pool', 'virtualchip', 0.03]]],

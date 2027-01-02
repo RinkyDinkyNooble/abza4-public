@@ -11,12 +11,12 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Common in Tier 1 towns."
+      "text": "$(num)1x1$() chunk building. Common in Tier 1 towns."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)Up to 2 zombies.$(br2)Sometimes a safe locked by a code."
+      "text": "$(li)Up to $(num)2$() zombies.$(br2)Sometimes a safe locked by a code."
     }
   ]
 }

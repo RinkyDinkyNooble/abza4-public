@@ -1,0 +1,5 @@
+{
+  "weight": 0.1,
+  "ads": {"multiplier": 0.96},
+  "inaccuracy": {"multiplier": 0.94}
+}

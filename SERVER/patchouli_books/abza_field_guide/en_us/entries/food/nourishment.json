@@ -1,0 +1,16 @@
+{
+  "name": "Nourishment",
+  "icon": "farmersdelight:honey_glazed_ham",
+  "category": "patchouli:food",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:icons_3",
+      "title": "Nourishment",
+      "item1": "farmersdelight:honey_glazed_ham",
+      "item2": "farmersdelight:steak_and_potatoes",
+      "item3": "farmersdelight:bacon_and_eggs",
+      "text": "You lose no hunger while it lasts.$(li)$(num)5$() minutes: $(item)Plate of Honey Glazed Ham$().$(li)$(num)3$() minutes: $(item)Steak and Potatoes$().$(li)$(num)1$() minute: $(item)Bacon and Eggs$()."
+    }
+  ]
+}

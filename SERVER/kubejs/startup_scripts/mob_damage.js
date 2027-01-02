@@ -125,8 +125,11 @@ const ABZA_BLAST_FACTORS = {
 }
 const ABZA_GRIEFER_RADIOACTIVE = 2
 
+// A final boss's blast from its room (server_scripts/boss_rooms.js) does its own number too; other creatures' sonic booms are at
+// their own factor
 function abzaOwnFactor(source, direct, attacker) {
     var type = abzaDamageType(source)
+    if (type == 'minecraft:sonic_boom' && attacker.getPersistentData().contains('abza_boss_room')) return 1
     var own = ABZA_TYPE_FACTORS[type]
     var id = String($AbzaEntityType.getKey(attacker.getType()))
     if (type == 'minecraft:thorns' && ABZA_FIXED_RETURNS.indexOf(id) >= 0) return undefined
@@ -200,8 +203,8 @@ function abzaWeaponClass(source) {
     return ABZA_DAMAGE_CLASSES[type] || null
 }
 
-// Before armour: plain bullets do a tenth to final bosses; every other creature takes more or less from a weapon
-// class by its kind (ABZA_AFFINITY); Spore's wounded Knight and Inquisitor
+// Before armour: plain bullets do a tenth to final bosses; a creature takes more or less from a weapon class by its
+// kind, a boss or final boss about half from melee (ABZA_AFFINITY); Spore's wounded Knight and Inquisitor
 ForgeEvents.onEvent('net.minecraftforge.event.entity.living.LivingHurtEvent', event => {
     var target = event.getEntity()
     var source = event.getSource()
@@ -211,7 +214,7 @@ ForgeEvents.onEvent('net.minecraftforge.event.entity.living.LivingHurtEvent', ev
     if (own && own[1] == 'final' && ABZA_PLAIN_BULLETS.indexOf(abzaDamageType(source)) >= 0) {
         event.setAmount(event.getAmount() * ABZA_FINAL_BULLET_SHARE)
     }
-    var affinity = own && own[1] != 'final' ? (global.ABZA_AFFINITY || {})[String($AbzaEntityType.getKey(target.getType()))] : null
+    var affinity = own ? (global.ABZA_AFFINITY || {})[String($AbzaEntityType.getKey(target.getType()))] : null
     if (!affinity) return
     var weapon = abzaWeaponClass(source)
     if (weapon && affinity[weapon]) event.setAmount(event.getAmount() * affinity[weapon])

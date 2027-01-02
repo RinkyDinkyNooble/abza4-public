@@ -1,0 +1,7 @@
+{
+  "name": "abza.attachment.t3_sight.name",
+  "display": "abza:t3_sight_display",
+  "data": "abza:t3_sight_data",
+  "type": "scope",
+  "sort": 30
+}

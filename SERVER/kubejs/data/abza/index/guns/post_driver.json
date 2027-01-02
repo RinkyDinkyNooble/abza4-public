@@ -1,0 +1,7 @@
+{
+  "name": "abza.gun.post_driver.name",
+  "display": "abza:post_driver_display",
+  "data": "abza:post_driver_data",
+  "type": "rpg",
+  "sort": 10
+}

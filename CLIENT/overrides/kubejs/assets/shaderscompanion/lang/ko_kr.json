@@ -1,0 +1,14 @@
+{
+  "shaderscompanion.levels.applying": "적용 중...",
+  "shaderscompanion.levels.button": "그래픽 품질: %s",
+  "shaderscompanion.levels.changed": "%s (변경됨)",
+  "shaderscompanion.levels.failed": "이 단계를 적용하지 못했습니다. 설정은 이전과 같습니다. 이유는 로그에 있습니다.",
+  "shaderscompanion.levels.failed.not_copied": "설정을 복사하지 못해 아무것도 변경하지 않았습니다.",
+  "shaderscompanion.levels.failed.pack_missing": "셰이더 팩이 없습니다. 아무것도 변경되지 않았습니다.",
+  "shaderscompanion.levels.failed.title": "그래픽 품질이 변경되지 않음",
+  "shaderscompanion.levels.my_settings": "내 설정",
+  "shaderscompanion.levels.other": "기타 설정",
+  "shaderscompanion.levels.quality": "그래픽 품질: %s",
+  "shaderscompanion.levels.recommended.card": "이 그래픽 카드에 권장: %s",
+  "shaderscompanion.levels.step": "왼쪽 클릭: 한 단계 올리기\n오른쪽 클릭: 한 단계 내리기"
+}

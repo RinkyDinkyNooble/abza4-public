@@ -1,0 +1,28 @@
+{
+  "name": "Hydrofluoric acid",
+  "icon": "abza:textures/book/mek_gas_hydrofluoric_acid.png",
+  "category": "patchouli:gases",
+  "sortnum": 8,
+  "pages": [
+    {
+      "type": "patchouli:step_05ac40",
+      "anchor": "hydrofluoric_acid",
+      "title": "Hydrofluoric Acid",
+      "item1": "mekanism:fluorite_gem",
+      "image1": "abza:textures/book/mek_gas_sulfuric_acid.png",
+      "amount1": "100",
+      "tip1": "100 mB Sulfuric Acid",
+      "item2": "mekanism:chemical_dissolution_chamber",
+      "image2": "abza:textures/book/mek_gas_hydrofluoric_acid.png",
+      "amount2": "1,000",
+      "tip2": "1,000 mB Hydrofluoric Acid",
+      "text1": "$(l)Needs$() $(item)Fluorite$() (mined in Tier 3), $(num)100 mB$() $(l:gases/sulfuric_acid#sulfuric_acid)Sulfuric Acid$()$(br)$(l)In$() the $(l:machines/chemical_dissolution_chamber)Chemical Dissolution Chamber$(), Tier 3$(br)$(l)Gives$() $(num)1,000 mB$() $(item)Hydrofluoric Acid$()$(br2)$(l)Used for$() $(l:power/fissile_fuel)Fissile fuel$(), $(l:planets/ostrum)Ostrum$(), $(l:planets/dravarium)Dravarium-495$(), $(l:medicine)medicine and vaccines$()"
+    },
+    {
+      "type": "patchouli:picture_649ea9",
+      "title": "Built as a line",
+      "picture1": "abza:textures/book/mek_hydrofluoric.png",
+      "text1": "Fluorite from the barrel, sulfuric acid from above. The tank holds the hydrofluoric acid."
+    }
+  ]
+}

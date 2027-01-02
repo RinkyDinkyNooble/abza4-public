@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Small print",
-    "Text": "The supplier at Lena's camp can't read small print any more, and won't say so. An empty glass bottle, filled with water, would do for a lens.",
+    "Text": "The supplier at Lena's camp can't read small print any more, and won't say so. An empty glass bottle, filled with water, would do for a lens.
+
+Difficulty: Easy (Tier 2)",
     "CompleteText": "(They fill it, and tilt it over the tin.) 'With real rabbit.' That's what I told them. (They tilt it a bit further.) 'For the older dog.' (The tin goes right to the back.) We've had that with rice. Twice.",
     "CompleterNpc": "",
     "NextQuestId": -1,

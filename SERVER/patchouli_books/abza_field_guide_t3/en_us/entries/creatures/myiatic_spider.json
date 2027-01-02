@@ -10,7 +10,7 @@
       "scale": 0.393,
       "offset": -0.42,
       "name": "Myiatic Spider",
-      "text": "A Tier 3 creature. 74 health, 3 armour."
+      "text": "A Tier 3 creature. $(num)74$() health, $(num)3$() armour."
     },
     {
       "type": "patchouli:text",
@@ -20,7 +20,18 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Each bite in a row makes its poison stronger. A few can kill you.$(li)Kind: Small.$(li)Takes 50% more damage from shotguns and melee.$(li)Takes 40% less damage from sniper rifles."
+      "text": "$(li)Each bite in a row makes its poison stronger. A few can kill you.$(li)Kind: Small.$(li)Takes $(num)50%$() more damage from shotguns and melee.$(li)Takes $(num)40%$() less damage from sniper rifles."
+    },
+    {
+      "type": "patchouli:icons_6",
+      "title": "Drops",
+      "item1": "entomophobia:lustrous_tissue",
+      "item2": "minecraft:string",
+      "item3": "tacz:ammo{AmmoId:\"abza:badlands_pistol\"}",
+      "item4": "tacz:ammo{AmmoId:\"abza:badlands_rifle\"}",
+      "item5": "tacz:ammo{AmmoId:\"abza:badlands_shell\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:badlands_heavy\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Lustrous Tissue$().$(li)Sometimes: $(item)String$()."
     }
   ]
 }

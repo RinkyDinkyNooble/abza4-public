@@ -10,17 +10,30 @@
       "scale": 0.764,
       "offset": 0.08,
       "name": "Flesh Hunter One",
-      "text": "A Tier 6 mini-boss. 1049 health, 6 armour."
+      "text": "A Tier 6 mini-boss. $(num)1049$() health, $(num)6$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)A grown $(l:creatures/plaqueincubatorone)Flesh Incubator$() sends them out.$(li)A creature that has killed something can merge with two others into a Flesh Hunter One.$(li)You find it in every $(l:buildings/temple)temple$() and all $(l:buildings/tombs)tombs$()."
+      "text": "$(li)A grown $(l:creatures/plaqueincubatorone)$(mob)Flesh Incubator$() sends them out.$(li)A creature that has killed something can merge with two others into a $(mob)Flesh Hunter One$().$(li)You find it in every $(l:buildings/temple)temple$() and all $(l:buildings/tombs)tombs$()."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
       "text": "$(li)Its hit can grab you. You can't get more than a block away until one of you is dead."
+    },
+    {
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_flesh_that_hates:mutated_flesh",
+      "item2": "the_flesh_that_hates:piece_of_flesh",
+      "item3": "abza:health_vial_t6",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:eden_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:eden_rifle\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:eden_shell\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:eden_heavy\"}",
+      "text": "$(li)Every time: $(item)Mutated Flesh$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)Piece of Flesh$().$(li)Sometimes: $(item)Tier 6 Health Vial$().$(li)Rarely: $(item)Amber Vial$()."
     }
   ]
 }

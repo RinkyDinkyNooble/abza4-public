@@ -1,0 +1,11 @@
+{
+  "title": {
+    "translate": "abza_tips.title.survival",
+    "color": "#A3B1FF",
+    "bold": true
+  },
+  "tip": {
+    "translate": "abza_tips.tip.survival_next_horde"
+  },
+  "cycleTime": 6000
+}

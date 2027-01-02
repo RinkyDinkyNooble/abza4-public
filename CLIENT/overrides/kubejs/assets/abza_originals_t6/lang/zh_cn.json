@@ -1,0 +1,19 @@
+{
+  "abza.ammo.eden_heavy.name": "T6重型弹",
+  "abza.ammo.eden_pistol.name": "T6手枪弹",
+  "abza.ammo.eden_rifle.name": "T6步枪弹",
+  "abza.ammo.eden_rocket.name": "T6火箭弹",
+  "abza.ammo.eden_shell.name": "T6霰弹",
+  "abza.attachment.legend_stock.name": "尸花枪托",
+  "abza.attachment.t6_grip.name": "常春藤握把",
+  "abza.attachment.t6_mag.name": "罂粟果弹匣",
+  "abza.attachment.t6_scope.name": "瓶子草瞄准镜",
+  "abza.attachment.t6_stock.name": "红豆杉枪托",
+  "abza.gun.bramble.name": "Bramble",
+  "abza.gun.foxglove.name": "Foxglove",
+  "abza.gun.hemlock.name": "Hemlock",
+  "abza.gun.hogweed.name": "Hogweed",
+  "abza.gun.mandrake.name": "Mandrake",
+  "abza.gun.nettle.name": "Nettle",
+  "abza.gun.wolfsbane.name": "Wolfsbane"
+}

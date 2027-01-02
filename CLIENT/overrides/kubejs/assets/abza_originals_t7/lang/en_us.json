@@ -1,0 +1,16 @@
+{
+  "abza.ammo.umbra_heavy.name": "Tier 7 Heavy Ammo",
+  "abza.ammo.umbra_pistol.name": "Tier 7 Pistol Ammo",
+  "abza.ammo.umbra_rifle.name": "Tier 7 Rifle Ammo",
+  "abza.ammo.umbra_rocket.name": "Tier 7 Rocket",
+  "abza.ammo.umbra_shell.name": "Tier 7 Shotgun Ammo",
+  "abza.attachment.legend_scope.name": "Great Grey Scope",
+  "abza.attachment.t7_grip.name": "Perch Grip",
+  "abza.attachment.t7_laser.name": "Eyeshine Laser",
+  "abza.attachment.t7_scope.name": "Owl Eye Scope",
+  "abza.attachment.t7_silencer.name": "Hush Silencer",
+  "abza.gun.eagle_owl.name": "Eagle Owl",
+  "abza.gun.elf_owl.name": "Elf Owl",
+  "abza.gun.night_heron.name": "Night Heron",
+  "abza.gun.potoo.name": "Potoo"
+}

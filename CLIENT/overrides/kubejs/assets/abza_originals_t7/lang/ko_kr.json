@@ -1,0 +1,16 @@
+{
+  "abza.ammo.umbra_heavy.name": "7티어 대구경탄",
+  "abza.ammo.umbra_pistol.name": "7티어 권총탄",
+  "abza.ammo.umbra_rifle.name": "7티어 소총탄",
+  "abza.ammo.umbra_rocket.name": "7티어 로켓탄",
+  "abza.ammo.umbra_shell.name": "7티어 산탄",
+  "abza.attachment.legend_scope.name": "큰회색올빼미 스코프",
+  "abza.attachment.t7_grip.name": "횃대 그립",
+  "abza.attachment.t7_laser.name": "눈빛 레이저",
+  "abza.attachment.t7_scope.name": "올빼미 눈 스코프",
+  "abza.attachment.t7_silencer.name": "고요 소음기",
+  "abza.gun.eagle_owl.name": "Eagle Owl",
+  "abza.gun.elf_owl.name": "Elf Owl",
+  "abza.gun.night_heron.name": "Night Heron",
+  "abza.gun.potoo.name": "Potoo"
+}

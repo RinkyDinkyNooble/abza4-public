@@ -1,0 +1,15 @@
+{
+  "type": "mekanism:injecting",
+  "itemInput": {
+    "ingredient": {
+      "item": "abza:parasite_culture"
+    }
+  },
+  "chemicalInput": {
+    "amount": 1,
+    "gas": "crafttweaker:enriched_dravarium"
+  },
+  "output": {
+    "item": "abza:killed_parasite"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "abza.melee.splitting_maul.name",
+  "tooltip": "abza.melee.splitting_maul.desc",
+  "type": "lrtactical:normal",
+  "base_item": "lrtactical:melee",
+  "data": {
+    "attributes": {
+      "minecraft:generic.attack_damage": 23,
+      "minecraft:generic.movement_speed": {
+        "amount": -0.1,
+        "operation": "percent"
+      }
+    },
+    "draw_time": 22,
+    "put_away_time": 10,
+    "max_durability": 360,
+    "attack": {
+      "attack_left": {
+        "factor": 1.0,
+        "knockback": 0.7,
+        "cooldown": 24,
+        "delay": 8,
+        "hitbox": {
+          "type": "cone",
+          "max_range": 5.0,
+          "max_angle": 130,
+          "exclude_self": true
+        },
+        "durability_damage": 1
+      },
+      "attack_right": {
+        "factor": 1.8,
+        "knockback": 1.2,
+        "cooldown": 40,
+        "delay": 13,
+        "hitbox": {
+          "type": "cone",
+          "max_range": 5.0,
+          "max_angle": 50,
+          "exclude_self": true
+        },
+        "durability_damage": 2
+      }
+    }
+  }
+}

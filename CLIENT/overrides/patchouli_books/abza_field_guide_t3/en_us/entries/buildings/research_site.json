@@ -1,6 +1,6 @@
 {
   "name": "Everwell research site",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:mk14\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"abza:gila\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
   "category": "patchouli:buildings",
   "sortnum": 7,
   "pages": [
@@ -11,19 +11,29 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "4x4 chunk building. Uncommon in Tier 3 cities and towns."
+      "text": "$(num)4x4$() chunk building. Uncommon in Tier 3 cities and towns."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)13 Garrison soldiers, one of them their leader. They attack on sight.$(br2)One room needs a keycard that isn't in this building. Another room is locked by a code."
+      "text": "$(li)$(num)13$() Garrison soldiers, one of them their leader. They attack on sight.$(br2)One room needs a keycard that isn't in this building. Another room is locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:mk14\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},abza:health_vial_t3,abza:amber_vial,dyairdrop:flaregun3,lrtactical:consumable{ConsumableId:\"abza:blood_pack\"},superbwarfare:ancient_cpu,lrtactical:throwable{ThrowableId:\"lrtactical:c4\"},trol_armor:rigmk_1_chestplate",
-      "link_recipe": false,
+      "type": "patchouli:icons_12",
       "title": "Notable loot",
-      "text": "Attachments, and lots of ammo, parts and ingots. A gun and data chips every time. Usually a health vial, and sometimes an amber vial, blood packs, a flare gun, RIG Hazard armour or C4 charges."
+      "item1": "tacz:modern_kinetic_gun{GunId:\"abza:gila\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+      "item2": "abza:health_vial_t3",
+      "item3": "abza:amber_vial",
+      "item4": "dyairdrop:flaregun3",
+      "item5": "lrtactical:consumable{ConsumableId:\"abza:blood_pack\"}",
+      "item6": "superbwarfare:ancient_cpu",
+      "item7": "lrtactical:throwable{ThrowableId:\"lrtactical:c4\"}",
+      "item8": "trol_armor:rigmk_1_chestplate",
+      "item9": "tacz:attachment{AttachmentId:\"abza:t3_bipod\"}",
+      "item10": "tacz:ammo{AmmoId:\"abza:badlands_rifle\"}",
+      "item11": "mekanism:advanced_control_circuit",
+      "item12": "mekanism:ingot_refined_glowstone",
+      "text": "$(item)Attachments$(), and lots of $(item)ammo$(), $(item)parts$() and $(item)ingots$(). A $(item)gun$() and $(item)data chips$() every time. Usually a $(item)health vial$(), and sometimes an $(item)amber vial$(), $(item)blood packs$(), a $(item)flare gun$(), $(item)RIG Hazard armour$() or $(item)C4 charges$()."
     }
   ]
 }

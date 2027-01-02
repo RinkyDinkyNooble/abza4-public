@@ -7,7 +7,7 @@
     }
   },
   "gasInput": {
-    "amount": 4,
+    "amount": 1,
     "gas": "mekanism:antimatter"
   },
   "output": {

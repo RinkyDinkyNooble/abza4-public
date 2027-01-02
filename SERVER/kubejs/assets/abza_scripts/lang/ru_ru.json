@@ -27,6 +27,7 @@
   "title.abza.boss_t2": "Они почувствовали",
   "title.abza.boss_t3": "Стадо вырвалось",
   "tooltip.abza.armour.fall_damage": "+%s к безопасной высоте падения",
+  "tooltip.abza.attachment.final_boss": "Выпадает из финального босса тира %s",
   "tooltip.abza.gun.aiming": "в прицеле",
   "tooltip.abza.gun.any_range": "на любой дистанции",
   "tooltip.abza.gun.armour_piercing": "Бронепробитие",

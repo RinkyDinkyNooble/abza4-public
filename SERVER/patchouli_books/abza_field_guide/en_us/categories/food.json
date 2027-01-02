@@ -1,0 +1,6 @@
+{
+  "name": "Tier 1 food",
+  "description": "Food you find on the Plains, and what it gives you.",
+  "icon": "farmersdelight:hamburger",
+  "sortnum": 4
+}

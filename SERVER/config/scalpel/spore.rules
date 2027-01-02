@@ -139,6 +139,7 @@ remove recipe spore:zoaholic
 
 # Recipes that take specimens, and what only they used
 remove recipe spore:biomass
+remove recipe spore:tumor
 remove recipe farmersdelight:organic_compost_from_body_parts
 remove recipe spore:dense_muscle
 remove recipe spore:dense_muscle_from_biomass

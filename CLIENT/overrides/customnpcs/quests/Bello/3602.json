@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Parts for the Corps",
-    "Text": "Major Bello needs two large motors for the Corps' heavy lifters.",
+    "Text": "Major Bello needs two large motors for the Corps' heavy lifters.
+
+Difficulty: Medium (Tier 3)",
     "CompleteText": "Good motors. You built these? (He looks at you differently.) You could fly, you know. If you wanted.",
     "CompleterNpc": "Bello",
     "NextQuestId": -1,

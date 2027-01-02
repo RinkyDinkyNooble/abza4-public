@@ -1,0 +1,19 @@
+{
+  "abza.ammo.eden_heavy.name": "Munición pesada de nivel 6",
+  "abza.ammo.eden_pistol.name": "Munición de pistola de nivel 6",
+  "abza.ammo.eden_rifle.name": "Munición de fusil de nivel 6",
+  "abza.ammo.eden_rocket.name": "Cohete de nivel 6",
+  "abza.ammo.eden_shell.name": "Munición de escopeta de nivel 6",
+  "abza.attachment.legend_stock.name": "Culata de flor cadáver",
+  "abza.attachment.t6_grip.name": "Empuñadura de hiedra",
+  "abza.attachment.t6_mag.name": "Cargador de cabeza de amapola",
+  "abza.attachment.t6_scope.name": "Mira de planta odre",
+  "abza.attachment.t6_stock.name": "Culata de tejo",
+  "abza.gun.bramble.name": "Bramble",
+  "abza.gun.foxglove.name": "Foxglove",
+  "abza.gun.hemlock.name": "Hemlock",
+  "abza.gun.hogweed.name": "Hogweed",
+  "abza.gun.mandrake.name": "Mandrake",
+  "abza.gun.nettle.name": "Nettle",
+  "abza.gun.wolfsbane.name": "Wolfsbane"
+}

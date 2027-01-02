@@ -1,0 +1,20 @@
+{
+  "type": "mekanism:reaction",
+  "duration": 100,
+  "itemInput": {
+    "ingredient": {
+      "item": "abza:larval_crystal"
+    }
+  },
+  "fluidInput": {
+    "amount": 100,
+    "tag": "minecraft:water"
+  },
+  "gasInput": {
+    "amount": 50,
+    "gas": "mekanism:nuclear_waste"
+  },
+  "itemOutput": {
+    "item": "abza:irradiated_larvae"
+  }
+}

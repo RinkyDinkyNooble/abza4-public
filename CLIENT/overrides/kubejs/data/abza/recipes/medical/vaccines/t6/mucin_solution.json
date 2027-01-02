@@ -1,0 +1,17 @@
+{
+  "type": "mekanism:dissolution",
+  "itemInput": {
+    "ingredient": {
+      "item": "abza:ground_stomach"
+    }
+  },
+  "gasInput": {
+    "amount": 1,
+    "gas": "mekanism:hydrogen_chloride"
+  },
+  "output": {
+    "chemicalType": "gas",
+    "amount": 200,
+    "gas": "crafttweaker:mucin_solution"
+  }
+}

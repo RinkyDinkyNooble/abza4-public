@@ -10,29 +10,38 @@
       "scale": 0.836,
       "offset": -0.01,
       "name": "Flesh Incubator Embryo Phase",
-      "text": "A Tier 6 mini-boss. 1536 health, 5 armour."
+      "text": "A Tier 6 mini-boss. $(num)1536$() health, $(num)5$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)Appears on the surface near you, with a sound. The next one is at least 2,000 blocks away.$(li)Never appears within 80 blocks of your bed.$(li)After you kill one, none appears for 15 minutes."
+      "text": "$(li)Appears on the surface near you, with a sound. The next one is at least $(num)2,000$() blocks away.$(li)Never appears within $(num)80$() blocks of your bed.$(li)After you kill one, none appears for $(num)15$() minutes."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Doesn't move or attack. Every 70 seconds it sends out 2 creatures, up to 8 at a time.$(li)Hurting it turns every creature within 64 blocks on you."
+      "text": "$(li)Doesn't move or attack. Every $(num)70$() seconds it sends out $(num)2$() creatures, up to $(num)8$() at a time.$(li)Hurting it turns every creature within $(num)64$() blocks on you.$(li)Under three quarters of its health it calls up to $(num)6$() more and makes your view sway. Stay more than $(num)24$() blocks away and it does neither."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Under three quarters of its health it calls up to 6 more and makes your view sway. Stay more than 24 blocks away and it does neither.$(li)Flesh spreads from it until you kill it, and turns most blocks, chests too. Iron, copper and terracotta are safe."
+      "text": "$(li)Flesh spreads from it until you kill it, and turns most blocks, chests too. Iron, copper and terracotta are safe.$(li)Flesh that is already there stays. Fire next to it burns it away.$(li)After about $(num)8$() minutes it grows into a $(l:creatures/plaqueincubatorone)$(mob)Flesh Incubator Biogenesis Phase$().$(li)Kind: Growth."
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)Flesh that is already there stays. Fire next to it burns it away.$(li)After about 8 minutes it grows into a $(l:creatures/plaqueincubatorone)Flesh Incubator Biogenesis Phase$().$(li)Kind: Growth.$(li)Takes 75% more damage from machine guns and explosives."
+      "text": "$(li)Takes $(num)75%$() more damage from machine guns and $(item)explosives$().$(li)Takes $(num)60%$() less damage from pistols, submachine guns and sniper rifles."
     },
     {
-      "type": "patchouli:text",
-      "text": "$(li)Takes 60% less damage from pistols, submachine guns and sniper rifles."
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_flesh_that_hates:mutated_flesh",
+      "item2": "the_flesh_that_hates:piece_of_flesh",
+      "item3": "abza:health_vial_t6",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:eden_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:eden_rifle\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:eden_shell\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:eden_heavy\"}",
+      "text": "$(li)Every time: $(item)Mutated Flesh$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)Piece of Flesh$().$(li)Sometimes: $(item)Tier 6 Health Vial$().$(li)Rarely: $(item)Amber Vial$()."
     }
   ]
 }

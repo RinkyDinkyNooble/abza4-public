@@ -1,6 +1,6 @@
 {
   "name": "Charging station",
-  "icon": "minecraft:chest",
+  "icon": "superbwarfare:container{BlockEntityTag:{EntityType:\"superbwarfare:sodayo_pick_up\",id:\"superbwarfare:container\"}}",
   "category": "patchouli:buildings",
   "sortnum": 5,
   "pages": [
@@ -11,17 +11,18 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Common beside Tier 1 highways."
+      "text": "$(num)1x1$() chunk building. Common beside Tier 1 highways."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)2 to 3 zombies."
+      "text": "$(li)$(num)2$() to $(num)3$() zombies."
     },
     {
-      "type": "patchouli:text",
+      "type": "patchouli:icons_1",
       "title": "Notable loot",
-      "text": "Sometimes a pickup truck."
+      "item1": "superbwarfare:container{BlockEntityTag:{EntityType:\"superbwarfare:sodayo_pick_up\",id:\"superbwarfare:container\"}}",
+      "text": "Sometimes a $(item)pickup truck$()."
     }
   ]
 }

@@ -11,17 +11,18 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x2 chunk building. Common in the Moon's bases."
+      "text": "$(num)2x2$() chunk building. Common in the Moon's bases."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)2 of the Station Crew."
+      "text": "$(li)$(num)2$() of the Station Crew."
     },
     {
-      "type": "patchouli:text",
+      "type": "patchouli:icons_1",
       "title": "Notable loot",
-      "text": "Lots of ice shards."
+      "item1": "ad_astra:ice_shard",
+      "text": "Lots of $(item)ice shards$()."
     }
   ]
 }

@@ -1,0 +1,50 @@
+{
+  "name": "abza.melee.saw_whet.name",
+  "tooltip": "abza.melee.saw_whet.desc",
+  "type": "lrtactical:normal",
+  "base_item": "lrtactical:melee",
+  "data": {
+    "attributes": {
+      "minecraft:generic.attack_damage": 215,
+      "minecraft:generic.movement_speed": {
+        "amount": 0.05,
+        "operation": "percent"
+      }
+    },
+    "draw_time": 10,
+    "put_away_time": 6,
+    "max_durability": 800,
+    "attack": {
+      "attack_left": {
+        "factor": 1.0,
+        "knockback": 0.05,
+        "cooldown": 9,
+        "delay": 3,
+        "hitbox": {
+          "type": "cone",
+          "max_range": 3.25,
+          "max_angle": 36,
+          "exclude_self": true
+        },
+        "durability_damage": 1
+      },
+      "attack_right": {
+        "factor": 1.9,
+        "knockback": 0.15,
+        "cooldown": 24,
+        "delay": 8,
+        "hitbox": {
+          "type": "cone",
+          "max_range": 3.25,
+          "max_angle": 36,
+          "exclude_self": true
+        },
+        "durability_damage": 2,
+        "movement": {
+          "delay": 5,
+          "speed": 0.35
+        }
+      }
+    }
+  }
+}

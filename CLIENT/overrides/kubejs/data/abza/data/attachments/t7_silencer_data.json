@@ -1,0 +1,5 @@
+{
+  "weight": 0.4,
+  "ads": {"multiplier": 1.06},
+  "silence": {"distance_addend": -48, "use_silence_sound": true}
+}

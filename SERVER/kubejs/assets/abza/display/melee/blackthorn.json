@@ -1,0 +1,35 @@
+{
+  "model": "abza:melee/blackthorn_geo",
+  "animation": "abza:melee/blackthorn",
+  "state_machine": "lrtactical:default_melee_state_machine",
+  "texture": "abza:melee/blackthorn",
+  "slot_texture": "abza:melee/slot/blackthorn",
+  "sounds": {
+    "attack_left_hit": "minecraft:entity.player.attack.knockback",
+    "attack_right_hit": "minecraft:entity.iron_golem.attack",
+    "kill": "minecraft:entity.iron_golem.attack",
+    "crit": "minecraft:entity.player.attack.crit"
+  },
+  "transforms": {
+    "thirdperson_righthand": {"rotation": [0, 0, 0], "translation": [0, -3.0, 0.6], "scale": [0.88, 0.88, 0.88]},
+    "thirdperson_lefthand": {"rotation": [0, 0, 0], "translation": [0, -3.0, 0.6], "scale": [0.88, 0.88, 0.88]},
+    "ground": {"rotation": [25, 0, 90], "scale": [0.62, 0.62, 0.62], "translation": [2.76, 1.86, 0.3]},
+    "fixed": {"rotation": [0, 90, 0], "scale": [0.62, 0.62, 0.62], "translation": [0.32, -2.76, -0.29]},
+    "head": {"translation": [0, 6, 0]}
+  },
+  "third_person_animation": {
+    "animation": "abza:melee/blackthorn",
+    "upper": {
+      "idle": "hold",
+      "walk": "walk",
+      "run": "walk",
+      "sprint": "run",
+      "sneak": "hold",
+      "sneak_walk": "walk",
+      "jump": "hold",
+      "fall": "hold",
+      "attack_left": ["sweep_back", "sweep"],
+      "attack_right": "split"
+    }
+  }
+}

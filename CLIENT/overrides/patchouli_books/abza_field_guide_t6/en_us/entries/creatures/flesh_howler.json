@@ -10,17 +10,39 @@
       "scale": 0.702,
       "offset": 0.25,
       "name": "Flesh Howler",
-      "text": "A Tier 6 creature. 428 health, 2 armour."
+      "text": "A Tier 6 creature. $(num)428$() health, $(num)2$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)A grown $(l:creatures/plaqueincubatorone)Flesh Incubator$() sends them out.$(li)A creature that has killed something can merge with two others into a Flesh Howler.$(li)You find it in every $(l:buildings/columns)columned hall$(), and sometimes in an $(l:buildings/obelisk)obelisk$()."
+      "text": "$(li)A grown $(l:creatures/plaqueincubatorone)$(mob)Flesh Incubator$() sends them out.$(li)A creature that has killed something can merge with two others into a $(mob)Flesh Howler$().$(li)You find it in every $(l:buildings/columns)columned hall$(), and sometimes in an $(l:buildings/obelisk)obelisk$()."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
       "text": "$(li)Doesn't attack. It calls up two creatures when it sees you, and two more every minute. Kill it first."
+    },
+    {
+      "type": "patchouli:icons_17",
+      "title": "Drops",
+      "item1": "the_flesh_that_hates:piece_of_flesh",
+      "item2": "the_flesh_that_hates:stomach",
+      "item3": "the_flesh_that_hates:intestines",
+      "item4": "the_flesh_that_hates:liver",
+      "item5": "the_flesh_that_hates:lungs",
+      "item6": "the_flesh_that_hates:spinal_cord",
+      "item7": "the_flesh_that_hates:rotten_eye",
+      "item8": "the_flesh_that_hates:rotten_jaw",
+      "item9": "the_flesh_that_hates:damned_flesh_eye",
+      "item10": "the_flesh_that_hates:nervous_system",
+      "item11": "the_flesh_that_hates:mutant_hand",
+      "item12": "abza:health_vial_t6",
+      "item13": "abza:amber_vial",
+      "item14": "tacz:ammo{AmmoId:\"abza:eden_pistol\"}",
+      "item15": "tacz:ammo{AmmoId:\"abza:eden_rifle\"}",
+      "item16": "tacz:ammo{AmmoId:\"abza:eden_shell\"}",
+      "item17": "tacz:ammo{AmmoId:\"abza:eden_heavy\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Piece of Flesh$().$(li)Sometimes: $(item)Flesh Stomach$().$(li)Rarely: $(item)Tier 6 Health Vial$(), $(item)Amber Vial$() and a specimen."
     }
   ]
 }

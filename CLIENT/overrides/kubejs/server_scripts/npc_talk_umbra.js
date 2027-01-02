@@ -9,6 +9,7 @@
 // pieces  small things dealt to people, by the id of their line: for good, or for a day (fresh)
 // jobs    by name: the id of their first line and quest, who gives them, what a player must have
 // aloud   what is said aloud, by whom and when
+// watch   by place: who of it is asked first when the next horde comes, and the answers' lines
 ABZA_TALK.umbra = {
     people: {
         umbra_door: { open: [170000], back: [170004, 170003], news: [170030, 170031, 170032, 170033], o: [170010, 170011], t: [170010, 170011, 170012, 170013, 170014, 170015, 170017], b: [170010, 170012, 170013, 170014, 170015, 170017], says: ["It's open, it's always open. No, it isn't. I forgot.", "That bunk's made up, if anybody wants it."], suits: ["hire"], places: ["umbra_camp"], skin: "survivor", temper: "host", deal: ["carries", "habit", "grudge", "fresh"], kept: 3 },
@@ -531,5 +532,6 @@ ABZA_TALK.umbra = {
         { places: ["umbra_camp"], lines: [[["umbra_door"], "What's all this fluff?"], [["umbra_hook"], "Stock."]], when: [["lately", "job_umbra_weed", 2]] },
         { places: ["umbra_camp"], lines: [[["umbra_plate"], "This whole table's looking at the floor today."]], when: [["lately", "job_umbra_down", 2]] },
     ],
-    alone: {"umbra_camp": "The hall's empty, and every lamp is on. You leave it on the bottom bunk. The bunk's been made."}
+    alone: {"umbra_camp": "The hall's empty, and every lamp is on. You leave it on the bottom bunk. The bunk's been made."},
+    watch: {}
 }

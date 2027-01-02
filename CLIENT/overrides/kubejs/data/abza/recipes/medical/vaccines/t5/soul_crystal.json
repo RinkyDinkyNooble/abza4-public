@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crystallizing",
+  "chemicalType": "slurry",
+  "input": {
+    "amount": 200,
+    "slurry": "crafttweaker:clean_soul"
+  },
+  "output": {
+    "item": "abza:soul_crystal"
+  }
+}

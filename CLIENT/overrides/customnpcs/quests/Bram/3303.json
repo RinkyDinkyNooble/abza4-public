@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "A data chip",
-    "Text": "Bram wants to see what's on an Epic Data Chip.",
+    "Text": "Bram wants to see what's on an Epic Data Chip.
+
+Difficulty: Medium (Tier 3)",
     "CompleteText": "Core readings, all pointing one way. Out, past the planets. Someone drew a line on a star chart and underlined it twice.",
     "CompleterNpc": "Bram",
     "NextQuestId": -1,

@@ -1,0 +1,19 @@
+{
+  "abza.ammo.snow_heavy.name": "T2重型弹",
+  "abza.ammo.snow_pistol.name": "T2手枪弹",
+  "abza.ammo.snow_rifle.name": "T2步枪弹",
+  "abza.ammo.snow_rocket.name": "T2火箭弹",
+  "abza.ammo.snow_shell.name": "T2霰弹",
+  "abza.attachment.legend_grip.name": "首登握把",
+  "abza.attachment.t2_brake.name": "冰锥制退器",
+  "abza.attachment.t2_laser.name": "头灯激光指示器",
+  "abza.attachment.t2_scope.name": "望远镜瞄准镜",
+  "abza.attachment.t2_stock.name": "雪鞋枪托",
+  "abza.gun.alpenstock.name": "Alpenstock",
+  "abza.gun.avalanche.name": "Avalanche",
+  "abza.gun.crampon.name": "Crampon",
+  "abza.gun.crosscut.name": "Crosscut",
+  "abza.gun.peavey.name": "Peavey",
+  "abza.gun.piton.name": "Piton",
+  "abza.gun.snowplough.name": "Snowplough"
+}

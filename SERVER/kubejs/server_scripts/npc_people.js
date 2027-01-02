@@ -10,6 +10,7 @@
 // ABZA_NPC_GROUPS: each group's people
 // ABZA_NPC_GIVEN: the group an NPC placed without /spawnNPC's people is given from, by its dialogs, or by its
 // lines when it has no dialogs
+// ABZA_NPC_TAKES: by their lines, the quest every NPC with them takes in once it is done (npc_talk.js)
 // ABZA_TALK_PLACES: the places people stand in: what a quest log calls them, their tier, whether they stand once in
 //   a world; how their people are known (spot: by the unique place they stand in; lines, markets: by their own;
 //   cast: the named characters; dimension); the jobs open at a time, the days from one done to the next
@@ -35,6 +36,7 @@ const ABZA_NPC_GIVEN = {
     dialogs: { survivor: "survivor", survivor_t2: "survivor_t2", survivor_t3: "survivor_t3", crew: "station", camp: "camp" },
     lines: { survivor: "survivor", survivor_t2: "survivor_t2", survivor_t3: "survivor_t3", prospero: "prospero", crew: "crew" },
 }
+const ABZA_NPC_TAKES = { survivor: 1401, survivor_t2: 2401, survivor_t3: 3401 }
 const ABZA_TALK_PLACES = {
     prospero: { name: "Prospero", tier: 1, once: true, lines: ["prospero"], cast: ["ines", "ruth", "teddy", "bram"], jobs: 3, rest: 2 },
     t1_holdout: { name: "a holdout", tier: 1, lines: ["survivor"] },

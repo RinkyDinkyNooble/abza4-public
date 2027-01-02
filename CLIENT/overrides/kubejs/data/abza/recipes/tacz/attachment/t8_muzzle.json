@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PRP",
+    "FTF",
+    "MMM"
+  ],
+  "key": {
+    "P": {
+      "item": "superbwarfare:superb_material_pack"
+    },
+    "R": {
+      "item": "spore:living_core"
+    },
+    "F": {
+      "item": "spore:mutated_fiber"
+    },
+    "T": {
+      "item": "superbwarfare:crystal_barrel"
+    },
+    "M": {
+      "item": "spore:armor_fragment"
+    }
+  },
+  "result": {
+    "item": "tacz:attachment",
+    "nbt": "{AttachmentId:\"abza:t8_muzzle\"}"
+  }
+}

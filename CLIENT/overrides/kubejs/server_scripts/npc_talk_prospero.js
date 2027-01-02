@@ -9,6 +9,7 @@
 // pieces  small things dealt to people, by the id of their line: for good, or for a day (fresh)
 // jobs    by name: the id of their first line and quest, who gives them, what a player must have
 // aloud   what is said aloud, by whom and when
+// watch   by place: who of it is asked first when the next horde comes, and the answers' lines
 ABZA_TALK.prospero = {
     people: {
         salt_seller: { open: [11000], trades: 11001, waits: 11002, back: [11003], o: [11006, 11009], t: [11006, 111012], b: [11006, 11010, 111012], says: ["I'm giving it back. It's just slow."], suits: ["shop", "guard", "talk"], temper: "confessor", kept: 3 },
@@ -403,6 +404,12 @@ ABZA_TALK.prospero = {
         111815: { of: "bunker_list", kind: "ask", ask: "When did the last one come?", say: "They're very busy. (They're dusting the plant, one leaf at a time.) We're essential, you know. It was in writing.", until: 111816, then: [111816], root: 111814 },
         111816: { of: "bunker_list", kind: "ask", ask: "I'll put in a word.", say: "Would you? Say it's all in order. Say we're all still here.", root: 111814 },
         111830: { of: "bunker_list", kind: "news", say: "Did you put in that word? No, there's no hurry. They'll have a great deal on.", when: [["read", 111816]] },
+        117960: { kind: "watch", ask: "When's the next horde?", say: "You're asking me now? (They point past you with their chin.) Get a wall behind you.", when: [["horde", -1, -1]] },
+        117961: { kind: "watch", ask: "When's the next horde?", say: "Tonight, at midnight. They come for you, wherever you are. So I'd like to know where you'll be.", when: [["horde", 0, 0]] },
+        117962: { kind: "watch", ask: "When's the next horde?", say: "Not tonight. Tomorrow night. That's a day to find somewhere with a door that shuts.", when: [["horde", 1, 1]] },
+        117963: { kind: "watch", ask: "When's the next horde?", say: "Tonight's all right, and tomorrow night. It's the one after you want to be indoors for.", when: [["horde", 2, 2]] },
+        117964: { kind: "watch", ask: "When's the next horde?", say: "Three nights off, with this one. It's every fourth they come. I've kept count for you, somebody had to.", when: [["horde", 3, 3]] },
+        117965: { kind: "watch", ask: "When's the next horde?", say: "Not for days. You'd see us stacking desks against the windows, if it was close.", when: [["horde", 4, 99]] },
         118000: { kind: "piece", ask: "Are you from the city?", say: "Four streets from a museum. School parties all week. Quiet on Sundays." },
         118004: { kind: "piece", ask: "Is it far, your old place?", say: "Twenty minutes. I've not been to look." },
         118008: { kind: "piece", ask: "What floor were you on?", say: "Ground. You could hear the lift making its mind up." },
@@ -791,5 +798,6 @@ ABZA_TALK.prospero = {
         { places: ["t1_bunker"], lines: [[["bunker_list"], "Any post?"], [["bunker_stamp"], "No."], [["bunker_list"], "Splendid. Then we're up to date."]], when: [["hours", 5, 14]] },
         { places: ["t1_bunker"], lines: [[["bunker_line"], "It was the same night. It was the one night."], [["bunker_mice"], "What did you say?"]], when: [["read", 111735]] },
     ],
-    alone: {"prospero": "Nobody's left aboard. The light's still on. You leave it on the chart table, where they'll look first."}
+    alone: {"prospero": "Nobody's left aboard. The light's still on. You leave it on the chart table, where they'll look first."},
+    watch: {"t1_holdout": {"who": [], "lines": [117960, 117961, 117962, 117963, 117964, 117965]}}
 }

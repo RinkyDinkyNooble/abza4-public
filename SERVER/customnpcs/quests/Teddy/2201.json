@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Bounty: an Infected Brain",
-    "Text": "Teddy pays for an Infected Brain, from the Snow's bosses. Bring him one on Prospero.",
+    "Text": "Teddy pays for an Infected Brain, from the Snow's bosses. Bring him one on Prospero.
+
+Difficulty: Hard (Tier 2)",
     "CompleteText": "A heavy thinker. Pleasure doing business.",
     "CompleterNpc": "Teddy",
     "NextQuestId": -1,
@@ -25,7 +27,7 @@
     "QuestCommand": "",
     "RandomReward": 0b,
     "QuestCompletion": 0,
-    "QuestRepeat": 1,
+    "QuestRepeat": 0,
     "QuestFactionPoints": {
         "OptionFactions1": -1,
         "OptionFaction1Points": 0,

@@ -14,8 +14,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 77.58d
-			x: 33.25d
+			width: 89.83d
+			x: 38.5d
 			y: -5.25d
 		}
 		{
@@ -25,8 +25,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 77.58d
-			x: 33.25d
+			width: 89.83d
+			x: 38.5d
 			y: 0.0d
 		}
 		{
@@ -36,8 +36,8 @@
 			image: "abza:textures/quests/track.png"
 			order: -1
 			rotation: 0.0d
-			width: 77.58d
-			x: 33.25d
+			width: 89.83d
+			x: 38.5d
 			y: 5.25d
 		}
 		{
@@ -59,7 +59,7 @@
 			order: -1
 			rotation: 0.0d
 			width: 0.14d
-			x: 66.5d
+			x: 77.0d
 			y: 0.0d
 		}
 		{
@@ -67,7 +67,7 @@
 			image: "abza:textures/quests/ores_t3.png"
 			rotation: 0.0d
 			width: 7.0d
-			x: 33.25d
+			x: 38.5d
 			y: 10.8d
 		}
 	]
@@ -135,7 +135,7 @@
 				}
 			]
 			title: "The Badlands' Ores"
-			x: 6.05d
+			x: 6.42d
 			y: -5.25d
 		}
 		{
@@ -150,7 +150,7 @@
 				}
 			]
 			title: "Atomic Alloy"
-			x: 12.09d
+			x: 12.83d
 			y: -5.25d
 		}
 		{
@@ -165,7 +165,7 @@
 				}
 			]
 			title: "Elite Control Circuit"
-			x: 18.14d
+			x: 19.25d
 			y: -5.25d
 		}
 		{
@@ -180,7 +180,7 @@
 				}
 			]
 			title: "Hydrogen Chloride"
-			x: 24.18d
+			x: 25.67d
 			y: -5.25d
 		}
 		{
@@ -203,7 +203,7 @@
 				}
 			]
 			title: "Chemical Injection Chamber"
-			x: 30.23d
+			x: 32.08d
 			y: -5.25d
 		}
 		{
@@ -229,7 +229,28 @@
 				}
 			]
 			title: "Shards: Ore Stage 3"
-			x: 36.27d
+			x: 38.5d
+			y: -5.25d
+		}
+		{
+			dependencies: [
+				"538730CFCC1D4D1F"
+			]
+			description: [
+				"The &eCooling Balm&r and the &evaccine&r need it, and so do the planets' ores."
+			]
+			icon: "mekanism:chemical_crystallizer"
+			id: "2E0C5D288610BDEA"
+			shape: "gear"
+			tasks: [
+				{
+					id: "335732C9083E3B48"
+					item: "mekanism:chemical_crystallizer"
+					type: "item"
+				}
+			]
+			title: "Chemical Crystallizer"
+			x: 44.92d
 			y: -5.25d
 		}
 		{
@@ -252,12 +273,12 @@
 				}
 			]
 			title: "Digital Miner"
-			x: 42.32d
+			x: 51.33d
 			y: -5.25d
 		}
 		{
 			description: [
-				"Every Tier 3 gun and vehicle needs some."
+				"Every Tier 3 gun and tank needs some, and every attachment &etwo&r."
 			]
 			icon: "superbwarfare:epic_material_pack"
 			id: "4D51FB4A634FF567"
@@ -270,7 +291,7 @@
 				}
 			]
 			title: "Tier 3 Material Pack"
-			x: 48.36d
+			x: 57.75d
 			y: -5.25d
 		}
 		{
@@ -294,7 +315,7 @@
 				}
 			]
 			title: "QIO"
-			x: 54.41d
+			x: 64.17d
 			y: -5.25d
 		}
 		{
@@ -318,7 +339,7 @@
 				}
 			]
 			title: "QIO Drive"
-			x: 60.45d
+			x: 70.58d
 			y: -5.25d
 		}
 		{
@@ -338,7 +359,7 @@
 				}
 			]
 			title: "Evaporation Plant"
-			x: 5.54d
+			x: 5.92d
 			y: 0.0d
 		}
 		{
@@ -353,7 +374,7 @@
 				}
 			]
 			title: "Sulfuric Acid"
-			x: 11.08d
+			x: 11.85d
 			y: 0.0d
 		}
 		{
@@ -376,7 +397,30 @@
 				}
 			]
 			title: "Heat Generator"
-			x: 16.62d
+			x: 17.77d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7DF6F00B86F879E4"
+			]
+			description: [
+				"&e100 FE/t&r at noon without any fuel, and nothing at night."
+			]
+			icon: "mekanismgenerators:solar_generator"
+			id: "605112442C782F33"
+			optional: true
+			shape: "gear"
+			size: 0.75d
+			tasks: [
+				{
+					id: "46116D9FC536B318"
+					item: "mekanismgenerators:solar_generator"
+					type: "item"
+				}
+			]
+			title: "Solar Generator"
+			x: 23.69d
 			y: 0.0d
 		}
 		{
@@ -397,7 +441,7 @@
 				}
 			]
 			title: "Hydrofluoric Acid"
-			x: 22.17d
+			x: 29.62d
 			y: 0.0d
 		}
 		{
@@ -415,7 +459,7 @@
 				}
 			]
 			title: "Fissile Fuel"
-			x: 27.71d
+			x: 35.54d
 			y: 0.0d
 		}
 		{
@@ -436,7 +480,7 @@
 				}
 			]
 			title: "Fission Reactor"
-			x: 33.25d
+			x: 41.46d
 			y: 0.0d
 		}
 		{
@@ -454,7 +498,7 @@
 				}
 			]
 			title: "Turbine"
-			x: 38.79d
+			x: 47.38d
 			y: 0.0d
 		}
 		{
@@ -474,12 +518,14 @@
 				}
 			]
 			title: "Reactor Safety"
-			x: 44.33d
+			x: 53.31d
 			y: 0.0d
 		}
 		{
 			description: [
 				"Made from the reactor's &enuclear waste&r. All of &eQIO&r needs it."
+				""
+				"&aKeep the waste you don't need.&r One pellet of Tier 8's &eantimatter&r takes &c10,000 buckets&r of it."
 			]
 			icon: "mekanism:pellet_polonium"
 			id: "42DEDA1ADFAD67F9"
@@ -492,7 +538,7 @@
 				}
 			]
 			title: "Polonium"
-			x: 49.88d
+			x: 59.23d
 			y: 0.0d
 		}
 		{
@@ -509,7 +555,7 @@
 				}
 			]
 			title: "Elite Energy Cube"
-			x: 55.42d
+			x: 65.15d
 			y: 0.0d
 		}
 		{
@@ -529,7 +575,7 @@
 				}
 			]
 			title: "Induction Matrix"
-			x: 60.96d
+			x: 71.08d
 			y: 0.0d
 		}
 		{
@@ -556,7 +602,7 @@
 		}
 		{
 			description: [
-				"&eRuth&r, &eBram&r and &eMajor Bello&r each want something. They ask when you talk to them."
+				"&eRuth&r and &eBram&r ask once their Tier 1 orders are done, &eMajor Bello&r once his first two jobs are."
 			]
 			icon: "minecraft:writable_book"
 			id: "2D2011BA66F2FC15"
@@ -767,23 +813,21 @@
 		}
 		{
 			description: [
-				"&eLaunchers&r do more damage to big creatures and ones that never move."
-				""
 				"The &eTier 3 Field Guide&r shows what does more and less damage to each creature here."
 				""
-				"&ePistols&r: Timeless .50 Z-Type, B93R, Sidewinder"
-				"&eSubmachine guns&r: HK-MP5A5"
-				"&eRifles&r: FN FAL Battle Rifle, HK G3 Battle rifle, MK14 EBR, M16A4 Service Rifle"
+				"&ePistols&r: Sidewinder"
+				"&eSubmachine guns&r: Roadrunner"
+				"&eRifles&r: Coyote"
 				"&eShotguns&r: Javelina"
 				"&eSniper rifles&r: Pronghorn"
-				"&eMachine guns&r: FN EVOLYS Machine Gun"
-				"&eLaunchers&r: M320 Grenade Launcher, RPG-7"
+				"&eMachine guns&r: Bighorn"
+				"&eLaunchers&r: Gila"
 			]
 			icon: {
 				id: "tacz:modern_kinetic_gun"
 				Count: 1b
 				tag: {
-					GunId: "tacz:fn_fal"
+					GunId: "abza:coyote"
 				}
 			}
 			id: "1569B72AC00DC5CB"
@@ -796,7 +840,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:timeless50"
+							GunId: "abza:sidewinder"
 						}
 					}
 					id: "70AE50525971B134"
@@ -804,7 +848,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:timeless50\"})nbt(fuzzy:{GunId:\"tacz:b93r\"})nbt(fuzzy:{GunId:\"tacz:hk_mk23\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:sidewinder\"}))"
 						}
 					}
 					title: "A pistol"
@@ -815,7 +859,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:hk_mp5a5"
+							GunId: "abza:roadrunner"
 						}
 					}
 					id: "47F5D598E0078426"
@@ -823,7 +867,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:hk_mp5a5\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:roadrunner\"}))"
 						}
 					}
 					title: "A submachine gun"
@@ -834,7 +878,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:fn_fal"
+							GunId: "abza:coyote"
 						}
 					}
 					id: "7B6E09EDCAF0588E"
@@ -842,7 +886,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:fn_fal\"})nbt(fuzzy:{GunId:\"tacz:hk_g3\"})nbt(fuzzy:{GunId:\"tacz:mk14\"})nbt(fuzzy:{GunId:\"tacz:m16a4\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:coyote\"}))"
 						}
 					}
 					title: "A rifle"
@@ -853,7 +897,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:m1014"
+							GunId: "abza:javelina"
 						}
 					}
 					id: "391499B9CD4A0C52"
@@ -861,7 +905,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m1014\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:javelina\"}))"
 						}
 					}
 					title: "A shotgun"
@@ -872,7 +916,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:m700"
+							GunId: "abza:pronghorn"
 						}
 					}
 					id: "45B7AD0DCEAFAF03"
@@ -880,7 +924,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m700\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:pronghorn\"}))"
 						}
 					}
 					title: "A sniper rifle"
@@ -891,7 +935,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:fn_evolys"
+							GunId: "abza:bighorn"
 						}
 					}
 					id: "10AB88A05ACA6EAE"
@@ -899,7 +943,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:fn_evolys\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:bighorn\"}))"
 						}
 					}
 					title: "A machine gun"
@@ -910,7 +954,7 @@
 						id: "tacz:modern_kinetic_gun"
 						Count: 1b
 						tag: {
-							GunId: "tacz:m320"
+							GunId: "abza:gila"
 						}
 					}
 					id: "7FA4D05A6A264B0A"
@@ -918,7 +962,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						Count: 1b
 						tag: {
-							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"tacz:m320\"})nbt(fuzzy:{GunId:\"tacz:rpg7\"}))"
+							"ftbfiltersystem:filter": "item(tacz:modern_kinetic_gun)or(nbt(fuzzy:{GunId:\"abza:gila\"}))"
 						}
 					}
 					title: "A launcher"
@@ -930,6 +974,186 @@
 			y: 5.25d
 		}
 		{
+			description: [
+				"Made of &egold&r and gunpowder."
+			]
+			icon: {
+				id: "tacz:ammo"
+				Count: 1b
+				tag: {
+					AmmoId: "abza:badlands_rifle"
+				}
+			}
+			id: "4D8E5326A03B4915"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "tacz:ammo"
+						Count: 1b
+						tag: {
+							AmmoId: "abza:badlands_rifle"
+						}
+					}
+					id: "5C3B41952EAFCC46"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:ammo)or(nbt(fuzzy:{AmmoId:\"abza:badlands_pistol\"})nbt(fuzzy:{AmmoId:\"abza:badlands_rifle\"})nbt(fuzzy:{AmmoId:\"abza:badlands_heavy\"})nbt(fuzzy:{AmmoId:\"abza:badlands_shell\"})nbt(fuzzy:{AmmoId:\"abza:badlands_rocket\"}))"
+						}
+					}
+					title: "Any Tier 3 round"
+					type: "item"
+				}
+			]
+			title: "Tier 3 Ammo"
+			x: 35.0d
+			y: 5.25d
+		}
+		{
+			description: [
+				"&eMajor Bello&r sells them."
+			]
+			icon: {
+				id: "tacz:attachment"
+				Count: 1b
+				tag: {
+					AttachmentId: "abza:t3_sight"
+				}
+			}
+			id: "7F7A3587BC29AE01"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t3_sight"
+						}
+					}
+					id: "50C169E374FC3692"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t3_sight\"}))"
+						}
+					}
+					title: "Jackrabbit Sight"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t3_barrel"
+						}
+					}
+					id: "6A83212880B66289"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t3_barrel\"}))"
+						}
+					}
+					title: "Quill Barrel"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t3_mag"
+						}
+					}
+					id: "3B37AE10C8A90441"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t3_mag\"}))"
+						}
+					}
+					title: "Packrat Magazine"
+					type: "item"
+				}
+				{
+					icon: {
+						id: "tacz:attachment"
+						Count: 1b
+						tag: {
+							AttachmentId: "abza:t3_bipod"
+						}
+					}
+					id: "69A41E5614C5FB6A"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(tacz:attachment)or(nbt(fuzzy:{AttachmentId:\"abza:t3_bipod\"}))"
+						}
+					}
+					title: "Mantis Bipod"
+					type: "item"
+				}
+			]
+			title: "Tier 3 Attachments"
+			x: 38.5d
+			y: 5.25d
+		}
+		{
+			description: [
+				"The &eBillhook&r is fast. The &eScythe&r is slow and hits everything in front of you."
+			]
+			icon: {
+				id: "lrtactical:melee"
+				Count: 1b
+				tag: {
+					MeleeWeaponId: "abza:scythe"
+				}
+			}
+			id: "72A44365B24BB981"
+			optional: true
+			shape: "circle"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						id: "lrtactical:melee"
+						Count: 1b
+						tag: {
+							MeleeWeaponId: "abza:scythe"
+						}
+					}
+					id: "36B56EF1F3A24490"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						Count: 1b
+						tag: {
+							"ftbfiltersystem:filter": "item(lrtactical:melee)or(nbt(fuzzy:{MeleeWeaponId:\"abza:billhook\"})nbt(fuzzy:{MeleeWeaponId:\"abza:scythe\"}))"
+						}
+					}
+					title: "Either one"
+					type: "item"
+				}
+			]
+			title: "Tier 3 Melee"
+			x: 42.0d
+			y: 5.25d
+		}
+		{
+			description: [
+				"&eBram&r sells it. &cNobody can make one.&r"
+			]
 			icon: {
 				id: "grapplemod:grapplinghook"
 				Count: 1b
@@ -963,7 +1187,7 @@
 				}
 			]
 			title: "A Rocket Grappling Hook"
-			x: 35.0d
+			x: 45.5d
 			y: 5.25d
 		}
 		{
@@ -997,12 +1221,14 @@
 				}
 			]
 			title: "A Tier 3 Vehicle"
-			x: 38.5d
+			x: 49.0d
 			y: 5.25d
 		}
 		{
 			description: [
-				"The Badlands' final boss: &e+15 max health&r for everyone who deals a tenth of its health."
+				"The Badlands' final boss: &e+15 max health&r for everyone who deals a tenth of its health, and the &eDiamondback Silencer&r, which &enobody sells or makes&r."
+				""
+				"It's in every &eagri-biotech dome&r, one of the buildings of the Badlands' cities."
 			]
 			icon: "entomophobia:myiatic_cow_spawn"
 			id: "0A030F0CFA8F64E6"
@@ -1019,7 +1245,7 @@
 				}
 			]
 			title: "The Myiatic Cow"
-			x: 42.0d
+			x: 52.5d
 			y: 5.25d
 		}
 		{
@@ -1047,7 +1273,7 @@
 				}
 			]
 			title: "Large Shells and Missiles"
-			x: 45.5d
+			x: 56.0d
 			y: 5.25d
 		}
 		{
@@ -1065,7 +1291,7 @@
 				}
 			]
 			title: "Rocket Workbench"
-			x: 49.0d
+			x: 59.5d
 			y: 5.25d
 		}
 		{
@@ -1083,7 +1309,7 @@
 				}
 			]
 			title: "Liquid Oxygen"
-			x: 52.5d
+			x: 63.0d
 			y: 5.25d
 		}
 		{
@@ -1121,7 +1347,7 @@
 				}
 			]
 			title: "Space Suit"
-			x: 56.0d
+			x: 66.5d
 			y: 5.25d
 		}
 		{
@@ -1143,7 +1369,7 @@
 				}
 			]
 			title: "Level 1 Rocket"
-			x: 59.5d
+			x: 70.0d
 			y: 5.25d
 		}
 		{
@@ -1162,12 +1388,20 @@
 				}
 			]
 			title: "Rocket Fuel"
-			x: 63.0d
+			x: 73.5d
 			y: 5.25d
 		}
 		{
 			description: [
 				"Ends &cBrood Fever&r in the Badlands for you, &afor good&r."
+				""
+				"&eBrood Larvae&r, the antigen: from Bottled Corpsedew, dropped by &emini-bosses&r"
+				"&eChitosan&r: from Lustrous Tissue"
+				"&eSilk Fibroin&r: from String"
+				""
+				"It takes &enuclear waste&r too: keep some of the reactor's."
+				""
+				"&eRuth&r, on Prospero, wants to see the antigen before you use it."
 			]
 			icon: "abza:vaccine_t3"
 			id: "47A4227B7964D3EC"
@@ -1181,7 +1415,7 @@
 				}
 			]
 			title: "Brood Fever Vaccine"
-			x: 66.5d
+			x: 77.0d
 			y: 0.0d
 		}
 	]

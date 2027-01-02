@@ -3,9 +3,11 @@
     "ModRev": 18,
     "Type": 2,
     "Title": "Thin them out",
-    "Text": "Raiders have been taking from the Survivors. Kill five of them.",
-    "CompleteText": "",
-    "CompleterNpc": "",
+    "Text": "Raiders have been taking from the Survivors. Kill five of them, then tell any Survivor in the Plains.
+
+Difficulty: Medium (Tier 1)",
+    "CompleteText": "It's gone quiet out there. We'll try for water tonight. (They hand you a folded note.) Everyone put something in.",
+    "CompleterNpc": "a Survivor",
     "NextQuestId": -1,
     "RewardExp": 0,
     "Rewards": {
@@ -19,8 +21,8 @@
     },
     "QuestCommand": "",
     "RandomReward": 0b,
-    "QuestCompletion": 1,
-    "QuestRepeat": 1,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
     "QuestFactionPoints": {
         "OptionFactions1": 1,
         "OptionFaction1Points": 50,

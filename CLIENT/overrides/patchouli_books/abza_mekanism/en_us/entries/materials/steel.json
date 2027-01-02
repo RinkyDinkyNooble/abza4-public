@@ -1,0 +1,61 @@
+{
+  "name": "Steel",
+  "icon": "mekanism:ingot_steel",
+  "category": "patchouli:materials",
+  "sortnum": 3,
+  "extra_recipe_mappings": {
+    "mekanism:enriched_iron": 1,
+    "mekanism:dust_steel": 2,
+    "mekanism:ingot_steel": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_9c1e18",
+      "anchor": "glance",
+      "title": "Steel Ingot",
+      "item1": "minecraft:iron_ingot",
+      "image1": "abza:textures/book/mek_infuse_carbon.png",
+      "amount1": "10",
+      "tip1": "10 mB Carbon",
+      "item2": "mekanism:metallurgic_infuser",
+      "item3": "mekanism:enriched_iron",
+      "text1": "$(l:machines/metallurgic_infuser)Metallurgic Infuser$(): $(l:materials/steel#enriched_iron)Enriched Iron$()",
+      "item4": "mekanism:enriched_iron",
+      "image2": "abza:textures/book/mek_infuse_carbon.png",
+      "amount2": "10",
+      "tip2": "10 mB Carbon",
+      "item5": "mekanism:metallurgic_infuser",
+      "item6": "mekanism:dust_steel",
+      "text2": "$(l:machines/metallurgic_infuser)Metallurgic Infuser$(): $(l:materials/steel#dust_steel)Steel Dust$()",
+      "item7": "mekanism:dust_steel",
+      "item8": "mekanism:energized_smelter",
+      "item9": "mekanism:ingot_steel",
+      "text3": "$(l:machines/energized_smelter)Smelter$(): $(item)Steel Ingot$()",
+      "text4": "From Tier 1 on.$(br2)Two coal a steel ingot, or a quarter of an $(item)Enriched Carbon$()."
+    },
+    {
+      "type": "patchouli:step_4c7e16",
+      "anchor": "enriched_iron",
+      "title": "Enriched Iron",
+      "item1": "minecraft:iron_ingot",
+      "image1": "abza:textures/book/mek_infuse_carbon.png",
+      "amount1": "10",
+      "tip1": "10 mB Carbon",
+      "item2": "mekanism:metallurgic_infuser",
+      "item3": "mekanism:enriched_iron",
+      "text1": "$(l)Needs$() $(l:ores/two#glance)Iron Ingot$(), $(num)10 mB$() $(l:materials/infusing)Carbon$()$(br)$(l)In$() the $(l:machines/metallurgic_infuser)Metallurgic Infuser$(), Tier 1$(br)$(l)Gives$() $(item)Enriched Iron$()$(br2)$(l)Used for$() $(item)Reactor Glass$()"
+    },
+    {
+      "type": "patchouli:step_4c7e16",
+      "anchor": "dust_steel",
+      "title": "Steel Dust",
+      "item1": "mekanism:enriched_iron",
+      "image1": "abza:textures/book/mek_infuse_carbon.png",
+      "amount1": "10",
+      "tip1": "10 mB Carbon",
+      "item2": "mekanism:metallurgic_infuser",
+      "item3": "mekanism:dust_steel",
+      "text1": "$(l)Needs$() $(l:materials/steel#enriched_iron)Enriched Iron$(), $(num)10 mB$() $(l:materials/infusing)Carbon$()$(br)$(l)In$() the $(l:machines/metallurgic_infuser)Metallurgic Infuser$(), Tier 1$(br)$(l)Gives$() $(item)Steel Dust$()"
+    }
+  ]
+}

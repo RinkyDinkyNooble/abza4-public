@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "The Badlands' antigen",
-    "Text": "Ruth wants to see the Badlands' antigen, made from a Badlands mini-boss's tissue. Show it to her on Prospero.",
+    "Text": "Ruth wants to see the Badlands' antigen, made from a Badlands mini-boss's tissue. Show it to her on Prospero.
+
+Difficulty: Medium (Tier 3)",
     "CompleteText": "Three regions, three strains. (She lines the vials up.) It adapts. So do we. That's the only race that matters.",
     "CompleterNpc": "Ruth",
     "NextQuestId": -1,

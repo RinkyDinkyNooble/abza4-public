@@ -1,0 +1,43 @@
+{
+  "name": "Level 3 rocket fuel",
+  "icon": "abza:textures/book/mek_fluid_lithium.png",
+  "category": "patchouli:space",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:flow_2e930c",
+      "anchor": "glance",
+      "title": "Level 3 rocket fuel",
+      "image1": "abza:textures/book/mek_fluid_water.png",
+      "amount1": "10",
+      "tip1": "10 mB Water",
+      "item1": "mekanism:thermal_evaporation_controller",
+      "image2": "abza:textures/book/mek_fluid_brine.png",
+      "amount2": "1",
+      "tip2": "1 mB Brine",
+      "text1": "$(l:machines/thermal_evaporation_controller)Evaporation Plant$(): $(l:gases/brine#brine)Brine$()",
+      "image3": "abza:textures/book/mek_fluid_brine.png",
+      "amount3": "10",
+      "tip3": "10 mB Brine",
+      "item2": "mekanism:thermal_evaporation_controller",
+      "image4": "abza:textures/book/mek_fluid_lithium.png",
+      "amount4": "1",
+      "tip4": "1 mB Liquid Lithium",
+      "text2": "$(l:machines/thermal_evaporation_controller)Evaporation Plant$(): $(l:space/level_3#lithium)Liquid Lithium$()",
+      "text3": "From Tier 2 on.$(br2)A launch burns $(num)1$() bucket of Liquid Lithium, made of $(num)100$() buckets of water."
+    },
+    {
+      "type": "patchouli:step_aff51a",
+      "anchor": "lithium",
+      "title": "Liquid Lithium",
+      "image1": "abza:textures/book/mek_fluid_brine.png",
+      "amount1": "10",
+      "tip1": "10 mB Brine",
+      "item1": "mekanism:thermal_evaporation_controller",
+      "image2": "abza:textures/book/mek_fluid_lithium.png",
+      "amount2": "1",
+      "tip2": "1 mB Liquid Lithium",
+      "text1": "$(l)Needs$() $(num)10 mB$() $(l:gases/brine#brine)Brine$()$(br)$(l)In$() the $(l:machines/thermal_evaporation_controller)Thermal Evaporation Plant$(), Tier 2$(br)$(l)Gives$() $(num)1 mB$() $(item)Liquid Lithium$()$(br2)A second evaporation plant, fed by the first. It needs heat too.$(br2)$(l)Used for$() $(l:materials/lithium)Lithium Dust$()"
+    }
+  ]
+}

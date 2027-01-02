@@ -4,9 +4,9 @@
 	#Affects the Injection Rate, Max Temp, and Ignition Temp.
 	energyPerFusionFuel = "10000000"
 	#Peak output for the Solar Generator. Note: It can go higher than this value in some extreme environments.
-	solarGeneration = "50"
+	solarGeneration = "250"
 	#Peak output for the Advanced Solar Generator. Note: It can go higher than this value in some extreme environments.
-	advancedSolarGeneration = "300"
+	advancedSolarGeneration = "2500"
 
 	#Bio Generator Settings
 	[generators.bio_generator]
@@ -39,7 +39,7 @@
 		#Range: > 1
 		ethyleneBurnTicks = 40
 		#Multiplier for calculating the energy density of Ethylene (1 mB Hydrogen + 2 * bioGeneration * densityMultiplier).
-		ethyleneDensityMultiplier = "100"
+		ethyleneDensityMultiplier = "20"
 
 	#Turbine Settings
 	[generators.turbine]

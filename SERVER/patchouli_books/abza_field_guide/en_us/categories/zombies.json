@@ -1,6 +1,6 @@
 {
   "name": "Tier 1 zombies",
-  "description": "Where each one turns up.",
+  "description": "Where each one turns up. A creature killed by an explosion drops nothing, unless it's a boss or a mini-boss. Kill one with a gun of its tier, and its rounds fit that gun.",
   "icon": "infectious:zombie_spawn_egg",
   "sortnum": 3
 }

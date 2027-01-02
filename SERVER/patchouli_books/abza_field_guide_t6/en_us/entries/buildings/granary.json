@@ -1,6 +1,6 @@
 {
   "name": "Granary",
-  "icon": "the_flesh_that_hates:damned_flesh_eye",
+  "icon": "the_flesh_that_hates:nervous_system",
   "category": "patchouli:buildings",
   "sortnum": 6,
   "pages": [
@@ -11,19 +11,20 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x2 chunk building. Uncommon in Eden's cities."
+      "text": "$(num)3x2$() chunk building. Uncommon in Eden's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)2 to 4 creatures."
+      "text": "$(li)$(num)2$() to $(num)4$() creatures."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "the_flesh_that_hates:damned_flesh_eye",
-      "link_recipe": false,
+      "type": "patchouli:icons_3",
       "title": "Notable loot",
-      "text": "Seeds, and lots of food. Sometimes specimens."
+      "item1": "the_flesh_that_hates:nervous_system",
+      "item2": "minecraft:cocoa_beans",
+      "item3": "minecraft:potato",
+      "text": "$(item)Seeds$(), and lots of $(item)food$(). Sometimes $(item)specimens$()."
     }
   ]
 }

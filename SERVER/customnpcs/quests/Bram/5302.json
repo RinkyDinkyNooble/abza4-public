@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "A data chip",
-    "Text": "Bram wants to see what's on a Virtual Data Chip.",
+    "Text": "Bram wants to see what's on a Virtual Data Chip.
+
+Difficulty: Medium (Tier 7)",
     "CompleteText": "Probe survey, Umbra. 'Biomass depleted. Origin of seed traffic: next waypoint.' Then coordinates. Then nothing.",
     "CompleterNpc": "Bram",
     "NextQuestId": -1,

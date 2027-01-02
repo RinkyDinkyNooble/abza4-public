@@ -1,0 +1,16 @@
+{
+  "name": "Speed",
+  "icon": "minecraft:pumpkin_pie",
+  "category": "patchouli:food",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:icons_3",
+      "title": "Speed for 1 minute",
+      "item1": "minecraft:pumpkin_pie",
+      "item2": "farmersdelight:apple_pie",
+      "item3": "farmersdelight:chocolate_pie",
+      "text": "Place one and eat it in bites. Each bite gives Speed and warms you up. From your hand, the $(item)Pumpkin Pie$() gives Speed only once, and a crafted one for $(num)20$() seconds. You can eat them on a full hunger bar."
+    }
+  ]
+}

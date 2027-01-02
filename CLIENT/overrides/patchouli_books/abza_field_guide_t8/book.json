@@ -5,5 +5,10 @@
   "model": "abza:field_guide_t8",
   "show_progress": false,
   "i18n": false,
-  "book_texture": "patchouli:textures/gui/book_red.png"
+  "book_texture": "patchouli:textures/gui/book_red.png",
+  "macros": {
+    "$(item)": "$(#268000)",
+    "$(mob)": "$(#a80014)",
+    "$(num)": "$(#bf13bf)"
+  }
 }

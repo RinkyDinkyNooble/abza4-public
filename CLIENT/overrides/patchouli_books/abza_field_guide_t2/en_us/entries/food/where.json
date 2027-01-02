@@ -1,0 +1,13 @@
+{
+  "name": "Where to look",
+  "icon": "minecraft:chest",
+  "category": "patchouli:food",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Where to look",
+      "text": "These buildings have the most $(item)food$().$(li)$(l:buildings/cafe)Café and diner$()$(li)$(l:buildings/grocery)Grocery$()$(li)$(l:buildings/home_townhouse)Terrace$()$(li)$(l:buildings/office)Office tower$()$(li)$(l:buildings/fishing_harbour)Fishing harbour$()"
+    }
+  ]
+}

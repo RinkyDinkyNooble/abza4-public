@@ -1,0 +1,7 @@
+{
+  "name": "abza.gun.flashpoint.name",
+  "display": "abza:flashpoint_display",
+  "data": "abza:flashpoint_data",
+  "type": "sniper",
+  "sort": 10
+}

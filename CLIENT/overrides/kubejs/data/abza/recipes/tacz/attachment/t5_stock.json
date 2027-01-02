@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "PMP",
+    "FSR",
+    "WWW"
+  ],
+  "key": {
+    "P": {
+      "item": "superbwarfare:legendary_material_pack"
+    },
+    "M": {
+      "item": "ad_astra:ostrum_ingot"
+    },
+    "F": {
+      "item": "ad_astra:ostrum_nugget"
+    },
+    "S": {
+      "item": "superbwarfare:crystal_spring"
+    },
+    "R": {
+      "item": "minecraft:leather"
+    },
+    "W": {
+      "item": "ad_astra:ostrum_plate"
+    }
+  },
+  "result": {
+    "item": "tacz:attachment",
+    "nbt": "{AttachmentId:\"abza:t5_stock\"}"
+  }
+}

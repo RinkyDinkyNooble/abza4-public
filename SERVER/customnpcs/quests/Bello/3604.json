@@ -3,9 +3,11 @@
     "ModRev": 18,
     "Type": 2,
     "Title": "Clear the sites",
-    "Text": "The Garrison still guards Everwell's research sites. Kill eight of them for the Corps.",
-    "CompleteText": "",
-    "CompleterNpc": "",
+    "Text": "The Garrison still guards Everwell's research sites. Kill eight of them for the Corps, then report to Major Bello at the airfield.
+
+Difficulty: Hard (Tier 3)",
+    "CompleteText": "Eight. (He picks up his pen, and doesn't write it down.) The pilots will land easier. Here.",
+    "CompleterNpc": "Bello",
     "NextQuestId": -1,
     "RewardExp": 0,
     "Rewards": {
@@ -19,8 +21,8 @@
     },
     "QuestCommand": "",
     "RandomReward": 0b,
-    "QuestCompletion": 1,
-    "QuestRepeat": 1,
+    "QuestCompletion": 0,
+    "QuestRepeat": 0,
     "QuestFactionPoints": {
         "OptionFactions1": 2,
         "OptionFaction1Points": 50,

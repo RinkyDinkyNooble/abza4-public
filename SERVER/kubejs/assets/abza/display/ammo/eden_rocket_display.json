@@ -1,0 +1,19 @@
+{
+  "slot": "abza:ammo/slot/eden_rocket",
+  "entity": {
+    "model": "abza:ammo_entity/eden_bulb",
+    "texture": "abza:ammo_entity/eden_bulb"
+  },
+  "particle": {
+    "name": "falling_nectar",
+    "delta": [
+      0.05,
+      0.05,
+      0.05
+    ],
+    "speed": 0.01,
+    "life_time": 30,
+    "count": 5
+  },
+  "tracer_color": "#E8F05C"
+}

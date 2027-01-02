@@ -1,13 +1,24 @@
 {
-  "type": "minecraft:crafting_shapeless",
-  "ingredients": [
-    {
-      "item": "phayriosisreborn:empty_syringe"
-    },
-    {
-      "item": "abza:antigen_t5"
-    }
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "BSC",
+    " A "
   ],
+  "key": {
+    "A": {
+      "item": "abza:antigen_t5"
+    },
+    "B": {
+      "item": "abza:crystallin"
+    },
+    "C": {
+      "item": "abza:myelin"
+    },
+    "S": {
+      "item": "phayriosisreborn:empty_syringe"
+    }
+  },
   "result": {
     "item": "abza:vaccine_t5"
   }

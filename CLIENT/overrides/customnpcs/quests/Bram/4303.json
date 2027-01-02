@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "A data chip",
-    "Text": "Bram wants to see what's on a Legendary Data Chip.",
+    "Text": "Bram wants to see what's on a Legendary Data Chip.
+
+Difficulty: Medium (Tier 4)",
     "CompleteText": "Lunar logistics. Every shipment up before the Turn: wine, art, seed banks. No medicine. They didn't need medicine.",
     "CompleterNpc": "Bram",
     "NextQuestId": -1,

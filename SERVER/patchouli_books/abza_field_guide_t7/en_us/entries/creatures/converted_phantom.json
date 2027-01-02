@@ -10,7 +10,7 @@
       "scale": 0.287,
       "offset": -0.25,
       "name": "Converted Phantom",
-      "text": "A Tier 7 creature. 361 health, 5 armour."
+      "text": "A Tier 7 creature. $(num)361$() health, $(num)5$() armour."
     },
     {
       "type": "patchouli:text",
@@ -20,7 +20,28 @@
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)You can't see it in complete darkness.$(li)Kind: Flyer.$(li)Takes 50% more damage from shotguns and machine guns.$(li)Takes 40% less damage from sniper rifles and explosives."
+      "text": "$(li)You can't see it in complete darkness.$(li)Kind: Flyer.$(li)Takes $(num)50%$() more damage from shotguns and machine guns.$(li)Takes $(num)40%$() less damage from sniper rifles and $(item)explosives$()."
+    },
+    {
+      "type": "patchouli:icons_16",
+      "title": "Drops",
+      "item1": "phayriosisreborn:converted_flesh",
+      "item2": "phayriosisreborn:putrid_glob",
+      "item3": "phayriosisreborn:bundle_of_veins",
+      "item4": "phayriosisreborn:converted_heart",
+      "item5": "phayriosisreborn:crimson_bone",
+      "item6": "phayriosisreborn:elastic_tendon",
+      "item7": "phayriosisreborn:eye_piece",
+      "item8": "phayriosisreborn:overgrown_molar",
+      "item9": "phayriosisreborn:perennial_membrane",
+      "item10": "phayriosisreborn:pestilent_marrow",
+      "item11": "abza:health_vial_t7",
+      "item12": "abza:amber_vial",
+      "item13": "tacz:ammo{AmmoId:\"abza:umbra_pistol\"}",
+      "item14": "tacz:ammo{AmmoId:\"abza:umbra_rifle\"}",
+      "item15": "tacz:ammo{AmmoId:\"abza:umbra_shell\"}",
+      "item16": "tacz:ammo{AmmoId:\"abza:umbra_heavy\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Converted Flesh$().$(li)Sometimes: $(item)Putrid Glob$().$(li)Rarely: $(item)Tier 7 Health Vial$(), $(item)Amber Vial$() and a specimen."
     }
   ]
 }

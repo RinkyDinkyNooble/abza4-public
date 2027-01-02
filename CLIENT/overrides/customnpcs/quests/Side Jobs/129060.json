@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 1,
     "Title": "After you",
-    "Text": "One evening a big glove held the gate for somebody at Lena's camp, and it was none of theirs. Ask the guard who wants a password, then go back to the one in the mess.",
+    "Text": "One evening a big glove held the gate for somebody at Lena's camp, and it was none of theirs. Ask the guard who wants a password, then go back to the one in the mess.
+
+Difficulty: Easy (Tier 2)",
     "CompleteText": "(They hear it out, and put their cup down.) I think I'll go and stand by the gate a bit. When it's blue. (They've got their coat already.) This was for whoever it was. You have it.",
     "CompleterNpc": "",
     "NextQuestId": -1,

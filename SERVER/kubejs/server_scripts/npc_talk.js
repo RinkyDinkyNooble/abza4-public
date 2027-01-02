@@ -11,7 +11,12 @@
 //   never twice from one mouth, nor two people's on one day
 // - jobs: a place that stands once has a few open at a time, drawn from those whose giver stands there. Whoever gave one
 //   takes it in, or somebody else of the place while they aren't there; where nobody is left, the place itself
-// - what is said aloud, by the moment: every so often, near a player, the line with the most conditions that all hold
+// - the work of a region's Survivors (ABZA_NPC_TAKES) is taken in by anybody with their lines
+// - at some places one of the people can be asked, any number of times, when the player's next horde night comes
+//   (ABZA_TALK_WATCH; horde_nights.js counts the nights)
+// - who has nothing new and no business says their greeting aloud, and no window opens
+// - what is said aloud, by the moment: every so often, near a player, the line with the most conditions that all hold, none
+//   twice a day at a place, a person's own every third day at most
 //
 // A player's own record is abza_talk in their persistent data, the world's in the server's (open jobs, who stands where).
 // Conditions are lists, a name and its values; a ! before the name turns it round (ABZA_TALK_ASKS has them all).
@@ -41,7 +46,10 @@ const ABZA_TALK_RULES = {
     pair: 8,                // blocks between two who speak with each other
     aloud: [18, 40],        // seconds from one line said aloud at a place to the next: least, most
     reply: 3,               // seconds from a line to its answer
-    recent: 14,             // the lines a place doesn't say again soon
+    rest: 1,                // days until a place says a line again
+    own: 3,                 // the same for what is somebody's own
+    greeting: 4,            // seconds between two greetings said aloud by one person to the same player
+    line: 41,               // letters on one line of an option
     spot: 16,               // blocks from where a job's taker stood that end it, once nobody of the place is left
     wait: 4                 // seconds a player stands there first
 }
@@ -54,13 +62,15 @@ const ABZA_TALK_BUTTONS = {
     trade: { title: "Let's trade.", command: 'abza market @dp stored' },
     fix: { title: 'Fix my gear.', command: 'abza repair @dp' },
     hire: { title: 'I could use a guard.' },
-    leave: { title: '[Leave.]' }
+    leave: { title: '[Leave.]' },
+    drop: { title: '[Give up.]' }
 }
 const ABZA_TALK_RECENT = ['lately', 'attack', 'hurt']
 const ABZA_TALK_STANCES = { friendly: 1, neutral: 0, hostile: -1 }
 
 // ---- the tables, joined
 const ABZA_TALK_LINES = {}, ABZA_TALK_PIECES = {}, ABZA_TALK_JOBS = {}, ABZA_TALK_ALOUD = {}, ABZA_TALK_ALONE = {}
+const ABZA_TALK_WATCH = {}
 const ABZA_TALK_JOB_OF = {}         // a job's name by its quest
 
 function abzaTalkJoin(into, from) {
@@ -72,6 +82,7 @@ Object.keys(ABZA_TALK).forEach(collection => {
     abzaTalkJoin(ABZA_TALK_PIECES, table.pieces)
     abzaTalkJoin(ABZA_TALK_JOBS, table.jobs)
     abzaTalkJoin(ABZA_TALK_ALONE, table.alone)
+    abzaTalkJoin(ABZA_TALK_WATCH, table.watch)
     abzaTalkJoin(ABZA_NPC_PEOPLE, table.people)
     Object.keys(table.jobs).forEach(name => ABZA_TALK_JOB_OF[table.jobs[name].id] = name)
     table.aloud.forEach(entry => entry.places.forEach(place => {
@@ -316,7 +327,11 @@ const ABZA_TALK_ASKS = {
     biome: (at, id) => String(at.player.level.getBiome(at.player.blockPosition()).unwrapKey().get().location()) == id,
     above: (at, y) => at.player.getY() > y,
     under: (at, y) => at.player.getY() < y,
-    building: (at, id) => abzaTalkInBuilding(at.player, id)
+    building: (at, id) => abzaTalkInBuilding(at.player, id),
+    horde: (at, least, most) => {
+        var nights = typeof abzaHordeNights == 'function' ? abzaHordeNights(at.player) : null
+        return nights !== null && nights >= least && nights <= most
+    }
 }
 
 function abzaTalkHolds(at, condition) {
@@ -470,11 +485,12 @@ function abzaTalkJobs(at) {
     return board.open
 }
 
-// The job a person has open for a player, or null: one refused is asked once more another day
+// The job a person has open for a player, or null: one refused is asked once more another day, one given up not again that day
 function abzaTalkOffer(at) {
     var refused = abzaTalkOwn(at.player, 'refused'), today = abzaTalkDay(at.player.server)
+    var dropped = abzaTalkOwn(at.player, 'dropped')
     var open = abzaTalkJobs(at).find(one => {
-        if (one.by != at.key) return false
+        if (one.by != at.key || (dropped.contains(one.job) && dropped.getInt(one.job) == today)) return false
         var job = ABZA_TALK_JOBS[one.job]
         if (at.who.hasActiveQuest(job.id) || (at.who.hasFinishedQuest(job.id) && !job.again) || !abzaTalkAll(at, job.when)) return false
         var no = refused.contains(one.job) ? String(refused.getString(one.job)).split(' ') : [0, 0]
@@ -535,6 +551,15 @@ function abzaTalkTakesIn(player, npc) {
     return true
 }
 
+// The same for a quest that anybody with an NPC's lines takes in (ABZA_NPC_TAKES), all but a guard on hire
+function abzaTalkTakesWork(player, npc) {
+    var data = npc.getStoreddata(), quest = data.has('abza_lines') ? ABZA_NPC_TAKES[String(data.get('abza_lines'))] : null
+    if (!quest || !abzaTalkNpc(player).hasActiveQuest(quest) || !abzaTalkComplete(player, quest)) return false
+    if (abzaTalkKind(npc) == 'hire' && npc.getMCEntity().role.hasOwner()) return false
+    $AbzaTalkPackets.send(player, new $AbzaTalkTakeIn(quest))
+    return true
+}
+
 function abzaTalkEnd(player, quest) {
     abzaTalkNpc(player).stopQuest(quest)
     abzaTalkOwn(player, 'jobs').remove(String(quest))
@@ -577,6 +602,26 @@ function abzaTalkMind(player) {
         abzaTalkEnd(player, hand.quest)
         player.tell(Text.of(abzaTalkWords(player, alone, null)).gray())
     })
+}
+
+// ---- the next horde
+// Who of a place is asked when it comes: the first of those named for it who stands there, else a guard, else anybody who
+// neither trades nor is for hire; null for nobody
+function abzaTalkWatcher(place) {
+    var watch = ABZA_TALK_WATCH[place.split('@')[0]]
+    if (!watch) return null
+    var able = abzaTalkPeople(place).filter(one => ABZA_NPC_PEOPLE[one.key] && ABZA_NPC_PEOPLE[one.key].open)
+    able.sort((a, b) => String(a.npc.getUUID()) < String(b.npc.getUUID()) ? -1 : 1)
+    var named = watch.who.map(key => able.find(one => one.key == key)).find(one => one)
+    return named || able.find(one => abzaTalkKind(one.npc) == 'guard') || able.find(one => abzaTalkKind(one.npc) == 'talk') || null
+}
+
+// The question about it that an NPC leaves open beside a line, or null: at every greeting and beside the person's others
+function abzaTalkHordeAsk(at, line) {
+    if (!at.place || line.kind == 'offer' || line.kind == 'watch' || line.alone) return null
+    var watcher = abzaTalkWatcher(at.place)
+    if (!watcher || String(watcher.npc.getUUID()) != String(at.npc.getUUID())) return null
+    return ABZA_TALK_WATCH[at.place.split('@')[0]].lines.find(id => abzaTalkAll(at, ABZA_TALK_LINES[id].when)) || null
 }
 
 // ---- what is said and offered
@@ -652,10 +697,21 @@ function abzaTalkQuestions(at, id) {
     return ids
 }
 
+// A question as a player reads it; one that gives a job up says so, on a line of its own where both don't fit on one
+function abzaTalkAsked(at, id) {
+    var title = abzaTalkWords(at.player, ABZA_TALK_LINES[id].ask, at.npc)
+    if (ABZA_TALK_LINES[id].kind != 'dropped') return title
+    var drop = abzaTalkWords(at.player, ABZA_TALK_BUTTONS.drop.title, at.npc)
+    return title + (title.length + drop.length < ABZA_TALK_RULES.line ? ' ' : '\\n') + drop
+}
+
 // A line as a player sees it: its text and its options, each with what picking it does. Where there are more questions than
-// room, what follows the line and a job's words stay, then those with the most conditions; the others come another time
+// room, what follows the line, a job's words and the one about the next horde stay, then those with the most conditions; the
+// others come another time
 function abzaTalkView(at, id) {
     var line = ABZA_TALK_LINES[id], seen = abzaTalkOwn(at.player, 'seen'), ids = abzaTalkQuestions(at, id)
+    var horde = abzaTalkHordeAsk(at, line)
+    if (horde) ids.push(horde)
     var foot = line.kind == 'offer' ? [] : abzaTalkButtons(at).map(name => {
         if (name == 'hire') return { title: ABZA_TALK_BUTTONS.hire.title, type: ABZA_TALK_TO, to: abzaTalkTerms(at) }
         return { title: ABZA_TALK_BUTTONS[name].title, type: ABZA_TALK_COMMAND, command: ABZA_TALK_BUTTONS[name].command }
@@ -664,7 +720,7 @@ function abzaTalkView(at, id) {
     var room = ABZA_TALK_RULES.options - foot.length
     if (ids.length > room) {
         var follows = line.then || []
-        var weigh = ask => follows.indexOf(ask) >= 0 || ABZA_TALK_LINES[ask].job ? 100 : ABZA_TALK_PIECES[ask] ? -1 :
+        var weigh = ask => follows.indexOf(ask) >= 0 || ABZA_TALK_LINES[ask].job || ask == horde ? 100 : ABZA_TALK_PIECES[ask] ? -1 :
             abzaTalkWeight(ABZA_TALK_LINES[ask].when)
         var chosen = ids.map((ask, i) => ({ ask: ask, weight: weigh(ask) * 100 - i })).sort((a, b) => b.weight - a.weight)
             .slice(0, room).map(one => one.ask)
@@ -673,7 +729,7 @@ function abzaTalkView(at, id) {
     var options = ids.map(ask => {
         var there = ABZA_TALK_LINES[ask]
         return {
-            title: abzaTalkWords(at.player, there.ask, at.npc), type: ABZA_TALK_TO, to: ask, quest: there.quest || 0, ask: true,
+            title: abzaTalkAsked(at, ask), type: ABZA_TALK_TO, to: ask, quest: there.quest || 0, ask: true,
             color: there.when && there.kind == 'ask' && !seen.contains(String(ask)) ? ABZA_TALK_NEW : ABZA_TALK_COLOR
         }
     })
@@ -684,10 +740,10 @@ function abzaTalkView(at, id) {
     return { text: abzaTalkWords(at.player, line.say, at.npc), options: options }
 }
 
-// A line for somebody they know: the first whose conditions hold, or, of those that always do, another each day
+// A line for somebody they know: the first whose conditions hold, or, of those that always do, the one after the last said
 function abzaTalkBack(at) {
     var fits = at.person.back.filter(id => abzaTalkAll(at, ABZA_TALK_LINES[id].when))
-    return ABZA_TALK_LINES[fits[0]].when ? fits[0] : fits[abzaTalkDay(at.player.server) % fits.length]
+    return ABZA_TALK_LINES[fits[0]].when ? fits[0] : fits[(fits.indexOf(abzaTalkOwn(at.player, 'back').getInt(at.key)) + 1) % fits.length]
 }
 
 // The line an NPC greets a player with, or null for a trader, or a guard for hire already talked to today, with nothing new
@@ -730,6 +786,14 @@ function abzaTalkGreeting(at) {
     var seen = abzaTalkOwn(at.player, 'seen')
     var opened = !person.waits && (person.b || []).some(id => ABZA_TALK_LINES[id].when && !seen.contains(String(id)) && abzaTalkIsOpen(at, id))
     return opened ? abzaTalkBack(at) : null
+}
+
+// Whether a greeting is all a person has for a player: one for somebody they know, or one read before, that leaves nothing to
+// pick but the way out, and has words to be said aloud
+function abzaTalkIsSpent(at, id) {
+    var line = ABZA_TALK_LINES[id]
+    if (line.kind != 'back' && !at.who.hasReadDialog(id)) return false
+    return abzaTalkView(abzaTalkAt(at.player, at.npc, id), id).options.length == 1 && !!abzaTalkSpoken(at.player, line.say, at.npc)
 }
 
 // ---- CustomNPCs' side: dialogs only the server knows, and what a player's game is sent of them
@@ -846,6 +910,7 @@ function abzaTalkTold(at, id, options) {
         talks.putInt(at.key, talks.getInt(at.key) + 1)
     }
     if (line.gives) abzaTalkGive(player, id, line.gives)
+    if (line.kind == 'back') abzaTalkOwn(player, 'back').putInt(at.key, id)
     if (line.kind == 'hook') abzaTalkOwn(player, 'hooked').putInt(line.job, today)
     if (at.person && at.person.visits && (line.kind == 'open' || line.kind == 'visit')) {
         player.getPersistentData().putInt(`abza_visit_${at.person.open[0]}`, today)
@@ -857,8 +922,7 @@ function abzaTalkTold(at, id, options) {
     }
     if (line.kind == 'taken') {
         abzaTalkOwn(player, 'jobs').putString(String(line.quest), `${at.place} ${at.key}`)
-        abzaTalkOwn(player, 'refused').remove(line.job)
-        abzaTalkOwn(player, 'hooked').remove(line.job)
+        ;['refused', 'dropped', 'hooked'].forEach(name => abzaTalkOwn(player, name).remove(line.job))
         at.who.removeDialog(line.quest + 3)
         for (var goal = line.quest + 7; goal < line.quest + 10; goal++) if (ABZA_TALK_LINES[goal]) at.who.removeDialog(goal)
     } else if (line.kind == 'declined') {
@@ -867,7 +931,7 @@ function abzaTalkTold(at, id, options) {
         refused.putString(line.job, `${times + 1} ${today}`)
     } else if (line.kind == 'dropped') {
         abzaTalkEnd(player, ABZA_TALK_JOBS[line.job].id)
-        abzaTalkOwn(player, 'hooked').putInt(line.job, today)
+        abzaTalkOwn(player, 'dropped').putInt(line.job, today)
     }
     player.server.scheduleInTicks(1, () => {
         if (!player.isRemoved()) abzaTalkMind(player)
@@ -884,11 +948,23 @@ global.abzaTalkPicked = event => {
     event.option.command = picked && picked.command ? picked.command : ''
 }
 
+// A greeting said aloud in place of a window, a few seconds after the last at the soonest
+if (!global.abzaTalkGreeted) global.abzaTalkGreeted = {}
+function abzaTalkGreet(at, id) {
+    var name = at.player.getName().getString(), last = global.abzaTalkGreeted[name]
+    var by = String(at.npc.getUUID()), now = at.player.server.getTickCount()
+    if (last && last.by == by && Math.abs(now - last.at) < ABZA_TALK_RULES.greeting * 20) return
+    global.abzaTalkGreeted[name] = { by: by, at: now }
+    abzaTalkSay({ npc: at.npc, entity: at.npc.getMCEntity() }, ABZA_TALK_LINES[id].say)
+    abzaTalkTold(at, id, [])
+    if (!at.who.hasReadDialog(id)) at.who.addDialog(id)
+}
+
 // An NPC spoken to: a finished job first, then its greeting; without one, CustomNPCs opens its shop or its terms, a trader's
-// with a line for somebody they know over it, its stage directions left out
+// with a line for somebody they know over it
 global.abzaTalkClicked = event => {
     var npc = event.npc, player = event.player.getMCEntity(), entity = npc.getMCEntity()
-    if (abzaTalkTakesIn(player, npc)) {
+    if (abzaTalkTakesIn(player, npc) || abzaTalkTakesWork(player, npc)) {
         event.setCanceled(true)
         entity.addInteract(player)
         return
@@ -897,14 +973,19 @@ global.abzaTalkClicked = event => {
     if (!at.person || !at.person.open || (kind == 'hire' && entity.role.hasOwner())) return
     var id = abzaTalkGreeting(at), over = ''
     if (!id && kind == 'shop') {
-        var fresh = abzaTalkFresh(at, false, true) || abzaTalkFresh(at, false, false)
-        over = abzaTalkWords(player, ABZA_TALK_LINES[fresh || abzaTalkBack(at)].say, npc).replace(/\([^)]*\) ?/g, '')
+        var fresh = abzaTalkFresh(at, false, true) || abzaTalkFresh(at, false, false), said = fresh || abzaTalkBack(at)
+        over = abzaTalkSpoken(player, ABZA_TALK_LINES[said].say, npc)
         if (fresh) abzaTalkTold(at, fresh, [])
+        else abzaTalkOwn(player, 'back').putInt(at.key, said)
     }
     if (kind == 'shop') npc.getAdvanced().setLine(ABZA_NPC_LINE_TYPES.interact, 0, over, '')
     if (!id) return
     event.setCanceled(true)
     entity.addInteract(player)
+    if (abzaTalkIsSpent(at, id)) {
+        abzaTalkGreet(abzaTalkAt(player, npc, id), id)
+        return
+    }
     abzaTalkKnown([id])
     $AbzaTalkUtil.openDialog(player, entity, $AbzaTalkDialogs.instance.get(id))
 }
@@ -942,18 +1023,22 @@ if (!global.abzaTalkListening) {
     })
 }
 
-// ---- said aloud. A place's state while a player is near: { next, queue: [{ at, one, text }], said: [the last lines] }
+// ---- said aloud. A place's state while a player is near: { next, queue: [{ at, one, text }] }; the world's record has the
+// day each line was last said at a place
 if (!global.abzaTalkVoices) global.abzaTalkVoices = {}
+
+// A text as it is said aloud: its stage directions left out
+const abzaTalkSpoken = (player, text, npc) => abzaTalkWords(player, text, npc).replace(/\([^)]*\) ?/g, '')
 
 function abzaTalkSay(one, text) {
     var reach = ABZA_TALK_RULES.hearing + 4
     one.entity.getLevel().getPlayers().forEach(player => {
-        if (player.distanceToEntitySqr(one.entity) <= reach * reach) one.npc.sayTo(abzaTalkNpc(player), abzaTalkWords(player, text, one.npc))
+        if (player.distanceToEntitySqr(one.entity) <= reach * reach) one.npc.sayTo(abzaTalkNpc(player), abzaTalkSpoken(player, text, one.npc))
     })
 }
 
-// What could be said now near a player: [{ weight, lines: [{ one, text }] }]. A place's lines weigh by their conditions; the
-// people's own come after them, then the pool their building gave them
+// What could be said now near a player: [{ weight, rest, lines: [{ one, text }] }]. A place's lines weigh by their conditions;
+// the people's own come after them, then the pool their building gave them
 function abzaTalkSayable(place, player, speakers) {
     var at = { player: player, who: abzaTalkNpc(player), npc: null, key: '', person: null, place: place, reading: 0 }
     var out = [], reach = ABZA_TALK_RULES.pair * ABZA_TALK_RULES.pair
@@ -976,19 +1061,28 @@ function abzaTalkSayable(place, player, speakers) {
         at.key = cast[0].key
         at.npc = cast[0].npc
         if (!abzaTalkAll(at, entry.when)) return
-        out.push({ weight: 2 + abzaTalkWeight(entry.when), lines: entry.lines.map((row, i) => ({ one: cast[i], text: row[1] })) })
+        out.push({ weight: 2 + abzaTalkWeight(entry.when), rest: ABZA_TALK_RULES.rest, lines: entry.lines.map((row, i) => ({ one: cast[i], text: row[1] })) })
     })
     speakers.forEach(one => {
         var person = ABZA_NPC_PEOPLE[one.key], data = one.npc.getStoreddata()
         var pool = data.has('abza_lines') ? ABZA_NPC_LINES[String(data.get('abza_lines'))] : null
-        if (person && person.says) person.says.forEach(text => out.push({ weight: 1.5, lines: [{ one: one, text: text }] }))
-        if (pool && pool.world) out.push({ weight: 1, lines: [{ one: one, text: abzaTalkPick(pool.world) }] })
+        if (person && person.says) person.says.forEach(text => out.push({ weight: 1.5, rest: ABZA_TALK_RULES.own, lines: [{ one: one, text: text }] }))
+        if (pool && pool.world) pool.world.forEach(text => out.push({ weight: 1, rest: ABZA_TALK_RULES.rest, lines: [{ one: one, text: text }] }))
     })
     return out
 }
 
+// The days lines were last said, by place and line, without those that have rested
+function abzaTalkSaid(server) {
+    var said = abzaTalkWorld(server, 'said'), today = abzaTalkDay(server), most = Math.max(ABZA_TALK_RULES.rest, ABZA_TALK_RULES.own)
+    abzaTalkKeys(said).forEach(line => {
+        if (Math.abs(today - said.getInt(line)) >= most) said.remove(line)
+    })
+    return said
+}
+
 function abzaTalkVoice(place, player, clock) {
-    var voice = global.abzaTalkVoices[place] || (global.abzaTalkVoices[place] = { next: clock + 4, queue: [], said: [] })
+    var voice = global.abzaTalkVoices[place] || (global.abzaTalkVoices[place] = { next: clock + 4, queue: [] })
     if (voice.queue.length) {
         if (clock < voice.queue[0].at) return
         var row = voice.queue.shift()
@@ -1000,12 +1094,13 @@ function abzaTalkVoice(place, player, clock) {
     voice.next = clock + aloud[0] + Math.floor(Math.random() * (aloud[1] - aloud[0]))
     var speakers = abzaTalkPeople(place).filter(one => player.distanceToEntitySqr(one.entity) <= reach)
     if (!speakers.length) return
-    var able = abzaTalkSayable(place, player, speakers).filter(one => voice.said.indexOf(one.lines[0].text) < 0)
+    var said = abzaTalkSaid(player.server), today = abzaTalkDay(player.server), named = one => `${place} ${one.lines[0].text}`
+    var able = abzaTalkSayable(place, player, speakers).filter(one =>
+        !said.contains(named(one)) || Math.abs(today - said.getInt(named(one))) >= one.rest)
     if (!able.length) return
     var most = able.reduce((top, one) => Math.max(top, one.weight), 0)
     var chosen = abzaTalkPick(able.filter(one => one.weight == most))
-    voice.said.push(chosen.lines[0].text)
-    if (voice.said.length > ABZA_TALK_RULES.recent) voice.said.shift()
+    said.putInt(named(chosen), today)
     chosen.lines.slice(1).forEach((line, i) => voice.queue.push({ at: clock + (i + 1) * ABZA_TALK_RULES.reply, one: line.one, text: line.text }))
     abzaTalkSay(chosen.lines[0].one, chosen.lines[0].text)
 }
@@ -1106,7 +1201,7 @@ function abzaTalkCommand(player, what, name) {
         }
         board.open = board.open.filter(one => one.job != name && one.by != by[0]).concat([{ job: name, by: by[0] }])
         abzaTalkBoardSave(player.server, place, board)
-        abzaTalkOwn(player, 'refused').remove(name)
+        ;['refused', 'dropped'].forEach(kept => abzaTalkOwn(player, kept).remove(name))
         tell(`${name} is open, from ${by[0]}.`)
     }
     return 1

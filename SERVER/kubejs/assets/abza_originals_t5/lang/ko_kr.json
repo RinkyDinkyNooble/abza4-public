@@ -1,0 +1,20 @@
+{
+  "abza.ammo.cinder_heavy.name": "5티어 대구경탄",
+  "abza.ammo.cinder_pistol.name": "5티어 권총탄",
+  "abza.ammo.cinder_rifle.name": "5티어 소총탄",
+  "abza.ammo.cinder_rocket.name": "5티어 로켓탄",
+  "abza.ammo.cinder_shell.name": "5티어 산탄",
+  "abza.attachment.legend_mag.name": "마그마 챔버",
+  "abza.attachment.t5_laser.name": "불씨 레이저",
+  "abza.attachment.t5_muzzle.name": "절단 토치",
+  "abza.attachment.t5_scope.name": "관측구 스코프",
+  "abza.attachment.t5_stock.name": "편자 개머리판",
+  "abza.gun.bellows.name": "Bellows",
+  "abza.gun.caldera.name": "Caldera",
+  "abza.gun.crucible.name": "Crucible",
+  "abza.gun.ember.name": "Ember",
+  "abza.gun.firebrand.name": "Firebrand",
+  "abza.gun.flashpoint.name": "Flashpoint",
+  "abza.gun.kiln.name": "Kiln",
+  "abza.gun.tinder.name": "Tinder"
+}

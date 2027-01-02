@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Platinum care",
-    "Text": "The residents' clinic on the Moon kept a treatment for its own. Ruth wants its protocol.",
+    "Text": "The residents' clinic on the Moon kept a treatment for its own. Ruth wants its protocol.
+
+Difficulty: Hard (Tier 4)",
     "CompleteText": "(She reads it twice.) This is what medicine looks like when it's for you. I can make this. Roll up your sleeve.",
     "CompleterNpc": "Ruth",
     "NextQuestId": -1,

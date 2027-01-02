@@ -1,0 +1,36 @@
+{
+  "model": "abza:gun/snowplough_geo",
+  "texture": "abza:gun/uv/snowplough",
+  "lod": {"model": "abza:gun/lod/snowplough", "texture": "abza:gun/lod/snowplough"},
+  "hud": "abza:gun/hud/snowplough",
+  "slot": "abza:gun/slot/snowplough",
+  "animation": "abza:snowplough",
+  "use_default_animation": "rifle",
+  "third_person_animation": "default",
+  "state_machine": "abza:snowplough_state_machine",
+  "iron_zoom": 1.3,
+  "transform": {
+    "scale": {"thirdperson": [0.6, 0.6, 0.6], "ground": [0.6, 0.6, 0.6], "fixed": [1.2, 1.2, 1.2]}
+  },
+  "muzzle_flash": {"texture": "tacz:flash/common_muzzle_flash", "scale": 1.1},
+  "shell": {
+    "initial_velocity": [6.0, 1.6, 0.8],
+    "random_velocity": [1.2, 1.0, 0.4],
+    "acceleration": [0.0, -11, 0.0],
+    "angular_velocity": [420, -1200, 90],
+    "living_time": 1.0
+  },
+  "sounds": {
+    "shoot": "tacz:m249/m249_shoot",
+    "shoot_3p": "tacz:m249/m249_shoot_3p",
+    "silence": "tacz:m249/m249_silence",
+    "silence_3p": "tacz:m249/m249_silence_3p",
+    "melee_push": "tacz:melee_stock/melee_stock_02",
+    "melee_stock": "tacz:melee_stock/melee_stock_03"
+  },
+  "offhand_show": {"pos": [0.6, 16.5, 6.7], "rotate": [-90, 0, 118], "scale": [0.46, 0.46, 0.46]},
+  "hotbar_show": {
+    "0": {"pos": [-1.7, 17.1, 6.7], "rotate": [-90, 0, 62], "scale": [0.46, 0.46, 0.46]}
+  },
+  "state_machine_param": {"belt_rounds": 9, "belt_move": 0.07, "belt_full_tactical": 1.78, "belt_full_empty": 2.11}
+}

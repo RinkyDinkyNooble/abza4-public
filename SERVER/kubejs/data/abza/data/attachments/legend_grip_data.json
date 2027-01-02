@@ -1,0 +1,6 @@
+{
+  "recoil": {
+    "pitch": {"multiplier": 0.9},
+    "yaw": {"multiplier": 0.9}
+  }
+}

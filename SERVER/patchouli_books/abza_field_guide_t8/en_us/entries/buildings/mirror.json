@@ -11,19 +11,22 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x3 chunk building. Uncommon in Interloper's cities."
+      "text": "$(num)3x3$() chunk building. Uncommon in Interloper's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)6 creatures.$(li)An $(l:creatures/umarmed)Umarmer$().$(li)A $(l:creatures/hevoker)Hexenmeister$(), asleep."
+      "text": "$(li)$(num)6$() creatures.$(li)An $(l:creatures/umarmed)$(mob)Umarmer$().$(li)A $(l:creatures/hevoker)$(mob)Hexenmeister$(), asleep."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t8,abza:amber_vial,superbwarfare:virtual_blueprint_data_chip,spore:fang",
-      "link_recipe": false,
+      "type": "patchouli:icons_5",
       "title": "Notable loot",
-      "text": "Lots of gems. Usually a health vial, and sometimes an amber vial, specimens or data chips."
+      "item1": "abza:health_vial_t8",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:virtual_blueprint_data_chip",
+      "item4": "spore:vigil_eye",
+      "item5": "minecraft:diamond",
+      "text": "Lots of $(item)gems$(). Usually a $(item)health vial$(), and sometimes $(item)specimens$(), an $(item)amber vial$() or $(item)data chips$()."
     }
   ]
 }

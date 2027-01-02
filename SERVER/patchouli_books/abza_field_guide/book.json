@@ -4,5 +4,10 @@
   "version": 1,
   "model": "patchouli:book_brown",
   "show_progress": false,
-  "i18n": false
+  "i18n": false,
+  "macros": {
+    "$(item)": "$(#268000)",
+    "$(mob)": "$(#a80014)",
+    "$(num)": "$(#bf13bf)"
+  }
 }

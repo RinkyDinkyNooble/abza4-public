@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "type": "forge:partial_nbt",
+      "item": "tacz:ammo",
+      "nbt": {
+        "AmmoId": "abza:plains_pistol"
+      }
+    },
+    {
+      "item": "minecraft:iron_nugget"
+    },
+    {
+      "item": "abza:ammo_scrap"
+    },
+    {
+      "item": "abza:ammo_scrap"
+    }
+  ],
+  "result": {
+    "item": "tacz:ammo",
+    "count": 21,
+    "nbt": "{AmmoId:\"abza:plains_pistol\"}"
+  }
+}

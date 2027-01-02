@@ -11,17 +11,18 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk lot. Uncommon in Tier 1 cities."
+      "text": "$(num)1x1$() chunk lot. Uncommon in Tier 1 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)3 Raiders. They attack on sight."
+      "text": "$(li)$(num)3$() Raiders. They attack on sight."
     },
     {
-      "type": "patchouli:text",
+      "type": "patchouli:icons_1",
       "title": "Notable loot",
-      "text": "Barricades."
+      "item1": "infectious:wooden_barricades",
+      "text": "$(item)Barricades$()."
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "name": "Where to look",
+  "icon": "minecraft:chest",
+  "category": "patchouli:food",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "title": "Where to look",
+      "text": "These buildings have the most $(item)food$().$(li)$(l:buildings/apartment_tower)Crew quarters$()$(li)$(l:buildings/mall)Mall$()$(li)$(l:buildings/cow_dome)Agri-biotech dome$()$(li)$(l:buildings/exchange)Exchange$()$(li)$(l:buildings/space_centre)Space centre$()"
+    }
+  ]
+}

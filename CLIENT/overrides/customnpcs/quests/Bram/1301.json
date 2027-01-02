@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "Under the museum",
-    "Text": "Bram thinks Everwell bought museums for their basements. Find what's under one and bring him the paperwork.",
+    "Text": "Bram thinks Everwell bought museums for their basements. Find what's under one and bring him the paperwork.
+
+Difficulty: Extreme (Tier 1)",
     "CompleteText": "Hour 33, subject sat up. (He reads it twice.) Somebody knew, before any of it. And now it's on paper.",
     "CompleterNpc": "Bram",
     "NextQuestId": -1,

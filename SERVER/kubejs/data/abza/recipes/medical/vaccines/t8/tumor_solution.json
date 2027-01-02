@@ -1,0 +1,15 @@
+{
+  "type": "mekanism:chemical_infusing",
+  "leftInput": {
+    "amount": 1,
+    "gas": "crafttweaker:tumor_vapour"
+  },
+  "rightInput": {
+    "amount": 1,
+    "gas": "mekanism:hydrogen_chloride"
+  },
+  "output": {
+    "amount": 1,
+    "gas": "crafttweaker:tumor_solution"
+  }
+}

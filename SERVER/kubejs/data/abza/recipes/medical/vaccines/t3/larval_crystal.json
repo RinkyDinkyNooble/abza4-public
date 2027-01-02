@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crystallizing",
+  "chemicalType": "gas",
+  "input": {
+    "amount": 200,
+    "gas": "crafttweaker:larval_suspension"
+  },
+  "output": {
+    "item": "abza:larval_crystal"
+  }
+}

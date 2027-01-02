@@ -1,0 +1,7 @@
+{
+  "name": "abza.attachment.legend_laser.name",
+  "display": "abza:legend_laser_display",
+  "data": "abza:legend_laser_data",
+  "type": "laser",
+  "sort": 85
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Level 2 rocket fuel",
+  "icon": "abza:textures/book/mek_fluid_cryo_fuel.png",
+  "category": "patchouli:space",
+  "sortnum": 1,
+  "extra_recipe_mappings": {
+    "ad_astra:cryo_freezer": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:step_116971",
+      "anchor": "cryo_fuel",
+      "title": "Cryo Fuel",
+      "item1": "ad_astra:ice_shard",
+      "item2": "ad_astra:cryo_freezer",
+      "image1": "abza:textures/book/mek_fluid_cryo_fuel.png",
+      "amount1": "25",
+      "tip1": "25 mB Cryo Fuel",
+      "text1": "$(l)Needs$() $(item)Ice Shard$() (mined in Tier 4)$(br)$(l)In$() the Cryo Freezer, Tier 4$(br)$(l)Gives$() $(num)25 mB$() $(item)Cryo Fuel$()$(br2)A launch burns $(num)1$() bucket, made of $(num)40$() Ice Shards.$(br2)$(l)Used for$() $(l:planets/ice_canister)Ice Canister$()"
+    },
+    {
+      "type": "patchouli:picture_649ea9",
+      "title": "Built as a line",
+      "picture1": "abza:textures/book/mek_cryo.png",
+      "text1": "The freezer takes nothing from a Logistical Transporter. Put the barrel of Ice Shards against it, and set its sides in its own window."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Purification Chamber",
+  "icon": "mekanism:purification_chamber",
+  "category": "patchouli:machines",
+  "sortnum": 12,
+  "extra_recipe_mappings": {
+    "mekanism:purification_chamber": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_06eba4",
+      "title": "Purification Chamber",
+      "item1": "mekanism:purification_chamber",
+      "text1": "Tier 2. Treats an item with oxygen. Ore's second stage.$(br2)$(l)In this book$() $(l:ores/three)3x ore$(), $(l:ores/four)4x ore$(), $(l:ores/five)5x ore$(), $(l:planets/desh)Desh$(), $(l:planets/ostrum)Ostrum$(), $(l:planets/calorite)Calorite$(), $(l:planets/dravarium)Dravarium-495$(), $(l:medicine)medicine and vaccines$()"
+    }
+  ]
+}

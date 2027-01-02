@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 3,
     "Title": "A page for them",
-    "Text": "The guard at the station's gate wants the names off the bags nobody claimed at a port on the Moon, to put them in the book. Every port has orange lights: the detachment holds it.",
+    "Text": "The guard at the station's gate wants the names off the bags nobody claimed at a port on the Moon, to put them in the book. Every port has orange lights: the detachment holds it.
+
+Difficulty: Hard (Tier 4)",
     "CompleteText": "Numbers? No names at all? (They sit with the pen for a bit.) Well, I can't write that. (They rule a line across a clean page, and another under it.) I'll leave them the room.",
     "CompleterNpc": "",
     "NextQuestId": -1,
@@ -13,9 +15,9 @@
             {
                 "Slot": 0b,
                 "id": "tacz:ammo",
-                "Count": 48b,
+                "Count": 30b,
                 "tag": {
-                    "AmmoId": "tacz:50ae"
+                    "AmmoId": "abza:badlands_heavy"
                 }
             },
             {
@@ -23,7 +25,7 @@
                 "id": "tacz:ammo",
                 "Count": 30b,
                 "tag": {
-                    "AmmoId": "abza:12g_magnum"
+                    "AmmoId": "abza:badlands_shell"
                 }
             },
             {

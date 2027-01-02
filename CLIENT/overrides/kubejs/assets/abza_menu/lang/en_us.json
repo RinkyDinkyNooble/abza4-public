@@ -1,0 +1,16 @@
+{
+  "menu.abza.graphics.off": "No Shaders",
+  "menu.abza.graphics.lowest": "Lowest",
+  "menu.abza.graphics.low": "Low",
+  "menu.abza.graphics.medium": "Medium",
+  "menu.abza.graphics.high": "High",
+  "menu.abza.graphics.highest": "Highest",
+  "menu.abza.lods": "Load LODs",
+  "menu.abza.lods.tip": "Loads the distant land this world has saved, 256 chunks each way from you. Land near you loads by itself.",
+  "menu.abza.minimap.off": "Minimap: Off",
+  "menu.abza.minimap.on": "Minimap: On",
+  "menu.abza.minimap.tip": "Shows a map in the top right corner while you play. Costs some FPS.",
+  "menu.abza.flash.title": "Epilepsy warning",
+  "menu.abza.flash.what": "Shaders make gunshots flash.",
+  "menu.abza.flash.off": "Turn off: Muzzle Flash Lighting"
+}

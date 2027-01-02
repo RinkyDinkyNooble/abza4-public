@@ -1,0 +1,7 @@
+{
+  "name": "abza.attachment.legend_mag.name",
+  "display": "abza:legend_mag_display",
+  "data": "abza:legend_mag_data",
+  "type": "extended_mag",
+  "sort": 55
+}

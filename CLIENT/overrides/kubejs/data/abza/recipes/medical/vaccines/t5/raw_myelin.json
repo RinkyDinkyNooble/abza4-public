@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crystallizing",
+  "chemicalType": "gas",
+  "input": {
+    "amount": 200,
+    "gas": "crafttweaker:myelin_vapour"
+  },
+  "output": {
+    "item": "abza:raw_myelin"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Sodium and chlorine",
+  "icon": "abza:textures/book/mek_gas_chlorine.png",
+  "category": "patchouli:gases",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:step_720b62",
+      "anchor": "chlorine",
+      "title": "Sodium and Chlorine",
+      "image1": "abza:textures/book/mek_fluid_brine.png",
+      "amount1": "10",
+      "tip1": "10 mB Brine",
+      "item1": "mekanism:electrolytic_separator",
+      "image2": "abza:textures/book/mek_gas_sodium.png",
+      "amount2": "1",
+      "tip2": "1 mB Sodium",
+      "image3": "abza:textures/book/mek_gas_chlorine.png",
+      "amount3": "1",
+      "tip3": "1 mB Chlorine",
+      "text1": "$(l)Needs$() $(num)10 mB$() $(l:gases/brine#brine)Brine$()$(br)$(l)In$() the $(l:machines/electrolytic_separator)Electrolytic Separator$(), Tier 2$(br)$(l)Gives$() $(num)1 mB$() $(item)Sodium$(), $(num)1 mB$() $(item)Chlorine$()$(br2)It stops when either tank is full. Set the one you don't need to Dumping Excess.$(br2)$(l)Used for$() $(l:gases/hydrogen_chloride)Hydrogen chloride$(), $(l:space/level_4)Level 4 rocket fuel$(), $(l:power/fission)Fission reactor$(), $(l:materials/quartz)Quartz$()"
+    },
+    {
+      "type": "patchouli:picture_649ea9",
+      "title": "Built as a line",
+      "picture1": "abza:textures/book/mek_salt.png",
+      "text1": "Two separators on one brine pipe. The tank between them takes the sodium of both, the last one their chlorine."
+    }
+  ]
+}

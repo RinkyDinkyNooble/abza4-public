@@ -7,6 +7,7 @@ StartupEvents.registry('item', event => {
     event.create('abza:dormant_core').displayName('Dormant Core').texture('abza:item/dormant_core')
     event.create('abza:silver_dust').displayName('Silver Dust').texture('abza:item/silver_dust')
     event.create('abza:ammo_scrap').displayName('Ammo Scrap').texture('abza:item/ammo_scrap')
+    event.create('abza:refined_ammo_scrap').displayName('Refined Ammo Scrap').texture('abza:item/refined_ammo_scrap')
     event.create('abza:desh_crystal').displayName('Desh Crystal').texture('abza:item/desh_crystal')
     event.create('abza:desh_shard').displayName('Desh Shard').texture('abza:item/desh_shard')
     event.create('abza:desh_clump').displayName('Desh Clump').texture('abza:item/desh_clump')

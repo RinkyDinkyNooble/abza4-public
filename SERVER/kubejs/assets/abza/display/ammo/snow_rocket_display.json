@@ -1,0 +1,19 @@
+{
+  "slot": "abza:ammo/slot/snow_rocket",
+  "entity": {
+    "model": "abza:ammo_entity/snow_rocket",
+    "texture": "abza:ammo_entity/snow_rocket"
+  },
+  "particle": {
+    "name": "snowflake",
+    "delta": [
+      0.05,
+      0.05,
+      0.05
+    ],
+    "speed": 0.01,
+    "life_time": 30,
+    "count": 3
+  },
+  "tracer_color": "#BFE6FF"
+}

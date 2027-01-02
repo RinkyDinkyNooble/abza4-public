@@ -11,19 +11,22 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x3 chunk building. Uncommon in Cinder's cities."
+      "text": "$(num)3x3$() chunk building. Uncommon in Cinder's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)Up to 2 $(l:creatures/hyper_eye)Hyper Eyes$().$(li)An $(l:creatures/eye_protector)eYe Protector$()."
+      "text": "$(li)Up to $(num)2$() $(l:creatures/hyper_eye)$(mob)Hyper Eyes$().$(li)An $(l:creatures/eye_protector)$(mob)eYe Protector$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t5,abza:amber_vial,superbwarfare:legendary_blueprint_data_chip",
-      "link_recipe": false,
+      "type": "patchouli:icons_5",
       "title": "Notable loot",
-      "text": "Lots of ingots and ostrum. Sometimes a health vial, an amber vial or data chips."
+      "item1": "abza:health_vial_t5",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:epic_blueprint_data_chip",
+      "item4": "mekanism:ingot_uranium",
+      "item5": "ad_astra:ostrum_ingot",
+      "text": "Lots of $(item)ingots$() and $(item)ostrum$(). Sometimes a $(item)health vial$(), an $(item)amber vial$() or $(item)data chips$()."
     }
   ]
 }

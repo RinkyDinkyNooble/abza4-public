@@ -1,0 +1,76 @@
+{
+  "name": "Alloys",
+  "icon": "mekanism:alloy_infused",
+  "category": "patchouli:materials",
+  "sortnum": 1,
+  "extra_recipe_mappings": {
+    "mekanism:alloy_infused": 1,
+    "mekanism:alloy_reinforced": 2,
+    "mekanism:alloy_atomic": 3
+  },
+  "pages": [
+    {
+      "type": "patchouli:flow_84a286",
+      "anchor": "glance",
+      "title": "Alloys",
+      "item1": "minecraft:iron_ingot",
+      "image1": "abza:textures/book/mek_infuse_redstone.png",
+      "amount1": "10",
+      "tip1": "10 mB Redstone",
+      "item2": "mekanism:metallurgic_infuser",
+      "item3": "mekanism:alloy_infused",
+      "text1": "$(l:machines/metallurgic_infuser)Metallurgic Infuser$(): $(l:materials/alloys#alloy_infused)Infused Alloy$()",
+      "item4": "mekanism:alloy_infused",
+      "image2": "abza:textures/book/mek_infuse_diamond.png",
+      "amount2": "20",
+      "tip2": "20 mB Diamond",
+      "item5": "mekanism:metallurgic_infuser",
+      "item6": "mekanism:alloy_reinforced",
+      "text2": "$(l:machines/metallurgic_infuser)Metallurgic Infuser$(): $(l:materials/alloys#alloy_reinforced)Reinforced Alloy$()",
+      "item7": "minecraft:netherite_scrap",
+      "image3": "abza:textures/book/mek_infuse_refined_obsidian.png",
+      "amount3": "40",
+      "tip3": "40 mB Refined Obsidian",
+      "item8": "mekanism:metallurgic_infuser",
+      "item9": "mekanism:alloy_atomic",
+      "text3": "$(l:machines/metallurgic_infuser)Metallurgic Infuser$(): $(l:materials/alloys#alloy_atomic)Atomic Alloy$()",
+      "text4": "Infused: Tier 1, Reinforced: Tier 2, Atomic: Tier 3."
+    },
+    {
+      "type": "patchouli:step_4c7e16",
+      "anchor": "alloy_infused",
+      "title": "Infused Alloy",
+      "item1": "minecraft:iron_ingot",
+      "image1": "abza:textures/book/mek_infuse_redstone.png",
+      "amount1": "10",
+      "tip1": "10 mB Redstone",
+      "item2": "mekanism:metallurgic_infuser",
+      "item3": "mekanism:alloy_infused",
+      "text1": "$(l)Needs$() $(l:ores/two#glance)Iron Ingot$(), $(num)10 mB$() $(l:materials/infusing)Redstone$()$(br)$(l)In$() the $(l:machines/metallurgic_infuser)Metallurgic Infuser$(), Tier 1$(br)$(l)Gives$() $(item)Infused Alloy$()$(br2)$(l)Used for$() machines, upgrades and the next alloy"
+    },
+    {
+      "type": "patchouli:step_4c7e16",
+      "anchor": "alloy_reinforced",
+      "title": "Reinforced Alloy",
+      "item1": "mekanism:alloy_infused",
+      "image1": "abza:textures/book/mek_infuse_diamond.png",
+      "amount1": "20",
+      "tip1": "20 mB Diamond",
+      "item2": "mekanism:metallurgic_infuser",
+      "item3": "mekanism:alloy_reinforced",
+      "text1": "$(l)Needs$() $(l:materials/alloys#alloy_infused)Infused Alloy$(), $(num)20 mB$() $(l:materials/infusing)Diamond$()$(br)$(l)In$() the $(l:machines/metallurgic_infuser)Metallurgic Infuser$(), Tier 2$(br)$(l)Gives$() $(item)Reinforced Alloy$()$(br2)$(l)Used for$() Tier 2's machines, and more"
+    },
+    {
+      "type": "patchouli:step_4c7e16",
+      "anchor": "alloy_atomic",
+      "title": "Atomic Alloy",
+      "item1": "minecraft:netherite_scrap",
+      "image1": "abza:textures/book/mek_infuse_refined_obsidian.png",
+      "amount1": "40",
+      "tip1": "40 mB Refined Obsidian",
+      "item2": "mekanism:metallurgic_infuser",
+      "item3": "mekanism:alloy_atomic",
+      "text1": "$(l)Needs$() $(l:ores/netherite#glance)Netherite Scrap$(), $(num)40 mB$() $(l:materials/infusing)Refined Obsidian$()$(br)$(l)In$() the $(l:machines/metallurgic_infuser)Metallurgic Infuser$(), Tier 3$(br)$(l)Gives$() $(item)Atomic Alloy$()$(br2)Made from netherite scrap, not from Reinforced Alloy.$(br2)$(l)Used for$() Tier 3's machines, and more"
+    }
+  ]
+}

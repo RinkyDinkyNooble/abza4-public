@@ -10,17 +10,28 @@
       "scale": 0.797,
       "offset": 0.07,
       "name": "Expletor",
-      "text": "A Tier 2 mini-boss. 98 health, 8 armour."
+      "text": "A Tier 2 mini-boss. $(num)98$() health, $(num)8$() armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)A $(l:creatures/starved)Starved$() that kills another Tier 2 creature turns into one.$(li)Can turn up in any building with a mini-boss. Each building's page says if it has one.$(li)Rarely in the streets, and on later horde nights."
+      "text": "$(li)A $(l:creatures/starved)$(mob)Starved$() that kills another Tier 2 creature turns into one.$(li)Can turn up in any building with a mini-boss. Each building's page says if it has one.$(li)Rarely in the streets, and on later horde nights."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Can leave $(l:creatures/lure)Lures$() behind when it dies.$(li)Kind: Brute.$(li)Takes 75% more damage from sniper rifles and explosives.$(li)Takes 60% less damage from pistols, submachine guns and melee."
+      "text": "$(li)Can leave $(l:creatures/lure)$(mob)Lures$() behind when it dies.$(li)Kind: Brute.$(li)Takes $(num)75%$() more damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)60%$() less damage from pistols, submachine guns and melee."
+    },
+    {
+      "type": "patchouli:icons_6",
+      "title": "Drops",
+      "item1": "prionmod:fat",
+      "item2": "prionmod:meat",
+      "item3": "tacz:ammo{AmmoId:\"abza:snow_pistol\"}",
+      "item4": "tacz:ammo{AmmoId:\"abza:snow_rifle\"}",
+      "item5": "tacz:ammo{AmmoId:\"abza:snow_shell\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:snow_heavy\"}",
+      "text": "$(li)Every time: $(item)Infected Fat$() and $(num)15$() to $(num)25$() rounds.$(li)Usually: $(item)Infected Meat$()."
     }
   ]
 }

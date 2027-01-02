@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "ingredient": {
+      "item": "phayriosisreborn:primordial_carapace_fragment"
+    }
+  },
+  "output": {
+    "item": "abza:carapace_grit"
+  }
+}

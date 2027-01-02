@@ -1,0 +1,16 @@
+{
+  "menu.abza.flash.off": "Kapat: Muzzle Flash Lighting",
+  "menu.abza.flash.title": "Epilepsi uyarısı",
+  "menu.abza.flash.what": "Shader ile atışlar parlar.",
+  "menu.abza.graphics.high": "Yüksek",
+  "menu.abza.graphics.highest": "En Yüksek",
+  "menu.abza.graphics.low": "Düşük",
+  "menu.abza.graphics.lowest": "En Düşük",
+  "menu.abza.graphics.medium": "Orta",
+  "menu.abza.graphics.off": "Shader Yok",
+  "menu.abza.lods": "LOD'ları Yükle",
+  "menu.abza.lods.tip": "Bu dünyada kayıtlı uzak araziyi, bulunduğunuz yerden her yöne 256 yığın yükler. Yakınınızdaki arazi kendiliğinden yüklenir.",
+  "menu.abza.minimap.off": "Mini harita: Kapalı",
+  "menu.abza.minimap.on": "Mini harita: Açık",
+  "menu.abza.minimap.tip": "Oynarken sağ üst köşede bir harita gösterir. FPS biraz düşer."
+}

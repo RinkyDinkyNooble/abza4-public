@@ -9,75 +9,43 @@
     "terms": [
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"applied_armorer:niklas_pistol_double_win_win\"}"
+        "nbt": "{GunId:\"abza:curette\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"applied_armorer:niklas_pistol_semi_pride\"}"
+        "nbt": "{GunId:\"abza:elf_owl\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"applied_armorer:niklas_pistol_semi_right\"}"
+        "nbt": "{GunId:\"abza:ember\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"applied_armorer:niklas_pistol_semi_union\"}"
+        "nbt": "{GunId:\"abza:firebrand\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:b93r\"}"
+        "nbt": "{GunId:\"abza:nettle\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:cz75\"}"
+        "nbt": "{GunId:\"abza:piton\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:deagle\"}"
+        "nbt": "{GunId:\"abza:sickle\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:deagle_golden\"}"
+        "nbt": "{GunId:\"abza:sidewinder\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:glock_17\"}"
+        "nbt": "{GunId:\"abza:trocar\"}"
       },
       {
         "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:hk_mk23\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:lonetrail\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:m1911\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:m9a4\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:p320\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:rhino357\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:taurus500\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:taurus943\"}"
-      },
-      {
-        "type": "obscure_tooltips:nbt",
-        "nbt": "{GunId:\"tacz:timeless50\"}"
+        "nbt": "{GunId:\"abza:trowel\"}"
       }
     ]
   }

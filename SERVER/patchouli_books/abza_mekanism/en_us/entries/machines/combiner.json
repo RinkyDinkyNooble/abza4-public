@@ -1,0 +1,17 @@
+{
+  "name": "Combiner",
+  "icon": "mekanism:combiner",
+  "category": "patchouli:machines",
+  "sortnum": 15,
+  "extra_recipe_mappings": {
+    "mekanism:combiner": 0
+  },
+  "pages": [
+    {
+      "type": "patchouli:spot_06eba4",
+      "title": "Combiner",
+      "item1": "mekanism:combiner",
+      "text1": "Tier 3. Makes one item of two. It also turns raw ore and cobblestone back into ore blocks, at a loss.$(br2)$(l)In this book$() $(l:planets/biometal)Biometal$(), $(l:planets/eye_lens)eYe Lens$(), $(l:planets/compound)Compound$(), $(l:ammo/shells)Planet shells$(), $(l:medicine/reagents)Medicine materials$()"
+    }
+  ]
+}

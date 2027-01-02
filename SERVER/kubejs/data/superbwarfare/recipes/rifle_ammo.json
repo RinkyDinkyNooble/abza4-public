@@ -6,7 +6,7 @@
       "tag": "forge:ingots/lead"
     },
     "b": {
-      "tag": "forge:plates/copper"
+      "tag": "forge:ingots/bronze"
     },
     "c": {
       "item": "minecraft:gunpowder"

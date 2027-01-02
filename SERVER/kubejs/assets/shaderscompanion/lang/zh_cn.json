@@ -1,0 +1,14 @@
+{
+  "shaderscompanion.levels.applying": "正在应用...",
+  "shaderscompanion.levels.button": "画质：%s",
+  "shaderscompanion.levels.changed": "%s（已更改）",
+  "shaderscompanion.levels.failed": "无法应用此等级。你的设置保持不变。原因见日志。",
+  "shaderscompanion.levels.failed.not_copied": "无法复制你的设置，因此未作任何更改。",
+  "shaderscompanion.levels.failed.pack_missing": "找不到光影包。未作任何更改。",
+  "shaderscompanion.levels.failed.title": "画质未更改",
+  "shaderscompanion.levels.my_settings": "我的设置",
+  "shaderscompanion.levels.other": "其他设置",
+  "shaderscompanion.levels.quality": "画质：%s",
+  "shaderscompanion.levels.recommended.card": "推荐用于你的显卡：%s",
+  "shaderscompanion.levels.step": "左键单击：提高一级\n右键单击：降低一级"
+}

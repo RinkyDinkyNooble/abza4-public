@@ -10,17 +10,30 @@
       "scale": 0.699,
       "offset": 0.08,
       "name": "eYe Person",
-      "text": "A Tier 5 creature. 177 health, 4 armour. Hits hard."
+      "text": "A Tier 5 creature. $(num)177$() health, $(num)4$() armour. Hits hard."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)Spawns near you anywhere on Cinder.$(li)Up to 10 at a time.$(li)Rises where a player with Eye Sickness dies, about 1 time in 5.$(li)You find it in every $(l:buildings/healing)healing house$(), every $(l:buildings/offering)offering house$() and every $(l:buildings/temple)temple$(), and sometimes in an $(l:buildings/probe_wreck)Everwell probe wreck$() or a $(l:buildings/shrine)shrine$()."
+      "text": "$(li)Spawns near you anywhere on Cinder.$(li)Up to $(num)10$() at a time.$(li)Rises where a player with Eye Sickness dies, about $(num)1$() time in $(num)5$().$(li)You find it in every $(l:buildings/healing)healing house$(), every $(l:buildings/offering)offering house$() and every $(l:buildings/temple)temple$(), and sometimes in an $(l:buildings/probe_wreck)Everwell probe wreck$() or a $(l:buildings/shrine)shrine$()."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Kind: Brute.$(li)Takes 50% more damage from sniper rifles and explosives.$(li)Takes 40% less damage from pistols, submachine guns and melee."
+      "text": "$(li)Kind: Brute.$(li)Takes $(num)50%$() more damage from sniper rifles and $(item)explosives$().$(li)Takes $(num)40%$() less damage from pistols, submachine guns and melee."
+    },
+    {
+      "type": "patchouli:icons_8",
+      "title": "Drops",
+      "item1": "the_eyes_are_back:eye",
+      "item2": "the_eyes_are_back:eye_string",
+      "item3": "abza:health_vial_t5",
+      "item4": "abza:amber_vial",
+      "item5": "tacz:ammo{AmmoId:\"abza:cinder_pistol\"}",
+      "item6": "tacz:ammo{AmmoId:\"abza:cinder_heavy\"}",
+      "item7": "tacz:ammo{AmmoId:\"abza:cinder_rifle\"}",
+      "item8": "tacz:ammo{AmmoId:\"abza:cinder_shell\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)eYe$().$(li)Sometimes: $(item)Nerve String$().$(li)Rarely: $(item)Tier 5 Health Vial$() and $(item)Amber Vial$()."
     }
   ]
 }

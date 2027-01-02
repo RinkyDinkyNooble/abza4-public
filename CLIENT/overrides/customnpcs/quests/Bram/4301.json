@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 0,
     "Title": "The cold room",
-    "Text": "Bram wants to know whether the residents on the Moon took Regenesis. Bring him their clinic's cold room inventory.",
+    "Text": "Bram wants to know whether the residents on the Moon took Regenesis. Bring him their clinic's cold room inventory.
+
+Difficulty: Hard (Tier 4)",
     "CompleteText": "Two hundred and fourteen doses. A name on every one, a seal on every one. The people who sold it never took it.",
     "CompleterNpc": "Bram",
     "NextQuestId": -1,

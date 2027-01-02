@@ -11,19 +11,23 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x2 chunk building. Uncommon in Eden's cities."
+      "text": "$(num)3x2$() chunk building. Uncommon in Eden's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)A $(l:creatures/flesh_suffer)Flesh Suffer$()."
+      "text": "$(li)A $(l:creatures/flesh_suffer)$(mob)Flesh Suffer$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t6,abza:amber_vial,superbwarfare:legendary_blueprint_data_chip,the_flesh_that_hates:lungs",
-      "link_recipe": false,
+      "type": "patchouli:icons_6",
       "title": "Notable loot",
-      "text": "Biometal, and lots of uranium. Sometimes a health vial, specimens, an amber vial or data chips."
+      "item1": "abza:health_vial_t6",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:legendary_blueprint_data_chip",
+      "item4": "the_flesh_that_hates:spinal_cord",
+      "item5": "phayriosisreborn:biometal_ingot",
+      "item6": "mekanism:ingot_uranium",
+      "text": "$(item)Biometal$(), and lots of $(item)uranium$(). Sometimes a $(item)health vial$(), $(item)specimens$(), an $(item)amber vial$() or $(item)data chips$()."
     }
   ]
 }

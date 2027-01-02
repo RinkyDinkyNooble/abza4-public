@@ -3,7 +3,9 @@
     "ModRev": 18,
     "Type": 4,
     "Title": "Three horses",
-    "Text": "The trader at Lena's camp used to drive a sleigh. Put down three infected horses, anywhere in the north, and don't make a fuss about it.",
+    "Text": "The trader at Lena's camp used to drive a sleigh. Put down three infected horses, anywhere in the north, and don't make a fuss about it.
+
+Difficulty: Easy (Tier 2)",
     "CompleteText": "Was there a grey one? (They hold up a hand.) No. Don't. (They count out rounds, lose their place, and tip the whole box in.) That isn't thanks. It's stock.",
     "CompleterNpc": "",
     "NextQuestId": -1,
@@ -15,7 +17,7 @@
                 "id": "tacz:ammo",
                 "Count": 60b,
                 "tag": {
-                    "AmmoId": "tacz:762x39"
+                    "AmmoId": "abza:snow_rifle"
                 }
             },
             {

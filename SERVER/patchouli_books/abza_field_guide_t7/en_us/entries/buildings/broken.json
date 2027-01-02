@@ -11,19 +11,24 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "3x3 chunk building. Rare in Umbra's cities."
+      "text": "$(num)3x3$() chunk building. Rare in Umbra's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)8 creatures.$(li)A $(l:mobs/gory_titan)Gory Titan$()."
+      "text": "$(li)$(num)8$() creatures.$(li)A $(l:mobs/gory_titan)$(mob)Gory Titan$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t7,abza:amber_vial,superbwarfare:superb_blueprint_data_chip,phayriosisreborn:primordial_carapace_fragment,phayriosisreborn:perennial_membrane",
-      "link_recipe": false,
+      "type": "patchouli:icons_7",
       "title": "Notable loot",
-      "text": "Lots of medicine and crimsonscale. Usually primordial carapace fragments, specimens and a health vial, and sometimes an amber vial or data chips."
+      "item1": "abza:health_vial_t7",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:superb_blueprint_data_chip",
+      "item4": "phayriosisreborn:primordial_carapace_fragment",
+      "item5": "phayriosisreborn:perennial_membrane",
+      "item6": "lrtactical:consumable{ConsumableId:\"abza:umbral_stimulants\"}",
+      "item7": "phayriosisreborn:crimsonscale",
+      "text": "Lots of $(item)medicine$() and $(item)crimsonscale$(). Usually $(item)primordial carapace fragments$(), $(item)specimens$() and a $(item)health vial$(), and sometimes an $(item)amber vial$() or $(item)data chips$()."
     }
   ]
 }

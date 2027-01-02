@@ -1,13 +1,9 @@
 {
-  "type": "mekanism:injecting",
-  "itemInput": {
+  "type": "mekanism:enriching",
+  "input": {
     "ingredient": {
-      "item": "phayriosisreborn:primordial_carapace_fragment"
+      "item": "abza:purified_parasite"
     }
-  },
-  "chemicalInput": {
-    "amount": 1,
-    "gas": "crafttweaker:enriched_dravarium"
   },
   "output": {
     "item": "abza:antigen_t7"

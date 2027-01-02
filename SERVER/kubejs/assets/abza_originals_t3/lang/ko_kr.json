@@ -1,0 +1,19 @@
+{
+  "abza.ammo.badlands_heavy.name": "3티어 대구경탄",
+  "abza.ammo.badlands_pistol.name": "3티어 권총탄",
+  "abza.ammo.badlands_rifle.name": "3티어 소총탄",
+  "abza.ammo.badlands_rocket.name": "3티어 로켓탄",
+  "abza.ammo.badlands_shell.name": "3티어 산탄",
+  "abza.attachment.legend_muzzle.name": "방울뱀 소음기",
+  "abza.attachment.t3_barrel.name": "호저 가시 총열",
+  "abza.attachment.t3_bipod.name": "사마귀 양각대",
+  "abza.attachment.t3_mag.name": "숲쥐 탄창",
+  "abza.attachment.t3_sight.name": "산토끼 조준경",
+  "abza.gun.bighorn.name": "Bighorn",
+  "abza.gun.coyote.name": "Coyote",
+  "abza.gun.gila.name": "Gila",
+  "abza.gun.javelina.name": "Javelina",
+  "abza.gun.pronghorn.name": "Pronghorn",
+  "abza.gun.roadrunner.name": "Roadrunner",
+  "abza.gun.sidewinder.name": "Sidewinder"
+}

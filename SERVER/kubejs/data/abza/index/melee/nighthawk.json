@@ -1,0 +1,46 @@
+{
+  "name": "abza.melee.nighthawk.name",
+  "tooltip": "abza.melee.nighthawk.desc",
+  "type": "lrtactical:normal",
+  "base_item": "lrtactical:melee",
+  "data": {
+    "attributes": {
+      "minecraft:generic.attack_damage": 415,
+      "minecraft:generic.movement_speed": {
+        "amount": -0.1,
+        "operation": "percent"
+      }
+    },
+    "draw_time": 22,
+    "put_away_time": 10,
+    "max_durability": 600,
+    "attack": {
+      "attack_left": {
+        "factor": 1.0,
+        "knockback": 0.5,
+        "cooldown": 26,
+        "delay": 9,
+        "hitbox": {
+          "type": "cone",
+          "max_range": 5.5,
+          "max_angle": 130,
+          "exclude_self": true
+        },
+        "durability_damage": 1
+      },
+      "attack_right": {
+        "factor": 1.66,
+        "knockback": 1.0,
+        "cooldown": 40,
+        "delay": 13,
+        "hitbox": {
+          "type": "cone",
+          "max_range": 5.5,
+          "max_angle": 45,
+          "exclude_self": true
+        },
+        "durability_damage": 2
+      }
+    }
+  }
+}

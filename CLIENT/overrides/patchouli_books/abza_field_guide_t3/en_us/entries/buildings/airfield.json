@@ -11,12 +11,18 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "6x4 chunk lot. One in each world. A radio call tells you where."
+      "text": "$(num)6x4$() chunk lot. One in each world. A radio call tells you where."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)A trader, a grocer and a supplier, all Survivors.$(li)Major Bello, a quartermaster who repairs gear, a vehicle dealer, a pilot, a mechanic, 2 guards for hire and 4 guards, all from the Free Air Corps."
+      "text": "$(li)A trader, a grocer and a supplier, all Survivors.$(li)Major Bello, a quartermaster who repairs gear, a vehicle dealer, a pilot, a mechanic, $(num)2$() guards for hire and $(num)4$() guards, all from the Free Air Corps."
+    },
+    {
+      "type": "patchouli:icons_1",
+      "title": "Notable loot",
+      "item1": "infectious:wooden_barricades",
+      "text": "Lots of $(item)barricades$()."
     }
   ]
 }

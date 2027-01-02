@@ -11,12 +11,12 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "1x1 chunk building. Uncommon on Umbra, outside its cities."
+      "text": "$(num)1x1$() chunk building. Uncommon on Umbra, outside its cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)Sometimes a $(l:creatures/converted_phantom)Converted Phantom$()."
+      "text": "$(li)Sometimes a $(l:creatures/converted_phantom)$(mob)Converted Phantom$()."
     }
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "name": "Nutritional paste",
+  "icon": "abza:textures/book/mek_fluid_nutritional_paste.png",
+  "category": "patchouli:medicine",
+  "sortnum": 9,
+  "pages": [
+    {
+      "type": "patchouli:step_f4710d",
+      "anchor": "paste",
+      "title": "Nutritional Paste",
+      "item1": "minecraft:bread",
+      "item2": "mekanism:nutritional_liquifier",
+      "image1": "abza:textures/book/mek_fluid_nutritional_paste.png",
+      "amount1": "250",
+      "tip1": "250 mB Nutritional Paste",
+      "text1": "$(l)Needs$() $(item)Bread$()$(br)$(l)In$() the $(l:machines/nutritional_liquifier)Nutritional Liquifier$(), Tier 1$(br)$(l)Gives$() $(num)250 mB$() $(item)Nutritional Paste$()$(br2)Any food works: $(num)50$() mB for each half drumstick. A Canteen filled with it is a meal you carry.$(br2)$(l)Used for$() $(l:nuclear/living_core)Living Core$(), $(l:medicine)medicine and vaccines$()"
+    }
+  ]
+}

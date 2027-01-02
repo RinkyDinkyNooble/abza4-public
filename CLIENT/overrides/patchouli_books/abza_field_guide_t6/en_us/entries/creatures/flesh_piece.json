@@ -10,21 +10,39 @@
       "scale": 0.507,
       "offset": 0.03,
       "name": "Flesh Piece",
-      "text": "A Tier 6 creature. 160 health, no armour."
+      "text": "A Tier 6 creature. $(num)160$() health, no armour."
     },
     {
       "type": "patchouli:text",
       "title": "Where to find it",
-      "text": "$(li)If a $(l:creatures/plaquecontaminator)Flesh Infector$() kills a guard you hired, the guard bursts into a lot of them."
+      "text": "$(li)If a $(l:creatures/plaquecontaminator)$(mob)Flesh Infector$() kills a guard you hired, the guard bursts into a lot of them."
     },
     {
       "type": "patchouli:text",
       "title": "Fighting it",
-      "text": "$(li)Doesn't move or attack. After 40 seconds it turns into another creature.$(li)Three that touch turn into a stronger one.$(li)Kind: Growth.$(li)Takes 50% more damage from machine guns and explosives."
+      "text": "$(li)Doesn't move or attack. After $(num)40$() seconds it turns into another creature.$(li)Three that touch turn into a stronger one.$(li)Kind: Growth.$(li)Takes $(num)50%$() more damage from machine guns and $(item)explosives$().$(li)Takes $(num)40%$() less damage from pistols, submachine guns and sniper rifles."
     },
     {
-      "type": "patchouli:text",
-      "text": "$(li)Takes 40% less damage from pistols, submachine guns and sniper rifles."
+      "type": "patchouli:icons_17",
+      "title": "Drops",
+      "item1": "the_flesh_that_hates:piece_of_flesh",
+      "item2": "the_flesh_that_hates:stomach",
+      "item3": "the_flesh_that_hates:intestines",
+      "item4": "the_flesh_that_hates:liver",
+      "item5": "the_flesh_that_hates:lungs",
+      "item6": "the_flesh_that_hates:spinal_cord",
+      "item7": "the_flesh_that_hates:rotten_eye",
+      "item8": "the_flesh_that_hates:rotten_jaw",
+      "item9": "the_flesh_that_hates:damned_flesh_eye",
+      "item10": "the_flesh_that_hates:nervous_system",
+      "item11": "the_flesh_that_hates:mutant_hand",
+      "item12": "abza:health_vial_t6",
+      "item13": "abza:amber_vial",
+      "item14": "tacz:ammo{AmmoId:\"abza:eden_pistol\"}",
+      "item15": "tacz:ammo{AmmoId:\"abza:eden_rifle\"}",
+      "item16": "tacz:ammo{AmmoId:\"abza:eden_shell\"}",
+      "item17": "tacz:ammo{AmmoId:\"abza:eden_heavy\"}",
+      "text": "$(li)Every time: $(num)2$() to $(num)4$() rounds.$(li)Usually: $(item)Piece of Flesh$().$(li)Sometimes: $(item)Flesh Stomach$().$(li)Rarely: $(item)Tier 6 Health Vial$(), $(item)Amber Vial$() and a specimen."
     }
   ]
 }

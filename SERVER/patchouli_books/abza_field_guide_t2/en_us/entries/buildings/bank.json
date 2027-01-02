@@ -1,6 +1,6 @@
 {
   "name": "Bank tower",
-  "icon": "tacz:modern_kinetic_gun{GunId:\"tacz:sks_tactical\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61}",
+  "icon": "tacz:modern_kinetic_gun{GunId:\"abza:snowplough\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
   "category": "patchouli:buildings",
   "sortnum": 0,
   "pages": [
@@ -11,19 +11,22 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "2x2 chunk building. Uncommon in Tier 2 cities."
+      "text": "$(num)2x2$() chunk building. Uncommon in Tier 2 cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)8 to 14 creatures.$(li)Sometimes a mini-boss.$(br2)One room is locked by a code."
+      "text": "$(li)$(num)8$() to $(num)14$() creatures.$(li)Sometimes a mini-boss.$(br2)One room is locked by a code."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "tacz:modern_kinetic_gun{GunId:\"tacz:sks_tactical\",GunFireMode:\"SEMI\",GunCurrentAmmoCount:0,HideFlags:61},abza:health_vial_t2,abza:amber_vial,sophisticatedbackpacks:backpack,superbwarfare:rare_blueprint_data_chip",
-      "link_recipe": false,
+      "type": "patchouli:icons_5",
       "title": "Notable loot",
-      "text": "Lots of money. Sometimes data chips, a health vial, an amber vial, a gun or a backpack."
+      "item1": "tacz:modern_kinetic_gun{GunId:\"abza:snowplough\",GunFireMode:\"AUTO\",GunCurrentAmmoCount:0,HideFlags:61}",
+      "item2": "abza:health_vial_t2",
+      "item3": "abza:amber_vial",
+      "item4": "sophisticatedbackpacks:backpack",
+      "item5": "superbwarfare:rare_blueprint_data_chip",
+      "text": "Lots of $(item)money$(). Sometimes $(item)data chips$(), a $(item)health vial$(), an $(item)amber vial$(), a $(item)gun$() or a $(item)backpack$()."
     }
   ]
 }

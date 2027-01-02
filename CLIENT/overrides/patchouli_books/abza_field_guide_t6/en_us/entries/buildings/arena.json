@@ -11,19 +11,23 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "4x4 chunk building. Uncommon in Eden's cities."
+      "text": "$(num)4x4$() chunk building. Uncommon in Eden's cities."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)2 $(l:creatures/flesh_dog)Flesh Dogs$().$(li)A $(l:creatures/flesh_suffer)Flesh Suffer$().$(li)A $(l:mobs/plaquethreelegcreature)Flesh Hysterizer$()."
+      "text": "$(li)$(num)2$() $(l:creatures/flesh_dog)$(mob)Flesh Dogs$().$(li)A $(l:creatures/flesh_suffer)$(mob)Flesh Suffer$().$(li)A $(l:mobs/plaquethreelegcreature)$(mob)Flesh Hysterizer$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t6,abza:amber_vial,superbwarfare:legendary_blueprint_data_chip,the_flesh_that_hates:rotten_eye",
-      "link_recipe": false,
+      "type": "patchouli:icons_6",
       "title": "Notable loot",
-      "text": "Lots of ingots and gems. Usually specimens and a health vial, and sometimes an amber vial or data chips."
+      "item1": "abza:health_vial_t6",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:legendary_blueprint_data_chip",
+      "item4": "the_flesh_that_hates:liver",
+      "item5": "minecraft:gold_ingot",
+      "item6": "minecraft:diamond",
+      "text": "Lots of $(item)ingots$() and $(item)gems$(). Usually $(item)specimens$() and a $(item)health vial$(), and sometimes an $(item)amber vial$() or $(item)data chips$()."
     }
   ]
 }

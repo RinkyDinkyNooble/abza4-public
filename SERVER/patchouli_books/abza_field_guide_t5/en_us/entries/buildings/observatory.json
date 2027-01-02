@@ -11,19 +11,22 @@
       ],
       "title": "Top-down map view",
       "border": true,
-      "text": "4x5 chunk lot. One in each world. Lena knows the way."
+      "text": "$(num)4x5$() chunk lot. One in each world. Lena knows the way."
     },
     {
       "type": "patchouli:text",
       "title": "Who's inside",
-      "text": "$(li)Tier 5's final boss, $(l:mobs/destroyer)the eYe Destroyer$()."
+      "text": "$(li)Tier 5's final boss, $(l:mobs/destroyer)$(mob)the eYe Destroyer$()."
     },
     {
-      "type": "patchouli:spotlight",
-      "item": "abza:health_vial_t5,abza:amber_vial,superbwarfare:epic_blueprint_data_chip",
-      "link_recipe": false,
+      "type": "patchouli:icons_5",
       "title": "Notable loot",
-      "text": "Lots of money, amethyst and eYe Lenses. A health vial every time. Usually an amber vial, and sometimes data chips."
+      "item1": "abza:health_vial_t5",
+      "item2": "abza:amber_vial",
+      "item3": "superbwarfare:legendary_blueprint_data_chip",
+      "item4": "minecraft:amethyst_shard",
+      "item5": "abza:eye_lens",
+      "text": "Lots of $(item)money$(), $(item)amethyst$() and $(item)eYe Lenses$(). A $(item)health vial$() every time. Usually an $(item)amber vial$(), and sometimes $(item)data chips$()."
     }
   ]
 }

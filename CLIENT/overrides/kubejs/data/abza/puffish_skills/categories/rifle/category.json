@@ -11,7 +11,7 @@
   "icon": {
     "type": "texture",
     "data": {
-      "texture": "tacz:textures/gun/slot/ak47.png"
+      "texture": "abza:textures/gun/slot/crosscut.png"
     }
   },
   "background": {
