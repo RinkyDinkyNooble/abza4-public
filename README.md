@@ -1,6 +1,6 @@
 <p align="center"><img src="https://raw.githubusercontent.com/RinkyDinkyNooble/abza4-public/main/assets/cf/banner.jpg" alt="ABZA: Apocalypse Begins, a new apocalypse every tier" width="850"></p>
 
-<p align="center"><img src="https://img.shields.io/badge/Mods-208-2b37a6?style=for-the-badge&amp;labelColor=131a23" alt="Mods: 208"> <img src="https://img.shields.io/badge/RAM-6GB%2B-2b37a6?style=for-the-badge&amp;labelColor=131a23" alt="RAM: 6GB+"> <img src="https://img.shields.io/badge/Shaders-Included-2b37a6?style=for-the-badge&amp;labelColor=131a23" alt="Shaders: Included"> <img src="https://img.shields.io/badge/Play-Solo%20%2B%20Co--op-2b37a6?style=for-the-badge&amp;labelColor=131a23" alt="Play: Solo + Co-op"> <img src="https://img.shields.io/badge/Languages-English%20%2B%2010-2b37a6?style=for-the-badge&amp;labelColor=131a23" alt="Languages: English + 10"></p>
+<p align="center"><img src="https://img.shields.io/badge/Mods-208-2b37a6?style=for-the-badge&amp;labelColor=131a23" alt="Mods: 208"> <img src="https://img.shields.io/badge/Languages-English%20%2B%2010-2b37a6?style=for-the-badge&amp;labelColor=131a23" alt="Languages: English + 10"></p>
 
 <p align="center"><strong><a href="https://www.curseforge.com/minecraft/modpacks/apocalypse-begins-successor">Download on CurseForge</a></strong></p>
 
